@@ -130,6 +130,7 @@ dialog img{width:100%;border-radius:14px;background:#fff}
 const CLE = 'bloc-v1';
 let d = JSON.parse(localStorage.getItem(CLE)) || { fiches: [], guides: [] };
 d.guides ??= []; // absent des sauvegardes d'avant l'éditeur de guide
+d.favoris ??= []; // ids des interventions mises en favoris
 d.coches ??= {}; // cases cochées des listes de préparation : { id de la fiche: ['p0', 'm3', …] }
 const sauver = () => localStorage.setItem(CLE, JSON.stringify(d));
 // Guide affiché = contenu fourni (guide.js) + interventions ajoutées ou modifiées sur cet appareil (même id = remplacement).
@@ -177,11 +178,14 @@ function groupes(liste, cle, ligne) {
   }
   return h ? h + '</ul>' : '<p class="t-secondary">Aucun résultat.</p>';
 }
+const FAMILLES = [...new Set(INSTRUMENTS.map(i => i.fam))]; // ordre d'apparition dans guide.js
 const listes = {
-  guide: q => groupes(guideTous().filter(g => trouve(`${g.titre} ${g.spe} ${g.mots}`, q)), 'spe', g =>
-    `<li><button class="list-row" data-a="guide" data-id="${g.id}">${esc(g.titre)}<span class="chevron" aria-hidden="true">›</span></button></li>`),
+  // Les favoris sont répétés en tête de liste, dans un groupe à part.
+  guide: q => { const l = guideTous().filter(g => trouve(`${g.titre} ${g.spe} ${g.mots}`, q)); return groupes(
+    [...l.filter(g => d.favoris.includes(g.id)).map(g => ({ ...g, spe: 'Favoris' })), ...l], 'spe', g =>
+    `<li><button class="list-row" data-a="guide" data-id="${g.id}">${esc(g.titre)}<span class="chevron" aria-hidden="true">${d.favoris.includes(g.id) ? '★ ' : ''}›</span></button></li>`); },
   // n = position de l'instrument dans guide.js ; son illustration, si elle existe, est img/n.jpg.
-  lexique: q => groupes(INSTRUMENTS.map((i, n) => ({ ...i, n })).filter(i => trouve(`${i.nom} ${i.fam} ${i.usage}`, q)), 'fam', i =>
+  lexique: q => groupes(INSTRUMENTS.map((i, n) => ({ ...i, n })).sort((a, b) => FAMILLES.indexOf(a.fam) - FAMILLES.indexOf(b.fam)).filter(i => trouve(`${i.nom} ${i.fam} ${i.usage}`, q)), 'fam', i =>
     `<li class="list-row instr">${IMAGES.includes(i.n) ? `<button class="vignette" data-a="zoom" data-id="${i.n}" aria-label="Agrandir l'illustration : ${esc(i.nom)}"><img src="img/${i.n}.jpg" alt="" loading="lazy" width="72" height="72"></button>` : ''}
       <div><strong>${esc(i.nom)}</strong><span class="t-secondary">${esc(i.usage)}</span></div></li>`),
 };
@@ -224,7 +228,8 @@ const vues = {
     const perso = d.guides.includes(g), fourni = GUIDE.some(x => x.id === g.id);
     const todo = GUIDE.find(x => x.id === g.id)?.todo; // la liste de préparation reste celle de la fiche fournie, même modifiée
     return `${tete(g.titre, 'Guide')}<p class="t-secondary">${esc(g.spe)}${perso ? ' · fiche modifiée sur cet appareil' : ''}</p>
-    <p><button class="btn btn--tinted btn--sm" data-a="edit-guide" data-id="${esc(g.id)}">Modifier cette fiche</button>
+    <p><button class="btn btn--tinted btn--sm" data-a="favori" data-id="${esc(g.id)}" aria-pressed="${d.favoris.includes(g.id)}">${d.favoris.includes(g.id) ? '★ Retirer des favoris' : '☆ Ajouter aux favoris'}</button>
+      <button class="btn btn--tinted btn--sm" data-a="edit-guide" data-id="${esc(g.id)}">Modifier cette fiche</button>
       ${perso ? `<button class="btn btn--plain btn--sm danger" data-a="suppr" data-t="guides" data-id="${esc(g.id)}">${fourni ? "Rétablir l'original" : 'Supprimer'}</button>` : ''}</p>
     ${todo ? `<h2 class="list-section-header">À préparer : préparatifs</h2><div class="list" role="group" aria-label="Préparatifs">${todo.prep.map((x, n) => coche(g.id, 'p' + n, esc(x))).join('')}</div>
       <h2 class="list-section-header">À préparer : matériel (quantités indicatives)</h2><div class="list" role="group" aria-label="Matériel">${todo.mat.map(([m, q], n) => coche(g.id, 'm' + n, `<span style="flex:1">${esc(m)}</span><span class="t-secondary">${esc(q)}</span>`)).join('')}</div>
@@ -267,6 +272,7 @@ document.addEventListener('click', e => {
   else if (a === 'editer') vue.edit = id;
   else if (a === 'edit-guide') vue.editG = id;
   else if (a === 'decocher') delete d.coches[id];
+  else if (a === 'favori') d.favoris = d.favoris.includes(id) ? d.favoris.filter(x => x !== id) : [...d.favoris, id];
   else if (a === 'suppr') {
     if (!confirm('Supprimer définitivement ?')) return;
     d[t] = d[t].filter(x => x.id !== id);
@@ -280,7 +286,7 @@ document.addEventListener('click', e => {
   }
   sauver(); render();
   if (a === 'editer') $('form[data-type="fiches"]').scrollIntoView();
-  else if (a !== 'suppr' && a !== 'decocher') scrollTo(0, 0);
+  else if (!['suppr', 'decocher', 'favori'].includes(a)) scrollTo(0, 0);
 });
 
 $('#vue').addEventListener('submit', e => {
@@ -312,7 +318,7 @@ $('#vue').addEventListener('change', async e => {
     const n = JSON.parse(await e.target.files[0].text());
     if (!Array.isArray(n.fiches)) throw 0;
     if (!confirm('Remplacer toutes les données actuelles ?')) return;
-    d = n; d.guides ??= []; d.coches ??= {}; sauver(); render();
+    d = n; d.guides ??= []; d.coches ??= {}; d.favoris ??= []; sauver(); render();
   } catch { alert('Fichier invalide.'); }
 });
 
