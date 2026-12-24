@@ -93,6 +93,7 @@ button.list-row{cursor:pointer;justify-content:space-between}
 .instr div{display:grid;gap:2px}
 .vignette{flex:none;padding:0;border:0;border-radius:10px;overflow:hidden;background:#fff;cursor:zoom-in;line-height:0}
 .vignette img{width:72px;height:72px;object-fit:cover}
+.vignette--sm img{width:44px;height:44px}
 .etape{align-items:flex-start}
 .etape>span{flex:none;width:28px;height:28px;border-radius:50%;background:var(--fill-2);color:var(--label-2);font-size:.9375rem;font-weight:600;display:grid;place-items:center}
 .etape div{display:grid;gap:4px}
@@ -151,7 +152,7 @@ dialog img{width:100%;border-radius:14px;background:#fff}
 <script>
 // ---------- Données : un seul objet, enregistré dans le navigateur (localStorage) ----------
 // Numéro de version : à changer à chaque publication. La page compare ce numéro à celui du site pour proposer la mise à jour.
-const VERSION = '1.6.0', VERSION_DATE = '2026-12-24';
+const VERSION = '1.6.1', VERSION_DATE = '2026-12-24';
 const CLE = 'bloc-v1';
 const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 8);
 // Remet une fiche du guide dans la forme attendue ; sert pour tout ce qui vient d'un fichier importé, dont on ne sait rien.
@@ -242,6 +243,9 @@ const instrumentsDans = texte => {
   return l.filter(n => !l.some(m => m !== n && nom(m).includes(nom(n)))); // « pince gouge » ne doit pas proposer aussi « gouge »
 };
 console.assert(instrumentsDans('Écarteurs de Farabeuf, porte-aiguille de Mayo-Hegar, trocarts').map(n => INSTRUMENTS[n].nom).join() === 'Écarteurs de Farabeuf,Porte-aiguille de Mayo-Hegar,Trocart', 'instrumentsDans');
+// Vignettes des instruments du lexique reconnus dans un texte (liste du matériel) ; toucher la vignette l'agrandit sans cocher la case.
+const apercus = texte => instrumentsDans(texte).filter(n => IMAGES.includes(n)).map(n =>
+  `<button type="button" class="vignette vignette--sm" data-a="zoom" data-id="${n}" aria-label="Voir : ${esc(INSTRUMENTS[n].nom)}"><img src="img/${n}.jpg" alt="" loading="lazy" width="44" height="44"></button>`).join('');
 const FAMILLES = [...new Set(INSTRUMENTS.map(i => i.fam))]; // ordre d'apparition dans guide.js
 const listes = {
   // Les favoris et les dernières fiches ouvertes sont répétés en tête de liste, dans des groupes à part.
@@ -309,7 +313,7 @@ const vues = {
       ${perso ? `<button class="btn btn--plain btn--sm danger" data-a="suppr" data-t="guides" data-id="${esc(g.id)}">${fourni ? "Rétablir l'original" : 'Supprimer'}</button>` : ''}</p>
     ${mes.length ? section('Variantes par chirurgien', mes.map(f => ficheHtml(f, mes.length === 1)).join('')) : ''}
     ${todo?.prep.length ? `<h2 class="list-section-header">À préparer : préparatifs</h2><div class="list" role="group" aria-label="Préparatifs">${todo.prep.map((x, n) => coche(g.id, 'p' + n, esc(x))).join('')}</div>` : ''}
-    ${todo?.mat.length ? `<h2 class="list-section-header">À préparer : matériel (quantités indicatives)</h2><div class="list" role="group" aria-label="Matériel">${todo.mat.map(([m, q], n) => coche(g.id, 'm' + n, `<span style="flex:1">${esc(m)}</span><span class="t-secondary">${esc(q)}</span>`)).join('')}</div>` : ''}
+    ${todo?.mat.length ? `<h2 class="list-section-header">À préparer : matériel (quantités indicatives)</h2><div class="list" role="group" aria-label="Matériel">${todo.mat.map(([m, q], n) => coche(g.id, 'm' + n, `${apercus(m)}<span style="flex:1">${esc(m)}</span><span class="t-secondary">${esc(q)}</span>`)).join('')}</div>` : ''}
     ${todo?.prep.length || todo?.mat.length ? `<p><button class="btn btn--plain btn--sm" data-a="decocher" data-id="${esc(g.id)}">Tout décocher</button></p>` : ''}
     ${section('Présentation', `<div class="card"><p><strong>Indication.</strong> ${esc(g.indication)}</p><p><strong>Principe.</strong> ${esc(g.principe)}</p></div>`)}
     ${section('Installation', `<ul class="list">${g.installation.map(x => `<li class="list-row">${esc(x)}</li>`).join('')}</ul>`)}
