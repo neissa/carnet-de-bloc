@@ -130,6 +130,7 @@ dialog img{width:100%;border-radius:14px;background:#fff}
 const CLE = 'bloc-v1';
 let d = JSON.parse(localStorage.getItem(CLE)) || { fiches: [], guides: [] };
 d.guides ??= []; // absent des sauvegardes d'avant l'éditeur de guide
+d.coches ??= {}; // cases cochées des listes de préparation : { id de la fiche: ['p0', 'm3', …] }
 const sauver = () => localStorage.setItem(CLE, JSON.stringify(d));
 // Guide affiché = contenu fourni (guide.js) + interventions ajoutées ou modifiées sur cet appareil (même id = remplacement).
 function guideTous() {
@@ -188,6 +189,7 @@ const vueListe = lib => `<input type="search" class="field" data-q placeholder="
 
 const ficheHtml = f => `<details class="card"><summary>${esc(f.titre)}${f.chirurgien ? ` — ${esc(f.chirurgien)}` : ''}</summary>${RUBRIQUES.map(([k, lib]) => f[k] ? `<h4>${lib}</h4><pre>${esc(f[k])}</pre>` : '').join('')}
   <p><button class="btn btn--tinted btn--sm" data-a="editer" data-id="${esc(f.id)}">Modifier</button> <button class="btn btn--plain btn--sm danger" data-a="suppr" data-t="fiches" data-id="${esc(f.id)}">Supprimer</button></p></details>`;
+const coche = (fiche, k, html) => `<label class="list-row"><input type="checkbox" data-coche="${k}" data-fiche="${esc(fiche)}"${d.coches[fiche]?.includes(k) ? ' checked' : ''}>${html}</label>`;
 // e = la fiche en cours de modification, ou les valeurs de départ d'une nouvelle fiche.
 const formFiche = e => `<form class="card form" data-type="fiches"><h2>${e.id ? 'Modifier la fiche' : 'Nouvelle fiche personnelle'}</h2><input type="hidden" name="id" value="${esc(e.id)}">
   ${champ('titre', 'Nom de la fiche', 'required', e.titre)}${champ('chirurgien', 'Chirurgien', '', e.chirurgien)}
@@ -220,9 +222,13 @@ const vues = {
   guideFiche() {
     const g = guideTous().find(x => x.id === vue.guide), mes = d.fiches.filter(f => f.guide === g.id);
     const perso = d.guides.includes(g), fourni = GUIDE.some(x => x.id === g.id);
+    const todo = GUIDE.find(x => x.id === g.id)?.todo; // la liste de préparation reste celle de la fiche fournie, même modifiée
     return `${tete(g.titre, 'Guide')}<p class="t-secondary">${esc(g.spe)}${perso ? ' · fiche modifiée sur cet appareil' : ''}</p>
     <p><button class="btn btn--tinted btn--sm" data-a="edit-guide" data-id="${esc(g.id)}">Modifier cette fiche</button>
       ${perso ? `<button class="btn btn--plain btn--sm danger" data-a="suppr" data-t="guides" data-id="${esc(g.id)}">${fourni ? "Rétablir l'original" : 'Supprimer'}</button>` : ''}</p>
+    ${todo ? `<h2 class="list-section-header">À préparer : préparatifs</h2><div class="list" role="group" aria-label="Préparatifs">${todo.prep.map((x, n) => coche(g.id, 'p' + n, esc(x))).join('')}</div>
+      <h2 class="list-section-header">À préparer : matériel (quantités indicatives)</h2><div class="list" role="group" aria-label="Matériel">${todo.mat.map(([m, q], n) => coche(g.id, 'm' + n, `<span style="flex:1">${esc(m)}</span><span class="t-secondary">${esc(q)}</span>`)).join('')}</div>
+      <p><button class="btn btn--plain btn--sm" data-a="decocher" data-id="${esc(g.id)}">Tout décocher</button></p>` : ''}
     ${section('Présentation', `<div class="card"><p><strong>Indication.</strong> ${esc(g.indication)}</p><p><strong>Principe.</strong> ${esc(g.principe)}</p></div>`)}
     ${section('Installation', `<ul class="list">${g.installation.map(x => `<li class="list-row">${esc(x)}</li>`).join('')}</ul>`)}
     ${section('Temps opératoires', `<ol class="list">${g.temps.map((t, n) => `<li class="list-row etape"><span aria-hidden="true">${n + 1}</span><div><strong>${esc(t.t)}</strong>${t.i ? `<span class="t-secondary">Instruments : ${esc(t.i)}</span>` : ''}${t.v ? `<span>Vigilance : ${esc(t.v)}</span>` : ''}</div></li>`).join('')}</ol>`)}
@@ -260,6 +266,7 @@ document.addEventListener('click', e => {
   else if (a === 'retour') { if (vue.editG) vue.editG = null; else vue.guide = vue.edit = null; } // « Annuler » ramène à la fiche
   else if (a === 'editer') vue.edit = id;
   else if (a === 'edit-guide') vue.editG = id;
+  else if (a === 'decocher') delete d.coches[id];
   else if (a === 'suppr') {
     if (!confirm('Supprimer définitivement ?')) return;
     d[t] = d[t].filter(x => x.id !== id);
@@ -273,7 +280,7 @@ document.addEventListener('click', e => {
   }
   sauver(); render();
   if (a === 'editer') $('form[data-type="fiches"]').scrollIntoView();
-  else if (a !== 'suppr') scrollTo(0, 0);
+  else if (a !== 'suppr' && a !== 'decocher') scrollTo(0, 0);
 });
 
 $('#vue').addEventListener('submit', e => {
@@ -293,12 +300,19 @@ $('#vue').addEventListener('input', e => { if ('q' in e.target.dataset) $('#list
 
 // Import d'une sauvegarde.
 $('#vue').addEventListener('change', async e => {
+  const c = e.target.dataset;
+  if (c.coche) { // case d'une liste de préparation
+    const l = (d.coches[c.fiche] ??= []).filter(k => k !== c.coche);
+    if (e.target.checked) l.push(c.coche);
+    d.coches[c.fiche] = l;
+    return sauver();
+  }
   if (e.target.type !== 'file') return;
   try {
     const n = JSON.parse(await e.target.files[0].text());
     if (!Array.isArray(n.fiches)) throw 0;
     if (!confirm('Remplacer toutes les données actuelles ?')) return;
-    d = n; d.guides ??= []; sauver(); render();
+    d = n; d.guides ??= []; d.coches ??= {}; sauver(); render();
   } catch { alert('Fichier invalide.'); }
 });
 

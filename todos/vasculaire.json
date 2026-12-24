@@ -1,0 +1,772 @@
+{
+  "anevrisme-aorte-abdominale-chirurgie-ouverte": {
+    "prep": [
+      "Vérifier l'identité, le dossier, le consentement et la disponibilité des culots sanguins",
+      "Monter et tester le récupérateur de sang et les deux aspirations",
+      "Vérifier la présence en salle des prothèses en tube et bifurquées de plusieurs diamètres, sans les ouvrir",
+      "Préparer le réchauffement actif et les protections des points d'appui, billot lombaire selon l'équipe",
+      "Fixer l'écarteur autostatique à la table et vérifier ses valves",
+      "Préparer la cupule de sérum hépariné, identifiée et distincte du sérum physiologique",
+      "Prévoir un champ large du thorax aux genoux, deux plis de l'aine accessibles",
+      "Préparer la feuille de suivi : heures d'héparine, de clampage et de déclampage, compte des lacs et des clamps"
+    ],
+    "mat": [
+      ["Boîte de laparotomie", "1"],
+      ["Boîte vasculaire avec clamps aortiques et iliaques", "1"],
+      ["Écarteur autostatique à valves fixé à la table", "1"],
+      ["Prothèse vasculaire en tube ou bifurquée", "1, plusieurs diamètres en salle"],
+      ["Monofil non résorbable serti double aiguille", "selon l'équipe"],
+      ["Lacs vasculaires", "4 à 6"],
+      ["Champs abdominaux", "2 paquets de 5"],
+      ["Compresses radio-opaques", "3 paquets de 10"],
+      ["Kit de récupérateur de sang et ligne d'aspiration", "1"],
+      ["Sérum hépariné en cupule, seringue et canule d'irrigation", "1"],
+      ["Lames de bistouri 23 et 11", "1 de chaque"],
+      ["Fils sertis pour l'hémostase des artères lombaires", "selon l'équipe"],
+      ["Agent hémostatique local", "selon l'équipe"],
+      ["Fil résorbable pour le sac et le péritoine postérieur", "2"],
+      ["Fil de paroi", "2"],
+      ["Agrafeuse cutanée et pansement", "1"]
+    ]
+  },
+  "endoprothese-aortique-abdominale": {
+    "prep": [
+      "Vérifier au dossier l'allergie au produit de contraste et la fonction rénale",
+      "Réserver la salle hybride ou installer l'amplificateur de brillance et la table radiotransparente",
+      "Vérifier la livraison de l'endoprothèse commandée : corps principal, jambages et extensions, références et péremptions",
+      "Distribuer tabliers plombés, protège-thyroïde et dosimètres, placer les paravents plombés",
+      "Purger l'injecteur et sa tubulure haute pression, sans bulle",
+      "Monter la longue table d'instrumentation et la cuvette de sérum hépariné",
+      "Garder en salle la boîte vasculaire et de quoi convertir en chirurgie ouverte",
+      "Préparer l'échographe avec sa housse stérile pour la ponction",
+      "Préparer la feuille de traçabilité : étiquettes, heure d'héparine, dose de rayons, volume de contraste"
+    ],
+    "mat": [
+      ["Corps principal de l'endoprothèse", "1"],
+      ["Jambage iliaque controlatéral", "1"],
+      ["Extensions iliaques et aortiques", "en salle, non ouvertes"],
+      ["Introducteurs à valve", "2, autres tailles en salle"],
+      ["Aiguille de ponction et guide court", "2"],
+      ["Guide hydrophile", "1 à 2"],
+      ["Guide rigide long", "2"],
+      ["Sonde graduée à queue de cochon", "1"],
+      ["Sonde de cathétérisme préformée", "1, autres formes en salle"],
+      ["Ballon de modelage compliant", "1"],
+      ["Tubulure haute pression et produit de contraste", "1"],
+      ["Housse stérile d'échographe", "1"],
+      ["Systèmes de fermeture percutanée", "selon l'équipe"],
+      ["Cuvette de sérum hépariné et seringues", "1"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Pansements compressifs", "2"]
+    ]
+  },
+  "endoprothese-aortique-thoracique": {
+    "prep": [
+      "Vérifier au dossier l'allergie au produit de contraste et la fonction rénale",
+      "Préparer la salle hybride ou l'amplificateur, table radiotransparente, bras gauche placé selon l'équipe",
+      "Vérifier l'endoprothèse thoracique commandée : diamètre, longueur, péremption, tailles voisines en salle",
+      "Distribuer tabliers plombés, protège-thyroïde et dosimètres",
+      "Purger l'injecteur de produit de contraste",
+      "Monter une table longue pour les guides longs et la cuvette de sérum hépariné",
+      "Garder la boîte vasculaire en salle, champ permettant la conversion",
+      "Préparer l'abord radial ou huméral accessoire selon l'équipe",
+      "Convenir avec l'anesthésiste de l'annonce du largage (baisse de pression artérielle)"
+    ],
+    "mat": [
+      ["Endoprothèse thoracique", "1, tailles voisines en salle"],
+      ["Introducteur à valve", "1 à 2"],
+      ["Aiguille de ponction et guide court", "1 à 2"],
+      ["Guide hydrophile", "1"],
+      ["Guide rigide long", "1"],
+      ["Sonde de cathétérisme", "1"],
+      ["Sonde graduée à queue de cochon", "1"],
+      ["Ballon de modelage compliant", "1 en salle"],
+      ["Tubulure haute pression et produit de contraste", "1"],
+      ["Housse stérile d'échographe", "1"],
+      ["Système de fermeture percutanée ou monofil vasculaire", "selon l'équipe"],
+      ["Cuvette de sérum hépariné et seringues", "1"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Boîte vasculaire en salle", "1"],
+      ["Fil résorbable, fil cutané et pansement", "1 de chaque"]
+    ]
+  },
+  "pontage-aorto-bifemoral": {
+    "prep": [
+      "Vérifier l'identité, le dossier, le consentement et la disponibilité des culots sanguins",
+      "Monter et tester le récupérateur de sang",
+      "Vérifier les prothèses bifurquées de plusieurs calibres en salle, non ouvertes",
+      "Préparer le réchauffement actif, les talons en décharge et le billot lombaire selon l'équipe",
+      "Fixer l'écarteur autostatique de table et sortir le tunnelisateur",
+      "Prévoir un champ du thorax aux genoux, deux plis de l'aine accessibles, pieds sous sac transparent selon l'équipe",
+      "Préparer le sérum hépariné identifié avec sa canule",
+      "Préparer la feuille de suivi : heures de clampage et de déclampage par côté, compte des lacs et des bulldogs"
+    ],
+    "mat": [
+      ["Boîte de laparotomie", "1"],
+      ["Boîte vasculaire avec clamps aortiques et bulldogs", "1"],
+      ["Écarteur autostatique de table", "1"],
+      ["Écarteurs autostatiques pour les abords fémoraux", "2"],
+      ["Tunnelisateur", "1"],
+      ["Prothèse bifurquée", "1, plusieurs calibres en salle"],
+      ["Monofil non résorbable double aiguille pour l'aorte", "selon l'équipe"],
+      ["Monofil fin double aiguille pour les anastomoses fémorales", "selon l'équipe"],
+      ["Lacs vasculaires", "8 à 10"],
+      ["Champs abdominaux", "2 paquets de 5"],
+      ["Compresses radio-opaques", "3 paquets de 10"],
+      ["Kit de récupérateur de sang", "1"],
+      ["Lames de bistouri 23 et 11", "1 de chaque"],
+      ["Drains aspiratifs", "selon l'équipe"],
+      ["Fil résorbable et fil de paroi", "selon l'équipe"],
+      ["Agrafeuse cutanée et pansements", "1 agrafeuse, 3 pansements"]
+    ]
+  },
+  "pontage-femoro-poplite": {
+    "prep": [
+      "Vérifier le côté à opérer à la check-list et le marquage",
+      "Vérifier au dossier le repérage de la veine saphène et le site de prélèvement prévu",
+      "Prévoir les prothèses de plusieurs diamètres en salle si la veine n'est pas utilisable",
+      "Installer le billot sous le genou, protéger talons et nerfs fibulaires",
+      "Préparer le champ circulaire du membre, pied sous sac transparent stérile",
+      "Préparer l'amplificateur de brillance avec sa housse et les tabliers plombés pour l'artériographie de contrôle",
+      "Préparer la cupule de sérum hépariné dédiée à la veine et la canule olivaire",
+      "Vérifier la sonde Doppler stérile et le tunnelisateur"
+    ],
+    "mat": [
+      ["Boîte vasculaire", "1"],
+      ["Instruments vasculaires fins et micro porte-aiguille", "1 boîte"],
+      ["Écarteurs autostatiques, dont profonds", "2 à 3"],
+      ["Tunnelisateur", "1"],
+      ["Prothèse vasculaire", "en salle, selon le greffon choisi"],
+      ["Lacs vasculaires", "6"],
+      ["Clips", "1 chargeur"],
+      ["Ligatures fines", "selon l'équipe"],
+      ["Monofil fin non résorbable double aiguille", "selon l'équipe"],
+      ["Monofil très fin double aiguille", "selon l'équipe"],
+      ["Canule olivaire, seringue et sérum hépariné", "1"],
+      ["Sonde Doppler stérile ou cathéter d'artériographie", "1"],
+      ["Housse stérile d'amplificateur", "1"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Drains aspiratifs", "selon l'équipe"],
+      ["Fil résorbable, fil cutané ou agrafes, pansements", "selon l'équipe"]
+    ]
+  },
+  "pontage-femoro-jambier": {
+    "prep": [
+      "Vérifier le côté à opérer et le repérage veineux préopératoire",
+      "Préparer dans le champ un site de veine de remplacement (autre membre ou membre supérieur) selon l'équipe",
+      "Prévoir le réchauffement et la protection renforcée des appuis pour une intervention longue",
+      "Préparer le champ circulaire du membre, pied sous sac transparent stérile",
+      "Vérifier la boîte vasculaire fine, les loupes ou la lampe frontale",
+      "Vérifier la présence du valvulotome et prévoir sa traçabilité",
+      "Préparer l'amplificateur avec sa housse, les tabliers plombés et la sonde Doppler stérile",
+      "Préparer le garrot pneumatique stérile si l'équipe l'utilise à la place des clamps",
+      "Préparer le sérum hépariné identifié et le compteur d'aiguilles"
+    ],
+    "mat": [
+      ["Boîte vasculaire", "1"],
+      ["Boîte vasculaire fine avec micro-bulldogs", "1"],
+      ["Écarteurs autostatiques, dont fins", "2 à 3"],
+      ["Valvulotome", "1"],
+      ["Lacs fins en silicone", "6"],
+      ["Clips", "1 à 2 chargeurs"],
+      ["Ligatures fines", "selon l'équipe"],
+      ["Monofil fin double aiguille", "selon l'équipe"],
+      ["Monofil très fin double aiguille", "selon l'équipe"],
+      ["Canule olivaire et canule d'irrigation", "1 de chaque"],
+      ["Sonde Doppler stérile", "1"],
+      ["Cathéter fin et produit de contraste", "1"],
+      ["Housse stérile d'amplificateur", "1"],
+      ["Garrot pneumatique stérile", "selon l'équipe"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Fil résorbable, fil cutané, pansements non compressifs", "selon l'équipe"]
+    ]
+  },
+  "pontage-croise-femoro-femoral": {
+    "prep": [
+      "Faire préciser le côté donneur et le côté receveur à la check-list",
+      "Vérifier les prothèses de plusieurs diamètres en salle, non ouvertes",
+      "Préparer le sondage vésical selon l'équipe, avant la tunnellisation",
+      "Mettre les talons en décharge et protéger les points d'appui",
+      "Prévoir un champ incluant le bas de l'abdomen et les deux plis de l'aine",
+      "Sortir le tunnelisateur et préparer le sérum hépariné identifié",
+      "Préparer la feuille de suivi des heures de clampage côté par côté"
+    ],
+    "mat": [
+      ["Boîte vasculaire avec clamps et bulldogs", "1"],
+      ["Écarteurs autostatiques", "2"],
+      ["Tunnelisateur ou long clamp", "1"],
+      ["Prothèse vasculaire", "1, plusieurs diamètres en salle"],
+      ["Lacs vasculaires", "6"],
+      ["Monofil fin non résorbable double aiguille", "selon l'équipe"],
+      ["Spatule à endartériectomie", "1 en salle"],
+      ["Sérum hépariné, seringue et canule", "1"],
+      ["Lames de bistouri 23 et 11", "1 de chaque"],
+      ["Sonde Doppler stérile", "selon l'équipe"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Sonde urinaire", "selon l'équipe"],
+      ["Drains aspiratifs", "selon l'équipe"],
+      ["Fil résorbable et fil cutané", "selon l'équipe"],
+      ["Pansements", "2"]
+    ]
+  },
+  "pontage-axillo-femoral": {
+    "prep": [
+      "Vérifier le côté donneur et prévenir que la pression artérielle se prend sur l'autre bras",
+      "Vérifier la prothèse longue armée commandée et les tailles de rechange",
+      "Installer le bras donneur en abduction sans dépasser l'angle droit, billot selon l'équipe",
+      "Protéger le plexus brachial, le coude et les talons",
+      "Prévoir un champ continu de la clavicule au pli de l'aine, flanc compris, et aine opposée si pontage bifémoral",
+      "Sortir le tunnelisateur long",
+      "Préparer le sérum hépariné identifié et la feuille des heures de clampage par site"
+    ],
+    "mat": [
+      ["Boîte vasculaire avec clamps et bulldogs", "1"],
+      ["Écarteurs autostatiques", "2 à 3"],
+      ["Tunnelisateur long", "1"],
+      ["Prothèse longue armée", "1"],
+      ["Prothèse pour pontage croisé", "selon le geste prévu"],
+      ["Lacs vasculaires", "6"],
+      ["Monofil fin double aiguille", "selon l'équipe"],
+      ["Sérum hépariné, seringue et canule", "1"],
+      ["Lames de bistouri 23 et 11", "1 de chaque"],
+      ["Sonde Doppler stérile", "selon l'équipe"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Drains aspiratifs", "selon l'équipe"],
+      ["Fil résorbable et fil cutané", "selon l'équipe"],
+      ["Pansements", "2 à 3"]
+    ]
+  },
+  "endarteriectomie-trepied-femoral": {
+    "prep": [
+      "Vérifier le côté à opérer",
+      "Demander si un geste endovasculaire est associé : table radiotransparente, amplificateur, tabliers plombés",
+      "Vérifier les patchs disponibles en salle (prothétique, biologique) et prévoir leur traçabilité",
+      "Sortir les spatules à endartériectomie",
+      "Mettre les talons en décharge, champ incluant l'aine, le bas de l'abdomen et la cuisse",
+      "Préparer le sérum hépariné identifié avec sa canule d'irrigation",
+      "Préparer un pot pour la plaque (anatomopathologie selon le protocole)"
+    ],
+    "mat": [
+      ["Boîte vasculaire avec clamps et bulldogs", "1"],
+      ["Écarteur autostatique", "1"],
+      ["Spatules à endartériectomie", "1 jeu"],
+      ["Patch d'élargissement", "1, selon l'équipe"],
+      ["Lacs vasculaires de plusieurs tailles", "6 à 8"],
+      ["Clips", "1 chargeur"],
+      ["Ligatures", "selon l'équipe"],
+      ["Monofil fin non résorbable double aiguille", "selon l'équipe"],
+      ["Monofil très fin double aiguille", "1 à 2"],
+      ["Sérum hépariné, seringue et canule d'irrigation", "1"],
+      ["Lames de bistouri 23 et 11", "1 de chaque"],
+      ["Sonde Doppler stérile", "selon l'équipe"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Drain aspiratif", "selon l'équipe"],
+      ["Fil résorbable, fil cutané ou agrafes, pansement", "selon l'équipe"]
+    ]
+  },
+  "angioplastie-stent-iliaque": {
+    "prep": [
+      "Vérifier le côté, l'allergie au produit de contraste et la fonction rénale",
+      "Préparer la table radiotransparente et l'amplificateur ou la salle hybride",
+      "Distribuer tabliers plombés, protège-thyroïde et dosimètres",
+      "Vérifier le stock en salle : ballons, stents de plusieurs diamètres et longueurs, stent couvert de secours",
+      "Monter la table longue et la cuvette de sérum hépariné",
+      "Préparer l'échographe avec sa housse stérile et l'anesthésie locale",
+      "Installer confortablement le patient éveillé, couverture chauffante",
+      "Préparer la feuille de traçabilité : implants, dose de rayons, volume de contraste"
+    ],
+    "mat": [
+      ["Aiguille de ponction et guide court", "1"],
+      ["Introducteur à valve", "1, autres tailles en salle"],
+      ["Guide hydrophile", "1"],
+      ["Sonde diagnostique", "1"],
+      ["Sonde de support", "1"],
+      ["Torqueur", "1"],
+      ["Ballon d'angioplastie", "1, autres tailles en salle"],
+      ["Seringue de gonflage avec manomètre", "1"],
+      ["Stent sur ballon ou auto-expansible", "selon la lésion"],
+      ["Stent couvert", "en salle, non ouvert"],
+      ["Produit de contraste et seringues", "1"],
+      ["Housse stérile d'échographe", "1"],
+      ["Cuvette de sérum hépariné", "1"],
+      ["Compresses", "2 paquets de 10"],
+      ["Système de fermeture percutanée", "selon l'équipe"],
+      ["Pansement compressif", "1"]
+    ]
+  },
+  "angioplastie-femoro-poplitee-jambiere": {
+    "prep": [
+      "Vérifier le côté, l'allergie au produit de contraste et la fonction rénale",
+      "Préparer la table radiotransparente, l'amplificateur et les protections plombées",
+      "Ranger à portée ballons, ballons actifs et stents de plusieurs longueurs et diamètres",
+      "Vérifier le matériel de thrombo-aspiration disponible selon l'équipe",
+      "Monter la table longue et la cuvette de sérum hépariné",
+      "Préparer l'échographe avec sa housse stérile",
+      "Champ des deux aines, membre accessible jusqu'au pied pour une ponction rétrograde",
+      "Protéger les talons et installer confortablement le patient pour un geste long",
+      "Préparer la feuille de traçabilité : implants, dose de rayons, volume de contraste"
+    ],
+    "mat": [
+      ["Aiguille de ponction et guide court", "1"],
+      ["Introducteur court ou long", "1, selon l'abord"],
+      ["Guides hydrophiles de plusieurs calibres", "2 à 3"],
+      ["Sonde diagnostique", "1"],
+      ["Sonde de support", "1"],
+      ["Torqueur", "1"],
+      ["Ballons d'angioplastie", "selon les lésions"],
+      ["Ballon à élution de médicament", "selon l'équipe"],
+      ["Stent auto-expansible", "en salle, non ouvert"],
+      ["Seringue de gonflage avec manomètre", "1"],
+      ["Produit de contraste et seringues", "1"],
+      ["Housse stérile d'échographe", "1"],
+      ["Cuvette de sérum hépariné", "1"],
+      ["Compresses", "2 paquets de 10"],
+      ["Système de fermeture percutanée", "selon l'équipe"],
+      ["Pansement compressif", "1"]
+    ]
+  },
+  "embolectomie-fogarty": {
+    "prep": [
+      "Urgence : faire la check-list et vérifier le côté malgré l'installation rapide",
+      "Sortir les sondes à ballonnet de plusieurs calibres avec leurs seringues adaptées",
+      "Préparer des seringues identifiées : sérum hépariné distinct du sérum physiologique",
+      "Installer le membre sans compression ni réchauffement direct, pied visible sous sac transparent",
+      "Tenir l'amplificateur et les tabliers plombés disponibles pour l'artériographie",
+      "Garder les instruments d'aponévrotomie disponibles en salle",
+      "Préparer une cupule pour les caillots, examen selon le protocole",
+      "Rassurer le patient souvent éveillé et sous héparine"
+    ],
+    "mat": [
+      ["Boîte vasculaire avec clamps et bulldogs", "1"],
+      ["Écarteur autostatique", "1"],
+      ["Sondes à ballonnet", "1 de chaque calibre en salle"],
+      ["Seringues adaptées aux ballonnets", "2"],
+      ["Lacs vasculaires", "4"],
+      ["Lames de bistouri 23 et 11", "1 de chaque"],
+      ["Monofil fin non résorbable double aiguille", "selon l'équipe"],
+      ["Patch", "selon l'équipe"],
+      ["Sérum hépariné, canule d'irrigation et seringues", "1"],
+      ["Sonde Doppler stérile", "1"],
+      ["Cathéter et produit de contraste", "en salle"],
+      ["Housse stérile d'amplificateur", "1 en salle"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Drain", "selon l'équipe"],
+      ["Fil résorbable, fil cutané et pansement", "1 de chaque"]
+    ]
+  },
+  "aponevrotomie-de-jambe": {
+    "prep": [
+      "Vérifier le côté ; geste souvent enchaîné après une revascularisation",
+      "Garder la jambe libre et mobilisable, champ circulaire du genou au pied",
+      "Protéger le talon et le nerf fibulaire du côté opposé",
+      "Vérifier le bistouri électrique : saignement possible chez un patient hépariné",
+      "Préparer le sérum tiède pour le contrôle des muscles",
+      "Vérifier le système de pansement à pression négative ou les grands pansements absorbants selon l'équipe",
+      "Préparer des pots de prélèvement en cas d'excision musculaire"
+    ],
+    "mat": [
+      ["Boîte de parties molles", "1"],
+      ["Écarteurs de Farabeuf", "2"],
+      ["Ciseaux de Mayo longs ou ciseaux à aponévrose", "1"],
+      ["Écarteurs profonds", "2"],
+      ["Lames de bistouri", "2"],
+      ["Sérum tiède", "1 flacon"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Pansement gras", "selon la longueur des incisions"],
+      ["Compresses absorbantes ou pansements américains", "selon l'équipe"],
+      ["Kit de pansement à pression négative", "selon l'équipe"],
+      ["Lacs élastiques de rapprochement", "selon l'équipe"],
+      ["Bande non serrée", "2"]
+    ]
+  },
+  "cure-anevrisme-poplite": {
+    "prep": [
+      "Vérifier le côté avec le dossier et le marquage : anévrismes souvent bilatéraux",
+      "Faire préciser la voie d'abord, interne ou postérieure, pour l'installation",
+      "Protéger les appuis propres à la position (en ventral : visage, thorax, crêtes iliaques, genoux, orteils)",
+      "Inclure le site de prélèvement veineux dans le champ, pied sous sac transparent",
+      "Prévoir une prothèse en salle si la veine n'est pas utilisable",
+      "Préparer le sérum hépariné, la canule olivaire et le compteur d'aiguilles",
+      "Tenir disponibles l'amplificateur, les tabliers plombés et la sonde Doppler stérile",
+      "Sortir le tunnelisateur"
+    ],
+    "mat": [
+      ["Boîte vasculaire avec clamps et bulldogs", "1"],
+      ["Instruments vasculaires fins et micro porte-aiguille", "1 boîte"],
+      ["Écarteurs autostatiques profonds", "2"],
+      ["Tunnelisateur", "1"],
+      ["Lacs vasculaires", "4 à 6"],
+      ["Clips", "1 chargeur"],
+      ["Ligatures fines et ligatures fortes non résorbables", "selon l'équipe"],
+      ["Monofil très fin double aiguille", "selon l'équipe"],
+      ["Canule olivaire, canule d'irrigation et sérum hépariné", "1"],
+      ["Prothèse vasculaire", "en salle, non ouverte"],
+      ["Sonde Doppler stérile ou matériel d'artériographie", "1"],
+      ["Lames de bistouri 23 et 11", "1 de chaque"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Drain aspiratif", "selon l'équipe"],
+      ["Fil résorbable, fil cutané et pansement", "selon l'équipe"]
+    ]
+  },
+  "stripping-grande-saphene": {
+    "prep": [
+      "Vérifier le côté et la concordance avec le marquage préopératoire fait debout",
+      "Choisir un antiseptique qui laisse le marquage visible",
+      "Régler la table en léger Trendelenburg",
+      "Protéger les talons et les nerfs fibulaires",
+      "Vérifier que le tire-veine est complet avec ses olives",
+      "Garder un clamp vasculaire et un monofil fin disponibles sur la table",
+      "Préparer les bandes ou bas de compression pour la fin d'intervention"
+    ],
+    "mat": [
+      ["Boîte de varices", "1"],
+      ["Tire-veine avec olives ou fil d'invagination", "1"],
+      ["Crochets à phlébectomie", "1 jeu"],
+      ["Lames de bistouri 11 et 15", "2 de chaque"],
+      ["Ligatures résorbables fines", "selon l'équipe"],
+      ["Clips", "1 chargeur"],
+      ["Clamp vasculaire et monofil fin en réserve", "1"],
+      ["Petites compresses radio-opaques", "3 paquets de 10"],
+      ["Fil résorbable sous-cutané", "1"],
+      ["Fil pour surjet intradermique", "1"],
+      ["Bandelettes adhésives", "2 sachets"],
+      ["Compresses pour le pansement", "selon l'équipe"],
+      ["Bandes ou bas de compression", "1 paire ou 2 bandes"]
+    ]
+  },
+  "phlebectomies-ambulatoires": {
+    "prep": [
+      "Vérifier le côté et le marquage préopératoire fait debout",
+      "Préparer et étiqueter la solution d'anesthésie locale selon le protocole",
+      "Prévoir la pompe d'infiltration ou les seringues et aiguilles longues",
+      "Installer confortablement le patient éveillé, changement de position possible",
+      "Prévoir un champ circulaire du membre",
+      "Préparer les bandes ou bas de compression",
+      "Préparer le compte des lames et des petites compresses"
+    ],
+    "mat": [
+      ["Crochets à phlébectomie", "1 jeu"],
+      ["Pinces de Halstead fines", "4 à 6"],
+      ["Lames de bistouri 11", "3 à 5"],
+      ["Seringues pour l'infiltration", "2 à 4"],
+      ["Aiguilles longues", "2"],
+      ["Solution d'anesthésie locale préparée", "selon le protocole"],
+      ["Fil résorbable fin", "1"],
+      ["Petites compresses radio-opaques", "3 paquets de 10"],
+      ["Bandelettes adhésives", "2 à 3 sachets"],
+      ["Compresses absorbantes", "selon l'étendue"],
+      ["Bandes ou bas de compression", "1 paire ou 2 bandes"]
+    ]
+  },
+  "ablation-thermique-endoveineuse": {
+    "prep": [
+      "Vérifier le côté et la veine à traiter",
+      "Tester le générateur et la pédale avant l'entrée du patient",
+      "Laser : poser la signalisation à la porte et sortir les lunettes adaptées pour le patient et l'équipe",
+      "Préparer l'échographe avec housse et gel stériles",
+      "Préparer et étiqueter la solution de tumescence selon le protocole",
+      "Vérifier la fibre laser ou le cathéter de radiofréquence et sa compatibilité avec le générateur",
+      "Installer le patient selon la veine (dorsal ou ventral), table inclinable",
+      "Préparer les bandes ou bas de compression"
+    ],
+    "mat": [
+      ["Fibre laser ou cathéter de radiofréquence", "1"],
+      ["Kit de ponction : aiguille, guide, introducteur", "1"],
+      ["Housse stérile d'échographe et gel stérile", "1"],
+      ["Seringue et aiguille d'anesthésie locale", "1"],
+      ["Solution de tumescence", "selon le protocole"],
+      ["Pompe d'infiltration avec tubulure ou seringues", "1"],
+      ["Aiguilles longues", "2"],
+      ["Sérum pour le rinçage", "1"],
+      ["Lunettes de protection laser", "1 par personne, patient compris"],
+      ["Crochets à phlébectomie et lame 11", "selon le geste associé"],
+      ["Compresses", "1 paquet de 10"],
+      ["Bandelettes adhésives", "1 sachet"],
+      ["Bandes ou bas de compression", "1 paire ou 2 bandes"]
+    ]
+  },
+  "fistule-arterio-veineuse-radio-cephalique": {
+    "prep": [
+      "Vérifier le côté ; ni brassard ni perfusion sur le bras opéré",
+      "Installer la table à bras, paume vers le haut, abduction sans dépasser l'angle droit",
+      "Vérifier la boîte vasculaire fine et les loupes selon l'équipe",
+      "Préparer le sérum hépariné identifié et la canule olivaire",
+      "Préparer le garrot pneumatique selon l'équipe",
+      "Préparer le compteur d'aiguilles pour les aiguilles très fines",
+      "Installer confortablement le patient sous anesthésie locale ou locorégionale"
+    ],
+    "mat": [
+      ["Boîte vasculaire fine", "1"],
+      ["Écarteur autostatique fin", "1"],
+      ["Crochets de Gillies ou petits Farabeuf", "2"],
+      ["Micro-bulldogs", "3 à 4"],
+      ["Dilatateurs vasculaires", "1 jeu"],
+      ["Lacs fins en silicone", "3"],
+      ["Clips", "1 chargeur"],
+      ["Ligatures fines", "selon l'équipe"],
+      ["Monofil très fin double aiguille", "1 à 2"],
+      ["Lames de bistouri 15 et 11", "1 de chaque"],
+      ["Canule olivaire et seringue de sérum hépariné", "1"],
+      ["Sonde Doppler stérile", "selon l'équipe"],
+      ["Compresses radio-opaques", "1 paquet de 10"],
+      ["Fil cutané fin", "1"],
+      ["Pansement non compressif", "1"]
+    ]
+  },
+  "fistule-arterio-veineuse-du-coude": {
+    "prep": [
+      "Vérifier le côté ; ni brassard ni perfusion sur le bras opéré",
+      "Installer la table à bras, bras exposé jusqu'au creux axillaire",
+      "Protéger l'épaule, le plexus brachial et le coude opposé",
+      "Faire préciser si une superficialisation de la basilique est prévue dans le même temps",
+      "Vérifier la boîte vasculaire fine et le tunnelisateur selon la technique",
+      "Préparer le sérum hépariné identifié, la canule olivaire et un marqueur stérile",
+      "Préparer le compteur d'aiguilles"
+    ],
+    "mat": [
+      ["Boîte vasculaire fine", "1"],
+      ["Écarteur autostatique fin", "1"],
+      ["Écarteurs de Farabeuf", "2"],
+      ["Micro-bulldogs", "3 à 4"],
+      ["Tunnelisateur", "selon la technique"],
+      ["Lacs fins en silicone", "3 à 4"],
+      ["Clips", "1 à 2 chargeurs"],
+      ["Ligatures fines", "selon l'équipe"],
+      ["Monofil très fin double aiguille", "1 à 2"],
+      ["Lames de bistouri 15 et 11", "1 de chaque"],
+      ["Canule olivaire et seringue de sérum hépariné", "1"],
+      ["Marqueur stérile", "1"],
+      ["Sonde Doppler stérile", "selon l'équipe"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Drain", "selon l'équipe"],
+      ["Fil résorbable, fil cutané, pansement non compressif", "1 de chaque"]
+    ]
+  },
+  "pontage-arterio-veineux-prothetique": {
+    "prep": [
+      "Vérifier le côté ; ni brassard ni perfusion sur le bras opéré",
+      "Vérifier les prothèses disponibles en salle (référence, diamètre), non ouvertes",
+      "Vérifier que l'antibioprophylaxie est faite selon le protocole",
+      "Installer la table à bras, champ circulaire jusqu'au creux axillaire",
+      "Sortir le tunnelisateur",
+      "Préparer le sérum hépariné identifié et la canule d'irrigation",
+      "Renforcer l'asepsie autour de la prothèse : gants changés, pas de contact avec la peau",
+      "Préparer la traçabilité de la prothèse"
+    ],
+    "mat": [
+      ["Boîte vasculaire fine", "1"],
+      ["Écarteur autostatique fin", "1 à 2"],
+      ["Tunnelisateur", "1"],
+      ["Prothèse vasculaire", "1"],
+      ["Micro-bulldogs ou clamps vasculaires fins", "4"],
+      ["Lacs en silicone", "4"],
+      ["Ligatures fines", "selon l'équipe"],
+      ["Monofil fin double aiguille adapté à la prothèse", "2 à 3"],
+      ["Lames de bistouri 15 et 11", "1 de chaque"],
+      ["Sérum hépariné, seringue et canule d'irrigation", "1"],
+      ["Agent hémostatique local", "selon l'équipe"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Fil résorbable", "1"],
+      ["Fil cutané", "1"],
+      ["Pansements non compressifs", "2"]
+    ]
+  },
+  "angioplastie-fistule-arterio-veineuse": {
+    "prep": [
+      "Vérifier le côté et l'allergie au produit de contraste ; aucun brassard sur ce bras",
+      "Installer la table à bras radiotransparente et l'amplificateur",
+      "Distribuer tabliers plombés et protège-thyroïde, mains de l'opérateur proches du faisceau",
+      "Vérifier les ballons haute pression de plusieurs diamètres en salle",
+      "Vérifier le stent couvert et le ballon de tamponnement disponibles selon l'équipe",
+      "Monter la table longue et le sérum hépariné",
+      "Prévenir le patient éveillé et l'anesthésie que la dilatation est douloureuse"
+    ],
+    "mat": [
+      ["Aiguille de ponction et guide court", "1"],
+      ["Introducteur court", "1"],
+      ["Guide hydrophile", "1"],
+      ["Sonde de support", "1"],
+      ["Torqueur", "1"],
+      ["Ballon haute pression", "1, autres diamètres en salle"],
+      ["Seringue de gonflage avec manomètre", "1"],
+      ["Produit de contraste, seringues et prolongateur", "1"],
+      ["Stent couvert", "en salle, selon l'équipe"],
+      ["Housse stérile d'échographe", "selon l'équipe"],
+      ["Seringue et aiguille d'anesthésie locale", "1"],
+      ["Cuvette de sérum hépariné", "1"],
+      ["Compresses", "1 paquet de 10"],
+      ["Fil cutané pour point en bourse", "1"],
+      ["Pansement", "1"]
+    ]
+  },
+  "chambre-implantable": {
+    "prep": [
+      "Vérifier le côté de pose prévu : sein opéré, radiothérapie, côté dominant",
+      "Installer la table radiotransparente et l'amplificateur sous housse",
+      "Préparer l'échographe avec sa housse stérile",
+      "Distribuer tabliers plombés et protège-thyroïde",
+      "Vérifier le kit de chambre implantable : modèle, péremption, carnet de suivi",
+      "Préparer le sérum physiologique pour la purge et l'aiguille à biseau spécial pour le test",
+      "Régler la table en Trendelenburg modéré et dégager le visage du patient éveillé",
+      "Prévoir la radiographie thoracique de contrôle selon le protocole"
+    ],
+    "mat": [
+      ["Kit de chambre implantable : boîtier, cathéter, bague, introducteur pelable, tunnelisateur", "1"],
+      ["Boîte de petite chirurgie", "1"],
+      ["Écarteur autostatique fin ou écarteurs de Farabeuf", "1"],
+      ["Aiguille de ponction et guide métallique", "1"],
+      ["Aiguille à biseau spécial pour chambre implantable", "1"],
+      ["Seringues", "3"],
+      ["Seringue et aiguille d'anesthésie locale", "1"],
+      ["Sérum physiologique", "1 flacon"],
+      ["Housse stérile d'échographe", "1"],
+      ["Housse stérile d'amplificateur", "1"],
+      ["Lame de bistouri", "1"],
+      ["Compresses radio-opaques", "1 paquet de 10"],
+      ["Fil non résorbable de fixation", "selon l'équipe"],
+      ["Fil résorbable et fil pour surjet intradermique", "1 de chaque"],
+      ["Pansement", "1"]
+    ]
+  },
+  "catheter-tunnellise-hemodialyse": {
+    "prep": [
+      "Vérifier le côté prévu, droit de préférence selon l'équipe",
+      "Installer la table radiotransparente et l'amplificateur sous housse",
+      "Préparer l'échographe avec sa housse stérile",
+      "Distribuer tabliers plombés et protège-thyroïde",
+      "Faire confirmer la longueur du cathéter à manchon et vérifier les longueurs en salle",
+      "Préparer les seringues de sérum physiologique pour la purge et le test des deux lumières",
+      "Préparer le verrou des lumières selon le protocole du service de dialyse",
+      "Régler la table en Trendelenburg modéré pour la ponction"
+    ],
+    "mat": [
+      ["Kit de cathéter tunnellisé à manchon double lumière", "1"],
+      ["Aiguille de ponction et guide métallique", "1"],
+      ["Dilatateurs et introducteur pelable", "1 jeu"],
+      ["Tunnelisateur", "1"],
+      ["Lame de bistouri 11", "1"],
+      ["Seringues de sérum physiologique", "4"],
+      ["Seringue et aiguille d'anesthésie locale", "1"],
+      ["Housse stérile d'échographe", "1"],
+      ["Housse stérile d'amplificateur", "1"],
+      ["Bouchons", "2"],
+      ["Compresses radio-opaques", "1 paquet de 10"],
+      ["Fil non résorbable de fixation", "1"],
+      ["Fil cutané", "1"],
+      ["Pansements occlusifs", "2"]
+    ]
+  },
+  "filtre-cave": {
+    "prep": [
+      "Vérifier l'allergie au produit de contraste",
+      "Faire préciser la voie d'abord et vérifier que le kit correspond (sens du filtre fémoral ou jugulaire)",
+      "Voie fémorale : repérer le côté sans thrombose",
+      "Installer la table radiotransparente et l'amplificateur",
+      "Distribuer tabliers plombés et protège-thyroïde",
+      "Préparer l'échographe avec sa housse stérile",
+      "Préparer l'injecteur ou les seringues de contraste et le sérum de purge",
+      "Préparer la traçabilité : carte d'implant, filtre temporaire ou définitif"
+    ],
+    "mat": [
+      ["Kit de filtre cave adapté à la voie d'abord", "1"],
+      ["Aiguille de ponction et guide", "1"],
+      ["Introducteur court", "1"],
+      ["Sonde à queue de cochon", "1"],
+      ["Produit de contraste", "1"],
+      ["Tubulure d'injecteur ou seringues", "1"],
+      ["Seringue et aiguille d'anesthésie locale", "1"],
+      ["Sérum pour la purge", "1"],
+      ["Housse stérile d'échographe", "1"],
+      ["Housse stérile d'amplificateur", "1"],
+      ["Compresses", "1 paquet de 10"],
+      ["Pansement", "1"]
+    ]
+  },
+  "amputation-transtibiale": {
+    "prep": [
+      "Vérifier le côté à voix haute avec le dossier, le marquage et le consentement, avant l'endormissement",
+      "Protéger le talon et les appuis du membre restant",
+      "Isoler le pied et la zone infectée dans un sac étanche avant le champ",
+      "Vérifier la scie oscillante, sa lame et sa batterie, ou la scie de Gigli",
+      "Poser le garrot pneumatique seulement si l'équipe le demande",
+      "Préparer le sac à pièce d'amputation et la filière prévue par l'établissement",
+      "Prévoir le changement de gants et d'instruments après le temps septique",
+      "Préparer le pansement du moignon et l'attelle selon l'équipe"
+    ],
+    "mat": [
+      ["Boîte d'amputation", "1"],
+      ["Scie oscillante avec lame, ou scie de Gigli", "1"],
+      ["Couteau à amputation ou bistouri à grande lame", "1"],
+      ["Rugine, râpe et écarteurs contre-coudés", "1 de chaque"],
+      ["Lames de bistouri", "3"],
+      ["Marqueur stérile et règle", "1"],
+      ["Ligatures et fils sertis", "selon l'équipe"],
+      ["Sérum physiologique d'irrigation", "1 à 2 flacons"],
+      ["Compresses radio-opaques", "3 paquets de 10"],
+      ["Sac ou conteneur à pièce anatomique", "1"],
+      ["Drain aspiratif", "selon l'équipe"],
+      ["Fil résorbable pour le plan musculo-aponévrotique", "2 à 3"],
+      ["Fil cutané ou agrafeuse", "1"],
+      ["Pansement gras, compresses et coton", "selon l'équipe"],
+      ["Bande", "2"],
+      ["Attelle", "selon l'équipe"]
+    ]
+  },
+  "amputation-transfemorale": {
+    "prep": [
+      "Vérifier le côté à voix haute avec le dossier, le marquage et le consentement",
+      "Vérifier la disponibilité des culots sanguins selon le protocole",
+      "Protéger le sacrum et les appuis du membre restant, coussin sous la fesse selon l'équipe",
+      "Isoler la jambe et le pied dans un sac étanche avant le champ",
+      "Vérifier la scie oscillante, sa lame et sa batterie, ou la scie de Gigli",
+      "Préparer d'avance les ligatures fortes en double pour les vaisseaux fémoraux",
+      "Préparer le sac à pièce d'amputation et la filière de l'établissement"
+    ],
+    "mat": [
+      ["Boîte d'amputation", "1"],
+      ["Scie oscillante avec lame, ou scie de Gigli", "1"],
+      ["Couteau à amputation", "1"],
+      ["Rugine, râpe et écarteurs contre-coudés", "1 de chaque"],
+      ["Clamps ou pinces fortes", "2"],
+      ["Lames de bistouri", "3"],
+      ["Marqueur stérile", "1"],
+      ["Ligatures non résorbables fortes", "selon l'équipe"],
+      ["Fil serti pour point appuyé", "2"],
+      ["Sérum physiologique d'irrigation", "1 à 2 flacons"],
+      ["Compresses radio-opaques", "3 paquets de 10"],
+      ["Sac à pièce anatomique", "1"],
+      ["Drain aspiratif", "selon l'équipe"],
+      ["Fil résorbable fort", "2 à 3"],
+      ["Fil cutané ou agrafeuse", "1"],
+      ["Pansement gras, compresses et bande", "selon l'équipe"]
+    ]
+  },
+  "amputation-orteil-transmetatarsienne": {
+    "prep": [
+      "Vérifier le côté et l'orteil concerné, le faire nommer et compter avec le chirurgien",
+      "Installer le pied en bout de table, talon dégagé, appuis opposés protégés",
+      "Pas de garrot le plus souvent chez le patient artéritique : le demander à l'équipe",
+      "Vérifier la scie oscillante à petite lame",
+      "Préparer et étiqueter les flacons de prélèvements bactériologiques et osseux",
+      "Garder une pince gouge propre réservée aux prélèvements",
+      "Prévoir le changement de gants et d'instruments après le temps septique"
+    ],
+    "mat": [
+      ["Boîte de petite chirurgie osseuse", "1"],
+      ["Pince gouge", "2, dont 1 réservée aux prélèvements"],
+      ["Pince de Liston", "1"],
+      ["Scie oscillante à petite lame", "1"],
+      ["Rugine fine, râpe fine et curette", "1 de chaque"],
+      ["Lames de bistouri 15 et 23", "1 de chaque"],
+      ["Marqueur stérile", "1"],
+      ["Flacons stériles de prélèvement", "2 à 4"],
+      ["Sérum physiologique", "1 flacon"],
+      ["Ligatures fines", "selon l'équipe"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Fil non résorbable cutané", "1 à 2"],
+      ["Lame ou mèche de drainage", "selon l'équipe"],
+      ["Pansement gras et compresses", "selon l'équipe"],
+      ["Bande non compressive", "1"]
+    ]
+  }
+}

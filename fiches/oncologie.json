@@ -1,0 +1,499 @@
+[
+  {
+    "id": "ablation-chambre-implantable",
+    "titre": "Ablation d'une chambre à cathéter implantable",
+    "spe": "Chirurgie oncologique",
+    "mots": "PAC port-a-cath CCI site implantable retrait dépose chambre cathéter veineux central fin de traitement infection",
+    "indication": "Fin de traitement, infection, thrombose ou dysfonction de la chambre.",
+    "principe": "Retirer le boîtier et le cathéter en totalité par l'ancienne cicatrice, puis vérifier que le cathéter est complet.",
+    "installation": [
+      "Décubitus dorsal, tête tournée du côté opposé, bras le long du corps ; léger Trendelenburg possible au moment du retrait.",
+      "Anesthésie locale le plus souvent : patient conscient, le rassurer, limiter le bruit en salle.",
+      "Vérifier le côté de la chambre et la date de la dernière utilisation ; aiguille de Huber retirée avant le badigeon.",
+      "Boîte de petite chirurgie, bistouri électrique, pot à bactériologie prêt si contexte infectieux."
+    ],
+    "temps": [
+      { "t": "Anesthésie locale et incision sur l'ancienne cicatrice", "i": "seringue, aiguilles, anesthésique local, bistouri lame froide, pince à disséquer", "v": "Vérifier l'identité, le côté et l'absence d'allergie avant l'injection." },
+      { "t": "Ouverture de la capsule fibreuse et libération du boîtier", "i": "ciseaux de Metzenbaum, bistouri électrique, écarteurs de Farabeuf, pinces de Halsted", "v": "Section des fils de fixation : ne pas laisser de fragment de fil non résorbable." },
+      { "t": "Retrait du cathéter", "i": "pince sans griffe, compresses", "v": "Retrait doux, sans traction forcée, en expiration ou en apnée selon la consigne ; compression immédiate du trajet pour éviter l'embolie gazeuse." },
+      { "t": "Contrôle de l'intégrité du matériel", "i": "cupule, règle", "v": "Vérifier avec le chirurgien que le cathéter est entier, extrémité nette ; le tracer dans le dossier. En cas d'infection, extrémité du cathéter envoyée en bactériologie." },
+      { "t": "Hémostase et fermeture", "i": "bistouri électrique, fil résorbable sous-cutané, fil ou colle cutanée, pansement", "v": "Loge laissée ouverte ou méchée selon l'équipe en cas d'infection. Dispositif éliminé selon la filière prévue par l'établissement." }
+    ]
+  },
+  {
+    "id": "adenectomie-axillaire-inguinale",
+    "titre": "Biopsie-exérèse d'une adénopathie superficielle (axillaire ou inguinale)",
+    "spe": "Chirurgie oncologique",
+    "mots": "adénectomie biopsie ganglionnaire ganglion adénopathie lymphome diagnostic exérèse ganglion axillaire inguinal",
+    "indication": "Adénopathie suspecte dont il faut obtenir le diagnostic histologique, notamment en cas de suspicion de lymphome.",
+    "principe": "Retirer un ganglion entier, sans l'écraser ni le fragmenter, et l'adresser au laboratoire dans les conditions demandées.",
+    "installation": [
+      "Décubitus dorsal ; bras en abduction sur appui-bras pour l'aisselle, cuisse en légère abduction et rotation externe pour l'aine.",
+      "Vérifier le côté et le siège de l'adénopathie, repérée ou marquée avant l'induction si elle est peu palpable.",
+      "Protéger le plexus brachial : abduction du bras sans excès, coude protégé.",
+      "Prévenir le laboratoire d'anatomopathologie avant l'incision : pièce attendue à l'état frais selon le protocole."
+    ],
+    "temps": [
+      { "t": "Incision cutanée en regard de l'adénopathie", "i": "bistouri lame froide, pince à disséquer, écarteurs de Farabeuf", "v": "Incision dans les plis cutanés, orientée pour ne pas gêner un éventuel curage ultérieur." },
+      { "t": "Dissection du ganglion", "i": "ciseaux de Metzenbaum, dissecteur, pinces de Halsted, bistouri électrique ou bipolaire", "v": "Ne pas saisir le ganglion à la pince : l'écrasement rend la lecture impossible. Préhension par le tissu voisin ou par un fil tracteur." },
+      { "t": "Ligature du pédicule et lymphostase", "i": "fils résorbables fins, clips, ligatures", "v": "Lymphostase soigneuse pour limiter la lymphocèle." },
+      { "t": "Conditionnement de la pièce", "i": "pot sec, compresse humide de sérum physiologique, pot à bactériologie selon la demande", "v": "Pas de fixateur sans consigne : pièce fraîche acheminée sans délai. Partage éventuel du prélèvement (anatomopathologie, bactériologie, autres analyses) décidé par le chirurgien. Étiquetage complet avec côté et siège." },
+      { "t": "Hémostase et fermeture", "i": "bistouri électrique, drain aspiratif selon l'équipe, fil résorbable, pansement", "v": "Comptage des compresses avant fermeture." }
+    ]
+  },
+  {
+    "id": "curage-inguinal",
+    "titre": "Curage ganglionnaire inguinal (inguino-fémoral)",
+    "spe": "Chirurgie oncologique",
+    "mots": "lymphadénectomie inguinale curage inguino-fémoral aine triangle de Scarpa mélanome vulve pénis canal anal ganglions",
+    "indication": "Atteinte ganglionnaire inguinale prouvée d'un cancer cutané (mélanome, carcinome), de la vulve, du pénis ou du canal anal.",
+    "principe": "Retirer en monobloc le tissu cellulo-ganglionnaire du triangle fémoral, en respectant les vaisseaux et le nerf fémoraux.",
+    "installation": [
+      "Décubitus dorsal, membre du côté opéré en légère abduction et rotation externe, genou fléchi sur un coussin.",
+      "Vérifier le côté à opérer ; champ large incluant l'abdomen inférieur, l'aine et la cuisse.",
+      "Sonde urinaire selon l'équipe ; protection des talons et du nerf fibulaire.",
+      "Instrumentation de chirurgie vasculaire disponible en salle."
+    ],
+    "temps": [
+      { "t": "Incision et décollement des lambeaux cutanés", "i": "bistouri lame froide, crochets de Gillies, écarteurs de Farabeuf, bistouri électrique", "v": "Lambeaux manipulés avec douceur et humidifiés : le risque de nécrose cutanée est élevé dans cette région." },
+      { "t": "Délimitation du curage", "i": "ciseaux de Metzenbaum, dissecteur, écarteurs autostatiques", "v": "Limites habituelles : ligament inguinal en haut, muscle sartorius en dehors, long adducteur en dedans." },
+      { "t": "Dissection des vaisseaux fémoraux et de la crosse de la saphène", "i": "dissecteur, lacs, clips, ligatures, fils vasculaires monofilament en réserve", "v": "Veine saphène liée ou conservée selon l'équipe. Clamps vasculaires et fil vasculaire prêts sur la table." },
+      { "t": "Exérèse monobloc de la pièce", "i": "pinces de Halsted, clips, ligatures, pot à pièce", "v": "Pièce orientée par des fils selon le protocole ; ganglion le plus haut situé adressé à part si le chirurgien le demande." },
+      { "t": "Protection des vaisseaux", "i": "fil résorbable, écarteurs", "v": "Transposition du muscle sartorius sur les vaisseaux selon l'équipe." },
+      { "t": "Lymphostase, drainage et fermeture", "i": "clips, drain aspiratif, fil résorbable, agrafes ou fil cutané, pansement", "v": "Changement de gants et d'instruments avant la fermeture. Comptage. Fixation solide du drain, qui reste souvent en place longtemps." }
+    ]
+  },
+  {
+    "id": "curage-ilio-inguinal",
+    "titre": "Curage ganglionnaire ilio-inguinal",
+    "spe": "Chirurgie oncologique",
+    "mots": "lymphadénectomie ilio-inguinale curage iliaque externe obturateur inguinal mélanome ganglions pelviens",
+    "indication": "Atteinte ganglionnaire inguinale avec extension ou risque d'extension aux ganglions iliaques, surtout dans le mélanome.",
+    "principe": "Associer au curage inguinal l'exérèse des ganglions iliaques externes et obturateurs par voie extrapéritonéale.",
+    "installation": [
+      "Décubitus dorsal, membre du côté opéré en légère abduction et rotation externe.",
+      "Vérifier le côté à opérer ; champ large de l'ombilic au genou.",
+      "Sonde urinaire pour vider la vessie pendant le temps pelvien.",
+      "Écarteurs profonds, valves malléables et instrumentation vasculaire longue."
+    ],
+    "temps": [
+      { "t": "Curage inguinal", "i": "bistouri lame froide, crochets, ciseaux de Metzenbaum, dissecteur, clips, ligatures", "v": "Même déroulement et mêmes précautions cutanées que pour le curage inguinal isolé." },
+      { "t": "Abord extrapéritonéal de la fosse iliaque", "i": "bistouri électrique, écarteurs de Farabeuf, valves, tampons montés", "v": "Par section du ligament inguinal ou par incision séparée au-dessus de l'arcade, selon l'équipe. Le péritoine est refoulé sans être ouvert." },
+      { "t": "Curage iliaque externe", "i": "dissecteur long, ciseaux longs, clips, lacs, fils vasculaires", "v": "Dissection au contact de l'artère et de la veine iliaques externes : matériel vasculaire prêt, aspiration efficace." },
+      { "t": "Curage obturateur", "i": "valves malléables, dissecteur, clips, tampons montés", "v": "Le nerf obturateur est repéré et respecté. Uretère à distance mais à surveiller." },
+      { "t": "Conditionnement des pièces", "i": "pots à pièce, fils de repérage", "v": "Curage inguinal et curage iliaque adressés dans des pots séparés, étiquetés avec le côté." },
+      { "t": "Réparation pariétale, drainage et fermeture", "i": "fils non résorbables ou à résorption lente, drains aspiratifs, agrafes ou fil cutané", "v": "Réparation soigneuse de l'arcade et de la paroi pour éviter une hernie. Changement de gants avant fermeture. Comptage." }
+    ]
+  },
+  {
+    "id": "curage-lombo-aortique-laparotomie",
+    "titre": "Curage ganglionnaire lombo-aortique par laparotomie",
+    "spe": "Chirurgie oncologique",
+    "mots": "lymphadénectomie lombo-aortique rétropéritonéale curage para-aortique inter-aortico-cave testicule masses résiduelles gynécologie laparotomie",
+    "indication": "Stadification ou exérèse de ganglions rétropéritonéaux, notamment masses résiduelles après chimiothérapie d'un cancer du testicule ou cancers gynécologiques.",
+    "principe": "Retirer le tissu cellulo-ganglionnaire situé autour de l'aorte et de la veine cave inférieure, dans des limites fixées par le chirurgien.",
+    "installation": [
+      "Décubitus dorsal, bras en croix, billot lombaire selon l'équipe.",
+      "Sonde urinaire, sonde gastrique ; voies veineuses et monitorage adaptés au risque hémorragique.",
+      "Grand écarteur autostatique à cadre, valves profondes.",
+      "Boîte vasculaire en salle : clamps, fils monofilament, tampons montés ; récupérateur de sang selon le protocole (discuté en cancérologie)."
+    ],
+    "temps": [
+      { "t": "Laparotomie médiane et exploration", "i": "bistouri lame froide, bistouri électrique, écarteur autostatique, champs abdominaux humides", "v": "Champs de bordure ou jupe de protection pariétale. Compter les champs abdominaux mis en place." },
+      { "t": "Exposition du rétropéritoine", "i": "ciseaux longs, pinces à disséquer longues, valves, sac à grêle selon l'équipe", "v": "Décollements coliques et refoulement du grêle : anses protégées et humidifiées." },
+      { "t": "Repérage des uretères et des vaisseaux rénaux", "i": "dissecteur, lacs de couleurs différentes", "v": "Uretères mis sur lacs : annoncer et tracer les lacs posés." },
+      { "t": "Dissection ganglionnaire latéro-aortique, inter-aortico-cave et latéro-cave", "i": "ciseaux de Metzenbaum longs, dissecteur, clips, ligatures, bipolaire, dispositif de thermofusion selon l'équipe", "v": "Risque de plaie veineuse (veine cave, veines lombaires) : tampons montés, fils vasculaires et aspiration immédiatement disponibles. Clips abondants pour la lymphostase." },
+      { "t": "Recueil des pièces", "i": "pots à pièce, étiquettes", "v": "Chaque territoire dans un pot séparé, étiqueté au fur et à mesure sous la dictée du chirurgien." },
+      { "t": "Vérification de l'hémostase et de la lymphostase", "i": "sérum tiède, clips, compresses", "v": "Recherche d'un écoulement lymphatique ou chyleux." },
+      { "t": "Fermeture", "i": "drain selon l'équipe, fils de paroi, agrafes", "v": "Comptage complet des compresses, champs, lacs et instruments avant la fermeture. Changement de gants et d'instruments pour la paroi." }
+    ]
+  },
+  {
+    "id": "exerese-sarcome-tissus-mous",
+    "titre": "Exérèse large d'un sarcome des tissus mous d'un membre",
+    "spe": "Chirurgie oncologique",
+    "mots": "sarcome parties molles liposarcome exérèse large monobloc compartimentale tumeur membre cuisse marges",
+    "indication": "Sarcome des tissus mous d'un membre ou de la paroi, après biopsie et décision en réunion de concertation pluridisciplinaire.",
+    "principe": "Retirer la tumeur en un seul bloc, entourée de tissu sain, sans jamais la voir ni l'ouvrir, en emportant la cicatrice et le trajet de biopsie.",
+    "installation": [
+      "Position selon le siège de la tumeur ; vérifier le côté à opérer et l'imagerie affichée en salle.",
+      "Garrot pneumatique selon l'équipe, gonflé après simple surélévation du membre : pas de bande d'Esmarch sur la tumeur.",
+      "Champ large laissant le membre libre et l'accès à un site donneur de lambeau ou de greffe si une couverture est prévue.",
+      "Deux jeux d'instruments : un pour le temps tumoral, un pour la fermeture ou la reconstruction."
+    ],
+    "temps": [
+      { "t": "Incision circonscrivant la cicatrice et le trajet de biopsie", "i": "crayon dermographique, bistouri lame froide, crochets, écarteurs de Farabeuf", "v": "L'incision est longitudinale, dans l'axe du membre. Le trajet de biopsie et les orifices de drain antérieurs partent avec la pièce." },
+      { "t": "Dissection à distance de la tumeur", "i": "bistouri électrique, ciseaux de Metzenbaum, écarteurs autostatiques, lacs", "v": "Aucune traction directe sur la tumeur, pas de pince sur la pièce. Signaler toute effraction tumorale : elle est notée au compte rendu." },
+      { "t": "Contrôle des pédicules vasculaires et nerveux", "i": "dissecteur, lacs, clips, ligatures, instruments vasculaires", "v": "Vaisseaux et nerfs conservés ou sacrifiés selon l'extension ; matériel de reconstruction vasculaire prêt si prévu." },
+      { "t": "Ablation monobloc et orientation de la pièce", "i": "plateau dédié, fils de repérage de longueurs différentes, pot de grande taille", "v": "Pièce orientée par des fils selon un code convenu avec le pathologiste, schéma joint. Pièce envoyée entière, non ouverte." },
+      { "t": "Recoupes et repérage du lit tumoral", "i": "bistouri, pots étiquetés, clips", "v": "Recoupes identifiées une à une. Clips posés sur le lit tumoral pour guider une radiothérapie, selon le protocole." },
+      { "t": "Changement de gants, d'instruments et de champs", "i": "gants, second jeu d'instruments, champs propres", "v": "Règle carcinologique : rien de ce qui a touché la tumeur ne sert à la fermeture ni au prélèvement d'un lambeau." },
+      { "t": "Hémostase, drainage et fermeture ou couverture", "i": "drains aspiratifs, fils résorbables, agrafes, matériel de lambeau ou de greffe selon le cas", "v": "Drains sortant près de l'incision et dans son axe. Comptage. Lâcher du garrot annoncé à l'anesthésiste." }
+    ]
+  },
+  {
+    "id": "exerese-sarcome-retroperitoneal",
+    "titre": "Exérèse d'un sarcome rétropéritonéal",
+    "spe": "Chirurgie oncologique",
+    "mots": "sarcome rétropéritoine liposarcome léiomyosarcome résection compartimentale monobloc multiviscérale néphrectomie colectomie",
+    "indication": "Sarcome du rétropéritoine jugé résécable en réunion de concertation pluridisciplinaire, en centre spécialisé.",
+    "principe": "Retirer la tumeur en monobloc avec les organes et les tissus à son contact (rein, côlon, muscle psoas selon l'extension), sans rupture tumorale.",
+    "installation": [
+      "Décubitus dorsal, bras en croix ; billot ou légère rotation du côté de la tumeur selon l'équipe. Vérifier le côté.",
+      "Sonde urinaire, sonde gastrique, réchauffement, monitorage invasif ; produits sanguins disponibles.",
+      "Grand écarteur autostatique à cadre, valves profondes.",
+      "En salle : boîte vasculaire, agrafeuses digestives, prothèses vasculaires ou pariétales selon ce qui est prévu."
+    ],
+    "temps": [
+      { "t": "Laparotomie et exploration", "i": "bistouri lame froide, bistouri électrique, écarteur autostatique, champs abdominaux", "v": "Protection pariétale. Vérification de la résécabilité et de l'absence de dissémination avant d'engager la résection." },
+      { "t": "Contrôle vasculaire premier", "i": "dissecteur long, lacs, clamps vasculaires, fils monofilament vasculaires", "v": "Abord de l'aorte, de la veine cave et des pédicules concernés. Lacs comptés et tracés." },
+      { "t": "Dissection à distance de la tumeur", "i": "ciseaux longs, bistouri électrique, dispositif de thermofusion, clips, tampons montés", "v": "La tumeur n'est ni saisie ni ouverte ; pas d'écarteur appuyé directement dessus. Toute rupture tumorale est signalée et notée." },
+      { "t": "Résections viscérales associées", "i": "agrafeuses linéaires et recharges, pinces vasculaires, ligatures appuyées, clamps digestifs", "v": "Néphrectomie, colectomie ou autres selon l'extension : temps septique à isoler lors de l'ouverture digestive." },
+      { "t": "Extraction et orientation de la pièce", "i": "grand plateau, fils de repérage, récipient adapté au volume", "v": "Pièce volumineuse et lourde : la porter à deux si besoin. Orientation par fils et schéma ; pièce non ouverte." },
+      { "t": "Rétablissement digestif ou vasculaire", "i": "agrafeuses ou fils d'anastomose, fils vasculaires, prothèse selon le cas", "v": "Changement de gants et d'instruments après le temps tumoral. Traçabilité de tout implant." },
+      { "t": "Lavage, drainage et fermeture", "i": "sérum tiède, drains, fils de paroi, agrafes", "v": "Comptage complet des compresses, champs, lacs et instruments." }
+    ]
+  },
+  {
+    "id": "chip",
+    "titre": "Cytoréduction avec chimiothérapie hyperthermique intrapéritonéale (CHIP)",
+    "spe": "Chirurgie oncologique",
+    "mots": "CHIP HIPEC carcinose péritonéale péritonectomie cytoréduction chimiothérapie intrapéritonéale hyperthermie pseudomyxome mésothéliome PCI",
+    "indication": "Carcinose péritonéale résécable de certains cancers (colorectal, ovaire, pseudomyxome, mésothéliome péritonéal), en centre expert.",
+    "principe": "Retirer toute la maladie visible par péritonectomies et résections d'organes, puis baigner la cavité abdominale dans une chimiothérapie chauffée pour traiter la maladie résiduelle invisible.",
+    "installation": [
+      "Décubitus dorsal, membres inférieurs écartés sur jambières pour l'accès périnéal ; intervention longue : tous les points d'appui protégés et vérifiés.",
+      "Sonde urinaire, sonde gastrique, sondes thermiques, matelas permettant de réchauffer puis de refroidir le patient.",
+      "Grand écarteur autostatique à cadre ; machine de circulation et de chauffage de la CHIP avec son circuit à usage unique.",
+      "Salle signalée, entrées limitées ; tenues de protection, kit de déversement accidentel et conteneurs pour déchets cytotoxiques prêts.",
+      "Personnel informé ; les femmes enceintes ou allaitantes ne participent pas au temps de chimiothérapie."
+    ],
+    "temps": [
+      { "t": "Laparotomie xipho-pubienne et exploration", "i": "bistouri lame froide, bistouri électrique, écarteur autostatique, champs abdominaux", "v": "Calcul de l'indice de carcinose péritonéale (PCI) région par région : il conditionne la poursuite du geste. Biopsies et examen extemporané selon le cas." },
+      { "t": "Péritonectomies", "i": "bistouri électrique à forte puissance, pinces à disséquer longues, pinces de traction, aspirateur de fumées", "v": "Fumées abondantes : aspiration des fumées en continu. Plaque du bistouri vérifiée, pointes nettoyées souvent." },
+      { "t": "Résections viscérales", "i": "agrafeuses linéaires et circulaires, recharges, dispositif de thermofusion, ligatures, clamps digestifs", "v": "Omentectomie, résections digestives, splénectomie ou autres selon l'atteinte. Pièces nombreuses : chaque pot est étiqueté au fur et à mesure." },
+      { "t": "Anastomoses digestives", "i": "fils d'anastomose, agrafeuses, pinces intestinales", "v": "Réalisées avant ou après le bain selon l'équipe. Premier comptage complet avant la mise en place du circuit." },
+      { "t": "Mise en place du circuit de CHIP", "i": "drains d'entrée et de sortie, sondes thermiques, tubulures, fils de suspension de la paroi ou fermeture cutanée étanche", "v": "Technique à ventre ouvert ou à ventre fermé selon l'équipe. Vérifier l'étanchéité et les connexions avant l'introduction du cytotoxique." },
+      { "t": "Bain de chimiothérapie hyperthermique", "i": "poche de cytotoxique préparée par la pharmacie, machine de CHIP, champs absorbants à envers imperméable", "v": "Contrôle de la prescription, du produit et de l'identité du patient. Protection du personnel selon le protocole : double paire de gants adaptés, casaque imperméable, lunettes, masque. Températures et durée suivies et tracées par l'opérateur désigné." },
+      { "t": "Vidange et fin du bain", "i": "aspiration en circuit fermé, sérum de rinçage selon le protocole", "v": "Liquides, tubulures, champs et compresses souillés éliminés dans la filière des déchets cytotoxiques. Toute projection ou fuite est traitée avec le kit prévu et déclarée." },
+      { "t": "Drainage, stomie éventuelle et fermeture", "i": "drains, matériel de stomie, fils de paroi, agrafes", "v": "Comptage final. Les instruments sont rincés et traités selon la procédure prévue pour les cytotoxiques. Transmettre au service que les liquides biologiques et les drains restent à manipuler avec précaution." }
+    ]
+  },
+  {
+    "id": "pipac",
+    "titre": "Chimiothérapie intrapéritonéale pressurisée en aérosol (PIPAC)",
+    "spe": "Chirurgie oncologique",
+    "mots": "PIPAC aérosol chimiothérapie intrapéritonéale pressurisée cœlioscopie carcinose péritonéale palliatif nébuliseur",
+    "indication": "Carcinose péritonéale non résécable, en complément du traitement général, selon la décision de concertation pluridisciplinaire.",
+    "principe": "Sous cœlioscopie, vaporiser une chimiothérapie en aérosol dans l'abdomen fermé et sous pression, puis évacuer l'aérosol en circuit fermé. Le geste est répété à intervalles réguliers.",
+    "installation": [
+      "Décubitus dorsal, patient solidement fixé à la table.",
+      "Colonne de cœlioscopie, trocarts étanches à ballonnet, nébuliseur, injecteur haute pression commandé à distance.",
+      "Système d'évacuation du gaz en circuit fermé avec filtres ; salle signalée, entrées interdites pendant la nébulisation.",
+      "Tenues de protection, kit de déversement accidentel et conteneurs pour déchets cytotoxiques prêts ; les femmes enceintes ou allaitantes ne participent pas."
+    ],
+    "temps": [
+      { "t": "Création du pneumopéritoine et mise en place de deux trocarts", "i": "bistouri, trocarts à ballonnet, optique, câble de lumière, tuyau d'insufflation", "v": "L'étanchéité des trocarts est indispensable : la vérifier avant tout produit." },
+      { "t": "Exploration, score de carcinose et biopsies", "i": "pince à biopsie, aspiration, pots étiquetés", "v": "Ascite aspirée, mesurée et envoyée en cytologie. Biopsies de plusieurs quadrants, pots numérotés pour comparer d'une séance à l'autre." },
+      { "t": "Mise en place du nébuliseur et contrôle de sécurité", "i": "nébuliseur, tubulure haute pression, injecteur, seringues de cytotoxique préparées par la pharmacie", "v": "Liste de contrôle spécifique lue à voix haute : étanchéité, connexions verrouillées, caméra fixée sur le nébuliseur, produit et patient vérifiés." },
+      { "t": "Nébulisation à distance", "i": "télécommande de l'injecteur, écran de surveillance déporté", "v": "Toute l'équipe quitte la salle ; le patient est surveillé à distance par l'anesthésiste. Personne n'entre avant la fin du temps prévu par le protocole." },
+      { "t": "Évacuation de l'aérosol", "i": "système d'aspiration en circuit fermé avec filtres", "v": "L'abdomen est vidé de son gaz uniquement par le circuit fermé, jamais à l'air libre de la salle." },
+      { "t": "Retrait des trocarts et fermeture", "i": "fil d'aponévrose, fil cutané, pansement", "v": "Trocarts, nébuliseur, tubulures et compresses dans la filière des déchets cytotoxiques. Comptage. Traçabilité du produit administré." }
+    ]
+  },
+  {
+    "id": "exenteration-pelvienne",
+    "titre": "Exentération pelvienne",
+    "spe": "Chirurgie oncologique",
+    "mots": "pelvectomie totale antérieure postérieure exentération récidive col utérin rectum vessie Bricker colostomie double stomie",
+    "indication": "Cancer pelvien localement avancé ou récidive centrale (col utérin, rectum, vessie) sans métastase, quand une exérèse complète reste possible.",
+    "principe": "Retirer en monobloc les organes du pelvis : vessie, organes génitaux internes et rectum pour la forme totale, avec dérivation urinaire et digestive.",
+    "installation": [
+      "Décubitus dorsal avec membres inférieurs sur jambières, permettant un temps abdominal et un temps périnéal à deux équipes.",
+      "Sites des stomies repérés et marqués avant l'intervention : marquage à préserver lors du badigeon.",
+      "Sonde urinaire, sonde gastrique, réchauffement, monitorage invasif ; points d'appui protégés pour une intervention longue.",
+      "Deux tables d'instruments (abdominale et périnéale), boîte vasculaire, agrafeuses, sondes urétérales, matériel de stomie."
+    ],
+    "temps": [
+      { "t": "Laparotomie médiane et exploration", "i": "bistouri, bistouri électrique, écarteur autostatique, champs abdominaux", "v": "Recherche de carcinose et de ganglions à distance, examen extemporané : l'exentération peut être abandonnée à ce stade." },
+      { "t": "Dissection des espaces pelviens et repérage des uretères", "i": "ciseaux longs, dissecteur, valves pelviennes, lacs", "v": "Uretères sur lacs, sectionnés le plus tard possible. Recoupe urétérale en extemporané selon le protocole." },
+      { "t": "Ligatures vasculaires pelviennes", "i": "clips, ligatures, dispositif de thermofusion, fils vasculaires, tampons montés", "v": "Risque hémorragique majeur du pelvis : aspiration double, matériel de tamponnement disponible, anesthésiste prévenu." },
+      { "t": "Section digestive et temps périnéal", "i": "agrafeuse linéaire, instruments de la table périnéale, écarteurs périnéaux", "v": "Les instruments du périnée ne remontent pas sur la table abdominale. Temps septique isolé." },
+      { "t": "Extraction et orientation de la pièce", "i": "grand plateau, fils de repérage, pot adapté", "v": "Pièce monobloc orientée, marges latérales signalées au pathologiste. Changement de gants et d'instruments ensuite." },
+      { "t": "Dérivation urinaire", "i": "agrafeuse ou fils pour l'anse intestinale, fils fins résorbables, sondes urétérales", "v": "Conduit iléal de type Bricker le plus souvent. Sondes urétérales droite et gauche identifiées et fixées." },
+      { "t": "Colostomie et comblement du pelvis", "i": "matériel de stomie, fils résorbables, instruments de lambeau selon le cas", "v": "Comblement par épiploon ou lambeau selon l'équipe." },
+      { "t": "Drainage et fermeture abdominale et périnéale", "i": "drains, fils de paroi, agrafes, poches de stomie", "v": "Comptage complet sur les deux tables. Appareillage des deux stomies en salle." }
+    ]
+  },
+  {
+    "id": "surrenalectomie-coelioscopique",
+    "titre": "Surrénalectomie cœlioscopique",
+    "spe": "Chirurgie oncologique",
+    "mots": "surrénale surrénalectomie laparoscopie phéochromocytome adénome de Conn Cushing métastase surrénalienne corticosurrénalome",
+    "indication": "Tumeur de la surrénale sécrétante (phéochromocytome, adénome de Conn, Cushing), suspecte ou métastatique.",
+    "principe": "Retirer la glande surrénale entière, sans l'ouvrir, après contrôle de sa veine principale. La voie ouverte est préférée par certaines équipes pour les tumeurs volumineuses ou suspectes de malignité.",
+    "installation": [
+      "Décubitus latéral du côté opposé à la lésion, table cassée ou billot pour ouvrir l'espace entre les côtes et la crête iliaque. Vérifier le côté.",
+      "Protection du plexus brachial, du bras supérieur sur appui, des genoux et des malléoles ; patient sanglé.",
+      "Colonne de cœlioscopie, dispositif de thermofusion, clips, sac d'extraction ; boîte de conversion et boîte vasculaire en salle.",
+      "Pour un phéochromocytome : préparation médicale vérifiée, pression artérielle invasive, communication permanente avec l'anesthésiste."
+    ],
+    "temps": [
+      { "t": "Pneumopéritoine et mise en place des trocarts sous-costaux", "i": "bistouri, trocarts, optique, câble de lumière, tuyau d'insufflation", "v": "Vérifier la balance des blancs et le matériel avant l'incision." },
+      { "t": "Exposition de la loge surrénalienne", "i": "ciseaux, pince fenêtrée, crochet coagulateur, écarteur à foie pour le côté droit, dispositif de thermofusion", "v": "À gauche, mobilisation de l'angle colique, de la rate et de la queue du pancréas ; à droite, refoulement du foie." },
+      { "t": "Contrôle de la veine surrénalienne principale", "i": "dissecteur, pince à clips, clips, ciseaux", "v": "À droite, la veine est courte et se jette directement dans la veine cave : risque hémorragique. Phéochromocytome : prévenir l'anesthésiste avant toute manipulation de la glande et au moment du clippage." },
+      { "t": "Dissection de la glande", "i": "dispositif de thermofusion, pince fenêtrée, clips, aspiration-lavage", "v": "La glande est mobilisée par la graisse qui l'entoure, jamais saisie directement : pas d'effraction de la capsule." },
+      { "t": "Extraction en sac", "i": "sac d'extraction, pince, bistouri pour agrandir un orifice", "v": "Pièce extraite entière dans un sac, sans morcellement. Étiquetage avec le côté." },
+      { "t": "Hémostase, exsufflation et fermeture", "i": "aspiration-lavage, drain selon l'équipe, fil d'aponévrose, fil cutané", "v": "Comptage. Chute de pression artérielle possible après l'ablation d'un phéochromocytome." }
+    ]
+  },
+  {
+    "id": "thyroidectomie-totale",
+    "titre": "Thyroïdectomie totale pour cancer",
+    "spe": "Chirurgie oncologique",
+    "mots": "thyroïde thyroïdectomie totale cancer thyroïdien carcinome papillaire nerf récurrent parathyroïdes neuromonitoring cervicotomie",
+    "indication": "Cancer de la thyroïde prouvé ou fortement suspecté, ou totalisation après une lobectomie révélant un cancer.",
+    "principe": "Retirer les deux lobes et l'isthme de la thyroïde en préservant les nerfs récurrents et les glandes parathyroïdes ; un curage ganglionnaire peut être associé.",
+    "installation": [
+      "Décubitus dorsal, billot sous les épaules, tête en extension calée dans un rond de tête, bras le long du corps.",
+      "Extension cervicale prudente, validée avec l'anesthésiste ; yeux protégés.",
+      "Neuromonitoring du nerf récurrent selon l'équipe : sonde d'intubation à électrodes, vérification du signal après installation.",
+      "Boîte de thyroïde, bipolaire fine, dispositif de thermofusion selon l'équipe, clips."
+    ],
+    "temps": [
+      { "t": "Cervicotomie transversale et décollement des lambeaux", "i": "crayon dermographique, bistouri lame froide, bistouri électrique, crochets, écarteur autostatique de cervicotomie", "v": "Tracé symétrique dans un pli du cou." },
+      { "t": "Ouverture de la ligne blanche et exposition de la glande", "i": "ciseaux de Metzenbaum, écarteurs de Farabeuf, pinces à disséquer fines", "v": "" },
+      { "t": "Libération du pôle supérieur", "i": "dissecteur fin, ligatures fines, clips, bipolaire", "v": "Ligatures au contact de la glande pour respecter le nerf laryngé externe." },
+      { "t": "Repérage du nerf récurrent et des parathyroïdes", "i": "dissecteur fin, tampons montés fins, sonde de stimulation si neuromonitoring", "v": "Champ exsangue indispensable : aspiration douce, pas de coagulation monopolaire près du nerf. Une parathyroïde dévascularisée peut être réimplantée dans un muscle : la garder dans du sérum, bien identifiée." },
+      { "t": "Ablation du premier lobe puis du second", "i": "bipolaire, ligatures fines, ciseaux fins", "v": "Même prudence des deux côtés ; le signal du premier nerf est vérifié avant d'aborder le second côté, selon l'équipe." },
+      { "t": "Orientation de la pièce et curage éventuel", "i": "fil de repérage, pots étiquetés", "v": "Pièce orientée par un fil (pôle supérieur d'un côté, par exemple). Examen extemporané selon le protocole. Ganglions adressés dans des pots séparés par territoire." },
+      { "t": "Contrôle de l'hémostase et fermeture", "i": "sérum, bipolaire, drain aspiratif selon l'équipe, fil résorbable, fil ou colle cutanée", "v": "Hémostase vérifiée lors d'une manœuvre d'hyperpression demandée à l'anesthésiste. Comptage. Risque d'hématome compressif après l'intervention : matériel de reprise accessible." }
+    ]
+  },
+  {
+    "id": "biopsie-osseuse-chirurgicale",
+    "titre": "Biopsie osseuse chirurgicale d'une tumeur",
+    "spe": "Chirurgie oncologique",
+    "mots": "biopsie os tumeur osseuse ostéosarcome sarcome d'Ewing chondrosarcome biopsie à ciel ouvert trajet de biopsie",
+    "indication": "Tumeur osseuse suspecte dont le diagnostic doit être obtenu avant tout traitement.",
+    "principe": "Prélever un fragment représentatif de la tumeur par un trajet court et direct, qui sera retiré en totalité lors de l'exérèse définitive.",
+    "installation": [
+      "Position selon le siège de la lésion ; vérifier le côté et l'imagerie affichée en salle.",
+      "Garrot pneumatique selon l'équipe, gonflé après simple surélévation du membre : pas de bande d'Esmarch sur la zone tumorale.",
+      "Amplificateur de brillance et tabliers plombés.",
+      "Laboratoire d'anatomopathologie prévenu ; pots pour tissu frais et pour bactériologie prêts."
+    ],
+    "temps": [
+      { "t": "Repérage et incision courte", "i": "amplificateur de brillance, crayon dermographique, bistouri lame froide", "v": "Incision longitudinale, dans l'axe de la future voie d'exérèse, choisie par le chirurgien qui réalisera l'exérèse ou en accord avec lui." },
+      { "t": "Abord direct de la lésion", "i": "bistouri électrique, écarteurs de Farabeuf, rugine", "v": "Trajet à travers un seul muscle, sans décollement et à distance des vaisseaux et des nerfs, pour ne pas contaminer d'autres loges." },
+      { "t": "Prélèvement", "i": "bistouri, curettes, pince gouge, tréphine ou mèche et ciseau à os pour une petite fenêtre corticale", "v": "Fenêtre osseuse petite et arrondie pour limiter le risque de fracture. Fragments manipulés sans écrasement." },
+      { "t": "Conditionnement des prélèvements", "i": "pots secs, compresse humide, pot à bactériologie", "v": "Tissu frais acheminé sans délai ; examen extemporané pour vérifier que le prélèvement est représentatif, selon le protocole. Prélèvement bactériologique systématique selon l'équipe. Étiquetage avec le côté." },
+      { "t": "Hémostase et obturation de la fenêtre", "i": "bistouri électrique, cire à os ou ciment selon l'équipe", "v": "Hémostase rigoureuse : un hématome dissémine les cellules tumorales. Lâcher du garrot avant la fermeture selon l'équipe." },
+      { "t": "Fermeture", "i": "fil résorbable, fil cutané, drain éventuel, pansement", "v": "Si un drain est posé, il sort dans l'axe de l'incision et tout près d'elle. Comptage. Consignes d'appui transmises : risque de fracture." }
+    ]
+  },
+  {
+    "id": "resection-tumeur-osseuse-prothese-massive",
+    "titre": "Résection d'une tumeur osseuse avec reconstruction par prothèse massive",
+    "spe": "Chirurgie oncologique",
+    "mots": "ostéosarcome sarcome d'Ewing chondrosarcome résection osseuse carcinologique prothèse massive prothèse de reconstruction mégaprothèse fémur distal tibia proximal conservation du membre",
+    "indication": "Tumeur osseuse maligne d'un membre accessible à une chirurgie conservatrice, souvent après chimiothérapie, en centre spécialisé.",
+    "principe": "Retirer en monobloc le segment osseux tumoral avec son enveloppe de tissus sains et le trajet de biopsie, puis reconstruire par une prothèse massive modulaire (exemple type : fémur distal).",
+    "installation": [
+      "Décubitus dorsal, membre entièrement dans le champ ; vérifier le côté, l'imagerie et la planification (niveau de coupe osseuse) affichées.",
+      "Garrot selon l'équipe, sans bande d'Esmarch.",
+      "Ancillaire et gamme complète de la prothèse massive vérifiés avant l'induction ; ciment, lavage pulsé, scie oscillante, moteurs.",
+      "Deux jeux d'instruments : résection puis reconstruction. Boîte vasculaire en salle. Amplificateur de brillance selon l'équipe."
+    ],
+    "temps": [
+      { "t": "Incision emportant le trajet de biopsie", "i": "crayon dermographique, bistouri lame froide, bistouri électrique, écarteurs", "v": "La cicatrice et le trajet de biopsie restent solidaires de la pièce." },
+      { "t": "Dissection des parties molles et du pédicule vasculo-nerveux", "i": "ciseaux de Metzenbaum, dissecteur, lacs, clips, ligatures, écarteurs autostatiques", "v": "Dissection à distance de la tumeur, sans l'ouvrir. Vaisseaux principaux mis sur lacs." },
+      { "t": "Coupe osseuse au niveau planifié", "i": "règle stérile, scie oscillante, écarteurs contre-coudés, sérum d'irrigation", "v": "Le niveau de coupe est mesuré à la règle depuis l'interligne, selon la planification : le relire à voix haute. Repère de rotation tracé sur l'os restant." },
+      { "t": "Recoupe médullaire et ablation de la pièce", "i": "curette propre dédiée, pot étiqueté, plateau pour la pièce", "v": "Prélèvement de moelle sur l'os restant envoyé en examen extemporané selon le protocole. Pièce orientée, non ouverte, envoyée entière." },
+      { "t": "Changement de gants, d'instruments et de champs", "i": "gants, second jeu d'instruments, champs propres, lavage", "v": "Aucun instrument du temps tumoral n'est utilisé pour la reconstruction." },
+      { "t": "Préparation osseuse et essais", "i": "alésoirs, râpes, implants d'essai, ancillaire de la prothèse", "v": "Longueur de reconstruction comparée à la longueur de la pièce réséquée. Noter les tailles retenues aux essais." },
+      { "t": "Implantation de la prothèse définitive", "i": "implants définitifs, ciment selon le modèle, lavage pulsé, impacteurs", "v": "Double vérification des références et des tailles avant ouverture. Annoncer le cimentage à l'anesthésiste. Traçabilité de chaque composant." },
+      { "t": "Couverture, drainage et fermeture", "i": "fils résorbables, instruments de lambeau musculaire selon l'équipe, drains aspiratifs, agrafes", "v": "La prothèse doit être couverte par du muscle. Drains dans l'axe de l'incision. Comptage." }
+    ]
+  },
+  {
+    "id": "enclouage-metastase-osseuse",
+    "titre": "Enclouage d'une métastase osseuse d'un os long (préventif ou sur fracture pathologique)",
+    "spe": "Chirurgie oncologique",
+    "mots": "métastase osseuse fracture pathologique enclouage préventif clou centromédullaire fémur humérus ostéosynthèse palliative ciment",
+    "indication": "Métastase d'un os long menaçant de se fracturer ou déjà fracturée, pour soulager la douleur et permettre l'appui ou l'usage du membre.",
+    "principe": "Stabiliser tout l'os par un clou centromédullaire long verrouillé, parfois renforcé par du ciment, sans chercher à retirer la tumeur.",
+    "installation": [
+      "Fémur : table orthopédique ou table ordinaire selon l'équipe ; humérus : position demi-assise ou décubitus dorsal. Vérifier le côté.",
+      "Patient fragile et douloureux : mobilisation douce, à plusieurs ; d'autres localisations osseuses peuvent exister (rachis, autre membre).",
+      "Amplificateur de brillance, tabliers plombés et protège-thyroïde.",
+      "Ancillaire d'enclouage avec clous longs, ciment disponible, produits sanguins selon le type de cancer."
+    ],
+    "temps": [
+      { "t": "Réduction éventuelle et repérage radioscopique", "i": "amplificateur de brillance, housse stérile", "v": "Radioprotection de l'équipe ; limiter le temps de scopie." },
+      { "t": "Abord du point d'entrée", "i": "bistouri, pointe carrée ou broche-guide, mèche canulée", "v": "" },
+      { "t": "Passage du guide et alésage", "i": "guide d'alésage, alésoirs de tailles croissantes, moteur", "v": "Prévenir l'anesthésiste avant l'alésage : risque d'embolie et de chute de pression. Saignement parfois important selon le cancer d'origine." },
+      { "t": "Prélèvement histologique", "i": "curette, pot étiqueté", "v": "Produit d'alésage ou fragment tumoral envoyé en anatomopathologie, surtout si le cancer d'origine n'est pas prouvé." },
+      { "t": "Mise en place du clou long", "i": "clou, porte-clou, marteau, guide", "v": "Clou protégeant l'os sur toute sa longueur. Vérifier diamètre, longueur et côté avant ouverture de l'implant." },
+      { "t": "Verrouillage proximal et distal", "i": "viseur, mèches, mesureur, vis de verrouillage, tournevis", "v": "Renfort par ciment selon l'équipe : annoncer le cimentage à l'anesthésiste." },
+      { "t": "Contrôle radioscopique final et fermeture", "i": "amplificateur de brillance, fil résorbable, agrafes, pansement", "v": "Traçabilité des implants. Comptage. Instruments ayant traversé la tumeur non réutilisés sur un autre site opératoire dans le même temps." }
+    ]
+  },
+  {
+    "id": "gastro-entero-anastomose-palliative",
+    "titre": "Gastro-entéro-anastomose palliative",
+    "spe": "Chirurgie oncologique",
+    "mots": "GEA gastro-jéjunostomie dérivation gastrique dérivation digestive palliative sténose duodénale cancer pancréas antre",
+    "indication": "Obstacle tumoral non résécable de l'antre gastrique ou du duodénum empêchant l'alimentation.",
+    "principe": "Relier l'estomac à une anse jéjunale pour contourner l'obstacle, sans retirer la tumeur.",
+    "installation": [
+      "Décubitus dorsal, bras en croix ; jambes écartées pour une cœlioscopie selon l'équipe.",
+      "Sonde gastrique en aspiration : estomac souvent plein, risque d'inhalation à l'induction.",
+      "Patient souvent dénutri : protection renforcée des points d'appui, réchauffement.",
+      "Boîte de laparotomie ou colonne de cœlioscopie, agrafeuses linéaires et recharges, fils d'anastomose."
+    ],
+    "temps": [
+      { "t": "Abord et exploration", "i": "bistouri, bistouri électrique, écarteur autostatique ou trocarts et optique", "v": "Confirmation du caractère non résécable. Biopsies ou prélèvement d'ascite si le diagnostic histologique manque." },
+      { "t": "Choix et ascension de l'anse jéjunale", "i": "pinces atraumatiques, pinces intestinales", "v": "Anse repérée à partir de l'angle duodéno-jéjunal, montée devant ou à travers le mésocôlon selon l'équipe. Vérifier son sens avant l'anastomose." },
+      { "t": "Anastomose gastro-jéjunale latéro-latérale", "i": "agrafeuse linéaire et recharges, ou fils résorbables d'anastomose, clamps digestifs, bistouri électrique", "v": "Temps septique : champs de bordure, instruments souillés isolés, aspiration prête à l'ouverture de l'estomac." },
+      { "t": "Fermeture de l'orifice d'introduction et contrôle", "i": "fils résorbables, porte-aiguille, ciseaux", "v": "Vérification de l'étanchéité et de l'hémostase de la ligne d'agrafes. Position de la sonde gastrique contrôlée par le chirurgien." },
+      { "t": "Geste associé éventuel", "i": "matériel de jéjunostomie ou de dérivation biliaire selon le cas", "v": "Dérivation biliaire ou jéjunostomie d'alimentation associée selon le cas." },
+      { "t": "Lavage et fermeture", "i": "sérum tiède, drain selon l'équipe, fils de paroi, agrafes", "v": "Changement de gants et d'instruments après le temps septique. Comptage." }
+    ]
+  },
+  {
+    "id": "derivation-bilio-digestive-palliative",
+    "titre": "Dérivation bilio-digestive palliative",
+    "spe": "Chirurgie oncologique",
+    "mots": "anastomose hépatico-jéjunale cholédoco-jéjunale dérivation biliaire palliative ictère cancer pancréas anse en Y double dérivation",
+    "indication": "Ictère par obstacle tumoral non résécable de la voie biliaire basse, quand le drainage endoscopique ou radiologique est impossible ou lors d'une laparotomie montrant une tumeur non résécable.",
+    "principe": "Brancher la voie biliaire au-dessus de l'obstacle sur une anse jéjunale montée en Y, souvent associée à une gastro-entéro-anastomose (double dérivation).",
+    "installation": [
+      "Décubitus dorsal, bras en croix, billot sous la base du thorax selon l'équipe.",
+      "Sonde gastrique, sonde urinaire, réchauffement.",
+      "Écarteur autostatique sous-costal, valves à foie.",
+      "Fils fins résorbables d'anastomose biliaire, agrafeuses linéaires, pot à bactériologie."
+    ],
+    "temps": [
+      { "t": "Laparotomie et exploration", "i": "bistouri, bistouri électrique, écarteur autostatique, champs abdominaux", "v": "Bilan de résécabilité ; biopsie avec examen extemporané si le diagnostic n'est pas prouvé." },
+      { "t": "Cholécystectomie et dissection de la voie biliaire principale", "i": "dissecteur, ciseaux de Metzenbaum, clips, ligatures, lacs", "v": "Patient ictérique : saignement en nappe plus fréquent, hémostase patiente." },
+      { "t": "Section ou ouverture de la voie biliaire", "i": "bistouri lame fine, ciseaux fins, aspiration", "v": "Bile prélevée pour bactériologie selon l'équipe. Protéger le champ par des compresses comptées." },
+      { "t": "Préparation de l'anse jéjunale en Y", "i": "agrafeuse linéaire et recharges, pinces intestinales, ligatures", "v": "Temps septique à isoler." },
+      { "t": "Anastomose hépatico-jéjunale", "i": "fils fins résorbables, porte-aiguille fin, pinces à disséquer fines, pinces repères", "v": "Fils nombreux présentés dans l'ordre et repérés : organiser les pinces repères avec le chirurgien. Drain biliaire selon l'équipe." },
+      { "t": "Anastomose au pied de l'anse et gastro-entéro-anastomose éventuelle", "i": "agrafeuse linéaire ou fils d'anastomose", "v": "" },
+      { "t": "Lavage, drainage et fermeture", "i": "sérum tiède, drain sous-hépatique, fils de paroi, agrafes", "v": "Changement de gants et d'instruments. Comptage, en particulier des petites compresses utilisées autour du pédicule." }
+    ]
+  },
+  {
+    "id": "catheter-pleural-tunnellise",
+    "titre": "Pose d'un cathéter pleural tunnellisé",
+    "spe": "Chirurgie oncologique",
+    "mots": "cathéter pleural à demeure drain pleural tunnellisé pleurésie néoplasique épanchement pleural récidivant palliatif drainage à domicile",
+    "indication": "Épanchement pleural néoplasique récidivant et symptomatique, quand le talcage n'est pas indiqué ou a échoué.",
+    "principe": "Placer dans la plèvre un cathéter souple, tunnellisé sous la peau et muni d'un manchon et d'une valve, pour des drainages répétés à domicile.",
+    "installation": [
+      "Position demi-assise ou décubitus latéral, bras du côté opéré relevé ; patient souvent dyspnéique : installation confortable, oxygène disponible.",
+      "Vérifier le côté ; échographe avec housse stérile pour repérer l'épanchement.",
+      "Anesthésie locale avec ou sans sédation.",
+      "Kit de cathéter pleural tunnellisé, flacon ou poche de drainage, tubes pour cytologie et bactériologie."
+    ],
+    "temps": [
+      { "t": "Repérage échographique et anesthésie locale", "i": "échographe, housse stérile, gel stérile, seringue, aiguilles, anesthésique local", "v": "Point de ponction et point de sortie cutanée marqués ; côté revérifié avant la ponction." },
+      { "t": "Ponction pleurale et mise en place du guide", "i": "aiguille de ponction, seringue, guide métallique", "v": "Liquide prélevé pour cytologie et autres analyses demandées. Ne jamais lâcher le guide." },
+      { "t": "Tunnellisation sous-cutanée", "i": "bistouri, tunnellisateur, cathéter", "v": "Le manchon du cathéter doit se trouver dans le tunnel, à distance de l'orifice de sortie." },
+      { "t": "Introduction du cathéter dans la plèvre", "i": "dilatateur, introducteur pelable, cathéter", "v": "Introduction sans forcer. Surveiller la toux, la douleur et la saturation." },
+      { "t": "Premier drainage", "i": "ligne de drainage, flacon ou poche", "v": "Évacuation progressive, arrêtée en cas de toux, de douleur ou de malaise, selon la prescription. Noter le volume et l'aspect." },
+      { "t": "Fixation et pansement", "i": "fil cutané, bouchon de valve, pansement spécifique", "v": "Traçabilité du dispositif. Remise du carnet et du matériel de drainage au patient ou au service, selon l'organisation." }
+    ]
+  },
+  {
+    "id": "catheter-peritoneal-tunnellise",
+    "titre": "Pose d'un cathéter péritonéal tunnellisé pour ascite néoplasique",
+    "spe": "Chirurgie oncologique",
+    "mots": "cathéter péritonéal à demeure drain d'ascite tunnellisé ascite néoplasique réfractaire carcinose palliatif ponctions répétées",
+    "indication": "Ascite néoplasique récidivante imposant des ponctions répétées, en situation palliative.",
+    "principe": "Placer dans la cavité péritonéale un cathéter souple tunnellisé, muni d'un manchon et d'une valve, pour des drainages répétés à domicile.",
+    "installation": [
+      "Décubitus dorsal, buste légèrement relevé si le patient est gêné pour respirer.",
+      "Échographe avec housse stérile pour choisir un point de ponction à distance des anses et des nodules tumoraux.",
+      "Anesthésie locale avec ou sans sédation.",
+      "Kit de cathéter péritonéal tunnellisé, poche ou flacon de drainage, tubes pour cytologie."
+    ],
+    "temps": [
+      { "t": "Repérage échographique et anesthésie locale", "i": "échographe, housse stérile, gel stérile, seringue, aiguilles, anesthésique local", "v": "Point de ponction choisi en zone libre, à distance des cicatrices et des vaisseaux de la paroi." },
+      { "t": "Ponction et mise en place du guide", "i": "aiguille de ponction, seringue, guide métallique", "v": "Liquide prélevé pour cytologie si demandé. Ne jamais lâcher le guide." },
+      { "t": "Tunnellisation sous-cutanée", "i": "bistouri, tunnellisateur, cathéter", "v": "Manchon placé dans le tunnel ; orifice de sortie situé dans une zone accessible au patient et à distance d'une stomie éventuelle." },
+      { "t": "Introduction du cathéter", "i": "dilatateur, introducteur pelable, cathéter", "v": "Introduction sans forcer ; signaler toute douleur vive." },
+      { "t": "Premier drainage", "i": "ligne de drainage, poche ou flacon", "v": "Volume évacué selon la prescription ; surveillance de la pression artérielle. Noter le volume et l'aspect." },
+      { "t": "Fixation et pansement", "i": "fil cutané, bouchon de valve, pansement spécifique", "v": "Fermeture étanche des incisions pour éviter une fuite d'ascite. Traçabilité du dispositif." }
+    ]
+  },
+  {
+    "id": "curietherapie-uterovaginale",
+    "titre": "Mise en place d'un applicateur de curiethérapie utérovaginale",
+    "spe": "Chirurgie oncologique",
+    "mots": "curiethérapie brachythérapie col utérin applicateur sonde utérine ovoïdes anneau moule vaginal projecteur de source radiothérapie",
+    "indication": "Cancer du col de l'utérus, en complément de la radiothérapie externe, et certains cancers de l'endomètre ou du vagin.",
+    "principe": "Placer au bloc, sous anesthésie, un applicateur dans l'utérus et le vagin. La source radioactive y est introduite ensuite, dans un local protégé, par un projecteur de source : il n'y a pas de source au bloc dans cette organisation.",
+    "installation": [
+      "Position gynécologique, jambes sur étriers, protection des nerfs fibulaires et des hanches.",
+      "Anesthésie générale ou rachianesthésie ; sonde urinaire à demeure.",
+      "Applicateurs stérilisés et vérifiés complets (sonde utérine, partie vaginale, pièces de fixation) ; échographe selon l'équipe.",
+      "Radiothérapeute présent ; transfert vers l'imagerie de contrôle organisé avant l'induction."
+    ],
+    "temps": [
+      { "t": "Examen sous anesthésie et sondage urinaire", "i": "spéculum ou valves, sonde urinaire, seringue pour le ballonnet", "v": "Le ballonnet peut être rempli avec un produit visible à l'imagerie, selon le protocole." },
+      { "t": "Hystérométrie et dilatation du col", "i": "pince de Pozzi, hystéromètre, bougies de Hegar", "v": "Risque de perforation utérine : gestes doux, contrôle échographique selon l'équipe. Noter la longueur mesurée." },
+      { "t": "Mise en place de la sonde intra-utérine", "i": "sonde utérine de l'applicateur, butée de col", "v": "Longueur et angulation choisies par le radiothérapeute : préparer plusieurs modèles." },
+      { "t": "Mise en place de la partie vaginale", "i": "ovoïdes, anneau ou moule personnalisé, pièces d'assemblage, aiguilles interstitielles selon le cas", "v": "Vérifier l'assemblage et le verrouillage de toutes les pièces. Aiguilles interstitielles comptées et tracées." },
+      { "t": "Méchage vaginal et fixation", "i": "mèches, valves, fils ou système de contention", "v": "Les mèches éloignent la vessie et le rectum et tiennent l'applicateur. Nombre de mèches noté et transmis : elles seront retirées avec l'applicateur." },
+      { "t": "Transfert pour imagerie et dosimétrie", "i": "brancard, dossier de traçabilité", "v": "Mobilisation en bloc pour ne pas déplacer l'applicateur. Transmissions précises : type d'applicateur, mèches, sonde urinaire. Traçabilité des applicateurs réutilisables et de leur stérilisation." }
+    ]
+  },
+  {
+    "id": "curietherapie-prostate-implants-permanents",
+    "titre": "Curiethérapie de prostate par implants permanents",
+    "spe": "Chirurgie oncologique",
+    "mots": "curiethérapie prostate grains d'iode implants permanents brachythérapie sources scellées radioprotection échographie endorectale périnée",
+    "indication": "Cancer de la prostate localisé de risque faible ou intermédiaire favorable, selon la décision de concertation pluridisciplinaire.",
+    "principe": "Implanter par voie périnéale, sous échographie endorectale, de petites sources radioactives scellées qui restent définitivement dans la prostate.",
+    "installation": [
+      "Position de la taille, jambes sur étriers, périnée bien exposé, scrotum relevé ; protection des nerfs fibulaires.",
+      "Anesthésie générale ou rachianesthésie ; sonde urinaire pour repérer l'urètre.",
+      "Sonde d'échographie endorectale sur son support gradué, grille de guidage périnéale, système de planification.",
+      "Radiothérapeute, urologue et physicien médical présents ; salle signalée, dosimètres portés, détecteur de rayonnement disponible."
+    ],
+    "temps": [
+      { "t": "Mise en place de la sonde d'échographie et de la grille", "i": "sonde endorectale, housse, gel, support gradué, grille périnéale", "v": "Rectum vide. La stabilité du support est vérifiée : tout déplacement fausse la planification." },
+      { "t": "Acquisition des images et planification", "i": "échographe, logiciel de dosimétrie", "v": "Temps réalisé avec le physicien : la table et le patient ne sont plus mobilisés." },
+      { "t": "Réception et contrôle des sources", "i": "conteneur plombé, bordereau de livraison, pinces longues", "v": "Nombre et activité des sources contrôlés à la réception. Les sources ne sont jamais manipulées à la main." },
+      { "t": "Implantation des aiguilles et dépôt des sources", "i": "aiguilles d'implantation, applicateur ou aiguilles préchargées, compresses", "v": "Chaque aiguille est annoncée par sa position sur la grille. Tenir le compte des sources implantées au fur et à mesure." },
+      { "t": "Contrôle de la répartition", "i": "échographe, amplificateur de brillance selon l'équipe, cystoscope selon l'équipe", "v": "Une source peut migrer dans la vessie ou l'urètre : contrôle endoscopique selon l'équipe." },
+      { "t": "Comptage des sources et contrôle de la salle", "i": "détecteur de rayonnement, registre des sources, conteneur plombé", "v": "Sources implantées plus sources restantes doit égaler les sources reçues. Passage du détecteur sur les champs, les compresses, l'aspiration, le sol et les déchets avant toute évacuation. Sources non utilisées remises au physicien." },
+      { "t": "Pansement et transmissions", "i": "pansement périnéal, sonde urinaire selon l'équipe", "v": "Consignes de radioprotection et de surveillance des urines transmises selon le protocole. Traçabilité complète des sources dans le dossier." }
+    ]
+  },
+  {
+    "id": "radiotherapie-peroperatoire-sein",
+    "titre": "Radiothérapie peropératoire du sein",
+    "spe": "Chirurgie oncologique",
+    "mots": "RTPO radiothérapie peropératoire per-opératoire irradiation partielle sein tumorectomie applicateur lit tumoral radioprotection",
+    "indication": "Certains cancers du sein de petite taille et de bon pronostic, sélectionnés en concertation pluridisciplinaire, traités par chirurgie conservatrice.",
+    "principe": "Après la tumorectomie, irradier le lit tumoral en une seule séance, au bloc, avant la fermeture.",
+    "installation": [
+      "Décubitus dorsal, bras du côté opéré en abduction sur appui-bras ; vérifier le côté et le repérage préopératoire de la lésion.",
+      "Salle autorisée pour cette activité ; appareil d'irradiation contrôlé par le physicien médical avant l'intervention.",
+      "Housse stérile de l'appareil, jeu d'applicateurs stériles de plusieurs tailles, protections plombées selon l'appareil.",
+      "Radiothérapeute et physicien présents ; dosimètres portés ; surveillance anesthésique à distance préparée."
+    ],
+    "temps": [
+      { "t": "Ganglion sentinelle et tumorectomie", "i": "sonde de détection, bistouri, bistouri électrique, écarteurs, fils de repérage, pots étiquetés", "v": "Pièce orientée par des fils. Examen extemporané du ganglion et des berges selon le protocole : son résultat peut faire renoncer à l'irradiation." },
+      { "t": "Hémostase et préparation de la cavité", "i": "bistouri électrique, sérum, compresses", "v": "Cavité sèche : le sang modifie la distribution de la dose." },
+      { "t": "Choix et mise en place de l'applicateur", "i": "applicateurs de différentes tailles, fil pour bourse", "v": "Taille choisie par le radiothérapeute. La glande est rapprochée autour de l'applicateur par une bourse." },
+      { "t": "Protection de la peau et des tissus voisins", "i": "écarteurs, compresses humides, protections selon l'appareil", "v": "La peau est tenue à distance de l'applicateur pour éviter une brûlure radique. Compter les compresses laissées dans le champ." },
+      { "t": "Amarrage de l'appareil et irradiation", "i": "appareil sous housse stérile, pupitre de commande", "v": "Vérification croisée de la prescription par le radiothérapeute et le physicien. Pendant l'irradiation, le personnel sort ou se place derrière les protections, selon l'appareil ; le patient est surveillé à distance." },
+      { "t": "Retrait de l'applicateur et contrôle", "i": "ciseaux, pince, sérum", "v": "Retirer le fil de bourse et toutes les compresses de protection : comptage." },
+      { "t": "Fermeture", "i": "fils résorbables, drain selon l'équipe, pansement", "v": "Traçabilité de l'irradiation et de l'applicateur dans le dossier." }
+    ]
+  }
+]

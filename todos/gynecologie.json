@@ -1,0 +1,808 @@
+{
+  "hysteroscopie-diagnostique": {
+    "prep": [
+      "Vérifier l'identité, le dossier, le consentement et l'absence de grossesse (date des dernières règles)",
+      "Rechercher une allergie à l'antiseptique",
+      "Tester la colonne vidéo, la source de lumière et la caméra",
+      "Préparer la poche de sérum physiologique sur potence ou sur pompe et purger la tubulure",
+      "Monter les jambières avec protections en gel et la poche de recueil sous les fesses",
+      "Préparer le pot avec fixateur et la demande d'anatomopathologie si une biopsie est prévue"
+    ],
+    "mat": [
+      ["Boîte d'hystéroscopie diagnostique (optique, chemise)", "1"],
+      ["Câble de lumière froide", "1"],
+      ["Housse stérile de caméra", "1"],
+      ["Tubulure d'irrigation", "1"],
+      ["Sérum physiologique en poche souple", "1 à 2 poches"],
+      ["Spéculum ou valves vaginales", "1 jeu"],
+      ["Pince de Pozzi", "1"],
+      ["Hystéromètre", "1"],
+      ["Canule de biopsie d'endomètre ou petite curette", "1"],
+      ["Pot avec fixateur", "1"],
+      ["Trousse de champs de voie basse avec poche de recueil", "1"],
+      ["Cupule et pince à badigeon", "1"],
+      ["Antiseptique gynécologique", "1 flacon"],
+      ["Compresses radio-opaques", "1 paquet de 10"]
+    ]
+  },
+  "hysteroscopie-operatoire": {
+    "prep": [
+      "Vérifier l'identité, le dossier, le consentement et l'absence de grossesse",
+      "Faire préciser l'énergie utilisée (monopolaire ou bipolaire) et préparer le liquide de distension correspondant",
+      "Tester la colonne vidéo, le générateur électrique, la pédale et la pompe d'irrigation",
+      "Installer la poche de recueil graduée et préparer la feuille de bilan entrées-sorties",
+      "Monter les jambières avec protections ; coller la plaque de bistouri si énergie monopolaire",
+      "Vérifier le résecteur, l'optique et les anses disponibles (anse, pointe, boule)",
+      "Préparer le tamis, le pot avec fixateur et la demande d'anatomopathologie pour les copeaux",
+      "Avoir une sonde à ballonnet intra-utérine disponible en salle"
+    ],
+    "mat": [
+      ["Boîte d'hystéroscopie opératoire (résecteur, optique, chemises)", "1"],
+      ["Anse de résection", "1, plus 1 en réserve"],
+      ["Électrode pointe ou couteau", "1 en salle"],
+      ["Électrode boule de coagulation", "1"],
+      ["Câble de lumière froide et câble d'électrochirurgie", "1 de chaque"],
+      ["Housse stérile de caméra", "1"],
+      ["Tubulure d'irrigation et tubulure d'aspiration", "1 de chaque"],
+      ["Liquide de distension adapté à l'énergie, en poches de grand volume", "selon l'équipe"],
+      ["Plaque de bistouri électrique (si monopolaire)", "1"],
+      ["Boîte de dilatation (spéculum ou valves, pince de Pozzi, hystéromètre, bougies)", "1"],
+      ["Curette mousse", "1"],
+      ["Tamis ou filtre à copeaux", "1"],
+      ["Pot avec fixateur", "1"],
+      ["Trousse de champs de voie basse avec poche de recueil graduée", "1"],
+      ["Sonde à ballonnet intra-utérine", "1 en salle"],
+      ["Compresses radio-opaques", "1 paquet de 10"]
+    ]
+  },
+  "endometrectomie-hysteroscopique": {
+    "prep": [
+      "Vérifier l'identité, le dossier, le consentement et l'absence de grossesse",
+      "Faire préciser la technique : résection à l'anse ou dispositif de destruction à usage unique",
+      "Tester la colonne vidéo, le générateur et la pompe d'irrigation, ou le générateur dédié du dispositif",
+      "Vérifier la présence du dispositif de destruction commandé (référence, péremption)",
+      "Préparer le liquide de distension accordé à l'énergie et la feuille de bilan entrées-sorties",
+      "Monter les jambières avec protections ; plaque de bistouri si énergie monopolaire",
+      "Préparer le pot avec fixateur et la demande d'anatomopathologie"
+    ],
+    "mat": [
+      ["Boîte d'hystéroscopie opératoire (résecteur, optique, chemises)", "1"],
+      ["Anse de résection", "1, plus 1 en réserve"],
+      ["Électrode boule de coagulation", "1"],
+      ["Sonde à usage unique du dispositif de destruction (si cette technique)", "1"],
+      ["Câble de lumière froide et câble d'électrochirurgie", "1 de chaque"],
+      ["Housse stérile de caméra", "1"],
+      ["Tubulure d'irrigation et tubulure d'aspiration", "1 de chaque"],
+      ["Liquide de distension adapté à l'énergie", "selon l'équipe"],
+      ["Plaque de bistouri électrique (si monopolaire)", "1"],
+      ["Boîte de dilatation (spéculum, pince de Pozzi, hystéromètre, bougies)", "1"],
+      ["Curette et tamis à copeaux", "1 de chaque"],
+      ["Pot avec fixateur", "1"],
+      ["Trousse de champs de voie basse avec poche de recueil graduée", "1"],
+      ["Compresses radio-opaques", "1 paquet de 10"]
+    ]
+  },
+  "aspiration-endo-uterine": {
+    "prep": [
+      "Vérifier l'identité, le dossier et le consentement, dans le respect de la confidentialité",
+      "Vérifier le groupe sanguin et le rhésus au dossier",
+      "Tester l'aspiration dédiée et monter le bocal avec son filtre de recueil",
+      "Monter les jambières avec protections",
+      "Vérifier la disponibilité de l'échographe si l'équipe l'utilise",
+      "Préparer le pot avec fixateur et la demande d'anatomopathologie selon l'indication"
+    ],
+    "mat": [
+      ["Boîte de curetage (spéculum ou valves, pince de Pozzi, hystéromètre, curettes)", "1"],
+      ["Jeu de bougies de dilatation", "1"],
+      ["Canules d'aspiration", "1 de chaque taille en salle"],
+      ["Tuyau d'aspiration stérile", "1"],
+      ["Bocal d'aspiration avec filtre de recueil", "1"],
+      ["Curette mousse", "1"],
+      ["Trousse de champs de voie basse", "1"],
+      ["Cupule et pince à badigeon", "1"],
+      ["Antiseptique gynécologique", "1 flacon"],
+      ["Pot avec fixateur", "1"],
+      ["Housse stérile de sonde d'échographie", "1 en salle"],
+      ["Compresses radio-opaques", "1 paquet de 10"]
+    ]
+  },
+  "conisation": {
+    "prep": [
+      "Vérifier l'identité, le dossier, le consentement et les résultats de la biopsie",
+      "Rechercher une allergie à l'iode avant l'usage du lugol",
+      "Tester le bistouri électrique et l'aspirateur de fumées",
+      "Installer le colposcope et régler l'éclairage",
+      "Monter les jambières avec protections et coller la plaque de bistouri",
+      "Prévoir un antiseptique non alcoolique",
+      "Préparer et étiqueter la seringue d'infiltration selon le protocole",
+      "Préparer le fil de repérage, le pot avec fixateur et la demande d'anatomopathologie"
+    ],
+    "mat": [
+      ["Boîte de petite chirurgie gynécologique", "1"],
+      ["Spéculum isolé avec aspiration de fumées", "1"],
+      ["Anses diathermiques", "1 de chaque taille en salle"],
+      ["Électrode boule", "1"],
+      ["Manche de bistouri électrique", "1"],
+      ["Plaque de bistouri électrique", "1"],
+      ["Tubulure d'aspiration des fumées avec filtre", "1"],
+      ["Acide acétique et lugol en cupules", "1 de chaque"],
+      ["Cotons-tiges longs ou tampons montés", "1 paquet"],
+      ["Seringue et aiguille longue d'infiltration", "1"],
+      ["Fil de repérage de la pièce", "1"],
+      ["Produit hémostatique local", "selon l'équipe"],
+      ["Mèche vaginale", "1 en salle"],
+      ["Pot avec fixateur", "1"],
+      ["Trousse de champs de voie basse", "1"],
+      ["Compresses radio-opaques", "1 paquet de 10"]
+    ]
+  },
+  "hysterectomie-voie-basse": {
+    "prep": [
+      "Vérifier l'identité, le dossier et le consentement ; faire préciser si les annexes sont retirées",
+      "Tester le bistouri électrique, l'aspiration et le générateur de thermofusion si utilisé",
+      "Préparer l'éclairage frontal ou la valve éclairante et sa source de lumière",
+      "Monter les jambières pour une position gynécologique marquée, protections des nerfs fibulaires",
+      "Installer le tabouret de l'opérateur et la tablette entre les jambes",
+      "Préparer le sondage vésical selon le protocole",
+      "Préparer et étiqueter la seringue d'infiltration si l'équipe infiltre",
+      "Préparer les pots et la demande d'anatomopathologie (utérus, annexes identifiées)"
+    ],
+    "mat": [
+      ["Boîte d'hystérectomie vaginale (valves, pinces de Museux, pinces de Jean-Louis Faure)", "1"],
+      ["Valves vaginales longues ou valve éclairante", "1 jeu"],
+      ["Lame de bistouri", "2"],
+      ["Bistouri électrique et plaque", "1"],
+      ["Pince de thermofusion", "selon l'équipe"],
+      ["Tuyau et canule d'aspiration", "1"],
+      ["Fils résorbables sertis pour les pédicules", "6 à 8"],
+      ["Fil résorbable pour la fermeture vaginale", "2"],
+      ["Seringue et aiguille d'infiltration", "1"],
+      ["Sonde vésicale et poche de recueil", "1"],
+      ["Mèche vaginale", "1"],
+      ["Trousse de champs de voie basse", "1"],
+      ["Compresses radio-opaques", "3 paquets de 10"],
+      ["Tampons montés", "1 paquet"],
+      ["Pot avec fixateur de grande taille", "1 à 2"]
+    ]
+  },
+  "hysterectomie-laparotomie": {
+    "prep": [
+      "Vérifier l'identité, le dossier et le consentement ; faire préciser le geste (totale ou subtotale, annexes conservées ou non)",
+      "Tester le bistouri électrique et l'aspiration",
+      "Installer les appuis-bras et les protections des talons, du sacrum et des coudes ; coller la plaque de bistouri",
+      "Préparer le sondage vésical avant le drapage et la désinfection vaginale associée",
+      "Vérifier la disponibilité de l'écarteur autostatique",
+      "Faire tiédir le sérum de lavage",
+      "Préparer les pots et la demande d'anatomopathologie en fonction du geste annoncé",
+      "Faire le compte initial des compresses, champs abdominaux, aiguilles et instruments"
+    ],
+    "mat": [
+      ["Boîte de laparotomie gynécologique", "1"],
+      ["Écarteur autostatique avec ses valves", "1"],
+      ["Lame de bistouri", "2"],
+      ["Bistouri électrique et plaque", "1"],
+      ["Tuyau et canule d'aspiration", "1"],
+      ["Champs abdominaux radio-opaques", "1 paquet de 5"],
+      ["Compresses radio-opaques", "3 paquets de 10"],
+      ["Tampons montés", "1 paquet"],
+      ["Ligatures résorbables", "2 sachets"],
+      ["Fils résorbables sertis pour les pédicules", "6 à 8"],
+      ["Fil résorbable pour la tranche vaginale", "2"],
+      ["Fil d'aponévrose", "1 à 2"],
+      ["Fil ou agrafes cutanés", "1"],
+      ["Sonde vésicale et poche de recueil", "1"],
+      ["Drain aspiratif", "selon l'équipe"],
+      ["Sérum physiologique tiède", "1 à 2 litres"]
+    ]
+  },
+  "hysterectomie-elargie": {
+    "prep": [
+      "Vérifier l'identité, le dossier, le consentement et l'imagerie ; faire préciser curage complet ou ganglion sentinelle",
+      "Tester le bistouri électrique, l'aspiration et le générateur de thermofusion",
+      "Installer la table pour une intervention longue : protections de tous les points d'appui, réchauffement, prévention de la thrombose selon le protocole",
+      "Préparer le sondage vésical et la double désinfection abdominale et vaginale",
+      "Vérifier le circuit de l'examen extemporané et préparer les bons",
+      "Préparer de nombreux pots étiquetés par côté et par site ganglionnaire",
+      "Vérifier la disponibilité des produits sanguins selon le protocole",
+      "Faire le compte initial complet, lacs compris"
+    ],
+    "mat": [
+      ["Boîte de laparotomie avec instruments longs", "1"],
+      ["Écarteur autostatique à valves", "1"],
+      ["Clamps vaginaux coudés", "1 jeu"],
+      ["Lame de bistouri", "2"],
+      ["Bistouri électrique et plaque", "1"],
+      ["Pince de thermofusion", "selon l'équipe"],
+      ["Pince à clips et chargeurs de clips", "1 pince, 2 chargeurs"],
+      ["Lacs", "2 à 4"],
+      ["Ligatures fines résorbables", "2 sachets"],
+      ["Fils résorbables sertis", "6 à 8"],
+      ["Champs abdominaux radio-opaques", "2 paquets de 5"],
+      ["Compresses radio-opaques", "4 paquets de 10"],
+      ["Sonde vésicale et poche de recueil", "1"],
+      ["Drains aspiratifs", "selon l'équipe"],
+      ["Fils d'aponévrose et de peau", "2 et 1"],
+      ["Pots avec fixateur et pots secs pour extemporané", "8 à 10"]
+    ]
+  },
+  "myomectomie-laparotomie": {
+    "prep": [
+      "Vérifier l'identité, le dossier, le consentement et l'imagerie (nombre et siège des fibromes)",
+      "Vérifier la disponibilité des produits sanguins selon le protocole",
+      "Tester le bistouri électrique, la bipolaire et l'aspiration ; préparer le récupérateur de sang si l'équipe l'utilise",
+      "Installer les appuis-bras et les protections ; coller la plaque de bistouri",
+      "Préparer le sondage vésical",
+      "Préparer le garrot utérin ou la seringue d'infiltration étiquetée selon l'équipe",
+      "Vérifier la présence de la barrière anti-adhérences si elle est prévue",
+      "Préparer les pots et la demande d'anatomopathologie ; faire le compte initial"
+    ],
+    "mat": [
+      ["Boîte de laparotomie gynécologique", "1"],
+      ["Écarteur autostatique", "1"],
+      ["Pince de Museux ou tire-bouchon à fibrome", "1"],
+      ["Lame de bistouri", "2"],
+      ["Bistouri électrique, pince bipolaire et plaque", "1"],
+      ["Tuyau et canule d'aspiration", "1"],
+      ["Garrot ou lacs pour la base de l'utérus", "1"],
+      ["Seringue et aiguille d'infiltration", "selon l'équipe"],
+      ["Fils résorbables de gros calibre pour le myomètre", "4 à 6"],
+      ["Champs abdominaux radio-opaques", "1 paquet de 5"],
+      ["Compresses radio-opaques", "3 paquets de 10"],
+      ["Barrière anti-adhérences", "selon l'équipe"],
+      ["Drain aspiratif", "selon l'équipe"],
+      ["Fils d'aponévrose et de peau", "1 à 2 et 1"],
+      ["Sonde vésicale et poche de recueil", "1"],
+      ["Sérum physiologique tiède", "1 à 2 litres"]
+    ]
+  },
+  "myomectomie-coelioscopie": {
+    "prep": [
+      "Vérifier l'identité, le dossier, le consentement et l'imagerie (nombre et siège des fibromes)",
+      "Tester la colonne de cœlioscopie, l'insufflateur et la réserve de gaz, le générateur électrique",
+      "Installer les jambières basses, le matelas antidérapant ou les épaulières ; vérifier la stabilité avant de basculer la table",
+      "Vérifier l'intégrité des gaines isolantes des instruments",
+      "Préparer une table séparée pour le temps vaginal (manipulateur utérin)",
+      "Préparer et étiqueter la seringue de la solution de prévention du saignement selon l'équipe",
+      "Vérifier la présence du sac d'extraction et du morcellateur si utilisé",
+      "S'assurer qu'une boîte de laparotomie est disponible en salle"
+    ],
+    "mat": [
+      ["Boîte de cœlioscopie gynécologique", "1"],
+      ["Optique et câble de lumière froide", "1"],
+      ["Trocart optique", "1"],
+      ["Trocarts opérateurs", "3"],
+      ["Tuyau d'insufflation avec filtre", "1"],
+      ["Crochet ou ciseaux monopolaires et pince bipolaire avec câbles", "1 de chaque"],
+      ["Pince à griffes ou tire-bouchon à fibrome", "1"],
+      ["Porte-aiguilles de cœlioscopie", "2"],
+      ["Fils résorbables ou fils crantés pour le myomètre", "3 à 4"],
+      ["Aiguille de ponction laparoscopique et seringue", "1"],
+      ["Sac d'extraction", "1"],
+      ["Morcellateur", "selon l'équipe"],
+      ["Canule de lavage-aspiration et sérum tiède", "1 et 1 à 2 litres"],
+      ["Manipulateur utérin, spéculum, pince de Pozzi, hystéromètre", "1 jeu"],
+      ["Sonde vésicale et poche de recueil", "1"],
+      ["Fils d'aponévrose et de peau", "1 de chaque"]
+    ]
+  },
+  "coelioscopie-diagnostique-gyneco": {
+    "prep": [
+      "Vérifier l'identité, le dossier, le consentement et l'absence de grossesse",
+      "Rechercher une allergie au colorant",
+      "Tester la colonne de cœlioscopie, l'insufflateur et la réserve de gaz",
+      "Installer les jambières basses et le dispositif contre le glissement",
+      "Préparer une table séparée pour le temps vaginal (canule d'injection utérine)",
+      "Préparer et étiqueter la seringue de colorant dilué",
+      "Préparer des pots étiquetés par site pour d'éventuelles biopsies"
+    ],
+    "mat": [
+      ["Boîte de cœlioscopie gynécologique", "1"],
+      ["Optique et câble de lumière froide", "1"],
+      ["Trocart optique", "1"],
+      ["Trocarts opérateurs", "1 à 2"],
+      ["Tuyau d'insufflation avec filtre", "1"],
+      ["Aiguille d'insufflation", "1"],
+      ["Pince bipolaire et ciseaux avec câbles", "1 de chaque"],
+      ["Pince à biopsie", "1"],
+      ["Canule d'injection utérine ou sonde à ballonnet", "1"],
+      ["Spéculum et pince de Pozzi", "1 de chaque"],
+      ["Colorant bleu et seringue", "1"],
+      ["Sonde vésicale", "1"],
+      ["Fils d'aponévrose et de peau", "1 de chaque"],
+      ["Pansements", "3"],
+      ["Compresses radio-opaques", "1 paquet de 10"]
+    ]
+  },
+  "kystectomie-ovarienne-coelioscopie": {
+    "prep": [
+      "Vérifier l'identité, le dossier et le consentement ; vérifier le côté du kyste au dossier et à l'imagerie",
+      "Tester la colonne de cœlioscopie, l'insufflateur et la réserve de gaz, le générateur bipolaire",
+      "Installer les jambières basses et le dispositif contre le glissement",
+      "Vérifier le système de lavage-aspiration et faire tiédir le sérum",
+      "Préparer le pot stérile et la seringue pour la cytologie péritonéale",
+      "Vérifier la présence du sac d'extraction",
+      "Préparer le pot avec fixateur et la demande d'anatomopathologie avec le côté noté"
+    ],
+    "mat": [
+      ["Boîte de cœlioscopie gynécologique", "1"],
+      ["Optique et câble de lumière froide", "1"],
+      ["Trocart optique", "1"],
+      ["Trocarts opérateurs", "2 à 3"],
+      ["Tuyau d'insufflation avec filtre", "1"],
+      ["Pinces à préhension fines", "2"],
+      ["Ciseaux de cœlioscopie", "1"],
+      ["Pince bipolaire fine et câble", "1"],
+      ["Canule de lavage-aspiration avec tubulures", "1"],
+      ["Sérum physiologique tiède", "1 à 2 litres"],
+      ["Seringue et pot stérile pour la cytologie", "1 de chaque"],
+      ["Sac d'extraction", "1"],
+      ["Manipulateur utérin", "selon l'équipe"],
+      ["Sonde vésicale", "1"],
+      ["Fils d'aponévrose et de peau", "1 de chaque"],
+      ["Pot avec fixateur", "1"]
+    ]
+  },
+  "annexectomie-coelioscopie": {
+    "prep": [
+      "Vérifier l'identité, le dossier et le consentement ; vérifier le côté à opérer ou le caractère bilatéral",
+      "Tester la colonne de cœlioscopie, l'insufflateur, le générateur bipolaire ou de thermofusion",
+      "Installer les jambières basses et le dispositif contre le glissement",
+      "Vérifier si un examen extemporané est prévu et préparer le bon et le circuit",
+      "Préparer le pot stérile et la seringue pour la cytologie péritonéale",
+      "Vérifier la présence des sacs d'extraction",
+      "Préparer des pots séparés droite et gauche, côté noté sur chaque étiquette"
+    ],
+    "mat": [
+      ["Boîte de cœlioscopie gynécologique", "1"],
+      ["Optique et câble de lumière froide", "1"],
+      ["Trocart optique", "1"],
+      ["Trocarts opérateurs", "2 à 3"],
+      ["Tuyau d'insufflation avec filtre", "1"],
+      ["Pinces atraumatiques", "2"],
+      ["Ciseaux de cœlioscopie", "1"],
+      ["Pince bipolaire avec câble ou pince de thermofusion", "1"],
+      ["Canule de lavage-aspiration avec tubulures", "1"],
+      ["Sérum physiologique tiède", "1 litre"],
+      ["Seringue et pot stérile pour la cytologie", "1 de chaque"],
+      ["Sac d'extraction", "1 par côté"],
+      ["Manipulateur utérin", "selon l'équipe"],
+      ["Sonde vésicale", "1"],
+      ["Fils d'aponévrose et de peau", "1 de chaque"],
+      ["Pots avec fixateur", "1 par côté"]
+    ]
+  },
+  "salpingectomie-geu-coelioscopie": {
+    "prep": [
+      "Faire la check-list adaptée à l'urgence : identité, consentement, côté de la grossesse",
+      "Vérifier le groupe, le rhésus et la disponibilité des produits sanguins",
+      "Tester la colonne de cœlioscopie, l'insufflateur et le générateur bipolaire",
+      "Monter l'aspiration de gros calibre et le lavage avant l'incision ; faire tiédir le sérum",
+      "Installer les jambières basses et le dispositif contre le glissement ; Trendelenburg seulement après accord de l'anesthésie",
+      "Placer la boîte de laparotomie en salle, prête à être ouverte",
+      "Préparer le sac d'extraction, le pot avec fixateur et la demande avec le côté précisé"
+    ],
+    "mat": [
+      ["Boîte de cœlioscopie gynécologique", "1"],
+      ["Boîte de laparotomie", "1 en salle, non ouverte"],
+      ["Optique et câble de lumière froide", "1"],
+      ["Trocart optique", "1"],
+      ["Trocarts opérateurs", "2"],
+      ["Tuyau d'insufflation avec filtre", "1"],
+      ["Pinces atraumatiques", "2"],
+      ["Pince bipolaire et ciseaux avec câbles", "1 de chaque"],
+      ["Pointe monopolaire fine (si salpingotomie)", "1 en salle"],
+      ["Canule de lavage-aspiration de gros calibre avec tubulures", "1"],
+      ["Sérum physiologique tiède", "2 à 3 litres"],
+      ["Bocal d'aspiration gradué", "2"],
+      ["Sac d'extraction", "1"],
+      ["Sonde vésicale", "1"],
+      ["Fils d'aponévrose et de peau", "1 de chaque"],
+      ["Pot avec fixateur", "1"]
+    ]
+  },
+  "sterilisation-tubaire-coelioscopie": {
+    "prep": [
+      "Vérifier l'identité et, au dossier, le consentement écrit et le respect du délai de réflexion",
+      "Vérifier l'absence de grossesse selon le protocole",
+      "Faire préciser la technique : clips, anneaux, coagulation-section ou salpingectomie bilatérale",
+      "Tester la colonne de cœlioscopie, l'insufflateur et le générateur bipolaire",
+      "Vérifier la présence des clips ou anneaux et de leur applicateur ; préparer la traçabilité des implants",
+      "Installer les jambières basses et le dispositif contre le glissement",
+      "Préparer deux pots droite et gauche si une salpingectomie est prévue"
+    ],
+    "mat": [
+      ["Boîte de cœlioscopie gynécologique", "1"],
+      ["Optique et câble de lumière froide", "1"],
+      ["Trocart optique", "1"],
+      ["Trocarts opérateurs", "1 à 2"],
+      ["Tuyau d'insufflation avec filtre", "1"],
+      ["Pince atraumatique", "1 à 2"],
+      ["Applicateur de clips ou d'anneaux", "1"],
+      ["Clips ou anneaux tubaires", "2, plus 2 en réserve"],
+      ["Pince bipolaire et ciseaux avec câbles", "1 de chaque"],
+      ["Sac d'extraction (si salpingectomie)", "1"],
+      ["Manipulateur utérin", "selon l'équipe"],
+      ["Sonde vésicale", "1"],
+      ["Fils d'aponévrose et de peau", "1 de chaque"],
+      ["Pansements", "3"],
+      ["Pots avec fixateur (si salpingectomie)", "2"]
+    ]
+  },
+  "endometriose-coelioscopie": {
+    "prep": [
+      "Vérifier l'identité, le dossier, le consentement et l'imagerie ; faire préciser les gestes digestifs ou urinaires prévus",
+      "Vérifier la préparation digestive et la pose de sondes urétérales si elles sont prévues",
+      "Tester la colonne de cœlioscopie, l'insufflateur, le générateur et le dispositif d'énergie avancée",
+      "Installer les jambières réglables, les protections renforcées, le dispositif contre le glissement et le réchauffement",
+      "Prévoir un drapage conservant l'accès au vagin et au rectum et une table séparée pour le temps vaginal",
+      "Préparer le matériel des tests d'étanchéité (seringue à gros embout, colorant)",
+      "Préparer de nombreux pots étiquetés par site",
+      "S'assurer qu'une boîte de laparotomie est disponible"
+    ],
+    "mat": [
+      ["Boîte de cœlioscopie gynécologique", "1"],
+      ["Optique et câble de lumière froide", "1"],
+      ["Trocart optique", "1"],
+      ["Trocarts opérateurs", "3"],
+      ["Tuyau d'insufflation avec filtre", "1"],
+      ["Ciseaux froids et pinces fines atraumatiques", "1 et 2"],
+      ["Pince bipolaire et câble", "1"],
+      ["Dispositif d'énergie avancée ou plasma", "selon l'équipe"],
+      ["Canule de lavage-aspiration avec tubulures", "1"],
+      ["Sérum physiologique tiède", "2 à 3 litres"],
+      ["Manipulateur utérin", "1"],
+      ["Seringue à gros embout et colorant pour les tests d'étanchéité", "1 de chaque"],
+      ["Barrière anti-adhérences", "selon l'équipe"],
+      ["Drain", "selon l'équipe"],
+      ["Sonde vésicale et poche de recueil", "1"],
+      ["Pots avec fixateur", "5 à 6"]
+    ]
+  },
+  "promontofixation-coelioscopie": {
+    "prep": [
+      "Vérifier l'identité, le dossier et le consentement, dont l'information sur la prothèse",
+      "Vérifier la présence des prothèses commandées (référence, péremption) avant l'induction",
+      "Tester la colonne de cœlioscopie, l'insufflateur et le générateur bipolaire",
+      "Installer les jambières basses, les protections renforcées et le dispositif contre le glissement ; surveiller les appuis des épaules",
+      "Prévoir un drapage avec accès vaginal et la valve vaginale ou le manipulateur",
+      "Préparer les compresses de cœlioscopie comptées et l'aspiration pour l'abord du promontoire",
+      "Préparer la traçabilité des implants (étiquettes, dossier)",
+      "S'assurer qu'une boîte de laparotomie est disponible"
+    ],
+    "mat": [
+      ["Boîte de cœlioscopie gynécologique", "1"],
+      ["Optique et câble de lumière froide", "1"],
+      ["Trocart optique", "1"],
+      ["Trocarts opérateurs", "3"],
+      ["Tuyau d'insufflation avec filtre", "1"],
+      ["Ciseaux et pince bipolaire avec câbles", "1 de chaque"],
+      ["Porte-aiguilles de cœlioscopie", "2"],
+      ["Prothèse synthétique de promontofixation", "1 à 2"],
+      ["Fils de fixation des prothèses", "selon l'équipe"],
+      ["Fil non résorbable ou agrafes pour le promontoire", "selon l'équipe"],
+      ["Fil résorbable de péritonisation", "1 à 2"],
+      ["Fil ou dispositif de suspension du sigmoïde", "1"],
+      ["Valve vaginale ou manipulateur", "1"],
+      ["Compresses de cœlioscopie radio-opaques", "1 paquet"],
+      ["Sonde vésicale et poche de recueil", "1"],
+      ["Fils d'aponévrose et de peau", "1 de chaque"]
+    ]
+  },
+  "prolapsus-voie-basse": {
+    "prep": [
+      "Vérifier l'identité, le dossier et le consentement ; faire préciser les gestes prévus (colporraphies, sacrospinofixation, hystérectomie associée)",
+      "Tester le bistouri électrique et l'aspiration",
+      "Préparer l'éclairage frontal ou la valve éclairante et sa source de lumière",
+      "Monter les jambières pour une position gynécologique marquée, protections des nerfs fibulaires",
+      "Installer le tabouret de l'opérateur et la tablette entre les jambes",
+      "Préparer et étiqueter la seringue d'infiltration",
+      "Vérifier la présence du dispositif de passage de fil si l'équipe l'utilise",
+      "Prévoir des gants de rechange pour le toucher rectal et un pot pour l'excédent de muqueuse"
+    ],
+    "mat": [
+      ["Boîte de voie basse (valves, pinces d'Allis, ciseaux)", "1"],
+      ["Valves longues et étroites ou valve éclairante", "1 jeu"],
+      ["Lame de bistouri", "2"],
+      ["Bistouri électrique et plaque", "1"],
+      ["Tuyau et canule d'aspiration", "1"],
+      ["Seringue et aiguille d'infiltration", "1"],
+      ["Fils résorbables pour les colporraphies", "4 à 6"],
+      ["Fils à résorption lente ou non résorbables pour la suspension", "2"],
+      ["Dispositif de passage de fil", "selon l'équipe"],
+      ["Sonde vésicale et poche de recueil", "1"],
+      ["Mèche vaginale", "1"],
+      ["Trousse de champs de voie basse", "1"],
+      ["Compresses radio-opaques", "3 paquets de 10"],
+      ["Tampons montés", "1 paquet"],
+      ["Gants stériles de rechange", "2 paires"],
+      ["Pot avec fixateur", "1"]
+    ]
+  },
+  "bandelette-sous-uretrale": {
+    "prep": [
+      "Vérifier l'identité, le dossier et le consentement, dont l'information sur l'implant",
+      "Vérifier le contrôle de la stérilité des urines au dossier selon le protocole",
+      "Faire préciser la voie (rétropubienne ou transobturatrice) et vérifier la présence de la bandelette et de son ancillaire",
+      "Tester la colonne de cystoscopie et préparer le sérum d'irrigation",
+      "Monter les jambières, cuisses fléchies selon la voie choisie, avec protections",
+      "Préparer et étiqueter la seringue d'infiltration",
+      "Préparer la traçabilité de l'implant et le document d'information à remettre à la patiente"
+    ],
+    "mat": [
+      ["Boîte de petite chirurgie vaginale (valve, pinces d'Allis, ciseaux fins)", "1"],
+      ["Kit de bandelette sous-urétrale avec ses alênes", "1, plus 1 en réserve"],
+      ["Lame de bistouri", "1"],
+      ["Crayon dermographique stérile", "1"],
+      ["Seringue et aiguille d'infiltration", "1"],
+      ["Cystoscope avec optique et câble de lumière", "1"],
+      ["Tubulure d'irrigation", "1"],
+      ["Sérum d'irrigation en poche", "1"],
+      ["Housse stérile de caméra", "1"],
+      ["Sonde vésicale", "1"],
+      ["Fil résorbable vaginal", "1"],
+      ["Fils fins ou colle cutanés", "1"],
+      ["Trousse de champs de voie basse", "1"],
+      ["Compresses radio-opaques", "1 paquet de 10"]
+    ]
+  },
+  "bartholin": {
+    "prep": [
+      "Vérifier l'identité, le dossier et le consentement ; vérifier le côté atteint",
+      "Faire préciser le geste : incision-drainage avec marsupialisation ou exérèse de la glande",
+      "Monter les jambières avec protections et centrer l'éclairage sur la vulve",
+      "Tester le bistouri électrique et coller la plaque si une exérèse est prévue",
+      "Préparer le matériel de prélèvement bactériologique et le bon de laboratoire",
+      "Préparer un pot avec fixateur si exérèse"
+    ],
+    "mat": [
+      ["Boîte de petite chirurgie", "1"],
+      ["Écarteurs fins", "2"],
+      ["Lame de bistouri", "1"],
+      ["Pince bipolaire et câble", "1"],
+      ["Plaque de bistouri électrique (si exérèse)", "1"],
+      ["Écouvillon ou seringue pour la bactériologie", "1"],
+      ["Curette", "1"],
+      ["Sérum physiologique de lavage et seringue", "1 flacon"],
+      ["Fils résorbables fins", "1 à 2"],
+      ["Mèche ou lame de drainage", "1"],
+      ["Trousse de champs de voie basse", "1"],
+      ["Antiseptique gynécologique", "1 flacon"],
+      ["Compresses radio-opaques", "1 paquet de 10"],
+      ["Protection absorbante", "1"]
+    ]
+  },
+  "vulvectomie": {
+    "prep": [
+      "Vérifier l'identité, le dossier et le consentement ; vérifier le côté de la lésion et du geste ganglionnaire",
+      "Si ganglion sentinelle : vérifier que l'injection isotopique a été faite et tester la sonde de détection",
+      "Vérifier si un examen extemporané est prévu et préparer le bon et le circuit",
+      "Tester le bistouri électrique, la bipolaire et l'aspiration ; coller la plaque",
+      "Monter les jambières, jambes peu fléchies et écartées, avec accès aux deux régions inguinales",
+      "Préparer le sondage vésical",
+      "Préparer les fils de repérage, la plaque de liège ou le schéma d'orientation",
+      "Préparer des pots étiquetés par côté et la demande d'anatomopathologie"
+    ],
+    "mat": [
+      ["Boîte de chirurgie vulvaire ou de parties molles", "1"],
+      ["Instruments de plastie (si lambeau)", "1 boîte en salle"],
+      ["Lame de bistouri", "2 à 3"],
+      ["Bistouri électrique, pince bipolaire et plaque", "1"],
+      ["Sonde de détection avec housse stérile", "1"],
+      ["Pince à clips et chargeur de clips", "1"],
+      ["Ligatures résorbables", "2 sachets"],
+      ["Crayon dermographique et règle stériles", "1"],
+      ["Fils de repérage de la pièce", "2"],
+      ["Plaque de liège et épingles", "1"],
+      ["Drains aspiratifs inguinaux", "1 par côté opéré"],
+      ["Fils résorbables de fermeture", "4 à 6"],
+      ["Sonde vésicale et poche de recueil", "1"],
+      ["Compresses radio-opaques", "3 paquets de 10"],
+      ["Pots avec fixateur", "3 à 4"]
+    ]
+  },
+  "lymphadenectomie-pelvienne-coelioscopie": {
+    "prep": [
+      "Vérifier l'identité, le dossier, le consentement et l'imagerie ; faire préciser curage complet ou ganglion sentinelle, étage lombo-aortique ou non",
+      "Tester la colonne de cœlioscopie, l'insufflateur et la caméra de fluorescence si un traceur fluorescent est utilisé",
+      "Rechercher une allergie au traceur et préparer la seringue étiquetée",
+      "Installer les jambières, les protections renforcées et le dispositif contre le glissement",
+      "Placer en salle la boîte de laparotomie et les instruments vasculaires",
+      "Préparer les clips, les compresses de cœlioscopie comptées et l'aspiration",
+      "Préparer les pots et étiquettes par site ganglionnaire et par côté"
+    ],
+    "mat": [
+      ["Boîte de cœlioscopie gynécologique", "1"],
+      ["Boîte de laparotomie et instruments vasculaires", "1 en salle, non ouverte"],
+      ["Optique (compatible fluorescence si besoin) et câble de lumière", "1"],
+      ["Trocart optique", "1"],
+      ["Trocarts opérateurs", "3"],
+      ["Tuyau d'insufflation avec filtre", "1"],
+      ["Pinces fines atraumatiques et pince à ganglion", "2 et 1"],
+      ["Ciseaux et pince bipolaire avec câbles", "1 de chaque"],
+      ["Pince à clips de cœlioscopie et chargeurs", "1 pince, 2 chargeurs"],
+      ["Sacs d'extraction", "2 à 4"],
+      ["Canule de lavage-aspiration et sérum tiède", "1 et 1 à 2 litres"],
+      ["Traceur, seringue, aiguille et spéculum (si ganglion sentinelle)", "1 jeu"],
+      ["Compresses de cœlioscopie radio-opaques", "1 paquet"],
+      ["Sonde vésicale et poche de recueil", "1"],
+      ["Fils d'aponévrose et de peau", "1 de chaque"],
+      ["Pots avec fixateur", "6 à 8"]
+    ]
+  },
+  "cancer-ovaire-laparotomie": {
+    "prep": [
+      "Vérifier l'identité, le dossier, le consentement (stomie possible) et l'imagerie",
+      "Vérifier la disponibilité des produits sanguins selon le protocole",
+      "Tester le bistouri électrique, la double aspiration et le générateur de thermofusion",
+      "Installer la table pour une intervention longue : jambières avec accès au périnée, protections renforcées, réchauffement, prévention de la thrombose",
+      "Préparer le sondage vésical et le drapage large du thorax au pubis",
+      "Vérifier la présence des instruments de chirurgie digestive, des agrafeuses et de leurs recharges",
+      "Vérifier le circuit de l'examen extemporané et préparer de nombreux pots étiquetés par site, dont un grand récipient",
+      "Faire tiédir le sérum de lavage et faire le compte initial complet"
+    ],
+    "mat": [
+      ["Boîte de laparotomie avec instruments longs", "1"],
+      ["Boîte de chirurgie digestive", "1 en salle"],
+      ["Écarteur autostatique à valves", "1"],
+      ["Lame de bistouri", "2 à 3"],
+      ["Bistouri électrique et plaque", "1"],
+      ["Pince de thermofusion", "1"],
+      ["Tuyaux et canules d'aspiration", "2"],
+      ["Agrafeuses digestives et recharges", "selon l'équipe"],
+      ["Pince à clips et chargeurs", "1 pince, 2 chargeurs"],
+      ["Lacs", "2 à 4"],
+      ["Fils résorbables sertis et ligatures", "selon l'équipe"],
+      ["Champs abdominaux radio-opaques", "3 paquets de 5"],
+      ["Compresses radio-opaques", "5 paquets de 10"],
+      ["Drains et matériel de stomie", "selon l'équipe"],
+      ["Sérum physiologique tiède", "4 à 6 litres"],
+      ["Fils d'aponévrose et agrafes ou fils cutanés", "2 et 1"]
+    ]
+  },
+  "tumorectomie-sein": {
+    "prep": [
+      "Vérifier le côté à opérer avec la patiente, le dossier et l'imagerie",
+      "Afficher les clichés de repérage en salle et vérifier la présence du repère, sans le mobiliser",
+      "Vérifier le circuit de la radiographie de pièce (boîte de transport, bon de radiologie)",
+      "Si ganglion sentinelle associé : tester la sonde de détection",
+      "Tester le bistouri électrique et la bipolaire ; coller la plaque",
+      "Installer l'appui-bras à moins de 90 degrés avec protection du coude ; vérifier que la table permet la position demi-assise",
+      "Préparer les fils de repérage de la pièce et les clips du lit tumoral",
+      "Préparer les pots, dont ceux des recoupes étiquetées par berge"
+    ],
+    "mat": [
+      ["Boîte de chirurgie du sein", "1"],
+      ["Crochets de Gillies et écarteurs de Farabeuf", "2 de chaque"],
+      ["Pinces d'Allis", "2"],
+      ["Lame de bistouri", "2"],
+      ["Bistouri électrique, pince bipolaire et plaque", "1"],
+      ["Fils de repérage de la pièce", "2 à 3"],
+      ["Pince à clips et clips métalliques", "1 chargeur"],
+      ["Boîte de transport pour la radiographie de pièce", "1"],
+      ["Crayon dermographique stérile", "1"],
+      ["Fils résorbables de remodelage", "2 à 3"],
+      ["Fil résorbable pour surjet intradermique", "1"],
+      ["Drain aspiratif", "selon l'équipe"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Pansement", "1"],
+      ["Pots avec fixateur", "2 à 4"]
+    ]
+  },
+  "mastectomie-totale": {
+    "prep": [
+      "Vérifier le côté à opérer avec la patiente éveillée, le dossier et le marquage cutané",
+      "Faire préciser le geste axillaire associé ; si ganglion sentinelle, tester la sonde de détection",
+      "Tester le bistouri électrique, la bipolaire et l'aspirateur de fumées ; coller la plaque",
+      "Installer l'appui-bras à moins de 90 degrés avec protection du coude et du plexus brachial",
+      "Préparer un jersey stérile si le bras est laissé mobile",
+      "Préparer le drain aspiratif et son flacon",
+      "Préparer un grand pot pour la glande et un pot distinct pour les ganglions, côté noté",
+      "Faire le compte initial des compresses"
+    ],
+    "mat": [
+      ["Boîte de chirurgie du sein", "1"],
+      ["Crochets ou écarteurs", "2 à 4"],
+      ["Lame de bistouri", "2"],
+      ["Bistouri électrique, pince bipolaire et plaque", "1"],
+      ["Tubulure d'aspiration des fumées", "1"],
+      ["Crayon dermographique stérile", "1"],
+      ["Ligatures résorbables", "1 à 2 sachets"],
+      ["Pince à clips et clips", "1 chargeur"],
+      ["Fil de repérage de la pièce", "1"],
+      ["Jersey stérile", "1"],
+      ["Drain aspiratif avec flacon", "1 à 2"],
+      ["Fil de fixation du drain", "1"],
+      ["Fils résorbables sous-cutanés", "2 à 3"],
+      ["Fil résorbable pour surjet intradermique", "1 à 2"],
+      ["Compresses radio-opaques", "3 paquets de 10"],
+      ["Pots avec fixateur (glande et ganglions)", "2"]
+    ]
+  },
+  "ganglion-sentinelle-axillaire": {
+    "prep": [
+      "Vérifier le côté à opérer avec la patiente et le dossier",
+      "S'assurer que l'injection isotopique a été faite en médecine nucléaire et que les clichés sont disponibles",
+      "Rechercher une allergie au colorant ou au traceur ; préparer la seringue étiquetée",
+      "Tester la sonde de détection et placer le boîtier à la vue de l'opérateur ; tester la caméra de fluorescence si utilisée",
+      "Vérifier le circuit de l'examen extemporané et préparer le bon selon le protocole",
+      "Tester le bistouri électrique et la bipolaire ; coller la plaque",
+      "Installer l'appui-bras à moins de 90 degrés avec protection du coude",
+      "Préparer des pots numérotés et se renseigner sur le circuit des pièces faiblement radioactives"
+    ],
+    "mat": [
+      ["Boîte de petite chirurgie ou de chirurgie du sein", "1"],
+      ["Écarteurs de Farabeuf", "2"],
+      ["Lame de bistouri", "1"],
+      ["Bistouri électrique, pince bipolaire et plaque", "1"],
+      ["Sonde de détection", "1"],
+      ["Housse stérile pour la sonde", "1"],
+      ["Colorant ou traceur fluorescent", "selon l'équipe"],
+      ["Seringue et aiguille fine", "1"],
+      ["Pince à clips et clips, ou ligatures fines", "1"],
+      ["Fils résorbables sous-cutanés", "1 à 2"],
+      ["Fil résorbable pour surjet intradermique", "1"],
+      ["Compresses radio-opaques", "1 à 2 paquets de 10"],
+      ["Pansement", "1"],
+      ["Pots numérotés (secs pour extemporané ou avec fixateur)", "3 à 4"]
+    ]
+  },
+  "curage-axillaire": {
+    "prep": [
+      "Vérifier le côté à opérer avec la patiente et le dossier",
+      "Tester le bistouri électrique et la bipolaire ; coller la plaque",
+      "Installer l'appui-bras à moins de 90 degrés avec protection du coude, sans forcer l'abduction",
+      "Préparer un jersey stérile si le bras est laissé mobile",
+      "Rappeler à l'anesthésie la demande éventuelle du chirurgien d'éviter les curares",
+      "Préparer le drain aspiratif et son flacon",
+      "Préparer le fil de repérage du sommet, le pot et la demande avec le côté noté"
+    ],
+    "mat": [
+      ["Boîte de chirurgie du sein", "1"],
+      ["Écarteurs de Farabeuf", "2"],
+      ["Lame de bistouri", "1"],
+      ["Bistouri électrique, pince bipolaire et plaque", "1"],
+      ["Pince à clips et chargeurs de clips", "1 pince, 1 à 2 chargeurs"],
+      ["Ligatures fines résorbables", "1 à 2 sachets"],
+      ["Tampons montés", "1 paquet"],
+      ["Jersey stérile", "1"],
+      ["Fil de repérage de la pièce", "1"],
+      ["Drain aspiratif avec flacon", "1"],
+      ["Fil de fixation du drain", "1"],
+      ["Fils résorbables sous-cutanés", "1 à 2"],
+      ["Fil résorbable pour surjet intradermique", "1"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Pansement", "1"],
+      ["Pot avec fixateur", "1"]
+    ]
+  },
+  "reconstruction-mammaire-prothese": {
+    "prep": [
+      "Vérifier le côté avec la patiente et le dossier ; vérifier que les dessins préopératoires sont visibles",
+      "Vérifier avant l'induction la présence des implants commandés (référence, tailles, péremption) et des implants d'essai",
+      "Tester le bistouri électrique, la bipolaire et la source de l'écarteur éclairant ; coller la plaque",
+      "Installer les deux bras en abduction symétrique à moins de 90 degrés, bien fixés, et tester la position demi-assise",
+      "Limiter les passages en salle et afficher la consigne sur les portes",
+      "Préparer la solution de lavage de la loge selon le protocole",
+      "Prévoir des gants neufs pour la manipulation de l'implant",
+      "Préparer la traçabilité : étiquettes, dossier, carte d'implant pour la patiente"
+    ],
+    "mat": [
+      ["Boîte de chirurgie plastique du sein", "1"],
+      ["Écarteur éclairant avec câble de lumière et valves", "1"],
+      ["Lame de bistouri", "2"],
+      ["Bistouri électrique, pince bipolaire et plaque", "1"],
+      ["Implants d'essai stérilisables", "1 jeu"],
+      ["Implant mammaire ou expandeur", "1, autres tailles en salle"],
+      ["Seringue, aiguille et sérum physiologique pour l'expandeur", "1 jeu"],
+      ["Solution de lavage de la loge", "selon l'équipe"],
+      ["Gants stériles de rechange", "1 paire par opérateur"],
+      ["Crayon dermographique stérile", "1"],
+      ["Drain aspiratif avec flacon", "1 à 2"],
+      ["Fil de fixation du drain", "1"],
+      ["Fils résorbables pour les plans profonds", "3 à 4"],
+      ["Fil résorbable pour surjet intradermique", "1 à 2"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Pansement et contention", "selon l'équipe"]
+    ]
+  }
+}

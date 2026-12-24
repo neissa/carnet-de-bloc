@@ -1,0 +1,787 @@
+{
+  "exerese-tumeur-cutanee": {
+    "prep": [
+      "Vérifier avec le patient et le dossier la lésion et le côté",
+      "Rechercher une allergie avant l'infiltration d'anesthésique local",
+      "Préparer et étiqueter les pots et bons d'anatomopathologie, un par lésion",
+      "Préserver le dessin des marges lors de la préparation cutanée",
+      "Coller la plaque de bistouri électrique à distance du site, centrer l'éclairage",
+      "Installer confortablement le patient éveillé ; protection oculaire si lésion de la face",
+      "Faire préciser par le chirurgien la convention du fil repère"
+    ],
+    "mat": [
+      ["Boîte de petite chirurgie (pince à griffes, ciseaux fins, crochets de Gillies, porte-aiguille fin)", "1"],
+      ["Feutre dermographique et réglet", "1"],
+      ["Seringue d'anesthésique local avec aiguille fine", "1"],
+      ["Bistouri lame 15", "1"],
+      ["Pince bipolaire et câble", "1"],
+      ["Champs opératoires", "1 jeu"],
+      ["Compresses radio-opaques", "1 paquet de 10"],
+      ["Fil repère pour la pièce", "1"],
+      ["Pot d'anatomopathologie", "1 par lésion"],
+      ["Fil résorbable pour le plan profond", "1"],
+      ["Fil cutané fin", "1"],
+      ["Bandelettes adhésives et pansement", "1"]
+    ]
+  },
+  "reprise-elargie-melanome-ganglion-sentinelle": {
+    "prep": [
+      "Vérifier le côté, la cicatrice et l'aire ganglionnaire marquée",
+      "Afficher en salle les résultats de la lymphoscintigraphie",
+      "Tester la sonde de détection gamma et prévoir sa housse stérile",
+      "Préserver le repère cutané de médecine nucléaire au badigeonnage",
+      "Préparer des pots séparés et numérotés pour la reprise et pour chaque ganglion",
+      "Prévoir le colorant si l'équipe l'utilise et prévenir l'anesthésiste du risque allergique",
+      "Prévoir un second jeu d'instruments et de gants pour le changement de site",
+      "Anticiper un changement de position et le matériel de greffe ou de lambeau si besoin"
+    ],
+    "mat": [
+      ["Boîte de chirurgie des parties molles (ciseaux à disséquer, pinces à disséquer, écarteurs de Farabeuf, porte-aiguille)", "1"],
+      ["Instruments de rechange pour le second site", "1 jeu"],
+      ["Sonde de détection gamma", "1"],
+      ["Housse stérile pour la sonde", "1"],
+      ["Feutre dermographique et réglet", "1"],
+      ["Colorant avec seringue et aiguille fine", "selon l'équipe"],
+      ["Bistouri", "2"],
+      ["Bistouri électrique et plaque", "1"],
+      ["Clips ou ligatures", "1 chargeur ou 2 fils"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Pots d'anatomopathologie", "1 par ganglion + 1 pour la reprise"],
+      ["Fil repère", "1"],
+      ["Drain aspiratif", "selon l'équipe"],
+      ["Fils résorbables", "2"],
+      ["Fil cutané", "2"],
+      ["Pansements", "2"]
+    ]
+  },
+  "greffe-peau-mince": {
+    "prep": [
+      "Vérifier la zone receveuse et le site donneur prévu, souvent la cuisse",
+      "Tester le dermatome électrique ou pneumatique avant l'incision",
+      "Sortir les lames à usage unique et les gardes de largeur",
+      "Vérifier la présence de l'expanseur de greffe et de ses plaques supports",
+      "Préparer deux champs opératoires distincts : donneur et receveur",
+      "Coller la plaque de bistouri électrique à distance des deux sites",
+      "Préparer une cupule de sérum et une compresse pour garder le greffon humide",
+      "Prévoir l'attelle d'immobilisation du segment greffé si besoin"
+    ],
+    "mat": [
+      ["Boîte de petite chirurgie (curette, ciseaux, pinces à disséquer sans griffes, pinces fines)", "1"],
+      ["Dermatome avec garde de largeur et tournevis ou clé", "1"],
+      ["Lame de dermatome", "1 + 1 en salle"],
+      ["Huile de vaseline stérile", "1"],
+      ["Planchettes ou abaisse-langue stériles", "2"],
+      ["Expanseur de greffe et plaques supports", "selon l'indication"],
+      ["Bistouri", "1"],
+      ["Sérum physiologique", "1 flacon"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Agrafeuse cutanée ou fil fin résorbable", "1"],
+      ["Colle biologique", "selon l'équipe"],
+      ["Pansement d'alginate ou interface grasse pour le site donneur", "1 à 2"],
+      ["Interface grasse pour la greffe", "1 à 2"],
+      ["Bourdonnet ou pansement à pression négative", "selon l'équipe"],
+      ["Bandes", "2"],
+      ["Attelle", "selon le cas"]
+    ]
+  },
+  "greffe-peau-totale": {
+    "prep": [
+      "Vérifier le côté et la lésion à greffer",
+      "Faire confirmer le site donneur prévu et le laisser accessible dans le champ",
+      "Préparer de quoi faire le patron et le conserver stérile",
+      "Préparer une compresse humide identifiée pour le greffon, à ne jamais jeter",
+      "Coller la plaque de bistouri électrique ; protection oculaire si chirurgie de la face",
+      "Préparer le matériel du bourdonnet"
+    ],
+    "mat": [
+      ["Boîte de petite chirurgie fine (pince à griffes fine, pince fine, ciseaux courbes fins, porte-aiguille fin)", "1"],
+      ["Feutre dermographique et réglet", "1"],
+      ["Papier ou compresse pour le patron", "1"],
+      ["Bistouri lame 15", "1"],
+      ["Bistouri électrique et plaque", "1"],
+      ["Cupule de sérum physiologique", "1"],
+      ["Compresses radio-opaques", "1 paquet de 10"],
+      ["Fil résorbable pour le site donneur", "1"],
+      ["Fil cutané pour le site donneur", "1"],
+      ["Fil fin pour le greffon et le bourdonnet", "2"],
+      ["Interface grasse", "1"],
+      ["Compresses ou mousse pour le bourdonnet", "1"],
+      ["Pansement du site donneur", "1"]
+    ]
+  },
+  "lambeau-local-cutane": {
+    "prep": [
+      "Vérifier le côté et la lésion",
+      "Préserver le dessin du lambeau lors de la préparation cutanée",
+      "Disposer les champs en laissant visibles les repères anatomiques",
+      "Protéger les yeux pour une chirurgie de la face, tête sur têtière",
+      "Vérifier la bipolaire, la lumière frontale ou les loupes du chirurgien",
+      "Préparer le pot et le bon d'anatomopathologie, et l'examen extemporané s'il est demandé"
+    ],
+    "mat": [
+      ["Boîte de plastie fine (pince à griffes, crochets de Gillies, ciseaux à disséquer fins, porte-aiguille fin)", "1"],
+      ["Feutre dermographique, réglet et compas", "1"],
+      ["Bistouri lame 15", "1 à 2"],
+      ["Pince bipolaire et câble", "1"],
+      ["Champs opératoires", "1 jeu"],
+      ["Compresses radio-opaques", "1 paquet de 10"],
+      ["Fil repère et pot d'anatomopathologie", "1"],
+      ["Fil résorbable fin", "1 à 2"],
+      ["Fil cutané fin", "1 à 2"],
+      ["Lame de drainage", "selon le cas"],
+      ["Pansement non compressif", "1"]
+    ]
+  },
+  "plastie-en-z-bride-cicatricielle": {
+    "prep": [
+      "Vérifier le côté et la bride à traiter",
+      "Préserver le tracé de la plastie au badigeonnage",
+      "Installer le membre sur table à bras si la bride siège au membre supérieur",
+      "Vérifier le garrot pneumatique et préparer le relevé des heures et de la pression",
+      "Vérifier la bipolaire",
+      "Prévoir l'attelle de posture selon la prescription"
+    ],
+    "mat": [
+      ["Boîte de plastie fine (crochets de Gillies, ciseaux fins, ciseaux à disséquer, porte-aiguille fin)", "1"],
+      ["Feutre dermographique, réglet et compas", "1"],
+      ["Garrot pneumatique et bande de vidange", "selon l'équipe"],
+      ["Bistouri lame 15", "1"],
+      ["Pince bipolaire et câble", "1"],
+      ["Champs opératoires", "1 jeu"],
+      ["Compresses radio-opaques", "1 paquet de 10"],
+      ["Fil cutané fin", "2"],
+      ["Pansement gras", "1"],
+      ["Bandes", "2"],
+      ["Attelle de posture", "selon la prescription"]
+    ]
+  },
+  "expansion-cutanee": {
+    "prep": [
+      "Vérifier le côté et la zone à expandre",
+      "Vérifier en salle la prothèse commandée (forme, volume) et une taille de secours si possible",
+      "Faire confirmer référence et volume avant d'ouvrir la prothèse",
+      "Préparer sérum, seringues et aiguille adaptée à la valve pour le test d'étanchéité et le remplissage",
+      "Prévoir des gants neufs pour manipuler la prothèse",
+      "Préserver le dessin de la loge et de la valve",
+      "Préparer la traçabilité : référence, lot, volume injecté, site"
+    ],
+    "mat": [
+      ["Boîte de chirurgie des parties molles (ciseaux à disséquer longs, écarteurs, pinces, porte-aiguille)", "1"],
+      ["Valve éclairante", "selon l'équipe"],
+      ["Feutre dermographique et réglet", "1"],
+      ["Bistouri", "1"],
+      ["Bistouri électrique et plaque", "1"],
+      ["Prothèse d'expansion", "1 + 1 de secours en salle"],
+      ["Cupule de sérum physiologique", "1"],
+      ["Seringue de remplissage avec aiguille adaptée à la valve", "1 à 2"],
+      ["Solution antiseptique de lavage", "selon le protocole"],
+      ["Gants stériles de rechange", "1 paire par opérateur"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Drain aspiratif", "1"],
+      ["Fils résorbables", "2"],
+      ["Fil cutané", "1"],
+      ["Pansement", "1"]
+    ]
+  },
+  "lambeau-gastrocnemien-medial": {
+    "prep": [
+      "Vérifier le côté à opérer",
+      "Installer le garrot pneumatique à la racine de la cuisse et préparer le relevé des heures et de la pression",
+      "Laisser dans le champ la cuisse prévue pour le prélèvement de peau mince",
+      "Tester le dermatome, sortir lame et expanseur de greffe",
+      "Préparer les flacons de prélèvements bactériologiques, à faire avant l'antibiothérapie si demandé",
+      "Vérifier le bistouri électrique et l'aspiration",
+      "Protéger les points d'appui et le membre controlatéral",
+      "Prévoir l'attelle postérieure"
+    ],
+    "mat": [
+      ["Boîte de chirurgie des parties molles (ciseaux à disséquer longs, pinces à disséquer, écarteurs de Farabeuf, pinces atraumatiques)", "1"],
+      ["Curette et pince gouge", "1"],
+      ["Garrot pneumatique", "1"],
+      ["Bistouri", "2"],
+      ["Bistouri électrique et plaque", "1"],
+      ["Canule d'aspiration et tubulure", "1"],
+      ["Clips ou ligatures", "1 chargeur ou 2 fils"],
+      ["Flacons de prélèvements bactériologiques", "selon la demande"],
+      ["Dermatome, lame et huile de vaseline", "1"],
+      ["Expanseur de greffe", "selon l'équipe"],
+      ["Agrafeuse cutanée ou fil fin", "1"],
+      ["Drains aspiratifs", "1 à 2"],
+      ["Fils résorbables", "3"],
+      ["Compresses radio-opaques", "3 paquets de 10"],
+      ["Pansement gras et compresses", "2"],
+      ["Attelle postérieure", "1"]
+    ]
+  },
+  "lambeau-libre-couverture": {
+    "prep": [
+      "Vérifier le côté ; préserver les repères doppler dessinés avant l'intervention",
+      "Chauffer la salle et mettre en route le réchauffement actif du patient",
+      "Vérifier le microscope et sa housse stérile, ou les loupes",
+      "Contrôler la boîte de microchirurgie : micro-instruments et clamps comptés",
+      "Vérifier le doppler stérile",
+      "Organiser deux tables d'instruments pour deux équipes si possible",
+      "Renforcer la protection des points d'appui et vérifier la sonde urinaire",
+      "Préparer le sérum hépariné selon le protocole et le relevé des heures de clampage et de déclampage",
+      "Vérifier le garrot au membre receveur si l'équipe l'utilise"
+    ],
+    "mat": [
+      ["Boîte de chirurgie des parties molles", "2 (une par site)"],
+      ["Boîte de microchirurgie (micro-porte-aiguille, micro-pinces, micro-ciseaux)", "1"],
+      ["Clamps microvasculaires", "1 jeu, comptés"],
+      ["Housse stérile de microscope", "1"],
+      ["Sonde doppler stérile", "1"],
+      ["Curette et pince gouge", "1"],
+      ["Bistouri électrique, pince bipolaire fine et plaque", "1"],
+      ["Lacs vasculaires", "2 à 4"],
+      ["Clips", "1 à 2 chargeurs"],
+      ["Fils de microchirurgie très fins", "selon l'équipe"],
+      ["Fond de contraste", "1"],
+      ["Sérum hépariné et cupule", "selon le protocole"],
+      ["Coupleur veineux", "selon l'équipe"],
+      ["Drains aspiratifs", "2 à 3"],
+      ["Compresses radio-opaques", "4 paquets de 10"],
+      ["Pansement gras, compresses et attelle", "1"]
+    ]
+  },
+  "lambeau-escarre": {
+    "prep": [
+      "Vérifier le côté et la localisation de l'escarre",
+      "Installer en décubitus ventral ou latéral sur coussins adaptés",
+      "Contrôler et tracer l'état cutané des zones d'appui dès l'installation",
+      "Vérifier la sonde urinaire",
+      "Coller la plaque de bistouri électrique sur une zone saine",
+      "Préparer l'aspiration, les instruments osseux et les flacons de prélèvements",
+      "Prévoir un second jeu d'instruments et de gants après le temps septique",
+      "Prévoir le sérum de lavage en grande quantité",
+      "Faire préparer le lit adapté et organiser le retournement sans appui sur le lambeau"
+    ],
+    "mat": [
+      ["Boîte de chirurgie des parties molles (pinces à préhension fortes, ciseaux à disséquer longs, écarteurs)", "1"],
+      ["Instruments osseux (rugine, ciseau à os, marteau, pince gouge, râpe)", "1 jeu"],
+      ["Instruments de rechange après le temps septique", "1 jeu"],
+      ["Feutre dermographique et stylet", "1"],
+      ["Colorant pour marquer la poche", "selon l'équipe"],
+      ["Bistouri", "2"],
+      ["Bistouri électrique et plaque", "1"],
+      ["Canule d'aspiration et tubulure", "1"],
+      ["Flacons de prélèvements et pot d'anatomopathologie", "selon la demande"],
+      ["Sérum de lavage", "selon l'équipe"],
+      ["Compresses abdominales radio-opaques", "2 paquets de 5"],
+      ["Clips ou ligatures", "1 chargeur ou 2 fils"],
+      ["Drains aspiratifs", "2"],
+      ["Fils résorbables de gros calibre", "3 à 4"],
+      ["Fil cutané ou agrafeuse", "1 à 2"],
+      ["Pansement", "2"]
+    ]
+  },
+  "excision-greffe-brulure": {
+    "prep": [
+      "Confirmer avec le chirurgien les zones à exciser et les sites donneurs",
+      "Chauffer la salle, réchauffer activement le patient et les solutés",
+      "Tester le dermatome et sortir des lames en nombre suffisant",
+      "Vérifier l'expanseur de greffe et ses plaques supports",
+      "Prévoir des compresses en grande quantité et l'organisation de leur pesée ou de leur compte",
+      "Vérifier la disponibilité des produits sanguins selon la prescription",
+      "Coller la plaque de bistouri électrique sur peau saine",
+      "Préparer le garrot stérile pour les membres selon l'équipe",
+      "Limiter le temps de découverte du patient et anticiper les changements de position"
+    ],
+    "mat": [
+      ["Boîte de chirurgie des brûlés (pinces à griffes, ciseaux, pinces fines, pinces sans griffes)", "1"],
+      ["Couteau à greffe ou dermatome à main", "1"],
+      ["Dermatome", "1"],
+      ["Lames de dermatome", "2 à 3"],
+      ["Huile de vaseline stérile et planchettes", "1"],
+      ["Expanseur de greffe et plaques supports", "1"],
+      ["Bistouri électrique et plaque", "1"],
+      ["Garrot stérile", "selon l'équipe"],
+      ["Solution antiseptique et brosses douces", "selon le protocole"],
+      ["Compresses imbibées de solution vasoconstrictrice", "selon le protocole"],
+      ["Compresses radio-opaques", "5 paquets de 10 ou plus"],
+      ["Agrafeuse cutanée ou fils", "1 à 2"],
+      ["Colle biologique", "selon l'équipe"],
+      ["Interface grasse", "selon la surface"],
+      ["Bandes", "selon la surface"],
+      ["Attelles de posture", "selon le cas"]
+    ]
+  },
+  "incisions-de-decharge-brulure": {
+    "prep": [
+      "Confirmer avec le chirurgien les segments concernés",
+      "Chauffer la salle et réchauffer le patient dès l'arrivée",
+      "Dégager les membres concernés sur toute leur circonférence",
+      "Coller la plaque de bistouri électrique sur peau saine",
+      "Préparer un plateau complet et transportable si le geste a lieu hors du bloc",
+      "Prévoir compresses en quantité et pansements gras"
+    ],
+    "mat": [
+      ["Plateau de petite chirurgie (pinces à disséquer, ciseaux, écarteurs de Farabeuf)", "1"],
+      ["Feutre dermographique", "1"],
+      ["Bistouri électrique et plaque", "1"],
+      ["Bistouri froid", "1 à 2"],
+      ["Ligatures", "1 à 2 fils"],
+      ["Champs opératoires", "1 jeu"],
+      ["Compresses radio-opaques", "3 paquets de 10"],
+      ["Interface grasse ou pansement du protocole", "selon la surface"],
+      ["Bandes", "selon le nombre de segments"]
+    ]
+  },
+  "reconstruction-mammaire-prothese": {
+    "prep": [
+      "Confirmer le côté au dossier et avec la patiente",
+      "Préserver les dessins préopératoires lors du badigeonnage",
+      "Vérifier en salle les implants et les gabarits d'essai des tailles prévues, non ouverts",
+      "Installer épaules symétriques et fixer tête et bras pour le passage en demi-assis",
+      "Vérifier l'écarteur éclairant ou la lumière frontale",
+      "Prévoir des gants neufs pour la pose de l'implant",
+      "Préparer sérum, seringue et aiguille adaptée si un expandeur est posé",
+      "Préparer les étiquettes de traçabilité et la carte d'implant de la patiente"
+    ],
+    "mat": [
+      ["Boîte de chirurgie mammaire (ciseaux longs, pinces à disséquer longues, écarteurs)", "1"],
+      ["Écarteur éclairant et câble de lumière", "1"],
+      ["Feutre dermographique", "1"],
+      ["Bistouri", "1"],
+      ["Bistouri électrique long et plaque", "1"],
+      ["Gabarits d'essai stériles", "1 de chaque taille prévue"],
+      ["Agrafeuse cutanée pour agrafes provisoires", "1"],
+      ["Implant ou expandeur", "1 de chaque taille prévue en salle"],
+      ["Manchon d'insertion", "selon l'équipe"],
+      ["Solution antiseptique de lavage et sérum", "selon le protocole"],
+      ["Seringue de remplissage avec aiguille adaptée (expandeur)", "1"],
+      ["Gants stériles de rechange", "1 paire par opérateur"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Drain aspiratif", "1"],
+      ["Fils résorbables et fil cutané", "3"],
+      ["Pansement et soutien-gorge de contention", "1"]
+    ]
+  },
+  "reconstruction-mammaire-grand-dorsal": {
+    "prep": [
+      "Confirmer le côté et préserver le dessin de la palette dorsale",
+      "Installer en décubitus latéral : bras soutenu sur appui, billot axillaire, appuis de maintien",
+      "Prévoir un second jeu de champs et une nouvelle préparation cutanée pour le retournement",
+      "Mettre en route le réchauffement du patient",
+      "Vérifier en salle les implants et gabarits si une prothèse est prévue",
+      "Protéger les points d'appui dans les deux positions",
+      "Faire le compte complet avant le retournement, coordonné avec l'anesthésiste",
+      "Fixer tête et bras pour le passage en demi-assis au modelage"
+    ],
+    "mat": [
+      ["Boîte de chirurgie des parties molles (ciseaux longs, pinces longues, écarteurs longs)", "1"],
+      ["Valve éclairante et câble de lumière", "1"],
+      ["Feutre dermographique", "1"],
+      ["Bistouri", "2"],
+      ["Bistouri électrique et plaque", "1"],
+      ["Clips ou ligatures", "1 chargeur ou 2 fils"],
+      ["Champs opératoires", "2 jeux"],
+      ["Compresses radio-opaques", "4 paquets de 10"],
+      ["Drains aspiratifs", "3"],
+      ["Fils résorbables", "4 à 6"],
+      ["Fil cutané", "2"],
+      ["Pansement dorsal", "1"],
+      ["Gabarits d'essai et implant", "selon le cas, tailles prévues en salle"],
+      ["Gants stériles de rechange", "1 paire par opérateur"],
+      ["Pansement non compressif", "1"]
+    ]
+  },
+  "reconstruction-mammaire-diep": {
+    "prep": [
+      "Confirmer le côté à reconstruire ; préserver les dessins et les repères doppler des perforantes",
+      "Afficher en salle l'imagerie de repérage des perforantes",
+      "Chauffer la salle et mettre en route le réchauffement actif",
+      "Vérifier le microscope et sa housse, la boîte de microchirurgie et le doppler stérile",
+      "Organiser deux tables d'instruments pour deux équipes si possible",
+      "Vérifier que la table permet la flexion du tronc pour la fermeture abdominale",
+      "Renforcer la protection des points d'appui, vérifier la sonde urinaire et la prévention thrombo-embolique mécanique",
+      "Préparer le sérum hépariné selon le protocole et le relevé des heures de clampage et de déclampage",
+      "Prévoir la balance si le lambeau doit être pesé"
+    ],
+    "mat": [
+      ["Boîte de chirurgie des parties molles", "2 (une par site)"],
+      ["Boîte de microchirurgie (micro-porte-aiguille, micro-pinces, micro-ciseaux)", "1"],
+      ["Clamps microvasculaires", "1 jeu, comptés"],
+      ["Rugine, pince gouge et écarteur autostatique", "1"],
+      ["Housse stérile de microscope", "1"],
+      ["Sonde doppler stérile", "1"],
+      ["Bistouri électrique, pince bipolaire fine et plaque", "1"],
+      ["Lacs vasculaires", "2 à 4"],
+      ["Clips fins", "2 chargeurs"],
+      ["Fils de microchirurgie très fins", "selon l'équipe"],
+      ["Sérum hépariné et cupule", "selon le protocole"],
+      ["Coupleur veineux", "selon l'équipe"],
+      ["Agrafeuse cutanée pour agrafes provisoires", "1"],
+      ["Drains aspiratifs", "3"],
+      ["Fils résorbables et fil cutané", "selon l'équipe"],
+      ["Compresses radio-opaques", "4 paquets de 10"]
+    ]
+  },
+  "reconstruction-plaque-areolo-mamelonnaire": {
+    "prep": [
+      "Préserver le dessin fait en position assise ou debout avant l'installation",
+      "Laisser les deux seins dans le champ pour juger la symétrie",
+      "Rechercher une allergie avant l'infiltration d'anesthésique local",
+      "Faire confirmer le site donneur éventuel et le laisser accessible",
+      "Vérifier le dermographe et les pigments stériles si un tatouage est prévu",
+      "Préparer la traçabilité des pigments utilisés"
+    ],
+    "mat": [
+      ["Boîte de plastie fine (crochets fins, ciseaux fins, ciseaux à dégraisser, porte-aiguille fin)", "1"],
+      ["Feutre dermographique, réglet et patron d'aréole", "1"],
+      ["Seringue d'anesthésique local avec aiguille fine", "1"],
+      ["Bistouri lame 15", "1"],
+      ["Champs opératoires", "1 jeu"],
+      ["Compresses radio-opaques", "1 paquet de 10"],
+      ["Fil fin", "2"],
+      ["Matériel de bourdonnet", "selon la technique"],
+      ["Dermographe stérile, pigments et cupules", "selon la technique"],
+      ["Interface grasse", "1"],
+      ["Compresses découpées en anneau", "1 paquet"]
+    ]
+  },
+  "lipomodelage": {
+    "prep": [
+      "Confirmer le côté, les zones donneuses et receveuses ; préserver les dessins",
+      "Vérifier la centrifugeuse ou le système de préparation avant l'intervention",
+      "Préparer et étiqueter la solution d'infiltration selon la prescription",
+      "Sortir canules de prélèvement et de réinjection et seringues à embout verrouillable en nombre suffisant",
+      "Préparer le relevé des volumes infiltrés et réinjectés par site et par côté",
+      "Prévenir l'hypothermie si les surfaces découvertes sont larges",
+      "Anticiper un changement de position",
+      "Prévoir le vêtement de contention des zones donneuses à la bonne taille"
+    ],
+    "mat": [
+      ["Canule d'infiltration", "1"],
+      ["Canules de prélèvement", "1 à 2"],
+      ["Canules de réinjection fines", "1 jeu"],
+      ["Seringues à embout verrouillable pour le prélèvement", "selon le volume prévu"],
+      ["Petites seringues de réinjection", "selon le volume prévu"],
+      ["Raccords de transfert", "2"],
+      ["Bouchons stériles et portoir", "1 jeu"],
+      ["Dispositif de centrifugation, de décantation ou de filtration", "1"],
+      ["Solution d'infiltration préparée", "selon la prescription"],
+      ["Bistouri lame 11", "1"],
+      ["Aiguille ou trocart pour les points d'entrée", "1"],
+      ["Feutre dermographique", "1"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Fil cutané fin", "1"],
+      ["Bandelettes adhésives et pansement", "1"],
+      ["Vêtement de contention", "1"]
+    ]
+  },
+  "reduction-mammaire": {
+    "prep": [
+      "Vérifier les dessins faits debout, les préserver au badigeonnage et repasser les traits si besoin",
+      "Installer bras en abduction symétrique, épaules alignées",
+      "Fixer tête et bras pour le passage en demi-assis",
+      "Préparer la balance stérile ou protégée pour peser les pièces",
+      "Préparer deux pots identifiés droit et gauche",
+      "Coller la plaque de bistouri électrique",
+      "Préparer la solution d'infiltration selon l'équipe",
+      "Organiser le compte des compresses par sein et celui des agrafes provisoires"
+    ],
+    "mat": [
+      ["Boîte de chirurgie mammaire (crochets, écarteurs, pinces à préhension, ciseaux à désépidermiser, porte-aiguille)", "1"],
+      ["Feutre dermographique et réglet", "1"],
+      ["Patron d'aréole", "1"],
+      ["Lacs ou garrot de base du sein", "1"],
+      ["Solution d'infiltration", "selon l'équipe"],
+      ["Bistouri", "2 à 4"],
+      ["Bistouri électrique et plaque", "1"],
+      ["Balance", "1"],
+      ["Pots d'anatomopathologie", "2 (droit et gauche)"],
+      ["Agrafeuse cutanée et pince à ôter les agrafes", "1"],
+      ["Compresses radio-opaques", "4 paquets de 10"],
+      ["Drains aspiratifs", "selon l'équipe"],
+      ["Fils résorbables", "4 à 6"],
+      ["Fil pour surjet intradermique", "2 à 4"],
+      ["Bandelettes adhésives et compresses", "2"],
+      ["Soutien-gorge de contention", "1"]
+    ]
+  },
+  "augmentation-mammaire": {
+    "prep": [
+      "Vérifier les dessins et les préserver au badigeonnage",
+      "Vérifier en salle les implants commandés, droit et gauche, et les tailles voisines",
+      "Sortir les gabarits d'essai stériles",
+      "Installer bras en abduction symétrique et fixer tête et bras pour le passage en demi-assis",
+      "Vérifier l'écarteur éclairant ou la lumière frontale",
+      "Prévoir des gants neufs pour l'insertion des implants",
+      "Préparer les étiquettes de traçabilité par côté et la carte d'implant de la patiente"
+    ],
+    "mat": [
+      ["Boîte de chirurgie mammaire (crochets, écarteurs de Farabeuf, ciseaux longs, pinces à disséquer longues)", "1"],
+      ["Écarteur éclairant et câble de lumière", "1"],
+      ["Feutre dermographique", "1"],
+      ["Bistouri", "1 à 2"],
+      ["Bistouri électrique long et plaque", "1"],
+      ["Gabarits d'essai stériles", "1 de chaque taille prévue"],
+      ["Agrafeuse cutanée pour agrafes provisoires", "1"],
+      ["Implants mammaires", "2 + tailles voisines en salle"],
+      ["Manchon d'insertion", "selon l'équipe"],
+      ["Cupule, sérum et solution antiseptique de lavage", "selon le protocole"],
+      ["Gants stériles de rechange", "1 paire par opérateur"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Drains aspiratifs", "selon l'équipe"],
+      ["Fils résorbables", "2 à 4"],
+      ["Fil pour surjet intradermique", "2"],
+      ["Pansement et soutien-gorge ou bande de contention", "1"]
+    ]
+  },
+  "changement-implants-mammaires": {
+    "prep": [
+      "Confirmer le geste uni ou bilatéral et le côté",
+      "Consulter le compte rendu ou la carte des implants en place",
+      "Vérifier en salle les nouveaux implants et les gabarits si un changement est prévu",
+      "Préparer pots d'anatomopathologie et flacons pour liquide, identifiés par côté",
+      "Prévoir une seringue pour prélever un épanchement en totalité",
+      "Connaître la procédure de l'établissement pour le devenir de l'implant retiré",
+      "Fixer tête et bras pour un éventuel passage en demi-assis",
+      "Préparer la traçabilité de l'implant retiré et de l'implant posé"
+    ],
+    "mat": [
+      ["Boîte de chirurgie mammaire (crochets, écarteurs, ciseaux longs, pinces à préhension)", "1"],
+      ["Écarteur éclairant et câble de lumière", "1"],
+      ["Feutre dermographique", "1"],
+      ["Bistouri", "1 à 2"],
+      ["Bistouri électrique long et plaque", "1"],
+      ["Seringue et flacons pour liquide", "1 par côté"],
+      ["Cupule pour l'implant retiré", "1 par côté"],
+      ["Pots d'anatomopathologie", "1 par côté"],
+      ["Sérum et solution antiseptique de lavage", "selon le protocole"],
+      ["Gabarits d'essai et nouveaux implants", "selon le cas, tailles prévues en salle"],
+      ["Gants stériles de rechange", "1 paire par opérateur"],
+      ["Compresses radio-opaques", "3 paquets de 10"],
+      ["Drains aspiratifs", "1 par côté"],
+      ["Fils résorbables", "2 à 4"],
+      ["Fil cutané", "1 par côté"],
+      ["Pansement", "1 par côté"]
+    ]
+  },
+  "cure-gynecomastie": {
+    "prep": [
+      "Confirmer le geste uni ou bilatéral et préserver les dessins",
+      "Vérifier le matériel de lipoaspiration et le bocal gradué",
+      "Préparer et étiqueter la solution d'infiltration selon la prescription",
+      "Préparer les pots d'anatomopathologie droit et gauche",
+      "Préparer le relevé des volumes infiltrés et aspirés par côté",
+      "Coller la plaque de bistouri électrique, bras en abduction symétrique",
+      "Vérifier en salle le gilet de contention à la bonne taille"
+    ],
+    "mat": [
+      ["Boîte de petite chirurgie (crochets, ciseaux, pinces, porte-aiguille)", "1"],
+      ["Écarteur éclairant", "1"],
+      ["Feutre dermographique", "1"],
+      ["Canule d'infiltration avec seringues ou pompe", "1"],
+      ["Solution d'infiltration préparée", "selon la prescription"],
+      ["Canules de lipoaspiration", "1 jeu"],
+      ["Tubulure et bocal gradué d'aspiration", "1"],
+      ["Bistouri lame 11", "1"],
+      ["Bistouri lame 15", "1"],
+      ["Bistouri électrique et plaque", "1"],
+      ["Pots d'anatomopathologie", "2 (droit et gauche)"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Drains aspiratifs", "selon l'équipe"],
+      ["Fil résorbable", "2"],
+      ["Fil cutané fin", "2"],
+      ["Pansement et gilet de contention", "1"]
+    ]
+  },
+  "abdominoplastie": {
+    "prep": [
+      "Vérifier les dessins faits debout et les préserver lors de la préparation cutanée",
+      "Vérifier que la table permet la flexion du tronc et des hanches",
+      "Mettre en route le réchauffement du patient",
+      "Poser la sonde urinaire selon la durée prévue et la prévention thrombo-embolique mécanique",
+      "Vérifier le bistouri électrique, l'aspiration et la valve éclairante",
+      "Préparer le matériel de lipoaspiration si un geste associé est prévu",
+      "Préparer la balance et le pot pour la pièce",
+      "Vérifier en salle la gaine abdominale à la bonne taille",
+      "Anticiper le transfert en lit en position demi-assise, cuisses fléchies"
+    ],
+    "mat": [
+      ["Boîte de chirurgie des parties molles (crochets, ciseaux, écarteurs longs, pinces à hémostase, pinces à préhension, porte-aiguille long)", "1"],
+      ["Valve éclairante et câble de lumière", "1"],
+      ["Feutre dermographique et réglet", "1"],
+      ["Bistouri", "2"],
+      ["Bistouri électrique et plaque", "1"],
+      ["Canule d'aspiration et tubulure", "1"],
+      ["Pince de marquage ou agrafeuse pour agrafes repères", "1"],
+      ["Fil non résorbable ou à résorption lente de gros calibre pour la plicature", "selon l'équipe"],
+      ["Fil fin pour l'ombilic", "1"],
+      ["Balance", "1"],
+      ["Pot d'anatomopathologie", "selon la demande"],
+      ["Compresses abdominales radio-opaques", "2 paquets de 5"],
+      ["Drains aspiratifs", "selon l'équipe"],
+      ["Fils résorbables", "4 à 6"],
+      ["Fil pour surjet intradermique", "2"],
+      ["Pansement et gaine abdominale", "1"]
+    ]
+  },
+  "dermolipectomie-membres": {
+    "prep": [
+      "Vérifier les dessins faits debout et les préserver",
+      "Installer selon le geste : bras en abduction sur appuis, ou hanches en abduction et genoux fléchis",
+      "Protéger les points d'appui et éviter tout étirement nerveux en abduction",
+      "Mettre en route le réchauffement du patient",
+      "Poser la sonde urinaire selon la durée pour les cuisses",
+      "Préparer le matériel de lipoaspiration et la solution d'infiltration si un geste associé est prévu",
+      "Prévoir la balance si les pièces sont pesées par côté",
+      "Vérifier en salle les manchons ou le panty de contention à la bonne taille"
+    ],
+    "mat": [
+      ["Boîte de chirurgie des parties molles (crochets, pinces à préhension, ciseaux, porte-aiguille)", "1"],
+      ["Feutre dermographique", "1"],
+      ["Solution d'infiltration, canules et tubulure d'aspiration", "selon l'équipe"],
+      ["Bistouri", "2"],
+      ["Bistouri électrique et plaque", "1"],
+      ["Pince de marquage ou agrafeuse pour agrafes repères", "1"],
+      ["Balance", "selon la demande"],
+      ["Compresses radio-opaques", "4 paquets de 10"],
+      ["Drains aspiratifs", "selon l'équipe"],
+      ["Fils résorbables", "4 à 6"],
+      ["Fil pour surjet intradermique", "2 à 4"],
+      ["Pansements", "2"],
+      ["Manchons ou panty de contention", "1"]
+    ]
+  },
+  "lipoaspiration": {
+    "prep": [
+      "Vérifier les dessins faits debout, les zones et les côtés",
+      "Vérifier l'aspirateur, les bocaux gradués et le jeu de canules de différents diamètres",
+      "Préparer et étiqueter la solution d'infiltration, avec double contrôle",
+      "Réchauffer le patient et les solutés d'infiltration selon le protocole",
+      "Préparer le relevé des volumes infiltrés et aspirés par zone",
+      "Prévoir de nouveaux champs et une préparation cutanée si un retournement est nécessaire",
+      "Protéger les points d'appui dans chaque position",
+      "Vérifier en salle le vêtement compressif à la bonne taille"
+    ],
+    "mat": [
+      ["Canule d'infiltration", "1"],
+      ["Pompe d'infiltration avec tubulure, ou seringues", "1"],
+      ["Solution d'infiltration préparée", "selon la prescription"],
+      ["Canules de lipoaspiration de différents diamètres", "1 jeu"],
+      ["Tubulure d'aspiration", "1"],
+      ["Bocaux gradués", "1 à 2"],
+      ["Bistouri lame 11", "1"],
+      ["Feutre dermographique", "1"],
+      ["Champs opératoires", "1 jeu + 1 si retournement"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Fil cutané fin ou bandelettes adhésives", "1 à 2"],
+      ["Pansements absorbants", "selon le nombre de zones"],
+      ["Vêtement compressif", "1"]
+    ]
+  },
+  "blepharoplastie": {
+    "prep": [
+      "Préserver le dessin fait patient assis ; utiliser un antiseptique adapté à la région oculaire",
+      "Rechercher une allergie avant l'infiltration d'anesthésique local",
+      "Installer tête sur têtière, léger proclive, bras maintenus sans contrainte",
+      "Disposer le champ en laissant les deux yeux visibles",
+      "Prévoir les protections cornéennes selon l'équipe et tracer leur retrait",
+      "Vérifier la bipolaire fine ou le cautère ; signaler tout apport d'oxygène avant la coagulation",
+      "Préparer les compresses froides de fin d'intervention"
+    ],
+    "mat": [
+      ["Boîte de paupière (pinces fines à griffes, ciseaux fins, porte-aiguille fin)", "1"],
+      ["Feutre dermographique fin et compas", "1"],
+      ["Seringue d'anesthésique local avec aiguille très fine", "1 à 2"],
+      ["Protections cornéennes", "selon l'équipe"],
+      ["Bistouri lame 15", "1 à 2"],
+      ["Pince bipolaire fine et câble, ou cautère", "1"],
+      ["Champs laissant les deux yeux visibles", "1 jeu"],
+      ["Compresses ou bâtonnets", "1 paquet"],
+      ["Fil très fin", "1 par paupière"],
+      ["Sérum physiologique", "1 dosette ou cupule"],
+      ["Pommade ophtalmique", "selon la prescription"],
+      ["Compresses froides", "2"],
+      ["Bandelettes adhésives", "1 pochette"]
+    ]
+  },
+  "rhinoplastie": {
+    "prep": [
+      "Installer tête sur têtière, léger proclive, protection oculaire",
+      "Vérifier que la sonde d'intubation est fixée sur la ligne médiane, sans déformer la lèvre ni le nez",
+      "Préparer et compter les mèches ou cotons imbibés selon la prescription",
+      "Tracer la pose du tamponnement pharyngé",
+      "Vérifier la lumière frontale, l'aspiration et la bipolaire",
+      "Préparer une cupule humide identifiée pour conserver les fragments de cartilage",
+      "Prévoir l'eau chaude pour l'attelle thermoformable ou le matériel de l'attelle plâtrée"
+    ],
+    "mat": [
+      ["Boîte de rhinoplastie (spéculums, pince baïonnette, crochets doubles, écarteur à nez, décolleur, ostéotomes, marteau, râpes, pince à cloison)", "1"],
+      ["Décolleur-aspirateur et tubulure d'aspiration", "1"],
+      ["Mèches ou cotons imbibés", "selon la prescription, comptés"],
+      ["Seringue d'infiltration avec aiguille fine", "1"],
+      ["Bistouri lame 15", "1 à 2"],
+      ["Pince bipolaire et câble", "1"],
+      ["Planche à découper stérile", "1"],
+      ["Cupule humide pour le cartilage", "1"],
+      ["Compresses radio-opaques", "1 paquet de 10"],
+      ["Fils fins pour la pointe et les greffons", "1 à 2"],
+      ["Fil résorbable fin", "1 à 2"],
+      ["Fil cutané fin", "1"],
+      ["Mèches, lames ou attelles internes", "selon l'équipe"],
+      ["Pommade", "selon la prescription"],
+      ["Bandelettes adhésives", "1 pochette"],
+      ["Attelle externe thermoformable ou plâtrée", "1"]
+    ]
+  },
+  "otoplastie": {
+    "prep": [
+      "Confirmer le geste uni ou bilatéral",
+      "Installer tête sur têtière, les deux oreilles visibles dans le champ",
+      "Dégager les cheveux sans rasage ou selon le protocole",
+      "Protéger les yeux et surveiller la sonde d'intubation lors des rotations de la tête",
+      "Vérifier la bipolaire",
+      "Préparer aiguilles et colorant pour le repérage transfixiant selon l'équipe",
+      "Organiser le compte des aiguilles avant chaque changement de côté"
+    ],
+    "mat": [
+      ["Boîte de plastie fine (ciseaux fins, crochets, décolleur, râpe fine, porte-aiguille fin)", "1"],
+      ["Feutre dermographique", "1"],
+      ["Aiguilles et colorant de repérage", "selon l'équipe"],
+      ["Seringue d'infiltration avec aiguille fine", "1"],
+      ["Bistouri lame 15", "2"],
+      ["Pince bipolaire et câble", "1"],
+      ["Champs opératoires", "1 jeu"],
+      ["Compresses radio-opaques", "1 paquet de 10"],
+      ["Fil fin non résorbable ou à résorption lente", "1 à 2 par oreille"],
+      ["Fil résorbable fin pour la peau", "1 par oreille"],
+      ["Interface grasse", "2"],
+      ["Compresses pour le pansement", "1 paquet"],
+      ["Bande pour pansement en casque", "1"]
+    ]
+  },
+  "lifting-cervico-facial": {
+    "prep": [
+      "Installer tête sur têtière, léger proclive, protection oculaire",
+      "Vérifier que la sonde d'intubation est fixée sur la ligne médiane",
+      "Préparer les cheveux en mèches",
+      "Protéger les points d'appui et réchauffer le patient : intervention longue",
+      "Vérifier la lumière frontale ou l'écarteur éclairant, la bipolaire et l'aspiration fine",
+      "Préparer la solution d'infiltration prescrite et le relevé du volume infiltré",
+      "Organiser le compte des aiguilles et des agrafes avant le changement de côté",
+      "Prévoir le sérum pour le lavage des cheveux et le casque de contention"
+    ],
+    "mat": [
+      ["Boîte de lifting (ciseaux à lifting, crochets, pinces longues, pince de marquage, porte-aiguille)", "1"],
+      ["Écarteur éclairant et câble de lumière", "1"],
+      ["Feutre dermographique", "1"],
+      ["Seringues d'infiltration avec aiguilles longues", "2"],
+      ["Solution d'infiltration", "selon la prescription"],
+      ["Bistouri lame 15", "2"],
+      ["Pince bipolaire et câble", "1"],
+      ["Canule d'aspiration fine et tubulure", "1"],
+      ["Compresses radio-opaques", "3 paquets de 10"],
+      ["Fils à résorption lente ou non résorbables pour le plan profond", "2 à 4"],
+      ["Fils cutanés fins", "4 à 6"],
+      ["Agrafeuse cutanée", "1 à 2"],
+      ["Drains aspiratifs fins", "selon l'équipe"],
+      ["Sérum physiologique", "1 flacon"],
+      ["Compresses pour le pansement", "2 paquets"],
+      ["Bandes ou casque de contention", "1"]
+    ]
+  }
+}

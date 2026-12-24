@@ -1,0 +1,1004 @@
+{
+  "cholecystectomie-coelio": {
+    "prep": [
+      "Vérifier l'identité, le dossier, le consentement et l'imagerie biliaire disponible",
+      "Demander si une cholangiographie est prévue : table radiotransparente, amplificateur de brillance et tabliers plombés",
+      "Tester la colonne de cœlioscopie, l'insufflateur et la réserve de gaz",
+      "Préparer cale-pieds ou appuis et sangles pour le proclive avec roulis à gauche",
+      "Vérifier le bistouri électrique, l'aspiration-lavage et mettre du sérum à tiédir",
+      "Placer une boîte de laparotomie en salle en cas de conversion",
+      "Préparer le pot et le bon d'anatomopathologie"
+    ],
+    "mat": [
+      ["Boîte de cœlioscopie", "1"],
+      ["Optique et câble de lumière", "1"],
+      ["Tuyau d'insufflation", "1"],
+      ["Trocart de 10 mm", "2"],
+      ["Trocart de 5 mm", "2"],
+      ["Crochet coagulateur et câble", "1"],
+      ["Pince à clips et chargeurs", "1 pince, recharges en salle"],
+      ["Canule d'aspiration-lavage et tubulure", "1"],
+      ["Sac d'extraction", "1"],
+      ["Cathéter de cholangiographie et housse d'amplificateur", "1 si cholangiographie"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Fil résorbable pour l'aponévrose", "1"],
+      ["Fil ou colle cutanée", "1"],
+      ["Drain", "selon l'équipe"],
+      ["Pansements", "4"]
+    ]
+  },
+  "cholecystectomie-laparotomie": {
+    "prep": [
+      "Vérifier l'identité, le dossier, le consentement et l'imagerie biliaire",
+      "Demander la voie d'abord (sous-costale ou médiane) et si une cholangiographie est prévue",
+      "Préparer le billot sous la base du thorax selon l'équipe",
+      "Fixer le cadre de l'écarteur autostatique à valves sur la table",
+      "Prévoir table radiotransparente, amplificateur et tabliers plombés si cholangiographie",
+      "Vérifier le bistouri électrique et l'aspiration, mettre du sérum à tiédir",
+      "Préparer la feuille de comptage, le pot et le bon d'anatomopathologie"
+    ],
+    "mat": [
+      ["Boîte de laparotomie", "1"],
+      ["Écarteur autostatique à valves", "1"],
+      ["Valves malléables", "2"],
+      ["Bistouri électrique et aspiration", "1 de chaque"],
+      ["Champs abdominaux radio-opaques", "1 paquet de 5"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Ligatures de fil résorbable", "selon l'équipe"],
+      ["Pince à clips et chargeur", "1"],
+      ["Cathéter de cholangiographie et housse d'amplificateur", "1 si cholangiographie"],
+      ["Drain et fil de fixation", "selon l'équipe"],
+      ["Fils résorbables aponévrotiques", "2"],
+      ["Fil ou agrafes cutanées", "1"],
+      ["Pansement", "1"]
+    ]
+  },
+  "appendicectomie-mcburney": {
+    "prep": [
+      "Vérifier l'identité, le dossier et le consentement",
+      "Installer en décubitus dorsal, opérateur à droite, bras selon l'équipe",
+      "Vérifier le bistouri électrique et l'aspiration",
+      "Prévoir le matériel de prélèvement bactériologique en cas d'épanchement",
+      "Préparer une cupule d'antiseptique pour le moignon et un coin de table pour les instruments souillés",
+      "Préparer le pot et le bon d'anatomopathologie"
+    ],
+    "mat": [
+      ["Boîte de petite chirurgie abdominale ou d'appendicectomie", "1"],
+      ["Écarteurs de Farabeuf", "2"],
+      ["Pince de Babcock", "1"],
+      ["Bistouri électrique et aspiration", "1 de chaque"],
+      ["Compresses radio-opaques", "1 paquet de 10"],
+      ["Ligatures de fil résorbable", "selon l'équipe"],
+      ["Fil résorbable serti pour la bourse", "1 si enfouissement"],
+      ["Écouvillon ou flacon de bactériologie", "1"],
+      ["Fils résorbables de fermeture pariétale", "2"],
+      ["Fil ou agrafes cutanées", "1"],
+      ["Pansement", "1"]
+    ]
+  },
+  "hernie-inguinale-voie-ouverte": {
+    "prep": [
+      "Vérifier l'identité, le dossier, le consentement et le côté à opérer, concordant avec le marquage cutané",
+      "Vérifier le type d'anesthésie prévu et le matériel d'infiltration si anesthésie locale",
+      "Vérifier que la prothèse demandée est en salle (taille, péremption)",
+      "Installer en décubitus dorsal, opérateur du côté de la hernie",
+      "Vérifier le bistouri électrique et placer la plaque",
+      "Préparer les étiquettes de traçabilité de la prothèse"
+    ],
+    "mat": [
+      ["Boîte de paroi ou de chirurgie courante", "1"],
+      ["Écarteurs de Farabeuf", "2"],
+      ["Écarteur autostatique", "1"],
+      ["Bistouri électrique", "1"],
+      ["Lacs ou drain souple pour le cordon", "1"],
+      ["Prothèse pariétale", "1"],
+      ["Fils de fixation de la prothèse", "selon l'équipe"],
+      ["Ligature résorbable pour le sac", "1"],
+      ["Compresses radio-opaques", "1 paquet de 10"],
+      ["Fil résorbable pour l'aponévrose", "1"],
+      ["Fil résorbable sous-cutané", "1"],
+      ["Fil ou colle cutanée", "1"],
+      ["Pansement", "1"]
+    ]
+  },
+  "hernie-inguinale-coelio": {
+    "prep": [
+      "Vérifier l'identité, le dossier, le consentement et le côté ou le caractère bilatéral",
+      "Demander la voie prévue (TAPP ou TEP) et le mode de fixation de la prothèse",
+      "Vérifier que les prothèses sont en salle, en nombre suffisant si bilatéral",
+      "S'assurer que la vessie est vide (miction ou sondage selon le protocole)",
+      "Placer la colonne de cœlioscopie aux pieds du patient et la tester avec l'insufflateur",
+      "Préparer sangles et protections pour le Trendelenburg, les deux bras le long du corps",
+      "Préparer les étiquettes de traçabilité de la prothèse et du dispositif de fixation"
+    ],
+    "mat": [
+      ["Boîte de cœlioscopie", "1"],
+      ["Optique et câble de lumière", "1"],
+      ["Tuyau d'insufflation", "1"],
+      ["Trocart de 10 mm", "1"],
+      ["Trocart de 5 mm", "2"],
+      ["Ballon de dissection", "1 si voie TEP, selon l'équipe"],
+      ["Ciseaux et crochet coagulateur avec câble", "1 de chaque"],
+      ["Prothèse pariétale", "1 par côté"],
+      ["Agrafeuse à attaches ou colle chirurgicale", "selon l'équipe"],
+      ["Porte-aiguille cœlioscopique et fil résorbable ou cranté", "1 si voie TAPP"],
+      ["Compresses radio-opaques", "1 paquet de 10"],
+      ["Fil résorbable pour l'aponévrose", "1"],
+      ["Fil ou colle cutanée", "1"],
+      ["Pansements", "3"]
+    ]
+  },
+  "hernie-ombilicale": {
+    "prep": [
+      "Vérifier l'identité, le dossier et le consentement",
+      "Demander si une prothèse est prévue et vérifier sa présence en salle",
+      "Installer en décubitus dorsal, bras en abduction à moins de 90°",
+      "Prévoir une désinfection soigneuse de l'ombilic (bâtonnets ou compresses fines)",
+      "Vérifier le bistouri électrique et placer la plaque",
+      "Préparer les étiquettes de traçabilité si prothèse"
+    ],
+    "mat": [
+      ["Boîte de paroi ou de chirurgie courante", "1"],
+      ["Écarteurs de Farabeuf", "2"],
+      ["Pinces d'Allis", "2"],
+      ["Bistouri électrique", "1"],
+      ["Compresses radio-opaques", "1 paquet de 10"],
+      ["Ligature résorbable", "1"],
+      ["Fil aponévrotique", "1 à 2"],
+      ["Prothèse pariétale et fils de fixation", "selon l'équipe"],
+      ["Fil résorbable pour réinsérer l'ombilic", "1"],
+      ["Fil résorbable ou colle cutanée", "1"],
+      ["Pansement modelant l'ombilic", "1"]
+    ]
+  },
+  "eventration-voie-ouverte": {
+    "prep": [
+      "Vérifier l'identité, le dossier, le consentement et le scanner de la paroi",
+      "Vérifier que la prothèse de grande taille demandée est en salle, avec une taille de secours",
+      "Préparer le sondage vésical selon le protocole",
+      "Installer le réchauffement du patient : intervention parfois longue",
+      "Vérifier le bistouri électrique, l'aspiration et le vide pour les drains aspiratifs",
+      "Prévoir un champage large de l'abdomen",
+      "Vérifier la ceinture de contention si elle est prévue au protocole"
+    ],
+    "mat": [
+      ["Boîte de laparotomie", "1"],
+      ["Écarteurs de Farabeuf et valves", "2 de chaque"],
+      ["Pinces d'Allis", "4"],
+      ["Bistouri électrique et aspiration", "1 de chaque"],
+      ["Champs abdominaux radio-opaques", "1 paquet de 5"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Prothèse pariétale de grande taille", "1"],
+      ["Fils de fixation de la prothèse", "selon l'équipe"],
+      ["Fil résorbable pour le plan postérieur", "2"],
+      ["Drains aspiratifs et fil de fixation", "selon l'équipe"],
+      ["Fil aponévrotique", "2"],
+      ["Fil ou agrafes cutanées", "1"],
+      ["Gants de rechange pour la pose de la prothèse", "1 paire par opérateur"],
+      ["Pansement", "1"]
+    ]
+  },
+  "eventration-coelio": {
+    "prep": [
+      "Vérifier l'identité, le dossier, le consentement et le scanner (siège et taille de l'orifice)",
+      "Vérifier que la prothèse pour usage intrapéritonéal est en salle, dans la taille demandée",
+      "Placer la colonne de cœlioscopie en face de l'opérateur et la tester avec l'insufflateur",
+      "Préparer sangles et protections : roulis et inclinaisons variables",
+      "Placer une boîte de laparotomie en salle en cas de conversion",
+      "Préparer les étiquettes de traçabilité de la prothèse et du dispositif de fixation"
+    ],
+    "mat": [
+      ["Boîte de cœlioscopie", "1"],
+      ["Optique à vision oblique et câble de lumière", "1"],
+      ["Tuyau d'insufflation", "1"],
+      ["Trocart de 10 mm", "1"],
+      ["Trocart de 5 mm", "2"],
+      ["Ciseaux cœlioscopiques et pinces atraumatiques", "1 et 2"],
+      ["Canule d'aspiration-lavage", "1"],
+      ["Règle stérile et aiguilles de repérage", "1 règle, 2 aiguilles"],
+      ["Passe-fil transpariétal", "1"],
+      ["Prothèse pour usage intrapéritonéal", "1"],
+      ["Agrafeuse à attaches", "1, recharge en salle"],
+      ["Fils de suspension ou transpariétaux", "selon l'équipe"],
+      ["Compresses radio-opaques", "1 paquet de 10"],
+      ["Fil résorbable pour l'aponévrose", "1"],
+      ["Fil ou colle cutanée et pansements", "1 et 3"]
+    ]
+  },
+  "colectomie-droite-coelio": {
+    "prep": [
+      "Vérifier l'identité, le dossier, le consentement et l'imagerie (scanner, coloscopie)",
+      "Demander le type d'anastomose prévu (manuelle ou mécanique) et les agrafeuses souhaitées",
+      "Placer la colonne de cœlioscopie à droite du patient et la tester avec l'insufflateur",
+      "Préparer épaulières ou matelas antidérapant et sangles pour le Trendelenburg avec roulis à gauche",
+      "Préparer le sondage vésical et le réchauffement du patient",
+      "Tester le générateur de thermofusion ou d'ultrasons",
+      "Placer en salle la boîte de laparotomie et un écarteur autostatique en cas de conversion",
+      "Préparer le pot de grande taille et le bon d'anatomopathologie"
+    ],
+    "mat": [
+      ["Boîte de cœlioscopie", "1"],
+      ["Optique et câble de lumière", "1"],
+      ["Trocart de 10 ou 12 mm", "2"],
+      ["Trocart de 5 mm", "2"],
+      ["Pince de thermofusion ou dissecteur à ultrasons", "1"],
+      ["Pince à clips et chargeurs", "1 pince, recharges en salle"],
+      ["Canule d'aspiration-lavage", "1"],
+      ["Jupe de protection pariétale", "1"],
+      ["Agrafeuse linéaire coupante", "1"],
+      ["Chargeurs d'agrafeuse linéaire", "selon l'équipe"],
+      ["Clamps digestifs souples", "2"],
+      ["Fils résorbables pour l'anastomose", "selon l'équipe"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Fils aponévrotiques", "2"],
+      ["Fil ou agrafes cutanées", "1"],
+      ["Pansements", "4"]
+    ]
+  },
+  "colectomie-gauche-coelio": {
+    "prep": [
+      "Vérifier l'identité, le dossier, le consentement et l'imagerie",
+      "Monter les jambières et vérifier leurs protections (tête de la fibula, mollets)",
+      "Préparer épaulières ou matelas antidérapant pour le Trendelenburg avec roulis à droite",
+      "Placer la colonne de cœlioscopie à gauche vers les pieds et la tester",
+      "Vérifier que les agrafeuses circulaires sont en salle dans les diamètres usuels",
+      "Préparer le sondage vésical, le réchauffement et l'accès au périnée (lubrifiant, matériel du test d'étanchéité)",
+      "Tester le générateur de thermofusion ou d'ultrasons",
+      "Placer une boîte de laparotomie en salle et préparer le pot d'anatomopathologie"
+    ],
+    "mat": [
+      ["Boîte de cœlioscopie", "1"],
+      ["Optique et câble de lumière", "1"],
+      ["Trocart de 12 mm pour agrafeuse", "1"],
+      ["Trocarts de 10 et 5 mm", "1 et 2"],
+      ["Pince de thermofusion ou dissecteur à ultrasons", "1"],
+      ["Pince à clips et chargeurs", "1"],
+      ["Agrafeuse linéaire coupante cœlioscopique", "1"],
+      ["Chargeurs d'agrafeuse linéaire", "selon l'équipe"],
+      ["Agrafeuse circulaire", "1, diamètre confirmé par le chirurgien"],
+      ["Fil monofilament pour la bourse", "1"],
+      ["Jupe de protection pariétale", "1"],
+      ["Seringue à embout conique et clamp digestif souple", "1 de chaque"],
+      ["Drain et fil de fixation", "selon l'équipe"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Fils aponévrotiques", "2"],
+      ["Fil ou agrafes cutanées et pansements", "1 et 4"]
+    ]
+  },
+  "colectomie-laparotomie": {
+    "prep": [
+      "Vérifier l'identité, le dossier, le consentement, l'imagerie et la disponibilité des produits sanguins",
+      "Vérifier le repérage préopératoire du site de stomie et le préserver à la préparation cutanée",
+      "Demander si des jambières sont nécessaires (geste pelvien, anastomose transanale)",
+      "Fixer le cadre de l'écarteur autostatique à valves sur la table",
+      "Préparer le sondage vésical et le réchauffement, mettre du sérum à tiédir",
+      "Vérifier bistouri électrique, aspiration et générateur de thermofusion",
+      "Prévoir en salle les agrafeuses et le matériel d'appareillage de stomie",
+      "Préparer la feuille de comptage, le pot et le bon d'anatomopathologie"
+    ],
+    "mat": [
+      ["Boîte de laparotomie", "1"],
+      ["Boîte d'instruments longs ou digestifs", "1"],
+      ["Écarteur autostatique à valves", "1"],
+      ["Champs de bordure ou jupe de protection", "1"],
+      ["Champs abdominaux radio-opaques", "2 paquets de 5"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Clamps digestifs", "4"],
+      ["Agrafeuses linéaires et chargeurs", "selon l'équipe"],
+      ["Pince de thermofusion", "selon l'équipe"],
+      ["Ligatures et fils sertis résorbables", "selon l'équipe"],
+      ["Fils résorbables pour l'anastomose", "selon l'équipe"],
+      ["Poche de stomie et protecteur cutané", "1 si stomie"],
+      ["Drains et fil de fixation", "selon l'équipe"],
+      ["Fil aponévrotique à résorption lente", "2"],
+      ["Fil ou agrafes cutanées", "1"],
+      ["Pansements", "1 à 2"]
+    ]
+  },
+  "intervention-hartmann": {
+    "prep": [
+      "Vérifier l'identité, le dossier, le consentement et la disponibilité des produits sanguins",
+      "Vérifier le repérage du site de stomie s'il a pu être fait",
+      "Mettre une grande quantité de sérum à tiédir et vérifier une aspiration puissante, bocaux de rechange prêts",
+      "Préparer flacons ou écouvillons de bactériologie pour le prélèvement dès l'ouverture",
+      "Fixer le cadre de l'écarteur autostatique, jambières selon l'équipe",
+      "Préparer le sondage vésical et le réchauffement actif",
+      "Vérifier en salle les agrafeuses linéaires, leurs chargeurs et l'appareillage de stomie",
+      "Préparer la feuille de comptage et le pot d'anatomopathologie"
+    ],
+    "mat": [
+      ["Boîte de laparotomie", "1"],
+      ["Boîte d'instruments longs ou digestifs", "1"],
+      ["Écarteur autostatique à valves", "1"],
+      ["Champs abdominaux radio-opaques", "2 paquets de 5"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Flacons ou écouvillons de bactériologie", "2"],
+      ["Agrafeuse linéaire et chargeurs", "1, chargeurs selon l'équipe"],
+      ["Clamps digestifs", "2 à 4"],
+      ["Ligatures résorbables", "selon l'équipe"],
+      ["Fil de repérage non résorbable du moignon", "selon l'équipe"],
+      ["Sérum tiède de lavage", "plusieurs litres, selon le protocole"],
+      ["Drains et fil de fixation", "selon l'équipe"],
+      ["Fil aponévrotique", "2"],
+      ["Agrafes cutanées", "1"],
+      ["Fil résorbable fin pour la stomie", "2"],
+      ["Poche de stomie transparente", "1"]
+    ]
+  },
+  "retablissement-continuite-hartmann": {
+    "prep": [
+      "Vérifier l'identité, le dossier, le consentement et le bilan du moignon rectal (compte rendu initial, imagerie)",
+      "Demander la voie prévue (cœlioscopie ou laparotomie) et si une stomie de protection est envisagée",
+      "Monter les jambières avec leurs protections et garder l'accès au périnée",
+      "Prévoir l'occlusion de la stomie à la préparation cutanée (compresse et film adhésif ou suture)",
+      "Vérifier que les agrafeuses circulaires sont en salle dans les diamètres usuels",
+      "Tester la colonne de cœlioscopie si abord cœlioscopique, boîte de laparotomie en salle",
+      "Préparer le sondage vésical, la bougie rectale ou le rectoscope et le matériel du test d'étanchéité"
+    ],
+    "mat": [
+      ["Boîte de laparotomie ou de cœlioscopie selon la voie", "1"],
+      ["Trocarts et optique, ou écarteur autostatique", "selon la voie"],
+      ["Pinces d'Allis", "4"],
+      ["Écarteurs de Farabeuf", "2"],
+      ["Agrafeuse circulaire", "1, diamètre confirmé par le chirurgien"],
+      ["Fil monofilament pour la bourse", "1"],
+      ["Bougie rectale ou rectoscope", "1"],
+      ["Pince de thermofusion ou ciseaux coagulateurs", "1"],
+      ["Seringue, lubrifiant et clamp digestif souple", "1 de chaque"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Drain et fil de fixation", "selon l'équipe"],
+      ["Poche de stomie", "1 si stomie de protection"],
+      ["Fils aponévrotiques", "2"],
+      ["Fil ou agrafes cutanées", "1"],
+      ["Pansements", "2 à 4"]
+    ]
+  },
+  "proctectomie-coelio": {
+    "prep": [
+      "Vérifier l'identité, le dossier, le consentement, l'imagerie pelvienne et la disponibilité des produits sanguins",
+      "Vérifier le repérage préopératoire du site d'iléostomie",
+      "Monter les jambières réglables et renforcer les protections (tête de la fibula, mollets, sacrum, épaules)",
+      "Préparer épaulières ou matelas antidérapant pour le Trendelenburg marqué",
+      "Tester la colonne de cœlioscopie, l'insufflateur, l'évacuation des fumées et le générateur de thermofusion",
+      "Vérifier en salle l'agrafeuse linéaire articulée, les agrafeuses circulaires et l'écarteur anal",
+      "Préparer le sondage vésical et le réchauffement",
+      "Demander au laboratoire si la pièce est envoyée fraîche ou fixée, boîte de laparotomie en salle"
+    ],
+    "mat": [
+      ["Boîte de cœlioscopie", "1"],
+      ["Optique à vision oblique et câble de lumière", "1"],
+      ["Trocart de 12 mm pour agrafeuse", "1"],
+      ["Trocarts de 10 et 5 mm", "1 et 3"],
+      ["Pince de thermofusion ou dissecteur à ultrasons", "1"],
+      ["Pince à clips et chargeurs", "1"],
+      ["Écarteur cœlioscopique et lacs de traction", "1 de chaque"],
+      ["Agrafeuse linéaire articulée", "1"],
+      ["Chargeurs d'agrafeuse linéaire", "selon l'équipe"],
+      ["Agrafeuse circulaire", "1, diamètre confirmé par le chirurgien"],
+      ["Jupe de protection pariétale", "1"],
+      ["Écarteur anal et fils résorbables", "1 si anastomose colo-anale manuelle"],
+      ["Baguette de stomie et poche de stomie", "selon l'équipe"],
+      ["Drain et fil de fixation", "selon l'équipe"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Fils aponévrotiques, fil ou agrafes cutanées, pansements", "selon l'équipe"]
+    ]
+  },
+  "amputation-abdomino-perineale": {
+    "prep": [
+      "Vérifier l'identité, le dossier, le consentement, l'imagerie et la disponibilité des produits sanguins",
+      "Vérifier le repérage préopératoire du site de colostomie",
+      "Monter des jambières réglables permettant le passage en position de taille, protections renforcées",
+      "Préparer deux tables d'instruments (abdominale et périnéale) et deux feuilles de comptage",
+      "Tester la colonne de cœlioscopie ou fixer l'écarteur autostatique selon la voie",
+      "Préparer le sondage vésical et le réchauffement, mettre du sérum à tiédir",
+      "Prévoir un contenant de grande taille pour la pièce et le bon d'anatomopathologie"
+    ],
+    "mat": [
+      ["Boîte de cœlioscopie ou de laparotomie selon la voie", "1"],
+      ["Boîte d'instruments pour le temps périnéal", "1"],
+      ["Pince de thermofusion", "1"],
+      ["Pince à clips et chargeurs", "1"],
+      ["Valves pelviennes", "2"],
+      ["Agrafeuse linéaire et chargeur", "1"],
+      ["Écarteur autostatique périnéal", "1"],
+      ["Bistouri électrique", "2 (un par champ)"],
+      ["Fil pour la bourse anale", "1"],
+      ["Ligatures et fils résorbables", "selon l'équipe"],
+      ["Compresses radio-opaques", "2 paquets de 10 par champ"],
+      ["Drains pelviens et fil de fixation", "selon l'équipe"],
+      ["Fils résorbables de fermeture du périnée", "selon l'équipe"],
+      ["Fils aponévrotiques, fil ou agrafes cutanées", "selon l'équipe"],
+      ["Fil résorbable fin et poche de stomie", "2 fils, 1 poche"]
+    ]
+  },
+  "stomie-derivation": {
+    "prep": [
+      "Vérifier l'identité, le dossier et le consentement",
+      "Vérifier le marquage du site de stomie avant le champage et ne pas l'effacer à la préparation cutanée",
+      "Demander le type de stomie (colostomie ou iléostomie) et si un repérage cœlioscopique est prévu",
+      "Tester la colonne de cœlioscopie si elle est demandée",
+      "Vérifier le bistouri électrique et placer la plaque",
+      "Préparer l'appareillage : poche transparente, protecteur cutané, ciseaux de découpe"
+    ],
+    "mat": [
+      ["Boîte de petite chirurgie abdominale", "1"],
+      ["Écarteurs de Farabeuf", "2"],
+      ["Pince de Babcock", "1 à 2"],
+      ["Bistouri électrique", "1"],
+      ["Lacs", "1"],
+      ["Baguette de stomie ou sonde souple", "selon l'équipe"],
+      ["Optique et trocarts", "si repérage cœlioscopique"],
+      ["Compresses radio-opaques", "1 paquet de 10"],
+      ["Fil résorbable de fixation à l'aponévrose", "1"],
+      ["Fil résorbable fin pour la suture muco-cutanée", "2"],
+      ["Poche de stomie transparente", "1"],
+      ["Protecteur cutané", "1"]
+    ]
+  },
+  "fermeture-ileostomie": {
+    "prep": [
+      "Vérifier l'identité, le dossier, le consentement et le contrôle de l'anastomose protégée",
+      "Faire vider et nettoyer la stomie, puis prévoir son occlusion à la préparation cutanée",
+      "Demander le type d'anastomose (manuelle ou mécanique) et vérifier les agrafeuses en salle",
+      "Vérifier le bistouri électrique et l'aspiration",
+      "Préparer des gants et des instruments de rechange pour l'après temps septique",
+      "Préparer le pot d'anatomopathologie selon le protocole"
+    ],
+    "mat": [
+      ["Boîte de petite chirurgie abdominale", "1"],
+      ["Pinces d'Allis", "4"],
+      ["Écarteurs de Farabeuf", "2"],
+      ["Pince de Babcock", "1"],
+      ["Clamps digestifs souples", "2"],
+      ["Agrafeuse linéaire et chargeurs", "si anastomose mécanique"],
+      ["Fils résorbables pour l'anastomose", "selon l'équipe"],
+      ["Compresses radio-opaques", "1 à 2 paquets de 10"],
+      ["Fil aponévrotique", "1 à 2"],
+      ["Fil cutané", "1"],
+      ["Mèche ou pansement absorbant", "1"]
+    ]
+  },
+  "rectopexie-coelio": {
+    "prep": [
+      "Vérifier l'identité, le dossier et le consentement",
+      "Vérifier que la prothèse est en salle et préparer les étiquettes de traçabilité",
+      "Monter les jambières, bras le long du corps, accès au périnée conservé",
+      "Préparer épaulières ou matelas antidérapant pour le Trendelenburg marqué",
+      "Placer la colonne de cœlioscopie aux pieds du patient et la tester",
+      "Préparer le sondage vésical et la valve vaginale ou la bougie selon l'équipe",
+      "Demander le mode de fixation au promontoire (fil ou agrafeuse à attaches)"
+    ],
+    "mat": [
+      ["Boîte de cœlioscopie", "1"],
+      ["Optique à vision oblique et câble de lumière", "1"],
+      ["Trocart de 10 mm", "1 à 2"],
+      ["Trocart de 5 mm", "2 à 3"],
+      ["Ciseaux coagulateurs et câble", "1"],
+      ["Porte-aiguille cœlioscopique", "1 à 2"],
+      ["Prothèse à découper en bandelette", "1"],
+      ["Fils de fixation de la prothèse", "selon l'équipe"],
+      ["Fil non résorbable ou agrafeuse à attaches pour le promontoire", "selon l'équipe"],
+      ["Fil résorbable ou cranté pour le péritoine", "1"],
+      ["Valve vaginale ou bougie", "selon l'équipe"],
+      ["Compresses radio-opaques", "1 paquet de 10"],
+      ["Fil aponévrotique", "1"],
+      ["Fil ou colle cutanée et pansements", "1 et 4"]
+    ]
+  },
+  "gastrectomie-totale": {
+    "prep": [
+      "Vérifier l'identité, le dossier, le consentement, l'imagerie et la disponibilité des produits sanguins",
+      "Organiser l'examen extemporané et la cytologie péritonéale avec le laboratoire si prévus",
+      "Préparer le billot selon l'équipe et fixer l'écarteur à valves sous-costales sur la table",
+      "Demander le type d'anastomose et vérifier agrafeuses linéaires et circulaires en salle",
+      "Préparer le sondage vésical et le réchauffement, mettre du sérum à tiédir",
+      "Tester le générateur de thermofusion ou d'ultrasons",
+      "Préparer plusieurs pots étiquetables pour les groupes ganglionnaires",
+      "Rappeler à l'anesthésie le retrait de la sonde gastrique avant la section"
+    ],
+    "mat": [
+      ["Boîte de laparotomie", "1"],
+      ["Boîte d'instruments longs ou digestifs", "1"],
+      ["Écarteur autostatique à valves sous-costales", "1"],
+      ["Champs abdominaux radio-opaques", "2 paquets de 5"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Pince de thermofusion ou dissecteur à ultrasons", "1"],
+      ["Pince à clips et chargeurs", "1"],
+      ["Agrafeuse linéaire coupante et chargeurs", "1, chargeurs selon l'équipe"],
+      ["Agrafeuse circulaire", "selon l'équipe"],
+      ["Clamps digestifs", "2 à 4"],
+      ["Ligatures et fils résorbables", "selon l'équipe"],
+      ["Pots à prélèvement", "plusieurs en salle"],
+      ["Drains et fil de fixation", "selon l'équipe"],
+      ["Fil aponévrotique", "2"],
+      ["Fil ou agrafes cutanées et pansement", "1 de chaque"]
+    ]
+  },
+  "sleeve-gastrectomie": {
+    "prep": [
+      "Vérifier l'identité, le dossier, le consentement et la décision pluridisciplinaire",
+      "Vérifier que la table et ses accessoires supportent le poids du patient",
+      "Préparer appuis plantaires, sangles larges et appui-bras larges pour le proclive marqué",
+      "Renforcer la protection des points d'appui",
+      "Vérifier en salle les trocarts et instruments longs",
+      "Tester la colonne de cœlioscopie, l'insufflateur et le générateur de thermofusion",
+      "Vérifier le tube de calibration et les chargeurs d'agrafeuse en nombre suffisant",
+      "Rappeler à l'anesthésie le retrait des sondes œsogastriques avant l'agrafage"
+    ],
+    "mat": [
+      ["Boîte de cœlioscopie avec instruments longs", "1"],
+      ["Optique à vision oblique et câble de lumière", "1"],
+      ["Trocarts longs", "4 à 5"],
+      ["Écarteur à foie et bras de fixation", "1"],
+      ["Pince de thermofusion ou dissecteur à ultrasons", "1"],
+      ["Tube de calibration", "1"],
+      ["Agrafeuse linéaire coupante", "1"],
+      ["Chargeurs d'agrafeuse", "plusieurs, selon l'équipe"],
+      ["Renfort de ligne d'agrafes", "selon l'équipe"],
+      ["Pince à clips et chargeurs", "1"],
+      ["Seringue pour le test d'étanchéité", "selon l'équipe"],
+      ["Sac d'extraction", "selon l'équipe"],
+      ["Compresses radio-opaques", "1 à 2 paquets de 10"],
+      ["Passe-fil et fil aponévrotique", "selon l'équipe"],
+      ["Fil ou colle cutanée et pansements", "1 et 5"]
+    ]
+  },
+  "bypass-gastrique": {
+    "prep": [
+      "Vérifier l'identité, le dossier, le consentement et la décision pluridisciplinaire",
+      "Vérifier que la table et ses accessoires supportent le poids du patient",
+      "Préparer appuis plantaires, sangles larges et appui-bras larges pour le proclive marqué",
+      "Renforcer la protection des points d'appui : intervention longue",
+      "Vérifier en salle les trocarts et instruments longs et les porte-aiguilles cœlioscopiques",
+      "Tester la colonne de cœlioscopie, l'insufflateur et le générateur de thermofusion",
+      "Vérifier les agrafeuses et chargeurs en nombre suffisant et le tube de calibration",
+      "Convenir avec l'anesthésie du retrait des sondes avant l'agrafage et du test d'étanchéité"
+    ],
+    "mat": [
+      ["Boîte de cœlioscopie avec instruments longs", "1"],
+      ["Optique à vision oblique et câble de lumière", "1"],
+      ["Trocarts longs", "5"],
+      ["Écarteur à foie", "1"],
+      ["Pince de thermofusion", "1"],
+      ["Tube de calibration", "1"],
+      ["Agrafeuse linéaire coupante", "1"],
+      ["Chargeurs d'agrafeuse", "plusieurs, selon l'équipe"],
+      ["Agrafeuse circulaire", "selon l'équipe"],
+      ["Porte-aiguille cœlioscopique", "1 à 2"],
+      ["Fils résorbables ou crantés pour les anastomoses", "selon l'équipe"],
+      ["Fil non résorbable pour les brèches mésentériques", "1 à 2"],
+      ["Clamp digestif souple", "1"],
+      ["Compresses radio-opaques", "1 à 2 paquets de 10"],
+      ["Drain", "selon l'équipe"],
+      ["Fils aponévrotiques, fil ou colle cutanée, pansements", "selon l'équipe"]
+    ]
+  },
+  "fundoplicature-coelio": {
+    "prep": [
+      "Vérifier l'identité, le dossier, le consentement et le bilan (endoscopie, imagerie)",
+      "Installer jambes écartées avec appuis plantaires et sangles pour le proclive marqué",
+      "Placer la colonne de cœlioscopie à la tête ou à l'épaule gauche et la tester",
+      "Tester le générateur d'ultrasons ou de thermofusion",
+      "Vérifier l'écarteur à foie et les porte-aiguilles cœlioscopiques",
+      "Demander si une bougie de calibration est prévue et en convenir avec l'anesthésie",
+      "Placer une boîte de laparotomie en salle en cas de conversion"
+    ],
+    "mat": [
+      ["Boîte de cœlioscopie", "1"],
+      ["Optique à vision oblique et câble de lumière", "1"],
+      ["Trocart de 10 mm", "2"],
+      ["Trocart de 5 mm", "3"],
+      ["Écarteur à foie", "1"],
+      ["Dissecteur à ultrasons ou pince de thermofusion", "1"],
+      ["Lacs", "1"],
+      ["Porte-aiguille cœlioscopique", "1 à 2"],
+      ["Fils non résorbables pour les piliers et la valve", "selon l'équipe"],
+      ["Pousse-nœud", "selon l'équipe"],
+      ["Bougie de calibration", "selon l'équipe"],
+      ["Canule d'aspiration-lavage", "1"],
+      ["Compresses radio-opaques", "1 paquet de 10"],
+      ["Fil aponévrotique", "1"],
+      ["Fil ou colle cutanée et pansements", "1 et 5"]
+    ]
+  },
+  "ulcere-perfore-suture": {
+    "prep": [
+      "Vérifier l'identité, le dossier et le consentement malgré l'urgence",
+      "Demander la voie prévue (cœlioscopie ou laparotomie) et préparer la salle en conséquence",
+      "Tester la colonne de cœlioscopie ou fixer l'écarteur autostatique, boîte de laparotomie en salle",
+      "Mettre une grande quantité de sérum à tiédir et vérifier l'aspiration, bocaux de rechange prêts",
+      "Préparer le matériel de prélèvement bactériologique",
+      "Préparer un pot d'anatomopathologie pour d'éventuelles biopsies des berges",
+      "Vérifier la présence de la sonde gastrique avec l'anesthésie et préparer les sangles pour le proclive"
+    ],
+    "mat": [
+      ["Boîte de cœlioscopie ou de laparotomie selon la voie", "1"],
+      ["Optique, câble de lumière et trocarts", "si cœlioscopie"],
+      ["Écarteur à foie", "1"],
+      ["Canule d'aspiration-lavage et tubulure", "1"],
+      ["Sérum tiède de lavage", "plusieurs litres, selon le protocole"],
+      ["Seringue ou flacons de bactériologie", "1 à 2"],
+      ["Pince à biopsie ou ciseaux et pot à prélèvement", "1 si ulcère gastrique"],
+      ["Porte-aiguille (cœlioscopique si besoin)", "1"],
+      ["Fils résorbables pour la suture", "2"],
+      ["Compresses radio-opaques", "1 à 2 paquets de 10"],
+      ["Drain et fil de fixation", "selon l'équipe"],
+      ["Fils aponévrotiques", "1 à 2"],
+      ["Fil ou agrafes cutanées et pansements", "1 et 1 à 4"]
+    ]
+  },
+  "gastrostomie-chirurgicale": {
+    "prep": [
+      "Vérifier l'identité, le dossier et le consentement",
+      "Demander le geste prévu (gastrostomie ou jéjunostomie) et vérifier la sonde en salle : type, calibre, péremption",
+      "Renforcer la protection des points d'appui : patient souvent dénutri",
+      "Vérifier le bistouri électrique et l'aspiration",
+      "Préparer une seringue d'eau stérile pour tester puis gonfler le ballonnet",
+      "Préparer les étiquettes de traçabilité de la sonde"
+    ],
+    "mat": [
+      ["Boîte de petite chirurgie abdominale", "1"],
+      ["Écarteurs de Farabeuf", "2"],
+      ["Pinces de Babcock", "2"],
+      ["Pince de Kelly", "1"],
+      ["Bistouri électrique et aspiration", "1 de chaque"],
+      ["Sonde de gastrostomie ou de jéjunostomie", "1, une de secours en salle"],
+      ["Seringue d'eau stérile", "1"],
+      ["Fils résorbables pour les bourses et la fixation du viscère", "2 à 3"],
+      ["Compresses radio-opaques", "1 paquet de 10"],
+      ["Fil aponévrotique", "1"],
+      ["Fil cutané et fil de fixation de la sonde", "1 de chaque"],
+      ["Pansement", "1"]
+    ]
+  },
+  "occlusion-grele": {
+    "prep": [
+      "Vérifier l'identité, le dossier, le consentement et le scanner",
+      "Vérifier avec l'anesthésie la sonde gastrique en aspiration avant l'induction et l'aspiration de salle",
+      "Demander la voie prévue (laparotomie ou cœlioscopie) et préparer la salle en conséquence",
+      "Fixer l'écarteur autostatique ou tester la colonne de cœlioscopie",
+      "Mettre du sérum à chauffer pour les champs et le lavage",
+      "Préparer le sondage vésical et le réchauffement",
+      "Prévoir en salle agrafeuses linéaires, clamps digestifs et pot d'anatomopathologie en cas de résection"
+    ],
+    "mat": [
+      ["Boîte de laparotomie", "1"],
+      ["Écarteur autostatique à valves", "1"],
+      ["Trocarts et optique", "si cœlioscopie"],
+      ["Ciseaux de Metzenbaum et pinces atraumatiques", "dans la boîte"],
+      ["Champs abdominaux radio-opaques", "2 paquets de 5"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Sérum chaud et sérum tiède de lavage", "selon le protocole"],
+      ["Clamps digestifs", "2 à 4"],
+      ["Agrafeuses linéaires et chargeurs", "si résection, selon l'équipe"],
+      ["Ligatures et fils résorbables", "selon l'équipe"],
+      ["Fil aponévrotique", "2"],
+      ["Fil ou agrafes cutanées", "1"],
+      ["Pansement", "1"]
+    ]
+  },
+  "laparotomie-peritonite": {
+    "prep": [
+      "Vérifier l'identité, le dossier, le consentement, le scanner et la disponibilité des produits sanguins",
+      "Demander la cause suspectée et si des jambières sont nécessaires (origine colique ou pelvienne)",
+      "Mettre une grande quantité de sérum à tiédir et vérifier l'aspiration, bocaux de rechange prêts",
+      "Préparer seringue, flacons ou écouvillons de bactériologie pour le prélèvement dès l'ouverture",
+      "Fixer le cadre de l'écarteur autostatique sur la table",
+      "Préparer le réchauffement actif et le sondage vésical",
+      "Anticiper en salle agrafeuses, clamps digestifs, matériel de stomie et drains",
+      "Préparer la feuille de comptage malgré l'urgence"
+    ],
+    "mat": [
+      ["Boîte de laparotomie", "1"],
+      ["Boîte d'instruments longs ou digestifs", "1"],
+      ["Écarteur autostatique à valves", "1"],
+      ["Champs abdominaux radio-opaques", "2 paquets de 5"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Seringue, flacons ou écouvillons de bactériologie", "2"],
+      ["Sérum tiède de lavage", "plusieurs litres, selon le protocole"],
+      ["Clamps digestifs", "2 à 4"],
+      ["Agrafeuses et chargeurs", "en salle, selon le geste"],
+      ["Ligatures et fils résorbables", "selon l'équipe"],
+      ["Poche de stomie et fil résorbable fin", "si stomie"],
+      ["Drains et fil de fixation", "selon l'équipe"],
+      ["Fil aponévrotique à résorption lente", "2"],
+      ["Agrafes cutanées", "1"],
+      ["Pansement absorbant", "1"]
+    ]
+  },
+  "coelioscopie-exploratrice": {
+    "prep": [
+      "Vérifier l'identité, le dossier, le consentement et l'imagerie",
+      "Demander les prélèvements prévus : bactériologie, cytologie, biopsies, examen extemporané",
+      "Tester la colonne de cœlioscopie mobile et l'insufflateur",
+      "Préparer sangles et protections : table inclinée dans toutes les directions",
+      "Installer jambes écartées chez la femme si un geste pelvien est possible",
+      "Préparer plusieurs pots et étiquettes pour identifier chaque prélèvement par son siège",
+      "Placer une boîte de laparotomie en salle"
+    ],
+    "mat": [
+      ["Boîte de cœlioscopie", "1"],
+      ["Optique et câble de lumière", "1"],
+      ["Tuyau d'insufflation", "1"],
+      ["Trocart de 10 mm", "1"],
+      ["Trocart de 5 mm", "2"],
+      ["Pinces atraumatiques et palpateur", "2 et 1"],
+      ["Canule d'aspiration-lavage", "1"],
+      ["Pince à biopsie et ciseaux", "1 de chaque"],
+      ["Seringue pour le liquide péritonéal", "1"],
+      ["Pots à prélèvement", "plusieurs en salle"],
+      ["Sac d'extraction", "1"],
+      ["Compresses radio-opaques", "1 paquet de 10"],
+      ["Fil aponévrotique", "1"],
+      ["Fil ou colle cutanée et pansements", "1 et 3"]
+    ]
+  },
+  "hepatectomie": {
+    "prep": [
+      "Vérifier l'identité, le dossier, le consentement, l'imagerie hépatique affichée et la disponibilité des produits sanguins",
+      "Tester l'échographe peropératoire et préparer la sonde avec sa housse stérile",
+      "Tester le dissecteur ultrasonique, la pince bipolaire et le générateur de thermofusion",
+      "Monter une aspiration double et le récupérateur de sang selon le protocole",
+      "Préparer le billot selon l'équipe et fixer l'écarteur autostatique sous-costal",
+      "Préparer le réchauffement actif et le sondage vésical",
+      "Vérifier en salle la boîte vasculaire, les fils vasculaires et les agents hémostatiques",
+      "Préparer de quoi noter les heures de clampage et de déclampage"
+    ],
+    "mat": [
+      ["Boîte de laparotomie", "1"],
+      ["Boîte d'instruments longs", "1"],
+      ["Boîte vasculaire (clamps atraumatiques)", "1"],
+      ["Écarteur autostatique sous-costal à valves", "1"],
+      ["Sonde d'échographie et housse stérile", "1"],
+      ["Lacs et tourniquet", "2 lacs, 1 tourniquet"],
+      ["Dissecteur ultrasonique ou pince de Kelly", "1"],
+      ["Pince bipolaire et pince de thermofusion", "1 de chaque"],
+      ["Pince à clips et chargeurs", "2 tailles, recharges en salle"],
+      ["Agrafeuse vasculaire et chargeurs", "selon l'équipe"],
+      ["Fils monofilaments vasculaires et ligatures fines", "selon l'équipe"],
+      ["Agents hémostatiques locaux", "selon l'équipe"],
+      ["Champs abdominaux radio-opaques", "2 paquets de 5"],
+      ["Compresses radio-opaques", "3 paquets de 10"],
+      ["Drain et fil de fixation", "selon l'équipe"],
+      ["Fils aponévrotiques, fil ou agrafes cutanées, pansement", "selon l'équipe"]
+    ]
+  },
+  "duodenopancreatectomie-cephalique": {
+    "prep": [
+      "Vérifier l'identité, le dossier, le consentement, l'imagerie et la disponibilité des produits sanguins",
+      "Organiser avec le laboratoire le circuit d'examen extemporané avant le début",
+      "Préparer le billot selon l'équipe et fixer l'écarteur autostatique à valves",
+      "Renforcer la protection des points d'appui et installer le réchauffement actif : intervention très longue",
+      "Préparer le sondage vésical",
+      "Vérifier en salle agrafeuses linéaires, boîte vasculaire et fils monofilaments fins",
+      "Tester le générateur de thermofusion",
+      "Préparer pots, flacon de bactériologie pour la bile et fils de repérage de la pièce"
+    ],
+    "mat": [
+      ["Boîte de laparotomie", "1"],
+      ["Boîte d'instruments longs et fins", "1"],
+      ["Boîte vasculaire", "1 en salle"],
+      ["Écarteur autostatique à valves", "1"],
+      ["Lacs", "3 à 4"],
+      ["Clamps de type bulldog", "2"],
+      ["Pince à clips et chargeurs", "2 tailles, recharges en salle"],
+      ["Pince de thermofusion", "1"],
+      ["Agrafeuses linéaires coupantes et chargeurs", "selon l'équipe"],
+      ["Fils monofilaments fins et porte-aiguille fin", "selon l'équipe"],
+      ["Fils résorbables fins et digestifs", "selon l'équipe"],
+      ["Drain tuteur pancréatique", "selon l'équipe"],
+      ["Champs abdominaux radio-opaques", "2 paquets de 5"],
+      ["Compresses radio-opaques", "3 paquets de 10"],
+      ["Drains et fil de fixation", "2, selon l'équipe"],
+      ["Fils aponévrotiques, fil ou agrafes cutanées, pansement", "selon l'équipe"]
+    ]
+  },
+  "pancreatectomie-gauche": {
+    "prep": [
+      "Vérifier l'identité, le dossier, le consentement, l'imagerie et la disponibilité des produits sanguins",
+      "Vérifier au dossier les vaccinations si une splénectomie est prévue, selon le protocole",
+      "Demander la voie prévue et préparer jambes écartées, appuis plantaires et sangles pour le proclive",
+      "Tester la colonne de cœlioscopie, l'insufflateur et le générateur de thermofusion",
+      "Vérifier en salle l'agrafeuse linéaire et les chargeurs adaptés à l'épaisseur du pancréas",
+      "Placer en salle la boîte de laparotomie et le matériel vasculaire",
+      "Préparer le sondage vésical et le réchauffement",
+      "Préparer un sac d'extraction de grande taille et le pot d'anatomopathologie"
+    ],
+    "mat": [
+      ["Boîte de cœlioscopie ou de laparotomie selon la voie", "1"],
+      ["Optique et câble de lumière", "1"],
+      ["Trocart de 12 mm pour agrafeuse", "1"],
+      ["Trocarts de 10 et 5 mm", "1 et 2 à 3"],
+      ["Pince de thermofusion ou dissecteur à ultrasons", "1"],
+      ["Lacs", "1 à 2"],
+      ["Pince à clips et chargeurs", "1, recharges en salle"],
+      ["Agrafeuse linéaire et chargeurs", "1, chargeurs selon l'équipe"],
+      ["Agrafeuse ou chargeur vasculaire", "selon l'équipe"],
+      ["Canule d'aspiration-lavage", "1"],
+      ["Compresses cœlioscopiques radio-opaques", "1 paquet, comptées"],
+      ["Sac d'extraction de grande taille", "1"],
+      ["Drain et fil de fixation", "1"],
+      ["Fils aponévrotiques", "2"],
+      ["Fil ou agrafes cutanées et pansements", "1 et 4"]
+    ]
+  },
+  "splenectomie-coelio": {
+    "prep": [
+      "Vérifier l'identité, le dossier, le consentement et la disponibilité des produits sanguins et des plaquettes",
+      "Préparer le décubitus latéral droit : appuis antérieur et postérieur, appui-bras, coussin entre les jambes, billot",
+      "Préparer les protections (creux axillaire, tête de la fibula, malléoles) et les sangles pour le proclive",
+      "Tester la colonne de cœlioscopie, l'insufflateur et le générateur de thermofusion",
+      "Vérifier en salle l'agrafeuse linéaire et les chargeurs vasculaires",
+      "Placer en salle la boîte de laparotomie et le matériel vasculaire",
+      "Préparer un sac d'extraction résistant de grande taille et le pot d'anatomopathologie"
+    ],
+    "mat": [
+      ["Boîte de cœlioscopie", "1"],
+      ["Optique à vision oblique et câble de lumière", "1"],
+      ["Trocart de 12 mm pour agrafeuse", "1"],
+      ["Trocarts de 10 et 5 mm", "1 et 2"],
+      ["Pince de thermofusion ou dissecteur à ultrasons", "1"],
+      ["Agrafeuse linéaire", "1"],
+      ["Chargeurs vasculaires", "2, recharges en salle"],
+      ["Pince à clips et chargeurs", "1"],
+      ["Canule d'aspiration-lavage", "1"],
+      ["Compresses cœlioscopiques radio-opaques", "1 paquet, comptées"],
+      ["Sac d'extraction résistant de grande taille", "1"],
+      ["Pince à anneaux", "1"],
+      ["Drain", "selon l'équipe"],
+      ["Fils aponévrotiques", "1 à 2"],
+      ["Fil ou colle cutanée et pansements", "1 et 4"]
+    ]
+  },
+  "oesophagectomie-lewis-santy": {
+    "prep": [
+      "Vérifier l'identité, le dossier, le consentement, l'imagerie et la disponibilité des produits sanguins",
+      "Préparer les deux installations : décubitus dorsal, puis décubitus latéral gauche avec appuis, appui-bras, coussin et billot",
+      "Prévoir deux champages, deux préparations de table et deux feuilles de comptage",
+      "Vérifier avec l'anesthésie l'intubation sélective pour l'exclusion pulmonaire",
+      "Fixer l'écarteur autostatique ou tester la colonne de cœlioscopie pour le temps abdominal",
+      "Vérifier en salle agrafeuses linéaires, agrafeuse circulaire, écarteur de thoracotomie et sonde de jéjunostomie",
+      "Préparer les drains thoraciques et le système de recueil",
+      "Organiser l'examen extemporané et préparer les pots pour les groupes ganglionnaires"
+    ],
+    "mat": [
+      ["Boîte de laparotomie ou de cœlioscopie", "1"],
+      ["Boîte de thoracotomie avec écarteur", "1"],
+      ["Boîte d'instruments longs", "1"],
+      ["Écarteur autostatique abdominal ou trocarts et optique", "selon la voie"],
+      ["Pince de thermofusion ou dissecteur à ultrasons", "1"],
+      ["Pince à clips et chargeurs", "1, recharges en salle"],
+      ["Agrafeuse linéaire et chargeurs", "1, plusieurs chargeurs selon l'équipe"],
+      ["Agrafeuse circulaire", "selon l'équipe"],
+      ["Sonde de jéjunostomie", "selon l'équipe"],
+      ["Lacs et pots à prélèvement", "2 lacs, pots en salle"],
+      ["Champs abdominaux radio-opaques", "2 paquets de 5 par temps"],
+      ["Compresses radio-opaques", "2 paquets de 10 par temps"],
+      ["Drains thoraciques et système de recueil", "2 drains, 1 système"],
+      ["Fils de rapprochement costal", "selon l'équipe"],
+      ["Fils aponévrotiques et fils résorbables de fermeture", "selon l'équipe"],
+      ["Agrafes cutanées et pansements", "2 agrafeuses, 2 à 3 pansements"]
+    ]
+  },
+  "hemorroidectomie": {
+    "prep": [
+      "Vérifier l'identité, le dossier et le consentement",
+      "Demander la position prévue (taille ou ventrale) et monter les jambières avec leurs protections",
+      "Orienter l'éclairage sur le périnée, prévoir le tabouret de l'opérateur et la table à sa portée",
+      "Vérifier le bistouri électrique et placer la plaque",
+      "Faire prescrire la solution d'infiltration et la faire vérifier avant de la servir",
+      "Préparer les pots d'anatomopathologie, un par paquet si demandé"
+    ],
+    "mat": [
+      ["Boîte de proctologie", "1"],
+      ["Écarteur anal", "1"],
+      ["Pinces de Kocher ou d'Allis", "3 à 6"],
+      ["Bistouri électrique", "1"],
+      ["Lubrifiant stérile", "1"],
+      ["Seringue et aiguille d'infiltration", "1 de chaque"],
+      ["Fil résorbable serti pour les pédicules", "3"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Pots à prélèvement", "1 à 3"],
+      ["Pansement gras ou mèche hémostatique", "selon l'équipe"],
+      ["Slip filet", "1"]
+    ]
+  },
+  "fistule-anale": {
+    "prep": [
+      "Vérifier l'identité, le dossier, le consentement et l'imagerie périnéale si elle existe",
+      "Demander la position prévue et monter les jambières avec leurs protections",
+      "Orienter l'éclairage sur le périnée et prévoir le tabouret de l'opérateur",
+      "Vérifier le bistouri électrique et placer la plaque",
+      "Demander le produit de repérage du trajet (air, colorant ou autre) et le préparer",
+      "Préparer pots et écouvillon pour les prélèvements"
+    ],
+    "mat": [
+      ["Boîte de proctologie", "1"],
+      ["Écarteur anal", "1"],
+      ["Stylets malléables", "1 jeu"],
+      ["Cathéter court et seringue", "1 de chaque"],
+      ["Bistouri électrique", "1"],
+      ["Pinces d'Allis", "2"],
+      ["Curette", "1"],
+      ["Lacs élastique ou fil souple pour séton", "1 à 2"],
+      ["Fil de fixation du séton", "1"],
+      ["Lubrifiant stérile", "1"],
+      ["Compresses radio-opaques", "1 à 2 paquets de 10"],
+      ["Pot à prélèvement ou écouvillon", "1"],
+      ["Pansement gras et slip filet", "1 de chaque"]
+    ]
+  },
+  "fissurectomie-anale": {
+    "prep": [
+      "Vérifier l'identité, le dossier et le consentement",
+      "Demander la position prévue et monter les jambières avec leurs protections",
+      "Orienter l'éclairage sur le périnée et prévoir le tabouret de l'opérateur",
+      "Vérifier le bistouri électrique avec une pointe fine et placer la plaque",
+      "Faire prescrire la solution d'infiltration et la faire vérifier avant de la servir",
+      "Demander si un geste associé est prévu (anoplastie, sphinctérotomie) et préparer le pot d'anatomopathologie"
+    ],
+    "mat": [
+      ["Boîte de proctologie", "1"],
+      ["Écarteur anal", "1"],
+      ["Bistouri électrique à pointe fine", "1"],
+      ["Pinces d'Allis", "2"],
+      ["Lubrifiant stérile", "1"],
+      ["Seringue et aiguille d'infiltration", "1 de chaque"],
+      ["Fil résorbable fin", "1 à 2 si geste associé"],
+      ["Compresses radio-opaques", "1 paquet de 10"],
+      ["Pot à prélèvement", "1"],
+      ["Pansement gras", "1"],
+      ["Slip filet", "1"]
+    ]
+  },
+  "abces-marge-anale": {
+    "prep": [
+      "Vérifier l'identité, le dossier et le consentement malgré l'urgence",
+      "Demander la position prévue et monter les jambières avec leurs protections",
+      "Orienter l'éclairage et vérifier l'aspiration",
+      "Vérifier le bistouri électrique et placer la plaque",
+      "Préparer seringue ou écouvillon et le bon de bactériologie",
+      "Préparer le sérum et l'antiseptique de lavage selon le protocole"
+    ],
+    "mat": [
+      ["Boîte de proctologie ou de petite chirurgie", "1"],
+      ["Écarteur anal", "1"],
+      ["Bistouri électrique et aspiration", "1 de chaque"],
+      ["Pince de Kelly", "1"],
+      ["Curette", "1"],
+      ["Stylet malléable", "1"],
+      ["Seringue ou écouvillon de bactériologie", "1"],
+      ["Lacs élastique pour séton", "selon l'équipe"],
+      ["Sérum de lavage", "selon le protocole"],
+      ["Compresses radio-opaques", "1 à 2 paquets de 10"],
+      ["Mèche ou lame de drainage", "selon l'équipe"],
+      ["Pansement absorbant et slip filet", "1 de chaque"]
+    ]
+  },
+  "sinus-pilonidal": {
+    "prep": [
+      "Vérifier l'identité, le dossier et le consentement",
+      "Préparer le décubitus ventral : coussins sous le thorax et les crêtes iliaques, billot sous le bassin, protections du visage, des genoux et des orteils",
+      "Organiser le retournement en équipe avec l'anesthésie",
+      "Préparer les bandes adhésives pour écarter les fesses et la dépilation selon le protocole",
+      "Vérifier le bistouri électrique et placer la plaque",
+      "Demander si la plaie est laissée ouverte ou fermée (drain aspiratif, lambeau) et si un colorant de repérage est prévu",
+      "Préparer le pot d'anatomopathologie"
+    ],
+    "mat": [
+      ["Boîte de petite chirurgie", "1"],
+      ["Écarteurs de Farabeuf", "2"],
+      ["Pinces d'Allis", "2"],
+      ["Bistouri électrique", "1"],
+      ["Stylet", "1"],
+      ["Cathéter court et seringue de colorant", "selon l'équipe"],
+      ["Bandes adhésives larges", "2"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Ligatures fines", "selon l'équipe"],
+      ["Fils résorbables et fil cutané", "si fermeture, selon l'équipe"],
+      ["Drain aspiratif", "si fermeture ou lambeau"],
+      ["Mèche d'alginate ou pansement gras", "1 à 2"],
+      ["Pansement absorbant", "1"]
+    ]
+  }
+}

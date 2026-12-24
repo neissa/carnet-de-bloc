@@ -1,0 +1,293 @@
+{
+  "appendicectomie-coelio": {
+    "prep": [
+      "Tester la colonne de cœlioscopie (placée à droite du patient), l'insufflateur et la source de lumière",
+      "Régler la pression d'insufflation et réchauffer l'optique",
+      "Vérifier que la vessie est vide : miction préopératoire ou sondage selon le protocole",
+      "Installer le bras gauche le long du corps, sangles et appuis pour le Trendelenburg et le roulis",
+      "Poser la plaque de bistouri électrique",
+      "Faire préciser le mode de ligature de la base : nœud préformé ou agrafeuse",
+      "Monter l'aspiration-lavage et préparer le sérum tiède",
+      "Faire le comptage initial"
+    ],
+    "mat": [
+      ["Boîte de cœlioscopie", "1"],
+      ["Optique, câble de lumière et tuyau d'insufflation", "1"],
+      ["Lame de bistouri n° 11", "1"],
+      ["Écarteurs de Farabeuf", "2"],
+      ["Trocart de 10-12 mm", "1"],
+      ["Trocarts de 5 mm", "2"],
+      ["Pince fenestrée atraumatique", "2"],
+      ["Pince bipolaire ou crochet coagulateur, avec câble", "1"],
+      ["Ciseaux de cœlioscopie", "1"],
+      ["Ligatures à nœud préformé", "2 ou 3"],
+      ["Agrafeuse et recharge", "selon l'équipe"],
+      ["Canule et tubulure d'aspiration-lavage", "1"],
+      ["Sac d'extraction", "1"],
+      ["Écouvillon ou pot pour bactériologie", "1 à disposition"],
+      ["Fil résorbable pour l'aponévrose", "1"],
+      ["Fil ou colle cutanée, pansements", "1"]
+    ]
+  },
+  "rtup": {
+    "prep": [
+      "Faire préciser le courant utilisé, monopolaire ou bipolaire",
+      "Préparer le liquide d'irrigation adapté au courant et suspendre les poches en hauteur",
+      "Tester la colonne vidéo et le générateur",
+      "Installer en position de la taille, protéger le col de la fibule",
+      "Poser la plaque de bistouri si le courant est monopolaire",
+      "Placer le sac collecteur sous le siège",
+      "Organiser le relevé des entrées et sorties d'irrigation et de l'heure de début de résection",
+      "Préparer la sonde à 3 voies et les poches de lavage continu"
+    ],
+    "mat": [
+      ["Boîte de résection endoscopique (résecteur et gaine)", "1"],
+      ["Optique 30°", "1"],
+      ["Câble de lumière et caméra avec housse stérile", "1"],
+      ["Anse de résection", "1, plus 1 en réserve"],
+      ["Anse ou boule de coagulation", "1"],
+      ["Câble du générateur", "1"],
+      ["Gel lubrifiant stérile", "1"],
+      ["Tubulure d'irrigation", "1"],
+      ["Poches de liquide d'irrigation", "selon l'équipe"],
+      ["Poire d'Ellik ou seringue à embout conique", "1"],
+      ["Set de champs d'urologie avec sac collecteur", "1"],
+      ["Sonde vésicale à 3 voies", "1"],
+      ["Seringue pour le ballonnet", "1"],
+      ["Poches de lavage et tubulure", "selon le protocole"],
+      ["Poche collectrice", "1"],
+      ["Pot pour anatomopathologie (copeaux)", "1"]
+    ]
+  },
+  "hysterectomie-coelio": {
+    "prep": [
+      "Tester la colonne de cœlioscopie, l'insufflateur et le générateur (bipolaire ou thermofusion)",
+      "Installer en position gynécologique basse, fesses au bord de la table",
+      "Placer les bras le long du corps, matelas antidérapant ou épaulières pour le Trendelenburg",
+      "Poser la sonde vésicale",
+      "Préparer la table du temps vaginal avec le manipulateur utérin",
+      "Prévoir de quoi obturer le vagin à l'ouverture de la colpotomie",
+      "Faire le comptage initial, compresses vaginales comprises"
+    ],
+    "mat": [
+      ["Boîte de cœlioscopie gynécologique", "1"],
+      ["Optique, câble de lumière et tuyau d'insufflation", "1"],
+      ["Valves vaginales", "2"],
+      ["Pince de Pozzi", "1"],
+      ["Bougies de Hegar", "1 jeu"],
+      ["Manipulateur utérin", "1"],
+      ["Trocart optique ombilical", "1"],
+      ["Trocarts opérateurs", "2 ou 3"],
+      ["Pince bipolaire ou de thermofusion", "1"],
+      ["Ciseaux et crochet monopolaire, avec câble", "1"],
+      ["Pince fenestrée", "2"],
+      ["Porte-aiguille de cœlioscopie", "1"],
+      ["Fil résorbable pour le vagin", "2"],
+      ["Canule et tubulure d'aspiration-lavage", "1"],
+      ["Compresses radio-opaques", "1 paquet de 10"],
+      ["Fil pour l'aponévrose et la peau, pansements", "1"]
+    ]
+  },
+  "cesarienne": {
+    "prep": [
+      "Vérifier la table de réanimation du nouveau-né et la présence de la sage-femme ou du pédiatre",
+      "Incliner la table sur la gauche jusqu'à l'extraction",
+      "Poser ou vérifier la sonde vésicale",
+      "Poser la plaque de bistouri électrique",
+      "Brancher et tester l'aspiration avant l'hystérotomie",
+      "Préparer le champ pour l'enfant et les prélèvements au cordon s'ils sont demandés",
+      "Faire le comptage initial des compresses et des champs abdominaux"
+    ],
+    "mat": [
+      ["Boîte de césarienne", "1"],
+      ["Set de champs de césarienne avec poche de recueil", "1"],
+      ["Lame de bistouri n° 23", "2"],
+      ["Manche de bistouri électrique et plaque", "1"],
+      ["Tuyau et canule d'aspiration", "1"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Champs abdominaux radio-opaques", "1 paquet de 5"],
+      ["Champ stérile pour l'enfant", "1"],
+      ["Seringues pour prélèvements au cordon", "selon le protocole"],
+      ["Cupule", "1"],
+      ["Fil résorbable pour l'utérus", "2"],
+      ["Fil résorbable pour l'aponévrose", "1"],
+      ["Fil ou agrafeuse cutanée", "1"],
+      ["Sonde vésicale avec poche", "1"],
+      ["Pansement", "1"]
+    ]
+  },
+  "pth-posterieure": {
+    "prep": [
+      "Vérifier le côté à opérer au dossier, sur le patient et sur l'imagerie",
+      "Vérifier que l'ancillaire est complet et que les implants de toutes les tailles sont en salle",
+      "Faire préciser si la tige est cimentée ou non",
+      "Préparer les appuis pubien et sacré, le billot axillaire et l'appui du bras",
+      "Protéger les appuis du côté déclive : tête de la fibule, malléole, genou",
+      "Tester le moteur et la scie oscillante",
+      "Faire préciser le devenir de la tête fémorale",
+      "Préparer la traçabilité des implants (étiquettes au dossier)"
+    ],
+    "mat": [
+      ["Boîte d'instruments de hanche", "1"],
+      ["Ancillaire de la prothèse (fraises, râpes, essais)", "1 complet"],
+      ["Écarteur autostatique et écarteurs de Hohmann", "1 jeu"],
+      ["Moteur et scie oscillante", "1"],
+      ["Lame de scie", "1"],
+      ["Extracteur de tête (tire-bouchon)", "1"],
+      ["Cupule et insert définitifs", "1 de chaque taille en salle"],
+      ["Tige fémorale définitive", "1 de chaque taille en salle"],
+      ["Tête prothétique", "1 de chaque taille en salle"],
+      ["Ciment et matériel de cimentation", "selon l'équipe"],
+      ["Système de lavage", "1"],
+      ["Manche de bistouri électrique et aspiration", "1"],
+      ["Compresses radio-opaques", "3 paquets de 10"],
+      ["Fils pour la fermeture plan par plan", "selon l'équipe"],
+      ["Drain", "selon l'équipe"],
+      ["Pansement", "1"]
+    ]
+  },
+  "hernie-discale-lombaire": {
+    "prep": [
+      "Vérifier le niveau et le côté au dossier et sur l'imagerie affichée en salle",
+      "Préparer le cadre ou les coussins de décubitus ventral et la têtière",
+      "Protéger les yeux et les appuis : thorax, crêtes iliaques, genoux",
+      "Installer l'amplificateur de brillance et distribuer les tabliers plombés",
+      "Régler le microscope et le housser, ou préparer les loupes",
+      "Tester le générateur de la pince bipolaire",
+      "Faire le comptage initial, cotonoïdes compris"
+    ],
+    "mat": [
+      ["Boîte de rachis lombaire", "1"],
+      ["Repère métallique (aiguille)", "1"],
+      ["Housse stérile d'amplificateur de brillance", "1"],
+      ["Housse stérile de microscope", "1"],
+      ["Lames de bistouri (peau, n° 11 ou n° 15)", "2"],
+      ["Rugine", "1"],
+      ["Écarteur autostatique", "1"],
+      ["Pinces de Kerrison", "1 jeu"],
+      ["Écarteur à racine et dissecteur", "1"],
+      ["Pinces à disque", "1 jeu"],
+      ["Pince bipolaire et câble", "1"],
+      ["Cotonoïdes", "1 paquet de 10"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Fils pour la fermeture plan par plan", "selon l'équipe"],
+      ["Pot pour anatomopathologie", "selon la demande"],
+      ["Pansement", "1"]
+    ]
+  },
+  "thyroidectomie-totale": {
+    "prep": [
+      "Faire préciser si un neuromonitoring du nerf récurrent est prévu",
+      "Vérifier avec l'anesthésie la sonde d'intubation à électrodes et tester le moniteur",
+      "Préparer le billot sous les épaules et le rond de tête",
+      "Installer les bras le long du corps, léger proclive",
+      "Poser la plaque de bistouri électrique, tester la bipolaire fine",
+      "Faire préciser le mode d'hémostase : ligatures, clips ou thermofusion",
+      "Préparer le fil repère et le pot pour orienter la pièce",
+      "Faire le comptage initial"
+    ],
+    "mat": [
+      ["Boîte de thyroïde", "1"],
+      ["Lame de bistouri froid", "1"],
+      ["Manche de bistouri électrique et plaque", "1"],
+      ["Écarteurs de Farabeuf", "2"],
+      ["Écarteur autostatique", "1"],
+      ["Dissecteur", "1"],
+      ["Pince bipolaire fine et câble", "1"],
+      ["Ligatures", "selon l'équipe"],
+      ["Clips ou pince de thermofusion", "selon l'équipe"],
+      ["Sonde de stimulation du neuromonitoring", "1 si monitorage"],
+      ["Tampons montés", "1 paquet"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Drain", "selon l'équipe"],
+      ["Fils de fermeture", "selon l'équipe"],
+      ["Pot pour anatomopathologie et fil repère", "1"],
+      ["Pansement", "1"]
+    ]
+  },
+  "pontage-aorto-coronarien": {
+    "prep": [
+      "Vérifier avec le perfusionniste que la CEC est prête",
+      "Tester la scie sternale",
+      "Poser les plaques de défibrillation externes et la sonde vésicale",
+      "Installer les jambes en légère abduction et rotation externe pour le prélèvement saphène",
+      "Préparer un champ large, du menton aux pieds",
+      "Préparer la table de prélèvement et la solution de conservation des greffons",
+      "Vérifier la disponibilité des produits sanguins",
+      "Préparer les feuilles de relevé des heures de clampage et de déclampage",
+      "Faire le comptage initial : compresses, aiguilles, bulldogs, lacs"
+    ],
+    "mat": [
+      ["Boîte de chirurgie cardiaque", "1"],
+      ["Boîte de micro-instruments coronaires", "1"],
+      ["Scie sternale et lame", "1"],
+      ["Cire à os", "1"],
+      ["Écarteur sternal et écarteur à mammaire", "1 de chaque"],
+      ["Clips", "selon l'équipe"],
+      ["Canules aortique, veineuse et de cardioplégie", "1 de chaque"],
+      ["Tourniquets et fils pour les bourses", "selon l'équipe"],
+      ["Clamp aortique et clamp latéral", "1 de chaque"],
+      ["Lame de bistouri n° 11", "2"],
+      ["Emporte-pièce aortique", "1"],
+      ["Fils monofilament très fins", "selon l'équipe"],
+      ["Drains thoraciques", "2"],
+      ["Électrodes épicardiques", "2"],
+      ["Fils d'acier", "selon l'équipe"],
+      ["Compresses radio-opaques", "selon l'équipe"]
+    ]
+  },
+  "endarteriectomie-carotidienne": {
+    "prep": [
+      "Vérifier le côté au dossier et sur l'imagerie",
+      "Faire préciser le mode de surveillance neurologique : patient éveillé ou monitorage",
+      "Préparer le billot sous les épaules, tête en extension tournée du côté opposé",
+      "Installer le bras du côté opéré le long du corps, léger proclive",
+      "Faire préciser si un patch est prévu et le mettre en salle",
+      "Mettre le shunt prêt sur la table",
+      "Préparer la cupule de sérum hépariné selon le protocole",
+      "Faire le comptage initial, bulldogs et lacs compris"
+    ],
+    "mat": [
+      ["Boîte de chirurgie vasculaire", "1"],
+      ["Écarteur autostatique", "1"],
+      ["Dissecteur et ciseaux de Metzenbaum", "1"],
+      ["Lacs", "3"],
+      ["Clamps vasculaires", "1 jeu"],
+      ["Bulldogs", "2"],
+      ["Lame de bistouri froid et lame n° 11", "1 de chaque"],
+      ["Ciseaux de Potts", "1"],
+      ["Spatule à endartériectomie", "1"],
+      ["Shunt carotidien", "1 sur table"],
+      ["Patch vasculaire", "selon l'équipe"],
+      ["Seringue et cupule de sérum hépariné", "1"],
+      ["Fil monofilament fin", "2"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Drain", "1"],
+      ["Fils de fermeture et pansement", "1"]
+    ]
+  },
+  "hernie-inguinale-enfant": {
+    "prep": [
+      "Vérifier le côté avec le dossier et l'autorisation d'opérer des titulaires de l'autorité parentale",
+      "Réchauffer la salle et mettre en marche le matelas chauffant",
+      "Poser une plaque de bistouri de taille pédiatrique",
+      "Préparer l'instrumentation fine adaptée à l'âge de l'enfant",
+      "Régler l'éclairage sur la région inguinale",
+      "Faire le comptage initial"
+    ],
+    "mat": [
+      ["Boîte de chirurgie pédiatrique fine", "1"],
+      ["Lame de bistouri n° 15", "1"],
+      ["Plaque de bistouri pédiatrique et manche", "1"],
+      ["Petits écarteurs de Farabeuf", "2"],
+      ["Ciseaux fins", "1"],
+      ["Pinces à disséquer fines sans griffes", "2"],
+      ["Pinces mosquito", "4"],
+      ["Porte-aiguille fin", "1"],
+      ["Fil résorbable pour la ligature du sac", "1"],
+      ["Fil résorbable pour la fermeture", "2"],
+      ["Compresses radio-opaques", "1 paquet de 10"],
+      ["Pansement", "1"]
+    ]
+  }
+}

@@ -1,0 +1,581 @@
+{
+  "cataracte-phacoemulsification": {
+    "prep": [
+      "Vérifier l'identité, l'œil à opérer et la dilatation de la pupille",
+      "Contrôler en salle l'implant prévu (modèle, puissance, péremption) et un implant de secours",
+      "Régler et centrer le microscope, placer les pédales selon l'opérateur",
+      "Tester et amorcer le phacoémulsificateur, régler la hauteur de la poche d'irrigation",
+      "Caler la tête dans la têtière, plan de l'iris horizontal, coussin sous les genoux",
+      "Placer l'arceau ou l'apport d'air sous le champ pour le patient éveillé",
+      "Garder à portée le vitréotome antérieur et un fil cornéen en cas de rupture capsulaire"
+    ],
+    "mat": [
+      ["Boîte de cataracte (blépharostat, pince à fixation, pince à capsulorhexis, micromanipulateur, crochet)", "1"],
+      ["Champ ophtalmique à poche de recueil", "1"],
+      ["Cassette et tubulures du phacoémulsificateur", "1"],
+      ["Pièce à main de phacoémulsification avec pointe et manchon", "1"],
+      ["Pièce à main d'irrigation-aspiration", "1"],
+      ["Couteau calibré pour l'incision principale", "1"],
+      ["Couteau de paracentèse", "1"],
+      ["Cystitome", "1"],
+      ["Produit viscoélastique avec canule", "1 à 2"],
+      ["Poche de solution saline équilibrée", "1"],
+      ["Seringue avec canule d'hydrodissection", "1"],
+      ["Implant intraoculaire", "1 + 1 de secours en salle"],
+      ["Injecteur et cartouche", "1"],
+      ["Antibiotique intracamérulaire", "selon le protocole"],
+      ["Monofilament cornéen très fin", "1 en salle"],
+      ["Coque de protection et adhésif", "1"]
+    ]
+  },
+  "trabeculectomie": {
+    "prep": [
+      "Vérifier l'identité et l'œil à opérer",
+      "Centrer le microscope et placer la pédale selon l'opérateur",
+      "Vérifier la cautérisation bipolaire fine",
+      "Si un antimitotique est prévu : préparer la table séparée, les gants et le conteneur de la filière cytotoxique",
+      "Prévoir un grand volume de solution saline équilibrée pour le rinçage",
+      "Préparer une seringue de solution saline purgée avec canule pour le test de filtration",
+      "Caler la tête dans la têtière, coussin sous les genoux"
+    ],
+    "mat": [
+      ["Boîte de glaucome (blépharostat, pinces à conjonctive et à griffes fines, ciseaux à conjonctive, pince à iris, ciseaux à iridectomie)", "1"],
+      ["Champ ophtalmique", "1"],
+      ["Pince bipolaire fine et câble", "1"],
+      ["Fil de traction cornéen ou du droit supérieur", "1"],
+      ["Lame fine ou couteau angulé", "1"],
+      ["Couteau à dissection lamellaire", "1"],
+      ["Couteau de paracentèse", "1"],
+      ["Emporte-pièce de trabéculectomie", "1"],
+      ["Éponges triangulaires", "1 paquet"],
+      ["Éponges pour l'antimitotique, sur table séparée", "selon le protocole"],
+      ["Solution saline équilibrée", "1 poche + 1 seringue avec canule"],
+      ["Monofilament non résorbable très fin pour le volet", "1 à 2"],
+      ["Fil conjonctival fin", "1"],
+      ["Pansement oculaire et coque", "1"]
+    ]
+  },
+  "sclerectomie-profonde-non-perforante": {
+    "prep": [
+      "Vérifier l'identité et l'œil à opérer",
+      "Centrer le microscope et vérifier le fort grossissement",
+      "Vérifier la cautérisation bipolaire fine",
+      "Préparer le circuit des cytotoxiques si un antimitotique est prévu",
+      "Vérifier l'implant de drainage scléral si l'équipe en pose un (référence, péremption)",
+      "Garder en salle le matériel d'iridectomie pour une conversion en trabéculectomie",
+      "Prévoir plusieurs lames fines neuves pour la dissection profonde"
+    ],
+    "mat": [
+      ["Boîte de glaucome (blépharostat, pinces à conjonctive et à griffes fines, ciseaux fins)", "1"],
+      ["Champ ophtalmique", "1"],
+      ["Pince bipolaire fine et câble", "1"],
+      ["Fil de traction", "1"],
+      ["Lame fine", "2"],
+      ["Couteau à dissection lamellaire", "1"],
+      ["Pince fine à pelage", "1"],
+      ["Éponges triangulaires", "1 paquet"],
+      ["Éponges pour l'antimitotique et solution de rinçage", "selon le protocole"],
+      ["Implant de drainage scléral", "selon l'équipe"],
+      ["Monofilament non résorbable très fin", "1 à 2"],
+      ["Fil conjonctival fin", "1"],
+      ["Pince à iris et ciseaux à iridectomie (conversion)", "1 en salle"],
+      ["Pansement oculaire et coque", "1"]
+    ]
+  },
+  "implant-drainage-glaucome": {
+    "prep": [
+      "Vérifier l'identité, l'œil à opérer et la présence en salle de l'implant prévu",
+      "Contrôler la référence et la péremption de l'implant avant l'incision",
+      "Vérifier le patch de recouvrement et, s'il est d'origine humaine, son étiquetage et ses documents",
+      "Centrer le microscope et vérifier la bipolaire fine",
+      "Lire la notice : amorçage du dispositif à la solution saline si le modèle l'exige",
+      "Préparer les étiquettes de traçabilité et la carte d'implant du patient"
+    ],
+    "mat": [
+      ["Boîte de glaucome (blépharostat, pinces sans griffe, ciseaux à conjonctive, crochets à muscle, compas)", "1"],
+      ["Champ ophtalmique", "1"],
+      ["Pince bipolaire fine et câble", "1"],
+      ["Fil de traction", "1"],
+      ["Implant de drainage (valve ou tube)", "1"],
+      ["Seringue de solution saline équilibrée avec canule fine", "1"],
+      ["Fil non résorbable fin pour le plateau", "1 à 2"],
+      ["Aiguille pour le trajet scléral", "1"],
+      ["Produit viscoélastique", "1"],
+      ["Patch de recouvrement du tube", "1"],
+      ["Fil fin pour le patch", "1"],
+      ["Fil résorbable fin pour la conjonctive", "1"],
+      ["Éponges triangulaires", "1 paquet"],
+      ["Pansement oculaire et coque", "1"]
+    ]
+  },
+  "cyclophotocoagulation-laser-diode": {
+    "prep": [
+      "Vérifier l'identité et l'œil à traiter",
+      "Installer le laser diode, connecter et tester la sonde transsclérale, pédale côté opérateur",
+      "Distribuer les lunettes de protection adaptées à la longueur d'onde à toute l'équipe",
+      "Poser la signalisation laser à la porte et fermer les portes",
+      "Laisser le laser en attente jusqu'à la demande de l'opérateur",
+      "Préparer la feuille de traçabilité des paramètres et du nombre d'impacts"
+    ],
+    "mat": [
+      ["Sonde transsclérale du laser diode", "1"],
+      ["Lunettes de protection laser", "1 par personne en salle"],
+      ["Blépharostat", "1"],
+      ["Compas", "1"],
+      ["Source de transillumination", "selon l'équipe"],
+      ["Antiseptique ophtalmique et cupule", "1"],
+      ["Compresses stériles", "1 paquet"],
+      ["Solution saline pour humidifier l'œil", "1 dosette ou seringue"],
+      ["Collyre ou pommade", "selon le protocole"],
+      ["Pansement oculaire", "1"]
+    ]
+  },
+  "vitrectomie-pars-plana": {
+    "prep": [
+      "Vérifier l'identité et l'œil à opérer",
+      "Vérifier le microscope, le système grand champ et l'inverseur d'image",
+      "Tester l'appareil de vitrectomie : purge de la ligne d'infusion, vitréotome, lumière froide",
+      "Vérifier le laser endoculaire, son filtre et les lunettes de protection de l'équipe",
+      "Tester l'appareil de cryothérapie et sa sonde",
+      "Vérifier en salle le gaz, l'huile de silicone et le liquide lourd si un tamponnement est envisagé",
+      "Vérifier que les instruments endoculaires sont du même calibre que les trocarts",
+      "Protéger les points d'appui pour une intervention longue, coussin sous les genoux",
+      "Organiser la table pour travailler dans la pénombre"
+    ],
+    "mat": [
+      ["Boîte de vitrectomie (blépharostat, pince à fixation, compas, indentateur scléral)", "1"],
+      ["Champ ophtalmique à poche", "1"],
+      ["Pack de vitrectomie (cassette, vitréotome, ligne d'infusion)", "1"],
+      ["Trocarts à valve du calibre choisi", "3"],
+      ["Fibre de lumière froide", "1"],
+      ["Poche de solution saline équilibrée", "1 à 2"],
+      ["Pince et ciseaux endoculaires", "1 de chaque"],
+      ["Canule à extrusion", "1"],
+      ["Sonde d'endolaser", "1"],
+      ["Sonde de cryothérapie", "1 en salle"],
+      ["Colorant et liquide lourd", "selon le cas"],
+      ["Gaz avec seringue et filtre, ou huile de silicone avec son système d'injection", "selon la prescription"],
+      ["Éponges triangulaires", "1 paquet"],
+      ["Fil résorbable fin pour sclérotomie", "1 en salle"],
+      ["Pansement oculaire et coque", "1"]
+    ]
+  },
+  "decollement-retine-indentation-sclerale": {
+    "prep": [
+      "Vérifier l'identité et l'œil à opérer",
+      "Vérifier l'ophtalmoscope indirect et sa loupe stérile, ou le microscope avec système grand champ",
+      "Vérifier l'appareil de cryothérapie : bouteille de gaz, pression, test de la sonde (glaçon puis dégel)",
+      "Sortir en salle le matériel d'indentation en silicone de différentes tailles",
+      "Prévenir l'anesthésiste du risque de réflexe oculo-cardiaque à la traction des muscles",
+      "Prévoir le gaz ou l'air avec filtre si une injection est envisagée",
+      "Préparer la gestion de l'éclairage de la salle à la demande"
+    ],
+    "mat": [
+      ["Boîte de décollement de rétine (blépharostat, crochets à muscle, pinces repères, compas, indentateur, marqueur scléral)", "1"],
+      ["Champ ophtalmique", "1"],
+      ["Pince bipolaire fine et câble", "1"],
+      ["Loupe stérile pour ophtalmoscopie indirecte", "1"],
+      ["Sonde de cryothérapie", "1"],
+      ["Fils de traction pour les muscles droits", "4"],
+      ["Éponge ou rail en silicone", "1 de chaque taille en salle"],
+      ["Bande de cerclage et manchon", "selon le cas"],
+      ["Fils non résorbables à aiguille spatulée", "2 à 4"],
+      ["Aiguille fine ou lame pour la ponction", "1"],
+      ["Seringue de gaz ou d'air avec filtre et aiguille fine", "selon le cas"],
+      ["Couteau de paracentèse", "1 en salle"],
+      ["Éponges triangulaires", "1 paquet"],
+      ["Fil résorbable fin pour la conjonctive", "1"],
+      ["Pommade et pansement oculaire", "1"]
+    ]
+  },
+  "membrane-epiretinienne-trou-maculaire": {
+    "prep": [
+      "Vérifier l'identité et l'œil à opérer",
+      "Vérifier le microscope, le système grand champ, la lentille maculaire et l'inverseur d'image",
+      "Tester l'appareil de vitrectomie et purger la ligne d'infusion",
+      "Vérifier en salle le colorant et le gaz",
+      "Contrôler le bon fonctionnement de la micropince avant de la donner",
+      "Prévenir le patient éveillé qu'il ne doit pas bouger, coussin sous les genoux",
+      "Prévoir le laser ou la cryothérapie et les lunettes de protection si une déhiscence est trouvée"
+    ],
+    "mat": [
+      ["Boîte de vitrectomie (blépharostat, pince à fixation, compas, indentateur scléral)", "1"],
+      ["Champ ophtalmique à poche", "1"],
+      ["Pack de vitrectomie (cassette, vitréotome, ligne d'infusion)", "1"],
+      ["Trocarts à valve", "3"],
+      ["Fibre de lumière froide", "1"],
+      ["Poche de solution saline équilibrée", "1"],
+      ["Lentille maculaire", "1"],
+      ["Colorant vital en seringue avec canule fine", "1"],
+      ["Micropince endoculaire", "1"],
+      ["Grattoir ou racloir", "selon l'équipe"],
+      ["Canule à extrusion", "1"],
+      ["Sonde d'endolaser ou de cryothérapie", "1 en salle"],
+      ["Gaz avec seringue et filtre", "selon la prescription"],
+      ["Fil résorbable fin", "1 en salle"],
+      ["Pansement oculaire et coque", "1"]
+    ]
+  },
+  "injection-intravitreenne": {
+    "prep": [
+      "Vérifier l'identité, l'œil à injecter et le médicament prescrit pour chaque patient de la série",
+      "Rechercher une allergie et une infection de l'œil ou des paupières",
+      "Sortir le médicament au dernier moment, contrôler son nom et sa péremption",
+      "Préparer la table stérile à l'avance",
+      "Installer le patient tête calée et lui expliquer qu'il ne doit pas bouger",
+      "Préparer l'étiquette de traçabilité et la feuille de consignes de sortie"
+    ],
+    "mat": [
+      ["Set d'injection intravitréenne (champ stérile, blépharostat, compas ou guide)", "1"],
+      ["Collyre anesthésique", "1 dosette"],
+      ["Antiseptique ophtalmique et cupule", "1"],
+      ["Compresses stériles", "1 paquet"],
+      ["Gants stériles et masque pour l'opérateur", "1"],
+      ["Médicament : seringue préremplie ou flacon", "1"],
+      ["Aiguille filtre (si flacon)", "1"],
+      ["Aiguille fine d'injection", "1"],
+      ["Coton-tige stérile", "2"],
+      ["Collyre de fin de geste", "selon le protocole"]
+    ]
+  },
+  "keratoplastie-transfixiante": {
+    "prep": [
+      "Vérifier l'identité, l'œil à opérer et la concordance du greffon avec le receveur avant l'induction",
+      "Contrôler le greffon : documents de la banque de tissus, date limite d'utilisation, aspect du flacon",
+      "Sortir le jeu de trépans de différents diamètres",
+      "Centrer le microscope et placer la pédale selon l'opérateur",
+      "Préparer un support pour sécuriser et compter les aiguilles très fines",
+      "Préparer le pot d'anatomopathologie pour le bouton cornéen et le flacon de bactériologie du milieu",
+      "Préparer les documents de traçabilité à retourner à la banque de tissus"
+    ],
+    "mat": [
+      ["Boîte de greffe de cornée (blépharostat, pinces à griffes fines, ciseaux à cornée droits et gauches, spatule, compas)", "1"],
+      ["Champ ophtalmique", "1"],
+      ["Greffon cornéen", "1"],
+      ["Trépan pour le receveur", "1 du diamètre choisi"],
+      ["Trépan et bloc de découpe pour le greffon", "1"],
+      ["Anneau de soutien scléral avec fils", "selon le cas"],
+      ["Marqueur cornéen", "1"],
+      ["Couteau de paracentèse", "1"],
+      ["Produit viscoélastique", "1 à 2"],
+      ["Monofilament non résorbable très fin", "2 à 3"],
+      ["Seringue de solution saline équilibrée avec canule", "1"],
+      ["Éponges triangulaires", "1 paquet"],
+      ["Cupule pour le milieu de conservation", "1"],
+      ["Pot d'anatomopathologie", "1"],
+      ["Pommade, pansement oculaire et coque", "1"]
+    ]
+  },
+  "keratoplastie-endotheliale": {
+    "prep": [
+      "Vérifier l'identité, l'œil à opérer et la concordance du greffon avec le receveur",
+      "Contrôler le greffon : documents de la banque, date limite d'utilisation, prédécoupé ou non",
+      "Vérifier l'air stérile ou le gaz et son filtre",
+      "Centrer le microscope et placer la pédale selon l'opérateur",
+      "Dégager la table : aucune cupule ni liquide jeté sans l'accord du chirurgien",
+      "Installer en décubitus dorsal strict, tête calée, coussin sous les genoux",
+      "Préparer la traçabilité du greffon et la consigne de décubitus dorsal pour la salle de réveil"
+    ],
+    "mat": [
+      ["Boîte de greffe endothéliale (blépharostat, crochet inversé, pince à pelage, pinces sans griffe)", "1"],
+      ["Champ ophtalmique", "1"],
+      ["Greffon endothélial", "1"],
+      ["Trépan et bloc de découpe", "1"],
+      ["Marqueur cornéen", "1"],
+      ["Couteau calibré", "1"],
+      ["Couteau de paracentèse", "1"],
+      ["Produit viscoélastique ou mainteneur de chambre antérieure", "1"],
+      ["Canule d'irrigation-aspiration", "1"],
+      ["Colorant vital", "1"],
+      ["Injecteur, cartouche ou pince d'insertion", "1"],
+      ["Seringue de solution saline équilibrée avec canule fine", "2"],
+      ["Seringue d'air ou de gaz avec filtre", "1"],
+      ["Monofilament très fin", "1 en salle"],
+      ["Coque de protection", "1"]
+    ]
+  },
+  "greffe-membrane-amniotique": {
+    "prep": [
+      "Vérifier l'identité, l'œil à opérer et les documents du greffon",
+      "Contrôler le mode de conservation de la membrane et appliquer les consignes de la banque (décongélation ou rinçage)",
+      "Centrer le microscope",
+      "Préparer une cupule de solution saline équilibrée pour garder la membrane humide",
+      "Prévoir la colle biologique si l'équipe l'utilise, avec sa traçabilité",
+      "Préparer un écouvillon si un prélèvement est demandé",
+      "Préparer les documents à retourner à la banque de tissus"
+    ],
+    "mat": [
+      ["Boîte de microchirurgie oculaire (blépharostat, pinces sans griffe, ciseaux fins, porte-aiguille, pince à nouer)", "1"],
+      ["Champ ophtalmique", "1"],
+      ["Membrane amniotique", "1"],
+      ["Cupule de solution saline équilibrée", "1"],
+      ["Lame ou spatule pour le débridement", "1"],
+      ["Éponges triangulaires", "1 paquet"],
+      ["Écouvillon", "1 en salle"],
+      ["Monofilament très fin ou fil résorbable fin", "1 à 2"],
+      ["Colle biologique", "selon l'équipe"],
+      ["Lentille pansement", "1"],
+      ["Collyre ou pommade", "selon le protocole"],
+      ["Pansement oculaire et coque", "1"]
+    ]
+  },
+  "pterygion-exerese-autogreffe-conjonctivale": {
+    "prep": [
+      "Vérifier l'identité et l'œil à opérer",
+      "Centrer le microscope",
+      "Vérifier la cautérisation bipolaire fine",
+      "Préparer la colle biologique selon la notice si l'équipe l'utilise, avec sa traçabilité",
+      "Préparer un support humide pour garder le greffon étalé, face repérée",
+      "Préparer le pot et le bon d'anatomopathologie"
+    ],
+    "mat": [
+      ["Boîte de microchirurgie oculaire (blépharostat, pinces à griffes fines et sans griffe, ciseaux à conjonctive, crochet à muscle, compas)", "1"],
+      ["Champ ophtalmique", "1"],
+      ["Pince bipolaire fine et câble", "1"],
+      ["Lame arrondie ou couteau à dissection lamellaire", "1"],
+      ["Marqueur", "1"],
+      ["Éponges triangulaires", "1 paquet"],
+      ["Colle biologique", "selon l'équipe"],
+      ["Fil résorbable très fin", "1 à 2"],
+      ["Pot d'anatomopathologie", "1"],
+      ["Lentille pansement", "selon l'équipe"],
+      ["Pommade et pansement oculaire", "1"]
+    ]
+  },
+  "chirurgie-strabisme": {
+    "prep": [
+      "Vérifier l'identité, l'œil ou les yeux à opérer",
+      "Relire avec le chirurgien le plan opératoire : muscles concernés et gestes prévus",
+      "Chez l'enfant : réchauffement et matériel adapté à la taille",
+      "Préparer le champ en laissant les deux yeux accessibles",
+      "Vérifier la bipolaire fine, le microscope ou les loupes",
+      "Prévenir l'anesthésiste du risque de réflexe oculo-cardiaque",
+      "Préparer le compas et le réglet pour le dosage"
+    ],
+    "mat": [
+      ["Boîte de strabisme (blépharostat, crochets à strabisme de plusieurs tailles, écarteurs fins, ciseaux à ténotomie, pinces à fixation)", "1"],
+      ["Champ ophtalmique", "1"],
+      ["Pince bipolaire fine et câble", "1"],
+      ["Compas et réglet", "1"],
+      ["Pince à muscle", "selon l'équipe"],
+      ["Fil résorbable double aiguille spatulée", "1 par muscle"],
+      ["Fil résorbable fin pour la conjonctive", "1 par œil"],
+      ["Bâtonnets ou éponges triangulaires", "1 paquet"],
+      ["Compresses stériles", "1 paquet"],
+      ["Collyre ou pommade", "selon le protocole"]
+    ]
+  },
+  "ptosis-chirurgie-releveur": {
+    "prep": [
+      "Vérifier l'identité et le côté à opérer",
+      "Préparer feutre, réglet et compas pour le dessin, à faire avant l'infiltration",
+      "Préparer et étiqueter la seringue d'anesthésique local",
+      "Utiliser un antiseptique compatible avec l'œil, non alcoolique",
+      "Disposer les champs en laissant les deux yeux et le front visibles",
+      "Vérifier le bistouri électrique et la bipolaire fine ; anticiper le risque de feu avec l'oxygène nasal",
+      "Sécuriser champs et câbles pour pouvoir asseoir le patient au réglage"
+    ],
+    "mat": [
+      ["Boîte de paupière (pinces fines à griffes, ciseaux fins, crochets, écarteurs fins, porte-aiguille fin)", "1"],
+      ["Feutre dermographique, réglet et compas", "1"],
+      ["Champs laissant les deux yeux visibles", "1 jeu"],
+      ["Seringue d'anesthésique local avec aiguille fine", "1"],
+      ["Coque ou lentille de protection cornéenne", "1"],
+      ["Bistouri à lame fine", "1"],
+      ["Pince bipolaire fine et câble", "1"],
+      ["Bâtonnets", "1 paquet"],
+      ["Compresses stériles", "1 paquet"],
+      ["Fil fin pour la fixation au tarse", "1 à 2"],
+      ["Fil cutané fin", "1"],
+      ["Pommade ophtalmique", "1"],
+      ["Glace", "selon le protocole"]
+    ]
+  },
+  "ectropion-entropion-paupiere-inferieure": {
+    "prep": [
+      "Vérifier l'identité, le côté et la paupière concernée",
+      "Préparer le feutre pour le dessin et la seringue d'anesthésique local étiquetée",
+      "Utiliser un antiseptique compatible avec l'œil, non alcoolique",
+      "Vérifier le bistouri électrique et la bipolaire fine ; anticiper le risque de feu avec l'oxygène nasal",
+      "Préparer la protection cornéenne",
+      "Installer le patient éveillé tête calée, léger proclive selon l'équipe"
+    ],
+    "mat": [
+      ["Boîte de paupière (pinces fines à griffes, ciseaux fins droits, écarteurs fins, porte-aiguille fin)", "1"],
+      ["Feutre dermographique", "1"],
+      ["Champs opératoires", "1 jeu"],
+      ["Seringue d'anesthésique local avec aiguille fine", "1"],
+      ["Coque ou lentille de protection cornéenne", "1"],
+      ["Bistouri à lame fine", "1"],
+      ["Pince bipolaire fine et câble", "1"],
+      ["Fil résorbable fin pour les rétracteurs (entropion)", "1"],
+      ["Fil non résorbable ou à résorption lente à aiguille courte", "1"],
+      ["Fil résorbable fin pour le canthus", "1"],
+      ["Fil cutané fin", "1"],
+      ["Compresses stériles", "1 paquet"],
+      ["Pommade ophtalmique et pansement", "1"]
+    ]
+  },
+  "chalazion-incision-curetage": {
+    "prep": [
+      "Vérifier l'identité, le côté, la paupière (supérieure ou inférieure) et le nombre de lésions",
+      "Repérer la lésion au feutre avant l'infiltration",
+      "Préparer et étiqueter la seringue d'anesthésique local",
+      "Régler l'éclairage et les loupes selon l'opérateur",
+      "Prévenir le patient éveillé que l'infiltration est douloureuse",
+      "Préparer un pot d'anatomopathologie étiqueté en cas de récidive ou d'aspect inhabituel"
+    ],
+    "mat": [
+      ["Pince à chalazion", "1 de taille adaptée"],
+      ["Curettes à chalazion", "1 jeu de tailles"],
+      ["Bistouri à lame pointue", "1"],
+      ["Ciseaux fins et pince fine", "1"],
+      ["Collyre anesthésique", "1 dosette"],
+      ["Seringue d'anesthésique local avec aiguille fine", "1"],
+      ["Antiseptique ophtalmique et champ", "1"],
+      ["Compresses stériles", "1 paquet"],
+      ["Pot d'anatomopathologie", "1 en salle"],
+      ["Pommade ophtalmique et pansement compressif", "1"]
+    ]
+  },
+  "dacryocystorhinostomie-externe": {
+    "prep": [
+      "Vérifier l'identité et le côté à opérer",
+      "Préparer et compter les mèches nasales vasoconstrictrices selon le protocole",
+      "Étiqueter les seringues d'anesthésique local",
+      "Vérifier l'aspiration fine, la lumière frontale ou les loupes et la bipolaire",
+      "Protéger l'œil du côté opéré",
+      "Noter la pose du tamponnement pharyngé avec l'anesthésiste",
+      "Vérifier la sonde d'intubation en silicone si l'équipe en pose une",
+      "Installer en léger proclive, tête calée"
+    ],
+    "mat": [
+      ["Boîte de dacryocystorhinostomie (spéculum nasal, pince coudée, rugine fine, décolleur, écarteurs fins, emporte-pièce à os de plusieurs tailles)", "1"],
+      ["Sondes lacrymales et dilatateur de point lacrymal", "1 jeu"],
+      ["Gouge et marteau, ou moteur avec fraise", "selon l'équipe"],
+      ["Champs opératoires et protection cornéenne", "1 jeu"],
+      ["Mèches nasales", "selon le protocole, comptées"],
+      ["Seringue d'anesthésique local", "1"],
+      ["Bistouri à lame fine", "2"],
+      ["Pince bipolaire et câble", "1"],
+      ["Canule d'aspiration fine et tubulure", "1"],
+      ["Sonde d'intubation en silicone", "selon l'équipe"],
+      ["Fil résorbable fin à aiguille courte", "1 à 2"],
+      ["Fil résorbable pour le plan profond", "1"],
+      ["Fil cutané fin", "1"],
+      ["Compresses radio-opaques", "1 paquet de 10"],
+      ["Mèche nasale hémostatique", "selon l'équipe"],
+      ["Pommade et pansement", "1"]
+    ]
+  },
+  "sondage-intubation-voies-lacrymales": {
+    "prep": [
+      "Vérifier l'identité de l'enfant avec les parents et le dossier, et le ou les côtés à traiter",
+      "Prévenir l'hypothermie et prévoir un matériel adapté à la taille de l'enfant",
+      "Sortir les sondes en silicone de différents modèles et tailles",
+      "Ranger les sondes lacrymales par calibre croissant et vérifier leur intégrité",
+      "Vérifier l'aspiration, l'éclairage, les loupes ou le microscope",
+      "Prévenir l'anesthésiste avant le lavage des voies lacrymales"
+    ],
+    "mat": [
+      ["Dilatateur de point lacrymal", "1"],
+      ["Sondes lacrymales de calibres croissants", "1 jeu"],
+      ["Canule lacrymale", "1"],
+      ["Seringue de solution saline", "1"],
+      ["Colorant", "selon l'équipe"],
+      ["Spéculum nasal", "1"],
+      ["Canule d'aspiration fine et tubulure", "1"],
+      ["Sonde en silicone mono ou bicanaliculaire", "1 de chaque taille en salle"],
+      ["Pince ou crochet de récupération nasale", "1"],
+      ["Ciseaux", "1"],
+      ["Antiseptique ophtalmique et champ", "1"],
+      ["Compresses stériles", "1 paquet"]
+    ]
+  },
+  "enucleation": {
+    "prep": [
+      "Vérifier l'identité et le côté à voix haute en équipe, avec le dossier, le consentement et le marquage",
+      "Faire confirmer le côté par le chirurgien, qui examine l'œil avant l'incision",
+      "Sortir les implants orbitaires de plusieurs diamètres et les conformateurs de plusieurs tailles",
+      "Vérifier la bipolaire, l'aspiration, les loupes ou le microscope",
+      "Prévenir l'anesthésiste du réflexe oculo-cardiaque et du temps de section du nerf optique",
+      "Préparer le pot d'anatomopathologie et les consignes d'orientation du globe",
+      "En cas de tumeur, prévoir une seconde instrumentation si l'équipe l'applique",
+      "Préparer la traçabilité de l'implant et du tissu de recouvrement éventuel"
+    ],
+    "mat": [
+      ["Boîte d'énucléation (blépharostat, crochets à muscle, pinces repères, ciseaux à énucléation courbes ou anse, pince hémostatique courbe)", "1"],
+      ["Champ ophtalmique", "1"],
+      ["Pince bipolaire et câble", "1"],
+      ["Canule d'aspiration et tubulure", "1"],
+      ["Fils résorbables de repérage des muscles", "4 à 6"],
+      ["Compresses radio-opaques ou mèche", "2 paquets de 10"],
+      ["Sérum de lavage", "1 flacon"],
+      ["Calibreurs d'implant", "1 jeu"],
+      ["Implant orbitaire", "1 de chaque taille en salle"],
+      ["Introducteur et enveloppe de recouvrement", "selon le modèle et l'équipe"],
+      ["Fils résorbables de fermeture", "2 à 3"],
+      ["Conformateur", "1 de chaque taille en salle"],
+      ["Pot d'anatomopathologie", "1"],
+      ["Pommade ophtalmique", "1"],
+      ["Compresses et bande ou adhésif pour pansement compressif", "1"]
+    ]
+  },
+  "evisceration-globe-oculaire": {
+    "prep": [
+      "Vérifier l'identité et le côté à voix haute en équipe, avec le dossier, le consentement et le marquage",
+      "Faire confirmer le côté par le chirurgien, qui examine l'œil",
+      "Sortir les implants de plusieurs diamètres et les conformateurs de plusieurs tailles",
+      "Vérifier la bipolaire et l'aspiration",
+      "En cas d'infection : organiser la salle et le circuit, préparer pots et écouvillons étiquetés",
+      "Prévoir des bâtonnets en quantité suffisante et les compter",
+      "Préparer la traçabilité de l'implant"
+    ],
+    "mat": [
+      ["Boîte d'éviscération (blépharostat, ciseaux à conjonctive et à cornée, pince à griffes, cuillère ou curette à éviscération)", "1"],
+      ["Champ ophtalmique", "1"],
+      ["Bistouri à lame fine", "1"],
+      ["Pince bipolaire et câble", "1"],
+      ["Canule d'aspiration et tubulure", "1"],
+      ["Bâtonnets ou compresses montées", "2 paquets, comptés"],
+      ["Sérum de lavage", "1 flacon"],
+      ["Calibreurs d'implant", "1 jeu"],
+      ["Implant", "1 de chaque taille en salle"],
+      ["Fils résorbables de fermeture", "2 à 3"],
+      ["Conformateur", "1 de chaque taille en salle"],
+      ["Pot d'anatomopathologie", "1"],
+      ["Écouvillons et flacon de bactériologie", "selon le cas"],
+      ["Compresses radio-opaques", "1 paquet de 10"],
+      ["Pommade ophtalmique et pansement compressif", "1"]
+    ]
+  },
+  "plaie-globe-oculaire": {
+    "prep": [
+      "Vérifier l'identité et le côté ; connaître le statut antitétanique et l'heure du dernier repas",
+      "N'exercer aucune pression sur l'œil : coque retirée au dernier moment, désinfection douce",
+      "Centrer le microscope et vérifier la bipolaire fine",
+      "Sortir en salle le matériel de vitrectomie antérieure et de cataracte",
+      "Préparer les écouvillons pour les prélèvements bactériologiques",
+      "Préparer un pot étiqueté pour un éventuel corps étranger (intérêt médico-légal)",
+      "Adapter l'installation aux autres lésions d'un patient polytraumatisé",
+      "Préparer un support pour compter les aiguilles très fines"
+    ],
+    "mat": [
+      ["Boîte de microchirurgie oculaire (pinces à griffes fines, spatule à iris, ciseaux fins, porte-aiguille, pinces à nouer, crochets à muscle)", "1"],
+      ["Blépharostat peu traumatisant ou fils de traction palpébraux", "1"],
+      ["Champ ophtalmique", "1"],
+      ["Pince bipolaire fine et câble", "1"],
+      ["Écouvillons", "2"],
+      ["Éponges triangulaires", "1 paquet"],
+      ["Seringue de solution saline équilibrée avec canule", "1 à 2"],
+      ["Produit viscoélastique", "1"],
+      ["Vitréotome antérieur", "1 en salle"],
+      ["Monofilament non résorbable très fin pour la cornée", "1 à 2"],
+      ["Fil fin à aiguille spatulée pour la sclère", "1 à 2"],
+      ["Fil résorbable fin pour la conjonctive", "1"],
+      ["Antibiotique", "selon le protocole"],
+      ["Pot étiqueté pour corps étranger", "1 en salle"],
+      ["Pommade, pansement non compressif et coque rigide", "1"]
+    ]
+  }
+}

@@ -1,0 +1,972 @@
+{
+  "pylorotomie": {
+    "prep": [
+      "Réchauffer la salle et allumer le matelas chauffant avant l'arrivée du nourrisson",
+      "Vérifier l'identité par le bracelet, le dossier et l'autorisation d'opérer signée par les parents",
+      "Vérifier dans le dossier l'échographie et la correction du bilan hydroélectrolytique",
+      "Contrôler que la sonde gastrique est en place et aspirée avant l'induction",
+      "Préparer la plaque de bistouri de taille nourrisson et régler le bistouri à faible puissance",
+      "Faire tiédir l'antiseptique et le sérum",
+      "Demander au chirurgien la voie retenue : ombilicale ou cœlioscopie",
+      "Prévoir une seringue pour l'épreuve à l'air par la sonde gastrique, côté anesthésie"
+    ],
+    "mat": [
+      ["Boîte de petite chirurgie pédiatrique", "1"],
+      ["Pince dissociatrice à pylore", "1"],
+      ["Petits écarteurs", "1 paire"],
+      ["Lame de bistouri fine", "2"],
+      ["Manche de bistouri électrique à pointe fine", "1"],
+      ["Plaque de bistouri taille nourrisson", "1"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Sérum physiologique tiède", "1 flacon"],
+      ["Seringue pour l'épreuve à l'air", "1"],
+      ["Fil résorbable fin pour une brèche muqueuse", "1 en réserve"],
+      ["Fil résorbable pour l'aponévrose", "1"],
+      ["Fil résorbable fin pour la peau", "1"],
+      ["Colonne et instruments de cœlioscopie pédiatrique", "selon l'équipe"],
+      ["Pansement ombilical", "1"]
+    ]
+  },
+  "invagination-intestinale-aigue": {
+    "prep": [
+      "Réchauffer la salle, allumer le matelas chauffant et le réchauffeur de solutés",
+      "Vérifier l'identité, l'autorisation d'opérer signée et le compte rendu du lavement ou de l'échographie",
+      "Contrôler la sonde gastrique en aspiration",
+      "Choisir la plaque de bistouri adaptée au poids",
+      "Demander la voie d'abord : fosse iliaque droite ou cœlioscopie, et tester la colonne si besoin",
+      "Mettre en salle la boîte de résection digestive pédiatrique, sans l'ouvrir",
+      "Mettre du sérum physiologique au chaud",
+      "Préparer les pots et les bons d'anatomopathologie"
+    ],
+    "mat": [
+      ["Boîte de laparotomie pédiatrique", "1"],
+      ["Boîte de résection digestive pédiatrique", "1 en salle"],
+      ["Écarteurs adaptés à la taille", "1 jeu"],
+      ["Clamps digestifs atraumatiques pédiatriques", "2"],
+      ["Lame de bistouri", "2"],
+      ["Manche de bistouri électrique", "1"],
+      ["Plaque de bistouri adaptée au poids", "1"],
+      ["Compresses radio-opaques", "3 paquets de 10"],
+      ["Champs de bordure", "2"],
+      ["Sérum physiologique chaud", "2 flacons"],
+      ["Aspiration stérile", "1"],
+      ["Fils résorbables fins pour l'anastomose", "selon l'équipe"],
+      ["Ligature résorbable pour l'appendice", "1"],
+      ["Fils résorbables de fermeture pariétale", "2"],
+      ["Pots d'anatomopathologie", "2"],
+      ["Pansement", "1"]
+    ]
+  },
+  "appendicectomie-enfant": {
+    "prep": [
+      "Vérifier l'identité, l'autorisation d'opérer signée et l'imagerie",
+      "S'assurer que la vessie est vide : miction avant le bloc ou sondage évacuateur selon le protocole",
+      "Tester la colonne de cœlioscopie, la source de lumière et l'insufflateur ; écran à droite de l'enfant",
+      "Régler la pression et le débit d'insufflation selon la prescription du chirurgien",
+      "Allumer le matelas chauffant et choisir la plaque adaptée au poids",
+      "Préparer les cales et sangles pour le Trendelenburg et le roulis gauche",
+      "Mettre le sérum de lavage au chaud",
+      "Préparer le flacon de bactériologie et le pot d'anatomopathologie"
+    ],
+    "mat": [
+      ["Boîte de cœlioscopie pédiatrique", "1"],
+      ["Optique et câble de lumière", "1"],
+      ["Housse de caméra", "1"],
+      ["Tuyau d'insufflation avec filtre", "1"],
+      ["Trocart ombilical", "1"],
+      ["Trocarts opérateurs de petit diamètre", "2"],
+      ["Pinces fenêtrées atraumatiques", "2"],
+      ["Pince bipolaire et ciseaux coagulants avec câbles", "1 de chaque"],
+      ["Nœuds préformés résorbables", "2 à 3"],
+      ["Sac d'extraction", "1"],
+      ["Canule de lavage-aspiration et tubulure", "1"],
+      ["Sérum physiologique tiède", "1 poche"],
+      ["Flacon ou seringue de prélèvement bactériologique", "1"],
+      ["Compresses radio-opaques", "1 paquet de 10"],
+      ["Fils résorbables pour l'aponévrose et la peau", "2"],
+      ["Colle ou bandelettes adhésives et pansements", "3"]
+    ]
+  },
+  "diverticule-de-meckel": {
+    "prep": [
+      "Vérifier l'identité, l'autorisation d'opérer signée et le bilan qui a posé l'indication",
+      "Allumer le matelas chauffant et choisir la plaque adaptée",
+      "Tester la colonne de cœlioscopie et l'insufflateur",
+      "Mettre en salle la boîte de résection digestive pédiatrique",
+      "Prévoir une seconde table ou une zone réservée au temps septique",
+      "Préparer gants et instruments de rechange pour la fermeture",
+      "Mettre du sérum au chaud et préparer le pot d'anatomopathologie"
+    ],
+    "mat": [
+      ["Boîte de cœlioscopie pédiatrique", "1"],
+      ["Optique, câble de lumière et housse de caméra", "1"],
+      ["Trocart ombilical", "1"],
+      ["Trocarts fins", "1 à 2"],
+      ["Pinces fenêtrées atraumatiques", "2"],
+      ["Boîte de résection digestive pédiatrique", "1"],
+      ["Clamps digestifs atraumatiques", "2"],
+      ["Écarteurs fins", "1 paire"],
+      ["Champs de bordure", "2"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Ligatures fines résorbables", "1 sachet"],
+      ["Fils résorbables fins pour l'anastomose", "selon l'équipe"],
+      ["Fils résorbables de fermeture", "2"],
+      ["Gants de rechange pour l'équipe", "1 paire par opérateur"],
+      ["Pot d'anatomopathologie", "1"],
+      ["Pansement", "1"]
+    ]
+  },
+  "orchidopexie": {
+    "prep": [
+      "Vérifier l'identité et l'autorisation d'opérer signée par les parents",
+      "Vérifier le côté avec le dossier et le marquage ; faire confirmer si le geste est bilatéral",
+      "Allumer le matelas chauffant et choisir la plaque adaptée au poids",
+      "Préparer le matériel d'anesthésie locorégionale demandé avant l'incision",
+      "Contrôler l'état des instruments fins : pinces sans griffes, ciseaux fins",
+      "Prévoir un champage incluant la région inguinale et tout le scrotum",
+      "Tester la pince bipolaire"
+    ],
+    "mat": [
+      ["Boîte de petite chirurgie pédiatrique fine", "1"],
+      ["Petits écarteurs", "1 paire"],
+      ["Pinces fines sans griffes", "2"],
+      ["Lame de bistouri fine", "2"],
+      ["Pince bipolaire fine et câble", "1"],
+      ["Manche de bistouri électrique", "1"],
+      ["Plaque de bistouri adaptée au poids", "1"],
+      ["Lacs fin", "1"],
+      ["Compresses radio-opaques", "1 paquet de 10"],
+      ["Fil résorbable fin pour le canal péritonéo-vaginal", "1"],
+      ["Fil résorbable fin de fixation du testicule", "1"],
+      ["Fils résorbables fins de fermeture", "2"],
+      ["Colle ou bandelettes adhésives", "1"],
+      ["Pansements", "2"]
+    ]
+  },
+  "torsion-cordon-spermatique": {
+    "prep": [
+      "Ouvrir la salle sans délai : urgence, chaque minute compte",
+      "Vérifier l'identité, le côté et l'autorisation d'opérer signée, y compris pour une orchidectomie éventuelle",
+      "Choisir la plaque adaptée ; matelas chauffant chez le petit",
+      "Mettre du sérum physiologique au chaud",
+      "Prévoir un champage incluant les deux bourses et les deux régions inguinales",
+      "Demander au chirurgien les fils de fixation et si le côté opposé sera fixé",
+      "Préparer un pot d'anatomopathologie en cas d'orchidectomie"
+    ],
+    "mat": [
+      ["Boîte de petite chirurgie", "1"],
+      ["Écarteurs fins", "1 paire"],
+      ["Lame de bistouri", "2"],
+      ["Manche de bistouri électrique", "1"],
+      ["Plaque de bistouri adaptée", "1"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Sérum physiologique chaud", "1 flacon"],
+      ["Cupule", "1"],
+      ["Fils fins de fixation testiculaire", "selon l'équipe"],
+      ["Ligatures résorbables pour le cordon", "1 sachet en réserve"],
+      ["Fils résorbables de fermeture scrotale", "2"],
+      ["Pot d'anatomopathologie", "1 en réserve"],
+      ["Pansement", "1"],
+      ["Suspensoir ou slip serré", "1"]
+    ]
+  },
+  "posthectomie": {
+    "prep": [
+      "Vérifier l'identité et l'autorisation d'opérer signée par les parents",
+      "Faire préciser le geste prévu : posthectomie ou plastie conservant le prépuce",
+      "Préparer le matériel du bloc pénien avant l'incision selon le protocole",
+      "Tester la pince bipolaire fine ; plaque adaptée seulement si le monopolaire est demandé",
+      "Prévoir un antiseptique adapté aux muqueuses",
+      "Allumer le matelas chauffant chez le petit enfant",
+      "Demander si la pièce part en anatomopathologie"
+    ],
+    "mat": [
+      ["Boîte de petite chirurgie fine", "1"],
+      ["Stylet mousse", "1"],
+      ["Pinces fines", "4"],
+      ["Ciseaux fins", "1"],
+      ["Lame de bistouri fine", "1"],
+      ["Crayon dermographique stérile", "1"],
+      ["Pince bipolaire fine et câble", "1"],
+      ["Compresses radio-opaques", "1 paquet de 10"],
+      ["Antiseptique adapté aux muqueuses", "1 cupule"],
+      ["Fil résorbable fin", "1 à 2"],
+      ["Pansement gras ou pommade selon le protocole", "1"],
+      ["Pot d'anatomopathologie", "selon l'équipe"]
+    ]
+  },
+  "hypospadias": {
+    "prep": [
+      "Vérifier l'identité et l'autorisation d'opérer signée par les parents",
+      "Allumer le matelas chauffant : intervention longue chez un petit enfant",
+      "Préparer les loupes grossissantes du chirurgien",
+      "Contrôler l'état des instruments de microchirurgie",
+      "Tester la pince bipolaire fine",
+      "Sortir plusieurs calibres de sondes urétrales",
+      "Demander si un garrot de verge est prévu et préparer la feuille de relevé des heures",
+      "Préparer un support pour compter les très petites aiguilles",
+      "Prévoir le pansement de verge et le système de recueil des urines du protocole"
+    ],
+    "mat": [
+      ["Boîte d'instruments fins d'urologie pédiatrique", "1"],
+      ["Micro porte-aiguille et pince à disséquer très fine", "1 de chaque"],
+      ["Crochets fins", "2"],
+      ["Lame de bistouri fine", "2"],
+      ["Crayon dermographique stérile", "1"],
+      ["Pince bipolaire fine et câble", "1"],
+      ["Fil monobrin fin tracteur pour le gland", "1"],
+      ["Sondes urétrales de petits calibres", "1 de chaque taille en salle"],
+      ["Aiguille fine et seringue de sérum pour le test d'érection", "1"],
+      ["Lacs ou garrot de verge", "1"],
+      ["Fils résorbables très fins pour l'urétroplastie", "selon l'équipe"],
+      ["Fils résorbables fins pour le gland et la peau", "selon l'équipe"],
+      ["Fil de fixation de la sonde", "1"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Pansement de verge selon le protocole", "1"],
+      ["Système de recueil des urines", "1"]
+    ]
+  },
+  "injection-endoscopique-anti-reflux": {
+    "prep": [
+      "Vérifier l'identité et l'autorisation d'opérer signée par les parents",
+      "Vérifier le résultat de l'examen des urines",
+      "Vérifier le ou les côtés à traiter avec le dossier et la cystographie",
+      "Tester la colonne d'endoscopie, la caméra et la source de lumière",
+      "Vérifier l'intégrité du cystoscope pédiatrique et de son canal opérateur",
+      "Faire tiédir le sérum d'irrigation et allumer le matelas chauffant",
+      "Préparer des jambières rembourrées à la taille de l'enfant",
+      "Sortir le produit de comblement et préparer sa traçabilité"
+    ],
+    "mat": [
+      ["Cystoscope pédiatrique à canal opérateur", "1"],
+      ["Optique et câble de lumière", "1"],
+      ["Housse de caméra", "1"],
+      ["Tubulure d'irrigation", "1"],
+      ["Sérum d'irrigation tiède", "1 poche"],
+      ["Gel lubrifiant stérile", "1"],
+      ["Aiguille d'injection endoscopique", "1, et 1 en réserve"],
+      ["Seringue de produit de comblement", "1 par côté, selon l'équipe"],
+      ["Champ d'endoscopie avec poche de recueil", "1"],
+      ["Compresses", "1 paquet de 10"],
+      ["Jambières rembourrées pédiatriques", "1 paire"],
+      ["Étiquettes de traçabilité du produit", "1 par seringue"]
+    ]
+  },
+  "reimplantation-ureterale": {
+    "prep": [
+      "Vérifier l'identité, l'autorisation d'opérer signée et le résultat de l'examen des urines",
+      "Vérifier le ou les côtés à réimplanter avec le dossier et l'imagerie",
+      "Allumer le matelas chauffant et choisir la plaque adaptée",
+      "Préparer le sondage vésical stérile sur table, sonde accessible pendant l'intervention",
+      "Vérifier l'écarteur vésical pédiatrique et ses petites valves",
+      "Tester la pince bipolaire et l'aspiration fine",
+      "Prévoir une feuille de compte séparée pour les compresses intravésicales",
+      "Préparer les étiquettes pour repérer chaque sonde en fin d'intervention"
+    ],
+    "mat": [
+      ["Boîte de laparotomie pédiatrique", "1"],
+      ["Écarteur autostatique vésical pédiatrique à petites valves", "1"],
+      ["Instruments fins : ciseaux courbes, pinces, porte-aiguille", "1 jeu"],
+      ["Lame de bistouri", "2"],
+      ["Manche de bistouri électrique et pince bipolaire", "1 de chaque"],
+      ["Plaque de bistouri adaptée", "1"],
+      ["Canule d'aspiration fine et tubulure", "1"],
+      ["Compresses radio-opaques", "3 paquets de 10"],
+      ["Fils tracteurs", "selon l'équipe"],
+      ["Sondes urétérales fines", "1 par uretère"],
+      ["Fils résorbables fins pour le méat et la muqueuse", "selon l'équipe"],
+      ["Fils résorbables pour la vessie et la paroi", "3"],
+      ["Sonde vésicale adaptée à l'âge", "1"],
+      ["Système de recueil des urines", "1 par sonde"],
+      ["Drain", "selon l'équipe"],
+      ["Pansement", "1"]
+    ]
+  },
+  "pyeloplastie": {
+    "prep": [
+      "Vérifier l'identité et l'autorisation d'opérer signée par les parents",
+      "Vérifier le côté avec le dossier et l'imagerie",
+      "Faire préciser la voie : lombotomie, cœlioscopie ou assistance robotisée",
+      "Préparer le billot, les coussins de gel, le coussin entre les jambes et les sangles pour le décubitus latéral",
+      "Allumer le matelas chauffant et choisir la plaque adaptée",
+      "Préparer les loupes et contrôler les instruments fins",
+      "Demander le drainage prévu et sortir la sonde à la bonne taille",
+      "Préparer un support pour le compte des très petites aiguilles"
+    ],
+    "mat": [
+      ["Boîte de chirurgie pédiatrique", "1"],
+      ["Écarteur autostatique pédiatrique", "1"],
+      ["Instruments fins : ciseaux droits et courbes, pinces", "1 jeu"],
+      ["Micro porte-aiguille et pince à disséquer fine", "1 de chaque"],
+      ["Lame de bistouri fine", "2"],
+      ["Manche de bistouri électrique et pince bipolaire", "1 de chaque"],
+      ["Plaque de bistouri adaptée", "1"],
+      ["Lacs", "2"],
+      ["Fils fins repères", "selon l'équipe"],
+      ["Fils résorbables très fins pour l'anastomose", "selon l'équipe"],
+      ["Sonde urétérale interne ou drain externe", "1, taille selon l'équipe"],
+      ["Guide", "1"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Fils résorbables de fermeture", "3"],
+      ["Drain", "selon l'équipe"],
+      ["Pansement", "1"]
+    ]
+  },
+  "valves-uretre-posterieur": {
+    "prep": [
+      "Réchauffer la salle et allumer le matelas chauffant avant l'arrivée du nouveau-né",
+      "Vérifier l'identité par le bracelet et l'autorisation d'opérer signée par les parents",
+      "Vérifier l'endoscope néonatal et tester la colonne vidéo avant l'entrée en salle",
+      "Faire tiédir le sérum d'irrigation",
+      "Demander le mode de section : lame froide, crochet ou électrode",
+      "Préparer une plaque de taille nouveau-né si un courant est utilisé",
+      "Préparer des appuis de jambes rembourrés à la taille du nouveau-né",
+      "Prévoir le relevé des volumes d'irrigation entrés et sortis"
+    ],
+    "mat": [
+      ["Cystoscope ou résecteur néonatal", "1"],
+      ["Optique et câble de lumière", "1"],
+      ["Housse de caméra", "1"],
+      ["Tubulure d'irrigation", "1"],
+      ["Sérum d'irrigation tiède", "1 poche"],
+      ["Bougies fines de calibrage", "1 jeu"],
+      ["Gel lubrifiant stérile", "1"],
+      ["Lame froide, crochet ou électrode fine", "selon l'équipe"],
+      ["Plaque de bistouri taille nouveau-né", "1 si courant"],
+      ["Compresses", "1 paquet de 10"],
+      ["Sonde vésicale de petit calibre", "selon l'équipe"],
+      ["Fixation de sonde et système de recueil", "1"]
+    ]
+  },
+  "hydrocele-enfant": {
+    "prep": [
+      "Vérifier l'identité et l'autorisation d'opérer signée par les parents",
+      "Vérifier le côté avec le dossier, le marquage et l'équipe",
+      "Allumer le matelas chauffant et choisir la plaque adaptée",
+      "Préparer le matériel d'anesthésie locorégionale selon le protocole",
+      "Contrôler les instruments fins : pinces sans griffes, ciseaux fins",
+      "Prévoir un champage incluant la région inguinale et la bourse",
+      "Tester la pince bipolaire et l'aspiration"
+    ],
+    "mat": [
+      ["Boîte de petite chirurgie pédiatrique fine", "1"],
+      ["Petits écarteurs", "1 paire"],
+      ["Pinces fines sans griffes", "2"],
+      ["Lame de bistouri fine", "1"],
+      ["Pince bipolaire fine et câble", "1"],
+      ["Plaque de bistouri adaptée", "1"],
+      ["Lacs fin", "1"],
+      ["Canule d'aspiration fine et tubulure", "1"],
+      ["Compresses radio-opaques", "1 paquet de 10"],
+      ["Fil résorbable fin pour la ligature du canal", "1"],
+      ["Fils résorbables fins de fermeture", "2"],
+      ["Colle ou bandelettes adhésives", "1"],
+      ["Pansement", "1"]
+    ]
+  },
+  "hernie-ombilicale-enfant": {
+    "prep": [
+      "Vérifier l'identité et l'autorisation d'opérer signée par les parents",
+      "Allumer le matelas chauffant chez le petit",
+      "Choisir la plaque de bistouri adaptée au poids",
+      "Sortir la boîte de petite chirurgie pédiatrique",
+      "Demander les fils souhaités pour l'anneau aponévrotique",
+      "Préparer un pansement légèrement compressif"
+    ],
+    "mat": [
+      ["Boîte de petite chirurgie pédiatrique", "1"],
+      ["Petits écarteurs", "1 paire"],
+      ["Pince courbe", "2"],
+      ["Lame de bistouri fine", "1"],
+      ["Manche de bistouri électrique", "1"],
+      ["Plaque de bistouri adaptée", "1"],
+      ["Compresses radio-opaques", "1 paquet de 10"],
+      ["Fils résorbables pour l'anneau aponévrotique", "1 à 2"],
+      ["Fil résorbable fin pour la fixation de l'ombilic et la peau", "1"],
+      ["Pansement légèrement compressif", "1"]
+    ]
+  },
+  "atresie-oesophage": {
+    "prep": [
+      "Réchauffer la salle, allumer la table chauffante, tiédir solutés et antiseptique",
+      "Vérifier l'identité par le bracelet et l'autorisation d'opérer signée par les parents",
+      "Faire préciser la voie : thoracotomie droite ou thoracoscopie",
+      "Préparer le petit billot et les protections d'appuis adaptées au nouveau-né",
+      "Préparer la plaque de taille nouveau-né et régler le bistouri à faible puissance",
+      "Vérifier l'écarteur thoracique néonatal et les instruments très fins",
+      "S'accorder avec l'anesthésiste sur la sonde du cul-de-sac supérieur et l'épreuve d'étanchéité",
+      "Sortir la sonde transanastomotique et le drain demandés",
+      "Préparer un support pour le compte des très petites aiguilles"
+    ],
+    "mat": [
+      ["Boîte de chirurgie néonatale", "1"],
+      ["Écarteur thoracique néonatal", "1"],
+      ["Écarteurs malléables", "2"],
+      ["Micro porte-aiguille et pinces très fines", "1 jeu"],
+      ["Dissecteur fin", "1"],
+      ["Lame de bistouri fine", "2"],
+      ["Manche de bistouri électrique à pointe fine", "1"],
+      ["Plaque de bistouri taille nouveau-né", "1"],
+      ["Tampons montés fins", "1 paquet"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Lacs fin", "1"],
+      ["Ligatures et fils fins pour la veine azygos et la fistule", "selon l'équipe"],
+      ["Fils résorbables très fins pour l'anastomose", "selon l'équipe"],
+      ["Sonde transanastomotique", "1"],
+      ["Drain fin et système de recueil", "selon l'équipe"],
+      ["Fils résorbables de fermeture et pansement", "selon l'équipe"]
+    ]
+  },
+  "hernie-diaphragmatique-congenitale": {
+    "prep": [
+      "Réchauffer la salle, allumer la table chauffante et tiédir les solutés",
+      "Vérifier l'identité par le bracelet et l'autorisation d'opérer signée par les parents",
+      "Vérifier le côté de la hernie avec le dossier et l'imagerie",
+      "Organiser l'accueil avec l'équipe d'anesthésie-réanimation : mobilisation minimale",
+      "Préparer la plaque de taille nouveau-né et régler le bistouri à faible puissance",
+      "Mettre la prothèse de paroi en salle, sans l'ouvrir",
+      "Préparer des compresses abdominales marquées et la feuille de compte",
+      "Prévoir la traçabilité de la prothèse"
+    ],
+    "mat": [
+      ["Boîte de chirurgie néonatale", "1"],
+      ["Petits écarteurs", "1 paire"],
+      ["Écarteurs malléables", "2"],
+      ["Pinces atraumatiques", "2"],
+      ["Lame de bistouri fine", "2"],
+      ["Manche de bistouri électrique et pince bipolaire", "1 de chaque"],
+      ["Plaque de bistouri taille nouveau-né", "1"],
+      ["Compresses abdominales marquées", "1 paquet"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Sérum physiologique tiède", "1 flacon"],
+      ["Fils repères", "selon l'équipe"],
+      ["Fils non résorbables pour le diaphragme", "selon l'équipe"],
+      ["Prothèse de paroi", "1 en salle"],
+      ["Fils résorbables de fermeture pariétale", "2"],
+      ["Pansement", "1"]
+    ]
+  },
+  "laparoschisis": {
+    "prep": [
+      "Réchauffer la salle et allumer la table chauffante avant l'arrivée du nouveau-né",
+      "Vérifier l'identité par le bracelet et l'autorisation d'opérer signée par les parents",
+      "Faire tiédir l'antiseptique adapté au nouveau-né et le sérum",
+      "Contrôler la sonde gastrique en aspiration",
+      "Garder les anses dans leur sac stérile, soutenues, jusqu'au champage",
+      "Préparer la plaque de taille nouveau-né et régler le bistouri à faible puissance",
+      "Mettre le silo stérile en salle et prévoir sa traçabilité",
+      "Demander comment la pression sera mesurée à la réintégration"
+    ],
+    "mat": [
+      ["Boîte de chirurgie néonatale", "1"],
+      ["Pinces atraumatiques", "2"],
+      ["Lame de bistouri fine", "1"],
+      ["Manche de bistouri électrique à pointe fine", "1"],
+      ["Plaque de bistouri taille nouveau-né", "1"],
+      ["Antiseptique adapté au nouveau-né, tiédi", "1 cupule"],
+      ["Sérum physiologique tiède", "2 flacons"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Silo stérile", "1 en salle"],
+      ["Fils de fixation du silo", "selon l'équipe"],
+      ["Fils résorbables pour la paroi", "2"],
+      ["Fils fins pour l'ombilic et la peau", "1"],
+      ["Pansement", "1"]
+    ]
+  },
+  "omphalocele": {
+    "prep": [
+      "Réchauffer la salle et allumer la table chauffante",
+      "Vérifier l'identité par le bracelet et l'autorisation d'opérer signée par les parents",
+      "Garder la membrane sous pansement stérile humide tiède jusqu'au champage",
+      "Faire tiédir l'antiseptique adapté au nouveau-né et le sérum",
+      "Contrôler la sonde gastrique en aspiration",
+      "Préparer la plaque de taille nouveau-né",
+      "Tester la pince bipolaire"
+    ],
+    "mat": [
+      ["Boîte de chirurgie néonatale", "1"],
+      ["Pinces fines", "4"],
+      ["Ciseaux fins", "1"],
+      ["Lame de bistouri fine", "1"],
+      ["Pince bipolaire fine et câble", "1"],
+      ["Plaque de bistouri taille nouveau-né", "1"],
+      ["Antiseptique adapté au nouveau-né, tiédi", "1 cupule"],
+      ["Sérum physiologique tiède", "1 flacon"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Ligatures fines pour les vaisseaux ombilicaux", "1 sachet"],
+      ["Fils résorbables pour l'aponévrose", "2"],
+      ["Fils fins pour la peau et l'ombilic", "1"],
+      ["Pansement", "1"]
+    ]
+  },
+  "atresie-duodenale": {
+    "prep": [
+      "Réchauffer la salle, allumer la table chauffante et tiédir les solutés",
+      "Vérifier l'identité par le bracelet et l'autorisation d'opérer signée par les parents",
+      "Contrôler la sonde gastrique en aspiration",
+      "Faire préciser la voie : laparotomie ou cœlioscopie",
+      "Préparer la plaque de taille nouveau-né et régler le bistouri à faible puissance",
+      "Sortir une sonde fine et une seringue pour vérifier la perméabilité d'aval",
+      "Demander si une sonde transanastomotique est prévue et préparer les étiquettes de sondes",
+      "Préparer un support pour le compte des très petites aiguilles"
+    ],
+    "mat": [
+      ["Boîte de chirurgie néonatale", "1"],
+      ["Petits écarteurs", "1 paire"],
+      ["Écarteurs malléables", "2"],
+      ["Pinces atraumatiques", "2"],
+      ["Micro porte-aiguille", "1"],
+      ["Lame de bistouri fine", "2"],
+      ["Manche de bistouri électrique à pointe fine", "1"],
+      ["Plaque de bistouri taille nouveau-né", "1"],
+      ["Champs de bordure", "2"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Sonde fine et seringue de sérum tiède", "1"],
+      ["Fils repères", "selon l'équipe"],
+      ["Fils résorbables très fins pour l'anastomose", "selon l'équipe"],
+      ["Sonde d'alimentation fine transanastomotique", "selon l'équipe"],
+      ["Fils résorbables de fermeture pariétale", "2"],
+      ["Pansement", "1"]
+    ]
+  },
+  "atresie-grele": {
+    "prep": [
+      "Réchauffer la salle, allumer la table chauffante et tiédir les solutés",
+      "Vérifier l'identité par le bracelet et l'autorisation d'opérer signée par les parents",
+      "Contrôler la sonde gastrique en aspiration",
+      "Préparer la plaque de taille nouveau-né et régler le bistouri à faible puissance",
+      "Sortir une sonde fine et une seringue pour vérifier la perméabilité d'aval",
+      "Prévoir une poche de recueil néonatale en cas de stomie",
+      "Préparer le pot d'anatomopathologie",
+      "Prévoir de noter la longueur du grêle restant si elle est annoncée"
+    ],
+    "mat": [
+      ["Boîte de chirurgie néonatale", "1"],
+      ["Petits écarteurs", "1 paire"],
+      ["Clamps digestifs néonataux", "2"],
+      ["Pinces atraumatiques", "2"],
+      ["Micro porte-aiguille", "1"],
+      ["Lame de bistouri fine", "2"],
+      ["Manche de bistouri électrique et pince bipolaire", "1 de chaque"],
+      ["Plaque de bistouri taille nouveau-né", "1"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Sérum physiologique tiède", "1 flacon"],
+      ["Sonde fine et seringue", "1"],
+      ["Ligatures fines", "1 sachet"],
+      ["Fils résorbables très fins pour l'anastomose ou la stomie", "selon l'équipe"],
+      ["Fils résorbables pour le mésentère et la paroi", "3"],
+      ["Poche de recueil néonatale", "1 en réserve"],
+      ["Pot d'anatomopathologie et pansement", "1 de chaque"]
+    ]
+  },
+  "malrotation-procedure-de-ladd": {
+    "prep": [
+      "Ouvrir la salle sans délai : urgence absolue",
+      "Réchauffer la salle et allumer la table chauffante",
+      "Vérifier l'identité et l'autorisation d'opérer signée par les parents",
+      "Mettre du sérum physiologique au chaud en quantité, avec une réserve",
+      "Contrôler la sonde gastrique en aspiration",
+      "Choisir la plaque adaptée au poids et régler le bistouri à faible puissance",
+      "Mettre en salle la boîte de résection digestive",
+      "Préparer le pot d'anatomopathologie pour l'appendice"
+    ],
+    "mat": [
+      ["Boîte de laparotomie pédiatrique ou néonatale", "1"],
+      ["Boîte de résection digestive", "1 en salle"],
+      ["Écarteurs adaptés à la taille", "1 jeu"],
+      ["Pinces fines et ciseaux fins", "1 jeu"],
+      ["Lame de bistouri", "2"],
+      ["Manche de bistouri électrique et pince bipolaire", "1 de chaque"],
+      ["Plaque de bistouri adaptée au poids", "1"],
+      ["Compresses radio-opaques", "3 paquets de 10"],
+      ["Sérum physiologique chaud", "3 flacons, et une réserve"],
+      ["Cupule", "1"],
+      ["Ligature résorbable pour l'appendice", "1"],
+      ["Fils résorbables de fermeture pariétale", "2"],
+      ["Pot d'anatomopathologie", "1"],
+      ["Pansement", "1"]
+    ]
+  },
+  "enterocolite-ulcero-necrosante": {
+    "prep": [
+      "Faire préciser le lieu : bloc ou réanimation néonatale",
+      "Si le geste a lieu en réanimation, regrouper et vérifier tout le matériel avant le départ",
+      "Vérifier l'identité par le bracelet et l'autorisation d'opérer signée par les parents",
+      "Table radiante ou chauffante, solutés et sérum tiédis, bonnet sur la tête",
+      "Préparer la plaque de taille prématuré et limiter les adhésifs sur la peau",
+      "Préparer les flacons de bactériologie et plusieurs pots d'anatomopathologie étiquetés",
+      "Sortir le matériel d'appareillage de stomie néonatale",
+      "Prévoir une feuille de compte des compresses qui suit l'enfant, y compris hors du bloc"
+    ],
+    "mat": [
+      ["Boîte de chirurgie néonatale", "1"],
+      ["Petits écarteurs", "1 paire"],
+      ["Clamps néonataux", "2"],
+      ["Micro porte-aiguille", "1"],
+      ["Lame de bistouri fine", "2"],
+      ["Manche de bistouri électrique et pince bipolaire", "1 de chaque"],
+      ["Plaque de bistouri taille prématuré", "1"],
+      ["Canule d'aspiration fine et tubulure", "1"],
+      ["Seringue et flacons de prélèvement bactériologique", "1 jeu"],
+      ["Tampons montés", "1 paquet"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Sérum physiologique tiède", "2 flacons"],
+      ["Ligatures fines", "1 sachet"],
+      ["Fils résorbables très fins pour la stomie ou l'anastomose", "selon l'équipe"],
+      ["Pots d'anatomopathologie", "3"],
+      ["Poche de stomie néonatale et pansement", "1 de chaque"]
+    ]
+  },
+  "malformation-anorectale": {
+    "prep": [
+      "Vérifier l'identité, l'autorisation d'opérer signée et l'imagerie de la malformation",
+      "Allumer le matelas chauffant et choisir la plaque adaptée",
+      "Préparer le sondage vésical à poser avant le retournement",
+      "Préparer le billot de bassin et les protections du visage, du thorax, des genoux et des pieds",
+      "Organiser le retournement en équipe avec l'anesthésiste",
+      "Tester le stimulateur électrique musculaire avant l'incision",
+      "Vérifier la pointe fine du bistouri électrique",
+      "Prévoir le compte des nombreux fils tracteurs"
+    ],
+    "mat": [
+      ["Boîte de chirurgie pédiatrique fine", "1"],
+      ["Écarteurs autostatiques fins", "2"],
+      ["Stimulateur électrique musculaire stérile", "1"],
+      ["Crayon dermographique stérile", "1"],
+      ["Lame de bistouri", "2"],
+      ["Bistouri électrique à pointe fine", "1"],
+      ["Pince bipolaire et câble", "1"],
+      ["Plaque de bistouri adaptée", "1"],
+      ["Sonde vésicale adaptée à l'âge et système de recueil", "1"],
+      ["Fils tracteurs fins", "selon l'équipe"],
+      ["Fils résorbables fins pour la fistule et l'anoplastie", "selon l'équipe"],
+      ["Fils résorbables pour la reconstruction musculaire", "selon l'équipe"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Billot et protections d'appuis", "1 jeu"],
+      ["Pansement", "1"]
+    ]
+  },
+  "maladie-de-hirschsprung": {
+    "prep": [
+      "Vérifier l'identité, l'autorisation d'opérer signée et le résultat de la biopsie rectale",
+      "S'assurer que la préparation par lavements a été faite",
+      "Prévenir le laboratoire d'anatomopathologie et organiser le circuit de l'examen extemporané",
+      "Allumer le matelas chauffant et choisir la plaque adaptée au poids",
+      "Préparer des appuis de jambes rembourrés, ou le décubitus ventral selon l'équipe",
+      "Préparer le sondage vésical stérile",
+      "Vérifier l'écarteur anal circulaire et compter ses crochets",
+      "Préparer des pots numérotés pour les biopsies étagées",
+      "Tester la colonne de cœlioscopie si une aide cœlioscopique est prévue"
+    ],
+    "mat": [
+      ["Boîte de chirurgie pédiatrique fine", "1"],
+      ["Écarteur anal circulaire", "1"],
+      ["Crochets élastiques", "1 jeu, à compter"],
+      ["Bistouri électrique à pointe fine", "1"],
+      ["Pince bipolaire et câble", "1"],
+      ["Plaque de bistouri adaptée au poids", "1"],
+      ["Lame de bistouri", "2"],
+      ["Tampons montés", "1 paquet"],
+      ["Fils tracteurs fins", "selon l'équipe"],
+      ["Ligatures fines", "1 sachet"],
+      ["Fils résorbables fins pour l'anastomose colo-anale", "selon l'équipe"],
+      ["Sonde vésicale adaptée à l'âge et système de recueil", "1"],
+      ["Pots pour biopsies extemporanées", "3 à 4"],
+      ["Pot pour la pièce opératoire", "1"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Pansement", "1"]
+    ]
+  },
+  "fundoplicature-nissen-enfant": {
+    "prep": [
+      "Vérifier l'identité et l'autorisation d'opérer signée par les parents",
+      "Faire préciser si une gastrostomie est associée et sortir le dispositif à la bonne taille",
+      "Tester la colonne de cœlioscopie, placée à la tête de l'enfant, et l'insufflateur",
+      "Régler la pression et le débit d'insufflation selon la prescription du chirurgien",
+      "Allumer le matelas chauffant et choisir la plaque adaptée",
+      "Préparer sangles, cales et appuis rembourrés pour le proclive, surtout en cas de rétractions",
+      "Vérifier les instruments de petit diamètre et le porte-aiguille de cœlioscopie",
+      "Prévenir l'anesthésiste pour la sonde de calibrage si elle est demandée"
+    ],
+    "mat": [
+      ["Boîte de cœlioscopie pédiatrique", "1"],
+      ["Optique, câble de lumière et housse de caméra", "1"],
+      ["Tuyau d'insufflation avec filtre", "1"],
+      ["Trocart ombilical", "1"],
+      ["Trocarts fins", "3 à 4"],
+      ["Écarteur à foie", "1"],
+      ["Pinces atraumatiques", "2"],
+      ["Crochet coagulateur et câble", "1"],
+      ["Pince bipolaire ou dispositif de thermofusion", "1"],
+      ["Porte-aiguille de cœlioscopie", "1"],
+      ["Lacs", "1"],
+      ["Fils non résorbables pour les piliers et la valve", "selon l'équipe"],
+      ["Sonde ou bouton de gastrostomie", "selon l'indication"],
+      ["Compresses radio-opaques", "1 paquet de 10"],
+      ["Fils résorbables de fermeture des orifices", "2"],
+      ["Pansements", "4 à 5"]
+    ]
+  },
+  "gastrostomie-enfant": {
+    "prep": [
+      "Vérifier l'identité et l'autorisation d'opérer signée par les parents",
+      "Faire préciser la voie : courte laparotomie ou cœlioscopie",
+      "Allumer le matelas chauffant et choisir la plaque adaptée",
+      "Préparer des appuis rembourrés chez l'enfant dénutri ou polyhandicapé",
+      "Mettre en salle des sondes et des boutons de plusieurs tailles",
+      "Préparer une seringue d'eau stérile pour tester le ballonnet avant la pose",
+      "Préparer la traçabilité du dispositif et de sa taille"
+    ],
+    "mat": [
+      ["Boîte de petite chirurgie pédiatrique", "1"],
+      ["Petits écarteurs", "1 paire"],
+      ["Pinces atraumatiques", "2"],
+      ["Crayon dermographique stérile", "1"],
+      ["Lame de bistouri", "1"],
+      ["Manche de bistouri électrique", "1"],
+      ["Plaque de bistouri adaptée", "1"],
+      ["Sonde à ballonnet ou bouton de gastrostomie", "1 de chaque taille en salle"],
+      ["Seringue d'eau stérile pour le ballonnet", "1"],
+      ["Fils tracteurs", "2"],
+      ["Fils résorbables pour les bourses et la fixation gastrique", "selon l'équipe"],
+      ["Fils résorbables de fermeture", "2"],
+      ["Compresses radio-opaques", "1 paquet de 10"],
+      ["Colonne et instruments de cœlioscopie pédiatrique", "selon l'équipe"],
+      ["Pansement", "1"]
+    ]
+  },
+  "kyste-tractus-thyreoglosse": {
+    "prep": [
+      "Vérifier l'identité, l'autorisation d'opérer signée et l'échographie cervicale",
+      "Préparer le billot sous les épaules et la têtière ou le rond de tête",
+      "Régler l'extension de la tête avec l'anesthésiste et protéger les yeux",
+      "Matelas chauffant chez le petit, plaque adaptée",
+      "Tester la pince bipolaire",
+      "Sortir une rugine fine et une pince coupante pour l'os hyoïde",
+      "Prévoir un écouvillon en cas d'ouverture du kyste et le pot d'anatomopathologie"
+    ],
+    "mat": [
+      ["Boîte de chirurgie cervicale fine", "1"],
+      ["Crochets fins", "2"],
+      ["Rugine fine", "1"],
+      ["Pince coupante ou ciseaux forts", "1"],
+      ["Crayon dermographique stérile", "1"],
+      ["Lame de bistouri fine", "2"],
+      ["Manche de bistouri électrique et pince bipolaire", "1 de chaque"],
+      ["Plaque de bistouri adaptée", "1"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Fil résorbable pour la ligature du trajet", "1"],
+      ["Drain fin", "selon l'équipe"],
+      ["Fils résorbables fins de fermeture", "2"],
+      ["Écouvillon", "1 en réserve"],
+      ["Pot d'anatomopathologie", "1"],
+      ["Pansement", "1"]
+    ]
+  },
+  "nephrectomie-nephroblastome": {
+    "prep": [
+      "Vérifier l'identité et l'autorisation d'opérer signée par les parents",
+      "Vérifier le côté avec le dossier et l'imagerie",
+      "S'assurer de la disponibilité des produits sanguins selon le protocole",
+      "Allumer le matelas chauffant et choisir la plaque adaptée",
+      "Vérifier l'écarteur autostatique et ses valves pédiatriques",
+      "Mettre en salle les clamps vasculaires pédiatriques et des fils vasculaires",
+      "Tester la pince bipolaire ou le dispositif de thermofusion et l'aspiration",
+      "Préparer des pots étiquetés par siège pour les ganglions",
+      "Se faire préciser le circuit de la pièce prévu par le protocole d'oncologie"
+    ],
+    "mat": [
+      ["Boîte de laparotomie pédiatrique", "1"],
+      ["Écarteur autostatique à valves pédiatriques", "1"],
+      ["Dissecteur", "1"],
+      ["Clamps vasculaires pédiatriques", "1 jeu en réserve"],
+      ["Pince à clips et clips", "1, avec recharges"],
+      ["Lame de bistouri", "2"],
+      ["Manche de bistouri électrique", "1"],
+      ["Pince bipolaire ou dispositif de thermofusion", "1"],
+      ["Plaque de bistouri adaptée", "1"],
+      ["Compresses abdominales", "2 paquets"],
+      ["Compresses radio-opaques", "3 paquets de 10"],
+      ["Lacs", "2"],
+      ["Ligatures résorbables", "2 sachets"],
+      ["Pots identifiés pour les ganglions et récipient pour la pièce", "selon le protocole"],
+      ["Drain", "selon l'équipe"],
+      ["Fils résorbables de fermeture et pansement", "selon l'équipe"]
+    ]
+  },
+  "embrochage-fracture-supracondylienne": {
+    "prep": [
+      "Vérifier l'identité, l'autorisation d'opérer signée et les radiographies",
+      "Vérifier le côté avec le dossier et le marquage",
+      "Tester l'amplificateur de brillance et préparer sa housse stérile",
+      "Sortir tabliers plombés et protège-thyroïde, et la protection plombée de l'enfant",
+      "Installer la tablette radiotransparente, ou préparer le décubitus ventral selon l'équipe",
+      "Tester le moteur et sa batterie",
+      "Sortir des broches de plusieurs diamètres",
+      "Préparer le matériel de plâtre en salle",
+      "Prévoir le relevé de la dose de scopie et la traçabilité des broches"
+    ],
+    "mat": [
+      ["Boîte de petite chirurgie orthopédique", "1"],
+      ["Moteur avec mandrin à broches", "1"],
+      ["Broches", "1 lot de chaque diamètre en salle"],
+      ["Pince à courber", "1"],
+      ["Pince coupante", "1"],
+      ["Lame de bistouri fine", "1"],
+      ["Housse stérile d'amplificateur de brillance", "1"],
+      ["Tablette radiotransparente", "1"],
+      ["Compresses radio-opaques", "1 paquet de 10"],
+      ["Jersey", "1"],
+      ["Coton de rembourrage", "2 rouleaux"],
+      ["Bandes plâtrées ou résine", "selon l'équipe"],
+      ["Protections plombées pour l'équipe et l'enfant", "1 par personne"]
+    ]
+  },
+  "ecmes": {
+    "prep": [
+      "Vérifier l'identité, l'autorisation d'opérer signée et les radiographies",
+      "Vérifier le côté et le segment à opérer",
+      "Préparer la table orthopédique ou la tablette radiotransparente selon l'os fracturé",
+      "Sur table orthopédique, protéger le périnée et les pieds et adapter la traction à l'enfant",
+      "Tester l'amplificateur de brillance, préparer sa housse et la radioprotection",
+      "Vérifier que l'ancillaire est complet, avec tous les diamètres de broches élastiques",
+      "Demander si un garrot est prévu et préparer le relevé des heures",
+      "Tester le moteur si une mèche est utilisée",
+      "Préparer la traçabilité des implants"
+    ],
+    "mat": [
+      ["Ancillaire d'embrochage élastique", "1"],
+      ["Broches élastiques", "1 lot de chaque diamètre en salle"],
+      ["Pointe carrée", "1"],
+      ["Mèche avec protecteur et moteur", "1"],
+      ["Poignée à broche", "1"],
+      ["Marteau", "1"],
+      ["Impacteur", "1"],
+      ["Pince coupante", "1"],
+      ["Boîte de petite chirurgie orthopédique", "1"],
+      ["Lame de bistouri", "2"],
+      ["Housse stérile d'amplificateur de brillance", "1"],
+      ["Garrot pneumatique de taille adaptée", "selon l'équipe"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Fils résorbables de fermeture", "2"],
+      ["Pansements", "2"],
+      ["Immobilisation", "selon l'équipe"]
+    ]
+  },
+  "epiphysiolyse-femorale-superieure": {
+    "prep": [
+      "Vérifier l'identité, l'autorisation d'opérer signée et les radiographies",
+      "Vérifier le côté avec le dossier et le marquage",
+      "Préparer la table orthopédique ou radiotransparente selon l'équipe",
+      "Installer le membre en douceur, sans traction ni rotation forcée",
+      "Protéger le périnée et les appuis, en tenant compte du poids de l'adolescent",
+      "Vérifier avant le champage que l'amplificateur obtient la face et le profil de hanche",
+      "Vérifier l'ancillaire de vis canulées et la gamme de longueurs disponible",
+      "Tester le moteur, coller la plaque adaptée et sortir la radioprotection",
+      "Préparer la traçabilité de l'implant"
+    ],
+    "mat": [
+      ["Ancillaire de vis canulées", "1"],
+      ["Vis canulée", "1, longueur mesurée en peropératoire"],
+      ["Broches-guides", "2"],
+      ["Guide-broche", "1"],
+      ["Mesureur", "1"],
+      ["Mèche canulée", "1"],
+      ["Tournevis canulé", "1"],
+      ["Moteur", "1"],
+      ["Boîte de petite chirurgie orthopédique", "1"],
+      ["Lame de bistouri", "1"],
+      ["Crayon dermographique stérile", "1"],
+      ["Housse stérile d'amplificateur de brillance", "1"],
+      ["Plaque de bistouri adaptée", "1"],
+      ["Compresses radio-opaques", "1 paquet de 10"],
+      ["Fils résorbables de fermeture", "2"],
+      ["Pansement", "1"]
+    ]
+  },
+  "tenotomie-achille-pied-bot": {
+    "prep": [
+      "Vérifier l'identité et l'autorisation d'opérer signée par les parents",
+      "Vérifier le côté, ou les deux côtés si le geste est bilatéral",
+      "Faire préciser le mode d'anesthésie prévu par le protocole",
+      "Allumer le matelas chauffant et garder le nourrisson couvert",
+      "Prévoir un antiseptique adapté au nourrisson",
+      "Préparer le matériel de plâtre et une cuvette d'eau tiède",
+      "Prévoir un aide pour tenir la jambe et le pied en flexion dorsale"
+    ],
+    "mat": [
+      ["Lame fine de bistouri", "1 par côté"],
+      ["Manche de bistouri", "1"],
+      ["Antiseptique adapté au nourrisson", "1 cupule"],
+      ["Champs stériles", "1 jeu"],
+      ["Compresses", "1 paquet de 10"],
+      ["Bandelette adhésive", "1 par côté"],
+      ["Jersey", "1 par côté"],
+      ["Coton de rembourrage", "1 à 2 rouleaux par côté"],
+      ["Bandes plâtrées", "selon l'équipe"],
+      ["Cuvette d'eau tiède", "1"],
+      ["Gants stériles", "1 paire par opérateur"]
+    ]
+  },
+  "epiphysiodese": {
+    "prep": [
+      "Vérifier l'identité, l'autorisation d'opérer signée et les radiographies",
+      "Vérifier le côté, l'os et le versant : interne ou externe, fémur ou tibia",
+      "Faire préciser le matériel : plaque de croissance guidée ou vis canulées",
+      "Vérifier l'ancillaire et la gamme de vis disponible",
+      "Choisir un garrot de taille adaptée, le poser sur protection et le tester",
+      "Tester l'amplificateur de brillance, préparer sa housse et la radioprotection",
+      "Tester le moteur et préparer un coussin sous le genou",
+      "Préparer le relevé des heures de garrot et la traçabilité des implants"
+    ],
+    "mat": [
+      ["Ancillaire de plaques de croissance guidée ou de vis canulées", "1"],
+      ["Plaque à deux vis", "1 par cartilage traité"],
+      ["Vis", "2 par plaque"],
+      ["Broches-guides", "2 par plaque"],
+      ["Aiguille ou broche de repérage", "1"],
+      ["Mèche canulée", "1"],
+      ["Tournevis", "1"],
+      ["Moteur", "1"],
+      ["Boîte de petite chirurgie orthopédique", "1"],
+      ["Lame de bistouri", "1"],
+      ["Crayon dermographique stérile", "1"],
+      ["Garrot pneumatique de taille adaptée et protection", "1"],
+      ["Housse stérile d'amplificateur de brillance", "1"],
+      ["Compresses radio-opaques", "1 paquet de 10"],
+      ["Fils résorbables de fermeture", "2"],
+      ["Pansement", "1 par incision"]
+    ]
+  },
+  "scoliose-arthrodese-posterieure": {
+    "prep": [
+      "Vérifier l'identité, l'autorisation d'opérer signée et les radiographies du rachis entier",
+      "S'assurer de la disponibilité des produits sanguins et du récupérateur de sang selon le protocole",
+      "Préparer le cadre ou les coussins thoraciques et iliaques, la têtière et les protections d'appuis",
+      "Organiser le retournement en équipe avec l'anesthésiste",
+      "Laisser l'équipe dédiée installer la surveillance neurologique avant le champage",
+      "Vérifier avec le chirurgien l'ancillaire et la gamme d'implants prévue",
+      "Tester l'amplificateur de brillance ou la navigation et sortir la radioprotection",
+      "Allumer la couverture chauffante et tester deux aspirations",
+      "Préparer le relevé des implants par niveau et le compte des compresses au fur et à mesure"
+    ],
+    "mat": [
+      ["Boîte de base du rachis", "1"],
+      ["Ancillaire d'instrumentation rachidienne", "1"],
+      ["Vis pédiculaires et crochets", "gamme complète en salle"],
+      ["Tiges", "2"],
+      ["Bouchons de verrouillage", "1 par implant"],
+      ["Cintreuse et pinces porte-tige", "1 jeu"],
+      ["Clé dynamométrique", "1"],
+      ["Rugines, gouges, curettes et pince-gouge", "1 jeu"],
+      ["Écarteurs autostatiques et profonds", "2"],
+      ["Manche de bistouri électrique et plaque adaptée", "1 de chaque"],
+      ["Canule d'aspiration et tubulure", "2"],
+      ["Cupule identifiée pour l'os", "1"],
+      ["Substitut osseux", "selon l'équipe"],
+      ["Compresses radio-opaques", "5 paquets de 10"],
+      ["Housse stérile d'amplificateur de brillance et repère métallique", "1 de chaque"],
+      ["Drain, fils résorbables de fermeture et pansement", "selon l'équipe"]
+    ]
+  }
+}

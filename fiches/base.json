@@ -1,0 +1,485 @@
+[
+ {
+  "id": "appendicectomie-coelio",
+  "titre": "Appendicectomie cœlioscopique",
+  "spe": "Chirurgie viscérale et digestive",
+  "mots": "appendicite appendice laparoscopie",
+  "indication": "Appendicite aiguë.",
+  "principe": "Ablation de l'appendice par cœlioscopie (en général 3 trocarts), après contrôle du méso-appendice et ligature de la base appendiculaire.",
+  "installation": [
+   "Décubitus dorsal, bras gauche le long du corps (l'opérateur se place à gauche du patient).",
+   "Colonne de cœlioscopie à droite du patient.",
+   "Vessie vide : miction préopératoire ou sondage selon le protocole.",
+   "Trendelenburg et roulis à gauche après création du pneumopéritoine : sangles et appuis protégés.",
+   "Plaque de bistouri électrique."
+  ],
+  "temps": [
+   {
+    "t": "Open-cœlioscopie ombilicale (ou aiguille de Veress) et insufflation",
+    "i": "bistouri lame 11, écarteurs de Farabeuf, trocart 10-12 mm, optique",
+    "v": "pression d'insufflation réglée (environ 12 mmHg chez l'adulte), balance des blancs faite, optique réchauffée."
+   },
+   {
+    "t": "Mise en place des trocarts opérateurs sous contrôle de la vue",
+    "i": "trocarts de 5 mm",
+    "v": "vessie vide avant le trocart sus-pubien."
+   },
+   {
+    "t": "Exploration de la cavité, prélèvement bactériologique si épanchement",
+    "i": "pince fenestrée atraumatique, canule d'aspiration-lavage",
+    "v": ""
+   },
+   {
+    "t": "Coagulation et section du méso-appendice",
+    "i": "pince bipolaire ou crochet coagulateur, ciseaux",
+    "v": ""
+   },
+   {
+    "t": "Ligature de la base appendiculaire et section",
+    "i": "ligatures à nœud préformé ou agrafeuse, ciseaux",
+    "v": "annoncer et compter les ligatures posées."
+   },
+   {
+    "t": "Extraction de l'appendice dans un sac",
+    "i": "sac d'extraction",
+    "v": "pièce étiquetée pour anatomopathologie."
+   },
+   {
+    "t": "Lavage-aspiration, exsufflation, fermeture",
+    "i": "porte-aiguille, fil résorbable pour l'aponévrose du trocart de 10 mm",
+    "v": "comptage final."
+   }
+  ]
+ },
+ {
+  "id": "rtup",
+  "titre": "Résection transurétrale de prostate (RTUP)",
+  "spe": "Urologie",
+  "mots": "adénome prostate hypertrophie bénigne endoscopie résecteur",
+  "indication": "Hypertrophie bénigne de la prostate symptomatique, après échec du traitement médical.",
+  "principe": "Résection endoscopique de l'adénome par les voies naturelles, en copeaux, à l'anse électrique (courant monopolaire ou bipolaire).",
+  "installation": [
+   "Position gynécologique (de la taille), jambes sur jambières, fesses au bord de la table.",
+   "Protection des appuis, en particulier le nerf fibulaire commun au col de la fibule.",
+   "Plaque de bistouri si courant monopolaire.",
+   "Colonne vidéo, poches d'irrigation en hauteur, sac collecteur sous le siège."
+  ],
+  "temps": [
+   {
+    "t": "Urétrocystoscopie exploratrice",
+    "i": "gaine du résecteur, optique 30°, gel lubrifiant",
+    "v": ""
+   },
+   {
+    "t": "Résection de l'adénome en copeaux",
+    "i": "résecteur, anse de résection",
+    "v": "liquide d'irrigation adapté au courant : glycocolle en monopolaire, sérum physiologique en bipolaire. Surveiller le bilan entrées/sorties et la durée de résection (syndrome de résorption)."
+   },
+   {
+    "t": "Hémostase",
+    "i": "anse ou boule de coagulation",
+    "v": ""
+   },
+   {
+    "t": "Évacuation des copeaux",
+    "i": "poire d'Ellik ou seringue à embout conique",
+    "v": "tous les copeaux partent en anatomopathologie."
+   },
+   {
+    "t": "Sonde vésicale à double courant et lavage continu",
+    "i": "sonde à 3 voies, seringue pour le ballonnet, poches de lavage",
+    "v": "vérifier que le lavage coule clair avant le départ de salle."
+   }
+  ]
+ },
+ {
+  "id": "hysterectomie-coelio",
+  "titre": "Hystérectomie totale cœlioscopique",
+  "spe": "Gynécologie",
+  "mots": "utérus fibrome laparoscopie manipulateur utérin",
+  "indication": "Fibromes symptomatiques, saignements résistant au traitement, adénomyose, certaines lésions précancéreuses ou cancéreuses.",
+  "principe": "Section par cœlioscopie des ligaments et des pédicules de l'utérus, ouverture circulaire du vagin, extraction par voie vaginale, puis fermeture de la tranche vaginale.",
+  "installation": [
+   "Position gynécologique basse : jambes dans des jambières, cuisses peu fléchies, fesses au bord de la table.",
+   "Bras le long du corps ; matelas antidérapant ou épaulières, car le Trendelenburg est prononcé.",
+   "Sonde vésicale.",
+   "Champ vaginal accessible pour le manipulateur utérin."
+  ],
+  "temps": [
+   {
+    "t": "Temps vaginal : pose du manipulateur utérin",
+    "i": "valves vaginales, pince de Pozzi, bougies de Hegar, manipulateur utérin",
+    "v": ""
+   },
+   {
+    "t": "Pneumopéritoine et mise en place des trocarts",
+    "i": "trocart optique ombilical, 2 ou 3 trocarts opérateurs",
+    "v": ""
+   },
+   {
+    "t": "Coagulation-section des ligaments ronds et des annexes (ou des ligaments utéro-ovariens si les ovaires sont conservés)",
+    "i": "pince bipolaire ou de thermofusion, ciseaux",
+    "v": ""
+   },
+   {
+    "t": "Ouverture du péritoine vésico-utérin et décollement de la vessie",
+    "i": "ciseaux, pince fenestrée",
+    "v": ""
+   },
+   {
+    "t": "Coagulation-section des pédicules utérins",
+    "i": "pince bipolaire ou de thermofusion",
+    "v": "proximité de l'uretère."
+   },
+   {
+    "t": "Colpotomie circulaire et extraction de l'utérus par le vagin",
+    "i": "crochet monopolaire",
+    "v": "le pneumopéritoine fuit à l'ouverture du vagin : prévoir de quoi l'obturer."
+   },
+   {
+    "t": "Suture du vagin, contrôle de l'hémostase, exsufflation, fermeture",
+    "i": "porte-aiguille de cœlioscopie, fil résorbable",
+    "v": "comptage final, compresses vaginales comprises. Pièce pour anatomopathologie."
+   }
+  ]
+ },
+ {
+  "id": "cesarienne",
+  "titre": "Césarienne",
+  "spe": "Obstétrique",
+  "mots": "naissance extraction fœtale pfannenstiel hystérotomie",
+  "indication": "Extraction du fœtus par voie haute, programmée ou en urgence.",
+  "principe": "Laparotomie transversale basse, hystérotomie segmentaire transversale, extraction de l'enfant, délivrance, puis fermeture de l'utérus et de la paroi.",
+  "installation": [
+   "Décubitus dorsal avec inclinaison latérale gauche jusqu'à l'extraction, pour limiter la compression aorto-cave.",
+   "Sonde vésicale.",
+   "Table de réanimation du nouveau-né prête, sage-femme ou pédiatre présents.",
+   "Plaque de bistouri électrique."
+  ],
+  "temps": [
+   {
+    "t": "Incision cutanée et ouverture de la paroi",
+    "i": "bistouri lame 23, ciseaux de Mayo, pinces de Kocher, écarteurs de Farabeuf",
+    "v": ""
+   },
+   {
+    "t": "Ouverture du péritoine, exposition du segment inférieur",
+    "i": "valve sus-pubienne, ciseaux",
+    "v": ""
+   },
+   {
+    "t": "Hystérotomie segmentaire",
+    "i": "bistouri, ciseaux",
+    "v": "aspiration prête et fonctionnelle (liquide amniotique)."
+   },
+   {
+    "t": "Extraction de l'enfant, clampage et section du cordon",
+    "i": "2 pinces de Kocher, ciseaux",
+    "v": "noter l'heure de naissance ; prélèvements au cordon si demandés."
+   },
+   {
+    "t": "Délivrance et vérification de la cavité utérine",
+    "i": "pinces en cœur sur les berges utérines",
+    "v": ""
+   },
+   {
+    "t": "Suture de l'utérus",
+    "i": "porte-aiguille, fil résorbable",
+    "v": "comptage des compresses et des champs abdominaux avant de fermer."
+   },
+   {
+    "t": "Fermeture de l'aponévrose et de la peau",
+    "i": "porte-aiguille, pinces à disséquer, fils ou agrafes",
+    "v": "comptage final ; estimation des pertes sanguines."
+   }
+  ]
+ },
+ {
+  "id": "pth-posterieure",
+  "titre": "Prothèse totale de hanche (voie postérieure)",
+  "spe": "Orthopédie et traumatologie",
+  "mots": "PTH coxarthrose arthroplastie cupule tige fémorale",
+  "indication": "Coxarthrose, ostéonécrose de la tête fémorale, certaines fractures du col du fémur.",
+  "principe": "Remplacement de l'articulation de la hanche : une cupule dans l'acétabulum, une tige dans le fémur et une tête prothétique.",
+  "installation": [
+   "Décubitus latéral strict, bassin vertical et stable entre un appui pubien et un appui sacré.",
+   "Billot axillaire, membre supérieur du dessus sur un appui.",
+   "Protection des appuis du côté déclive (tête de la fibule, malléole, genou).",
+   "Vérification du côté à opérer. Ancillaire complet et implants de toutes les tailles disponibles avant l'incision."
+  ],
+  "temps": [
+   {
+    "t": "Incision, ouverture du fascia lata, section des muscles pelvi-trochantériens, capsulotomie",
+    "i": "bistouri, écarteur autostatique, écarteurs de Hohmann",
+    "v": ""
+   },
+   {
+    "t": "Luxation de la hanche et ostéotomie du col fémoral",
+    "i": "scie oscillante, extracteur de tête (tire-bouchon)",
+    "v": "devenir de la tête fémorale selon la consigne (mesure, anatomopathologie)."
+   },
+   {
+    "t": "Préparation de l'acétabulum",
+    "i": "fraises acétabulaires de taille croissante, cupule d'essai",
+    "v": ""
+   },
+   {
+    "t": "Impaction de la cupule définitive et mise en place de l'insert",
+    "i": "impacteur, marteau",
+    "v": "annoncer à voix haute la taille et le côté et les faire confirmer avant d'ouvrir l'implant."
+   },
+   {
+    "t": "Préparation du fémur et essais",
+    "i": "râpes fémorales de taille croissante, cols et têtes d'essai",
+    "v": "tests de stabilité et de longueur avec les essais."
+   },
+   {
+    "t": "Tige définitive (cimentée ou non) et tête",
+    "i": "impacteur de tige, tête définitive, ciment si besoin",
+    "v": "si ciment : prévenir l'anesthésie et noter l'heure. Traçabilité de chaque implant."
+   },
+   {
+    "t": "Réduction, lavage, fermeture plan par plan",
+    "i": "porte-aiguille, fils",
+    "v": "comptage final ; étiquettes des implants au dossier."
+   }
+  ]
+ },
+ {
+  "id": "hernie-discale-lombaire",
+  "titre": "Cure de hernie discale lombaire",
+  "spe": "Neurochirurgie et rachis",
+  "mots": "discectomie sciatique rachis lombaire racine",
+  "indication": "Sciatique ou cruralgie par hernie discale résistant au traitement médical, ou forme déficitaire ; le syndrome de la queue de cheval est une urgence.",
+  "principe": "Abord postérieur entre deux lames, ouverture du ligament jaune, refoulement de la racine nerveuse et ablation de la hernie.",
+  "installation": [
+   "Décubitus ventral sur cadre ou coussins, abdomen libre (ou position genu-pectorale selon l'équipe).",
+   "Têtière adaptée, yeux protégés, bras en avant sans dépasser 90° aux épaules.",
+   "Protection des appuis : thorax, crêtes iliaques, genoux.",
+   "Amplificateur de brillance pour repérer le niveau ; microscope ou loupes."
+  ],
+  "temps": [
+   {
+    "t": "Repérage radiologique du niveau",
+    "i": "repère métallique, amplificateur de brillance",
+    "v": "tabliers plombés ; niveau et côté confirmés en équipe."
+   },
+   {
+    "t": "Incision médiane et désinsertion des muscles paravertébraux",
+    "i": "bistouri, rugine, écarteur autostatique",
+    "v": ""
+   },
+   {
+    "t": "Abord interlamaire et ouverture du ligament jaune",
+    "i": "pince de Kerrison, bistouri lame 11 ou 15",
+    "v": ""
+   },
+   {
+    "t": "Refoulement de la racine et du sac dural",
+    "i": "écarteur à racine, dissecteur, cotonoïdes",
+    "v": "compter les cotonoïdes ; signaler toute brèche durale."
+   },
+   {
+    "t": "Ablation de la hernie",
+    "i": "pince à disque",
+    "v": "fragment en anatomopathologie si demandé."
+   },
+   {
+    "t": "Hémostase, lavage, fermeture",
+    "i": "pince bipolaire, porte-aiguille",
+    "v": "comptage final, cotonoïdes compris."
+   }
+  ]
+ },
+ {
+  "id": "thyroidectomie-totale",
+  "titre": "Thyroïdectomie totale",
+  "spe": "Cou et thorax",
+  "mots": "thyroïde goitre cervicotomie nerf récurrent parathyroïdes",
+  "indication": "Goitre, nodules, cancer de la thyroïde, maladie de Basedow.",
+  "principe": "Ablation des deux lobes de la thyroïde par cervicotomie, en préservant les nerfs récurrents et les glandes parathyroïdes.",
+  "installation": [
+   "Décubitus dorsal, billot sous les épaules, tête en extension modérée sur un rond de tête.",
+   "Bras le long du corps, léger proclive.",
+   "Si neuromonitoring du nerf récurrent : sonde d'intubation à électrodes, à vérifier avec l'anesthésie."
+  ],
+  "temps": [
+   {
+    "t": "Cervicotomie et décollement des lambeaux cutanés",
+    "i": "bistouri, bistouri électrique, écarteurs de Farabeuf, écarteur autostatique",
+    "v": ""
+   },
+   {
+    "t": "Ouverture de la ligne blanche et écartement des muscles sous-hyoïdiens",
+    "i": "ciseaux, écarteurs",
+    "v": ""
+   },
+   {
+    "t": "Ligature du pédicule supérieur",
+    "i": "dissecteur, ligatures, clips ou pince de thermofusion",
+    "v": "nerf laryngé supérieur à proximité."
+   },
+   {
+    "t": "Libération du lobe, repérage du nerf récurrent et des parathyroïdes",
+    "i": "tampons montés, pince bipolaire fine, sonde de stimulation",
+    "v": "pas de coagulation monopolaire près du nerf."
+   },
+   {
+    "t": "Libération de la trachée, puis mêmes temps du côté opposé",
+    "i": "ciseaux fins, bipolaire",
+    "v": ""
+   },
+   {
+    "t": "Contrôle de l'hémostase, drainage éventuel, fermeture",
+    "i": "porte-aiguille, fils",
+    "v": "pièce orientée par un fil repère pour l'anatomopathologie ; comptage final."
+   }
+  ]
+ },
+ {
+  "id": "pontage-aorto-coronarien",
+  "titre": "Pontage aorto-coronarien sous CEC",
+  "spe": "Chirurgie cardiaque",
+  "mots": "PAC coronaires sternotomie circulation extracorporelle mammaire saphène",
+  "indication": "Maladie coronaire touchant plusieurs troncs ou le tronc commun.",
+  "principe": "Contourner les rétrécissements des artères coronaires avec des greffons (artère thoracique interne, veine saphène), le plus souvent sous circulation extracorporelle et cardioplégie.",
+  "installation": [
+   "Décubitus dorsal, bras le long du corps.",
+   "Jambes en légère abduction et rotation externe pour le prélèvement de la veine saphène.",
+   "Champ large, du menton aux pieds.",
+   "Sonde vésicale, plaques de défibrillation externes, scie sternale testée, CEC prête avec le perfusionniste."
+  ],
+  "temps": [
+   {
+    "t": "Sternotomie médiane",
+    "i": "bistouri, scie sternale, cire à os, écarteur sternal",
+    "v": ""
+   },
+   {
+    "t": "Prélèvement des greffons (artère thoracique interne, veine saphène)",
+    "i": "écarteur à mammaire, clips, ciseaux fins",
+    "v": "greffons gardés humides dans la solution prévue, jamais desséchés."
+   },
+   {
+    "t": "Héparine, canulation et départ en CEC",
+    "i": "bourses, tourniquets, canules aortique et veineuse",
+    "v": "anticoagulation contrôlée avec l'anesthésie avant le départ ; lignes sans bulle."
+   },
+   {
+    "t": "Clampage aortique et cardioplégie",
+    "i": "clamp aortique, canule de cardioplégie",
+    "v": "noter l'heure de clampage."
+   },
+   {
+    "t": "Anastomoses sur les coronaires",
+    "i": "micro-instruments, bistouri lame 11, ciseaux de Potts, fils monofilament très fins",
+    "v": "aiguilles fines : annoncer chaque aiguille et les compter."
+   },
+   {
+    "t": "Déclampage et anastomoses sur l'aorte",
+    "i": "clamp latéral, emporte-pièce aortique",
+    "v": "noter l'heure de déclampage."
+   },
+   {
+    "t": "Arrêt de la CEC, décanulation, protamine, hémostase, drains et électrodes",
+    "i": "drains thoraciques, électrodes épicardiques",
+    "v": ""
+   },
+   {
+    "t": "Fermeture du sternum et de la paroi",
+    "i": "fils d'acier, porte-aiguille à fils d'acier, pince coupante",
+    "v": "comptage complet avant de fermer le sternum : compresses, aiguilles, bulldogs, lacs."
+   }
+  ]
+ },
+ {
+  "id": "endarteriectomie-carotidienne",
+  "titre": "Endartériectomie carotidienne",
+  "spe": "Chirurgie vasculaire",
+  "mots": "carotide sténose plaque athérome clampage",
+  "indication": "Sténose serrée de la bifurcation carotidienne, symptomatique ou non.",
+  "principe": "Clampage de la carotide, ouverture de l'artère, ablation de la plaque d'athérome, puis fermeture, directe ou avec un patch.",
+  "installation": [
+   "Décubitus dorsal, billot sous les épaules, tête en extension et tournée du côté opposé.",
+   "Bras du côté opéré le long du corps, léger proclive.",
+   "Surveillance neurologique selon l'équipe : patient éveillé sous anesthésie locorégionale, ou monitorage."
+  ],
+  "temps": [
+   {
+    "t": "Incision le long du bord antérieur du sterno-cléido-mastoïdien",
+    "i": "bistouri, écarteur autostatique",
+    "v": ""
+   },
+   {
+    "t": "Dissection et mise sur lacs des carotides commune, interne et externe",
+    "i": "dissecteur, lacs, ciseaux de Metzenbaum",
+    "v": "manipulation douce (risque embolique) ; nerfs vague et hypoglosse à proximité."
+   },
+   {
+    "t": "Héparine intraveineuse puis clampage",
+    "i": "clamps vasculaires, bulldogs",
+    "v": "noter l'heure de clampage ; shunt prêt sur la table."
+   },
+   {
+    "t": "Artériotomie et ablation de la plaque",
+    "i": "bistouri lame 11, ciseaux de Potts, spatule à endartériectomie, sérum hépariné",
+    "v": ""
+   },
+   {
+    "t": "Fermeture, avec ou sans patch",
+    "i": "porte-aiguille fin, fil monofilament fin",
+    "v": "purge avant le dernier point."
+   },
+   {
+    "t": "Déclampage, la carotide interne en dernier",
+    "i": "",
+    "v": "noter l'heure de déclampage."
+   },
+   {
+    "t": "Hémostase, drainage, fermeture",
+    "i": "drain, porte-aiguille",
+    "v": "comptage final, bulldogs et lacs compris."
+   }
+  ]
+ },
+ {
+  "id": "hernie-inguinale-enfant",
+  "titre": "Cure de hernie inguinale de l'enfant",
+  "spe": "Chirurgie pédiatrique",
+  "mots": "canal péritonéo-vaginal pédiatrie herniotomie",
+  "indication": "Hernie inguinale congénitale, par persistance du canal péritonéo-vaginal.",
+  "principe": "Dissection du sac herniaire et ligature haute, sans renfort de la paroi.",
+  "installation": [
+   "Décubitus dorsal.",
+   "Prévention de l'hypothermie : salle réchauffée, matelas chauffant.",
+   "Plaque de bistouri de taille pédiatrique, instrumentation fine."
+  ],
+  "temps": [
+   {
+    "t": "Incision dans le pli abdominal inférieur",
+    "i": "bistouri lame 15",
+    "v": ""
+   },
+   {
+    "t": "Ouverture des plans superficiels et de l'aponévrose de l'oblique externe",
+    "i": "ciseaux fins, petits écarteurs de Farabeuf",
+    "v": ""
+   },
+   {
+    "t": "Dissection du sac, séparé des éléments du cordon chez le garçon",
+    "i": "pinces à disséquer fines sans griffes, pinces mosquito",
+    "v": "le canal déférent et les vaisseaux ne doivent pas être pincés."
+   },
+   {
+    "t": "Ligature haute et section du sac",
+    "i": "fil résorbable, ciseaux",
+    "v": ""
+   },
+   {
+    "t": "Vérification du testicule en place dans la bourse, fermeture plan par plan",
+    "i": "porte-aiguille fin, fil résorbable",
+    "v": "comptage final."
+   }
+  ]
+ }
+]

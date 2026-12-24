@@ -1,0 +1,642 @@
+{
+  "ablation-chambre-implantable": {
+    "prep": [
+      "Vérifier l'identité, le côté de la chambre et l'absence d'allergie à l'anesthésique local",
+      "Vérifier la date de dernière utilisation et que l'aiguille de Huber est retirée avant le badigeon",
+      "Faire préciser le motif : en cas d'infection, préparer le pot à bactériologie",
+      "Installer le patient tête tournée du côté opposé, Trendelenburg léger possible",
+      "Limiter le bruit en salle et rassurer le patient conscient",
+      "Préparer une cupule et une règle pour contrôler l'intégrité du cathéter",
+      "Prévoir la filière d'élimination du dispositif retiré"
+    ],
+    "mat": [
+      ["Boîte de petite chirurgie", "1"],
+      ["Écarteurs de Farabeuf", "2"],
+      ["Lame de bistouri", "1"],
+      ["Seringue et aiguilles d'anesthésie locale", "1 seringue, 2 aiguilles"],
+      ["Cupule et règle stérile", "1"],
+      ["Pot à bactériologie", "1 si infection"],
+      ["Compresses radio-opaques", "1 paquet de 10"],
+      ["Mèche", "selon l'équipe, si infection"],
+      ["Fil résorbable sous-cutané", "1"],
+      ["Fil ou colle cutanée", "1"],
+      ["Pansement", "1"]
+    ]
+  },
+  "adenectomie-axillaire-inguinale": {
+    "prep": [
+      "Vérifier le côté et le siège de l'adénopathie, marquage fait avant l'induction si elle est peu palpable",
+      "Prévenir le laboratoire d'anatomopathologie avant l'incision : pièce attendue à l'état frais",
+      "Préparer un pot sec, une compresse humide et un pot à bactériologie ; pas de fixateur sans consigne",
+      "Organiser l'acheminement immédiat de la pièce",
+      "Installer le bras en abduction sans excès ou la cuisse en abduction et rotation externe",
+      "Préparer les étiquettes avec le côté et le siège",
+      "Préparer un fil tracteur pour ne pas saisir le ganglion à la pince"
+    ],
+    "mat": [
+      ["Boîte de petite chirurgie", "1"],
+      ["Écarteurs de Farabeuf", "2"],
+      ["Pince bipolaire", "1"],
+      ["Lame de bistouri", "1"],
+      ["Clips", "1 chargeur"],
+      ["Fils résorbables fins pour ligatures", "2"],
+      ["Fil tracteur", "1"],
+      ["Pot sec pour pièce fraîche", "1"],
+      ["Pot à bactériologie", "1 selon la demande"],
+      ["Compresses radio-opaques", "1 paquet de 10"],
+      ["Drain aspiratif", "selon l'équipe"],
+      ["Fil résorbable de fermeture", "1 à 2"],
+      ["Pansement", "1"]
+    ]
+  },
+  "curage-inguinal": {
+    "prep": [
+      "Vérifier le côté à opérer",
+      "Installer le membre en abduction et rotation externe, genou fléchi sur un coussin",
+      "Protéger les talons et le nerf fibulaire",
+      "Préparer la sonde urinaire selon l'équipe",
+      "Garder en salle l'instrumentation vasculaire : clamps et monofil vasculaire prêts sur la table",
+      "Préparer les pots et les fils de repérage pour orienter la pièce",
+      "Prévoir des gants et des instruments propres pour la fermeture",
+      "Vérifier le drain aspiratif et son fil de fixation solide"
+    ],
+    "mat": [
+      ["Boîte de parties molles", "1"],
+      ["Crochets de Gillies", "2"],
+      ["Écarteurs de Farabeuf et écarteur autostatique", "1 jeu"],
+      ["Clamps vasculaires en réserve", "2"],
+      ["Monofil vasculaire en réserve", "1 à 2"],
+      ["Lacs", "2"],
+      ["Clips", "2 chargeurs"],
+      ["Ligatures", "selon l'équipe"],
+      ["Lame de bistouri", "2"],
+      ["Pots à pièce et fils de repérage", "1 à 2"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Drain aspiratif", "1"],
+      ["Fil résorbable", "2 à 3"],
+      ["Agrafeuse ou fil cutané", "1"],
+      ["Gants de rechange pour l'équipe", "1 paire par opérateur"],
+      ["Pansement", "1"]
+    ]
+  },
+  "curage-ilio-inguinal": {
+    "prep": [
+      "Vérifier le côté à opérer",
+      "Poser la sonde urinaire pour vider la vessie pendant le temps pelvien",
+      "Installer le membre en abduction et rotation externe, champ de l'ombilic au genou",
+      "Sortir les écarteurs profonds, les valves malléables et l'instrumentation vasculaire longue",
+      "Vérifier l'aspiration et préparer des tampons montés",
+      "Préparer deux pots étiquetés avec le côté : curage inguinal et curage iliaque",
+      "Prévoir des gants propres pour la fermeture",
+      "Vérifier les drains aspiratifs et les fils de réparation pariétale"
+    ],
+    "mat": [
+      ["Boîte de parties molles", "1"],
+      ["Instruments longs et valves malléables", "1 jeu"],
+      ["Écarteurs de Farabeuf et écarteurs profonds", "1 jeu"],
+      ["Instrumentation vasculaire longue en salle", "1 boîte"],
+      ["Fils vasculaires en réserve", "2"],
+      ["Lacs", "2 à 4"],
+      ["Clips", "2 à 3 chargeurs"],
+      ["Ligatures", "selon l'équipe"],
+      ["Tampons montés", "1 paquet"],
+      ["Sonde urinaire", "1"],
+      ["Pots à pièce", "2"],
+      ["Compresses radio-opaques", "3 paquets de 10"],
+      ["Drains aspiratifs", "2"],
+      ["Fils non résorbables ou à résorption lente pour la paroi", "2 à 3"],
+      ["Agrafeuse ou fil cutané", "1"],
+      ["Pansements", "2"]
+    ]
+  },
+  "curage-lombo-aortique-laparotomie": {
+    "prep": [
+      "Vérifier le dossier, le consentement et la disponibilité des produits sanguins",
+      "Faire préciser si le récupérateur de sang est autorisé selon le protocole en cancérologie",
+      "Monter le grand écarteur autostatique à cadre avec ses valves profondes",
+      "Mettre en salle la boîte vasculaire : clamps, monofils, tampons montés",
+      "Vérifier une aspiration efficace, une seconde disponible",
+      "Préparer des lacs de couleurs différentes pour les uretères et les vaisseaux",
+      "Préparer et numéroter les pots : un par territoire ganglionnaire",
+      "Préparer le sérum tiède, le réchauffement et le billot lombaire selon l'équipe",
+      "Prévoir gants et instruments propres pour la paroi"
+    ],
+    "mat": [
+      ["Boîte de laparotomie", "1"],
+      ["Écarteur autostatique à cadre et valves profondes", "1"],
+      ["Instruments longs", "1 jeu"],
+      ["Boîte vasculaire en salle", "1"],
+      ["Fils monofilament vasculaires", "2 à 4 en réserve"],
+      ["Lacs de couleurs différentes", "4"],
+      ["Clips", "3 à 4 chargeurs"],
+      ["Dispositif de thermofusion", "selon l'équipe"],
+      ["Pince bipolaire", "1"],
+      ["Tampons montés", "1 paquet"],
+      ["Champs abdominaux", "2 paquets de 5"],
+      ["Compresses radio-opaques", "3 paquets de 10"],
+      ["Pots à pièce", "4 à 6"],
+      ["Drain", "selon l'équipe"],
+      ["Fils de paroi", "2"],
+      ["Agrafeuse cutanée et pansement", "1"]
+    ]
+  },
+  "exerese-sarcome-tissus-mous": {
+    "prep": [
+      "Vérifier le côté et afficher l'imagerie en salle",
+      "Préparer deux jeux d'instruments : temps tumoral puis fermeture ou reconstruction",
+      "Garrot selon l'équipe, gonflé après simple surélévation : pas de bande d'Esmarch",
+      "Prévoir un champ large, membre libre, site donneur de lambeau ou de greffe accessible si prévu",
+      "Convenir du code d'orientation avec le pathologiste : fils de longueurs différentes et schéma",
+      "Préparer un pot de grande taille et des pots étiquetés pour les recoupes",
+      "Prévoir gants, champs et instruments propres pour le changement après l'exérèse",
+      "Vérifier le matériel de reconstruction vasculaire ou de couverture si prévu"
+    ],
+    "mat": [
+      ["Boîte de parties molles pour le temps tumoral", "1"],
+      ["Second jeu d'instruments pour la fermeture", "1"],
+      ["Écarteurs autostatiques et de Farabeuf", "1 jeu"],
+      ["Instruments vasculaires", "1 boîte en salle"],
+      ["Crayon dermographique", "1"],
+      ["Lacs", "4"],
+      ["Clips", "2 chargeurs"],
+      ["Ligatures", "selon l'équipe"],
+      ["Fils de repérage", "3 à 4"],
+      ["Pot de grande taille", "1"],
+      ["Pots pour recoupes", "4 à 6"],
+      ["Champs et gants de rechange", "1 jeu"],
+      ["Compresses radio-opaques", "3 paquets de 10"],
+      ["Drains aspiratifs", "1 à 2"],
+      ["Fils résorbables", "selon l'équipe"],
+      ["Agrafeuse cutanée et pansement", "1"]
+    ]
+  },
+  "exerese-sarcome-retroperitoneal": {
+    "prep": [
+      "Vérifier le côté, le dossier et la disponibilité des produits sanguins",
+      "Monter le grand écarteur autostatique à cadre avec ses valves profondes",
+      "Mettre en salle la boîte vasculaire, les agrafeuses digestives et leurs recharges",
+      "Vérifier les prothèses vasculaires ou pariétales prévues, non ouvertes",
+      "Préparer le réchauffement, la sonde urinaire et la sonde gastrique",
+      "Préparer un grand plateau, un récipient adapté au volume et les fils de repérage",
+      "Prévoir gants et instruments propres après le temps tumoral, temps septique isolé",
+      "Préparer le compte des lacs, champs et compresses"
+    ],
+    "mat": [
+      ["Boîte de laparotomie", "1"],
+      ["Écarteur autostatique à cadre et valves profondes", "1"],
+      ["Instruments longs", "1 jeu"],
+      ["Boîte vasculaire avec clamps", "1"],
+      ["Fils monofilament vasculaires", "selon l'équipe"],
+      ["Lacs", "4 à 6"],
+      ["Dispositif de thermofusion", "1"],
+      ["Clips", "3 à 4 chargeurs"],
+      ["Agrafeuses linéaires et recharges", "selon les résections"],
+      ["Tampons montés", "1 paquet"],
+      ["Champs abdominaux", "2 à 3 paquets de 5"],
+      ["Compresses radio-opaques", "3 paquets de 10"],
+      ["Récipient de grande taille et fils de repérage", "1"],
+      ["Prothèse vasculaire ou pariétale", "selon ce qui est prévu"],
+      ["Drains", "1 à 2"],
+      ["Fils de paroi et agrafeuse cutanée", "selon l'équipe"]
+    ]
+  },
+  "chip": {
+    "prep": [
+      "Vérifier la commande du cytotoxique à la pharmacie : prescription, produit, identité du patient",
+      "Tester la machine de CHIP et vérifier son circuit à usage unique",
+      "Signaler la salle, limiter les entrées ; femmes enceintes ou allaitantes écartées du temps de chimiothérapie",
+      "Préparer les tenues de protection : gants adaptés en double, casaques imperméables, lunettes, masques",
+      "Placer le kit de déversement accidentel et les conteneurs à déchets cytotoxiques",
+      "Installer le matelas thermique et les sondes thermiques, protéger tous les appuis pour une intervention longue",
+      "Monter le grand écarteur à cadre et l'aspirateur de fumées, vérifier la plaque du bistouri",
+      "Prévenir l'anatomopathologie pour les extemporanés et préparer de nombreux pots étiquetés",
+      "Prévoir le premier comptage complet avant la mise en place du circuit"
+    ],
+    "mat": [
+      ["Boîte de laparotomie", "1"],
+      ["Écarteur autostatique à cadre", "1"],
+      ["Instruments longs et pinces de traction", "1 jeu"],
+      ["Aspirateur de fumées avec tubulure", "1"],
+      ["Dispositif de thermofusion", "1"],
+      ["Agrafeuses linéaires et circulaires avec recharges", "selon les résections"],
+      ["Circuit à usage unique de la machine de CHIP", "1"],
+      ["Drains d'entrée et de sortie", "selon le protocole"],
+      ["Sondes thermiques", "selon le protocole"],
+      ["Poche de cytotoxique préparée par la pharmacie", "1"],
+      ["Champs absorbants à envers imperméable", "selon le protocole"],
+      ["Champs abdominaux", "3 paquets de 5"],
+      ["Compresses radio-opaques", "4 paquets de 10"],
+      ["Pots à pièce", "10 ou plus"],
+      ["Matériel de stomie", "en salle"],
+      ["Fils d'anastomose, fils de paroi et agrafeuse cutanée", "selon l'équipe"]
+    ]
+  },
+  "pipac": {
+    "prep": [
+      "Vérifier la commande du cytotoxique à la pharmacie : prescription, produit, identité du patient",
+      "Tester la colonne de cœlioscopie et l'insufflateur",
+      "Tester l'injecteur haute pression, sa télécommande et l'écran de surveillance déporté",
+      "Monter le système d'évacuation du gaz en circuit fermé avec ses filtres",
+      "Signaler la salle ; femmes enceintes ou allaitantes écartées",
+      "Préparer les tenues de protection, le kit de déversement et les conteneurs à déchets cytotoxiques",
+      "Fixer solidement le patient à la table",
+      "Préparer la liste de contrôle spécifique à lire à voix haute et les pots de biopsie numérotés"
+    ],
+    "mat": [
+      ["Boîte de cœlioscopie", "1"],
+      ["Optique, câble de lumière et tuyau d'insufflation", "1 de chaque"],
+      ["Trocarts étanches à ballonnet", "2"],
+      ["Nébuliseur", "1"],
+      ["Tubulure haute pression", "1"],
+      ["Seringues de cytotoxique préparées par la pharmacie", "selon le protocole"],
+      ["Système d'aspiration en circuit fermé avec filtres", "1"],
+      ["Pince à biopsie", "1"],
+      ["Aspiration de cœlioscopie", "1"],
+      ["Pots de biopsie numérotés", "4 ou plus"],
+      ["Flacon pour la cytologie de l'ascite", "1"],
+      ["Lame de bistouri", "1"],
+      ["Compresses radio-opaques", "1 paquet de 10"],
+      ["Fil d'aponévrose", "1"],
+      ["Fil cutané et pansements", "1 fil, 2 pansements"]
+    ]
+  },
+  "exenteration-pelvienne": {
+    "prep": [
+      "Vérifier le dossier, le consentement et la disponibilité des produits sanguins",
+      "Vérifier le marquage des sites de stomie et le préserver au badigeon",
+      "Installer le patient sur jambières pour deux équipes, appuis protégés pour une intervention longue",
+      "Monter deux tables d'instruments distinctes, abdominale et périnéale",
+      "Mettre en salle la boîte vasculaire, les agrafeuses, les sondes urétérales et le matériel de stomie",
+      "Préparer deux aspirations et du matériel de tamponnement pelvien",
+      "Prévenir l'anatomopathologie pour les examens extemporanés",
+      "Préparer un grand plateau, des fils de repérage et un pot adapté à la pièce",
+      "Prévoir gants et instruments propres après l'exérèse"
+    ],
+    "mat": [
+      ["Boîte de laparotomie", "1"],
+      ["Boîte d'instruments périnéaux", "1"],
+      ["Écarteur autostatique et valves pelviennes", "1"],
+      ["Instruments longs", "1 jeu"],
+      ["Boîte vasculaire en salle", "1"],
+      ["Dispositif de thermofusion", "1"],
+      ["Clips", "3 à 4 chargeurs"],
+      ["Agrafeuse linéaire et recharges", "selon l'équipe"],
+      ["Sondes urétérales", "2"],
+      ["Fils fins résorbables pour les anastomoses urétérales", "selon l'équipe"],
+      ["Lacs", "4"],
+      ["Champs abdominaux", "3 paquets de 5"],
+      ["Compresses radio-opaques", "4 paquets de 10"],
+      ["Poches de stomie digestive et urinaire", "1 de chaque"],
+      ["Drains", "2"],
+      ["Fils de paroi et agrafeuse cutanée", "selon l'équipe"]
+    ]
+  },
+  "surrenalectomie-coelioscopique": {
+    "prep": [
+      "Vérifier le côté à opérer",
+      "Phéochromocytome : vérifier la préparation médicale au dossier et la pression artérielle invasive",
+      "Tester la colonne de cœlioscopie, l'insufflateur et la balance des blancs",
+      "Préparer l'installation en décubitus latéral : appuis, sangles, billot ou table cassée",
+      "Protéger le plexus brachial, les genoux et les malléoles",
+      "Mettre en salle la boîte de conversion et la boîte vasculaire",
+      "Vérifier le dispositif de thermofusion, la pince à clips et le sac d'extraction",
+      "Convenir avec l'anesthésiste de l'annonce avant toute manipulation de la glande"
+    ],
+    "mat": [
+      ["Boîte de cœlioscopie", "1"],
+      ["Optique, câble de lumière et tuyau d'insufflation", "1 de chaque"],
+      ["Trocarts", "3 à 4, selon l'équipe"],
+      ["Écarteur à foie", "1, pour le côté droit"],
+      ["Dispositif de thermofusion", "1"],
+      ["Crochet coagulateur", "1"],
+      ["Pince à clips et clips", "1 pince, 2 chargeurs"],
+      ["Aspiration-lavage", "1"],
+      ["Sac d'extraction", "1"],
+      ["Boîte de conversion et boîte vasculaire en salle", "1 de chaque"],
+      ["Lame de bistouri", "1"],
+      ["Compresses radio-opaques", "1 paquet de 10"],
+      ["Drain", "selon l'équipe"],
+      ["Fil d'aponévrose", "1"],
+      ["Fil cutané et pansements", "1 fil, 4 pansements"]
+    ]
+  },
+  "thyroidectomie-totale": {
+    "prep": [
+      "Vérifier le dossier, le consentement et l'examen des cordes vocales selon le protocole",
+      "Préparer le billot sous les épaules et le rond de tête, extension validée avec l'anesthésiste",
+      "Protéger les yeux",
+      "Neuromonitoring selon l'équipe : sonde d'intubation à électrodes, vérifier le signal après l'installation",
+      "Vérifier la bipolaire fine et le dispositif de thermofusion selon l'équipe",
+      "Prévenir l'anatomopathologie si un examen extemporané est prévu",
+      "Préparer une cupule de sérum identifiée pour une parathyroïde à réimplanter",
+      "Préparer un fil de repérage et des pots séparés par territoire ganglionnaire",
+      "Garder le matériel de reprise accessible : risque d'hématome compressif"
+    ],
+    "mat": [
+      ["Boîte de thyroïde", "1"],
+      ["Écarteur autostatique de cervicotomie", "1"],
+      ["Écarteurs de Farabeuf", "2"],
+      ["Pince bipolaire fine", "1"],
+      ["Dispositif de thermofusion", "selon l'équipe"],
+      ["Sonde de stimulation du neuromonitoring", "selon l'équipe"],
+      ["Crayon dermographique", "1"],
+      ["Lame de bistouri", "1"],
+      ["Clips", "1 à 2 chargeurs"],
+      ["Ligatures fines", "selon l'équipe"],
+      ["Tampons montés fins", "1 paquet"],
+      ["Petites compresses radio-opaques", "2 paquets de 10"],
+      ["Pots à pièce et fil de repérage", "1 à 4"],
+      ["Drain aspiratif", "selon l'équipe"],
+      ["Fil résorbable", "2"],
+      ["Fil ou colle cutanée et pansement", "1"]
+    ]
+  },
+  "biopsie-osseuse-chirurgicale": {
+    "prep": [
+      "Vérifier le côté et afficher l'imagerie en salle",
+      "Prévenir le laboratoire d'anatomopathologie : tissu frais et examen extemporané selon le protocole",
+      "Installer l'amplificateur de brillance avec sa housse, distribuer les tabliers plombés",
+      "Garrot selon l'équipe, gonflé après simple surélévation : pas de bande d'Esmarch",
+      "Préparer les pots secs, une compresse humide et le pot à bactériologie, étiquetés avec le côté",
+      "Organiser l'acheminement immédiat des prélèvements",
+      "Vérifier le moteur, les mèches et la tréphine",
+      "Préparer la cire à os ou le ciment selon l'équipe"
+    ],
+    "mat": [
+      ["Boîte de petite chirurgie osseuse", "1"],
+      ["Curettes", "1 jeu"],
+      ["Pince gouge", "1"],
+      ["Tréphine ou mèche et ciseau à os", "1"],
+      ["Moteur", "1"],
+      ["Rugine et écarteurs de Farabeuf", "1 jeu"],
+      ["Crayon dermographique", "1"],
+      ["Lame de bistouri", "2"],
+      ["Housse stérile d'amplificateur", "1"],
+      ["Pots secs pour tissu frais", "2 à 3"],
+      ["Pot à bactériologie", "1"],
+      ["Cire à os ou ciment", "selon l'équipe"],
+      ["Compresses radio-opaques", "1 paquet de 10"],
+      ["Drain", "selon l'équipe"],
+      ["Fil résorbable et fil cutané", "1 de chaque"],
+      ["Pansement", "1"]
+    ]
+  },
+  "resection-tumeur-osseuse-prothese-massive": {
+    "prep": [
+      "Vérifier le côté, afficher l'imagerie et la planification avec le niveau de coupe osseuse",
+      "Vérifier avant l'induction l'ancillaire et la gamme complète de la prothèse massive",
+      "Préparer deux jeux d'instruments : résection puis reconstruction",
+      "Vérifier la scie oscillante, les moteurs, le lavage pulsé et le ciment",
+      "Mettre la boîte vasculaire en salle",
+      "Garrot selon l'équipe, sans bande d'Esmarch",
+      "Prévenir l'anatomopathologie pour l'extemporané de la recoupe médullaire, curette propre dédiée",
+      "Prévoir gants, champs et instruments propres pour le changement après la résection",
+      "Préparer la traçabilité de chaque composant et l'amplificateur selon l'équipe"
+    ],
+    "mat": [
+      ["Boîte d'orthopédie pour la résection", "1"],
+      ["Second jeu d'instruments pour la reconstruction", "1"],
+      ["Ancillaire de la prothèse massive avec implants d'essai", "1"],
+      ["Implants définitifs", "gamme complète en salle"],
+      ["Scie oscillante avec lames", "1 scie, 2 lames"],
+      ["Moteur, alésoirs et râpes", "1 jeu"],
+      ["Règle stérile et crayon dermographique", "1 de chaque"],
+      ["Boîte vasculaire en salle", "1"],
+      ["Lacs", "4"],
+      ["Clips", "2 chargeurs"],
+      ["Ciment et matériel de cimentage", "selon le modèle"],
+      ["Kit de lavage pulsé", "1"],
+      ["Pots à pièce", "1 grand, 2 petits"],
+      ["Compresses radio-opaques", "4 paquets de 10"],
+      ["Drains aspiratifs", "2"],
+      ["Fils résorbables et agrafeuse cutanée", "selon l'équipe"]
+    ]
+  },
+  "enclouage-metastase-osseuse": {
+    "prep": [
+      "Vérifier le côté et l'os à traiter",
+      "Faire préciser l'installation : table orthopédique ou ordinaire, position demi-assise pour l'humérus",
+      "Mobiliser le patient à plusieurs, avec douceur : autres localisations osseuses possibles",
+      "Installer l'amplificateur de brillance, distribuer tabliers plombés et protège-thyroïde",
+      "Vérifier l'ancillaire d'enclouage et la gamme de clous longs : diamètres, longueurs, côté",
+      "Vérifier le moteur et les alésoirs",
+      "Tenir le ciment disponible et vérifier les produits sanguins selon le type de cancer",
+      "Préparer un pot étiqueté pour le prélèvement histologique"
+    ],
+    "mat": [
+      ["Ancillaire d'enclouage", "1"],
+      ["Clou centromédullaire long", "1, gamme en salle"],
+      ["Vis de verrouillage", "selon le montage"],
+      ["Guide d'alésage et alésoirs", "1 jeu"],
+      ["Broche-guide et mèche canulée", "1 de chaque"],
+      ["Moteur", "1"],
+      ["Mèches et mesureur", "1 jeu"],
+      ["Housse stérile d'amplificateur", "1"],
+      ["Curette", "1"],
+      ["Pot à pièce", "1"],
+      ["Ciment", "selon l'équipe"],
+      ["Lame de bistouri", "2"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Fil résorbable", "1 à 2"],
+      ["Agrafeuse cutanée", "1"],
+      ["Pansements", "2 à 3"]
+    ]
+  },
+  "gastro-entero-anastomose-palliative": {
+    "prep": [
+      "Faire préciser la voie d'abord : laparotomie ou cœlioscopie",
+      "Vérifier la sonde gastrique en aspiration avant l'induction : estomac souvent plein",
+      "Renforcer la protection des appuis et le réchauffement chez un patient dénutri",
+      "Tester la colonne de cœlioscopie si cette voie est choisie",
+      "Vérifier les agrafeuses linéaires et leurs recharges en salle",
+      "Préparer l'isolement du temps septique : champs de bordure, plateau pour instruments souillés, aspiration prête",
+      "Préparer des pots pour biopsies ou ascite si le diagnostic histologique manque",
+      "Demander si une jéjunostomie ou une dérivation biliaire est associée"
+    ],
+    "mat": [
+      ["Boîte de laparotomie ou boîte de cœlioscopie", "1"],
+      ["Écarteur autostatique, ou trocarts et optique", "1 jeu"],
+      ["Pinces intestinales atraumatiques", "2"],
+      ["Clamps digestifs", "2"],
+      ["Agrafeuse linéaire", "1"],
+      ["Recharges d'agrafeuse", "2 à 3"],
+      ["Fils résorbables d'anastomose", "2 à 4"],
+      ["Champs abdominaux", "1 paquet de 5"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Pots à pièce", "1 à 2"],
+      ["Sérum tiède de lavage", "1 à 2 flacons"],
+      ["Matériel de jéjunostomie", "selon le cas"],
+      ["Drain", "selon l'équipe"],
+      ["Fils de paroi", "2"],
+      ["Agrafeuse cutanée et pansement", "1"]
+    ]
+  },
+  "derivation-bilio-digestive-palliative": {
+    "prep": [
+      "Vérifier le dossier : patient ictérique, bilan de coagulation selon le protocole",
+      "Installer le billot sous la base du thorax selon l'équipe, sonde gastrique et sonde urinaire",
+      "Monter l'écarteur autostatique sous-costal avec ses valves à foie",
+      "Préparer les fils fins d'anastomose biliaire et de nombreuses pinces repères",
+      "Vérifier les agrafeuses linéaires et leurs recharges",
+      "Préparer le pot à bactériologie pour la bile",
+      "Prévenir l'anatomopathologie si un examen extemporané est possible",
+      "Prévoir gants et instruments propres après le temps septique, compter les petites compresses"
+    ],
+    "mat": [
+      ["Boîte de laparotomie", "1"],
+      ["Écarteur autostatique sous-costal et valves à foie", "1"],
+      ["Instruments fins : porte-aiguille fin, pinces à disséquer fines", "1 jeu"],
+      ["Pinces repères", "10 à 12"],
+      ["Pinces intestinales", "2"],
+      ["Agrafeuse linéaire", "1"],
+      ["Recharges d'agrafeuse", "2 à 3"],
+      ["Fils fins résorbables d'anastomose biliaire", "selon l'équipe"],
+      ["Fils d'anastomose digestive", "selon l'équipe"],
+      ["Clips", "1 à 2 chargeurs"],
+      ["Lacs", "2"],
+      ["Pot à bactériologie et pots à pièce", "1 de chaque"],
+      ["Champs abdominaux", "1 à 2 paquets de 5"],
+      ["Compresses radio-opaques, dont petites", "3 paquets de 10"],
+      ["Drain sous-hépatique", "1"],
+      ["Fils de paroi et agrafeuse cutanée", "selon l'équipe"]
+    ]
+  },
+  "catheter-pleural-tunnellise": {
+    "prep": [
+      "Vérifier le côté, à revérifier juste avant la ponction",
+      "Installer le patient dyspnéique confortablement, demi-assis ou en latéral, oxygène disponible",
+      "Préparer l'échographe avec housse et gel stériles",
+      "Vérifier le kit de cathéter pleural tunnellisé et sa péremption",
+      "Préparer les tubes pour cytologie et bactériologie, étiquetés",
+      "Préparer le flacon ou la poche de drainage et de quoi noter le volume et l'aspect",
+      "Préparer l'anesthésie locale et la surveillance de la saturation",
+      "Prévoir le carnet et le matériel de drainage à remettre au patient ou au service"
+    ],
+    "mat": [
+      ["Kit de cathéter pleural tunnellisé : cathéter, tunnellisateur, dilatateur, introducteur pelable", "1"],
+      ["Aiguille de ponction et guide métallique", "1"],
+      ["Seringues", "2 à 3"],
+      ["Aiguilles d'anesthésie locale", "2"],
+      ["Housse stérile d'échographe et gel stérile", "1"],
+      ["Lame de bistouri", "1"],
+      ["Ligne de drainage", "1"],
+      ["Flacon ou poche de drainage", "1 à 2"],
+      ["Tubes pour cytologie et bactériologie", "selon la prescription"],
+      ["Bouchon de valve", "1"],
+      ["Compresses", "1 paquet de 10"],
+      ["Fil cutané", "1 à 2"],
+      ["Pansement spécifique", "1"]
+    ]
+  },
+  "catheter-peritoneal-tunnellise": {
+    "prep": [
+      "Vérifier le dossier et la prescription du volume à évacuer",
+      "Installer le patient buste légèrement relevé s'il est gêné pour respirer",
+      "Préparer l'échographe avec housse et gel stériles",
+      "Vérifier le kit de cathéter péritonéal tunnellisé et sa péremption",
+      "Repérer cicatrices et stomie éventuelle pour le choix de l'orifice de sortie",
+      "Préparer les tubes pour cytologie si demandé",
+      "Préparer la poche ou le flacon de drainage et la surveillance de la pression artérielle",
+      "Préparer l'anesthésie locale"
+    ],
+    "mat": [
+      ["Kit de cathéter péritonéal tunnellisé : cathéter, tunnellisateur, dilatateur, introducteur pelable", "1"],
+      ["Aiguille de ponction et guide métallique", "1"],
+      ["Seringues", "2 à 3"],
+      ["Aiguilles d'anesthésie locale", "2"],
+      ["Housse stérile d'échographe et gel stérile", "1"],
+      ["Lame de bistouri", "1"],
+      ["Ligne de drainage", "1"],
+      ["Poche ou flacon de drainage", "1 à 2"],
+      ["Tubes pour cytologie", "selon la prescription"],
+      ["Bouchon de valve", "1"],
+      ["Compresses", "1 paquet de 10"],
+      ["Fil cutané", "2"],
+      ["Pansement spécifique", "1"]
+    ]
+  },
+  "curietherapie-uterovaginale": {
+    "prep": [
+      "Vérifier le dossier et la présence du radiothérapeute",
+      "Vérifier que les applicateurs sont stérilisés et complets : sondes utérines de plusieurs modèles, partie vaginale, pièces de fixation",
+      "Organiser avant l'induction le transfert vers l'imagerie de contrôle",
+      "Installer en position gynécologique, protéger les nerfs fibulaires et les hanches",
+      "Préparer la sonde urinaire à demeure et le produit de remplissage du ballonnet selon le protocole",
+      "Préparer l'échographe selon l'équipe",
+      "Préparer le compte des mèches et des aiguilles interstitielles",
+      "Préparer le dossier de traçabilité des applicateurs réutilisables"
+    ],
+    "mat": [
+      ["Boîte de gynécologie par voie basse : spéculum ou valves", "1"],
+      ["Pince de Pozzi", "1 à 2"],
+      ["Hystéromètre", "1"],
+      ["Bougies de Hegar", "1 jeu"],
+      ["Sondes utérines de l'applicateur", "plusieurs modèles en salle"],
+      ["Partie vaginale : ovoïdes, anneau ou moule", "1 jeu"],
+      ["Pièces d'assemblage et de fixation", "1 jeu"],
+      ["Aiguilles interstitielles", "selon le cas"],
+      ["Sonde urinaire à demeure et seringue", "1"],
+      ["Poche à urines", "1"],
+      ["Mèches vaginales", "selon l'équipe"],
+      ["Compresses radio-opaques", "1 paquet de 10"],
+      ["Fils ou système de contention", "selon l'équipe"]
+    ]
+  },
+  "curietherapie-prostate-implants-permanents": {
+    "prep": [
+      "Vérifier la présence du radiothérapeute, de l'urologue et du physicien médical",
+      "Signaler la salle, faire porter les dosimètres, vérifier le détecteur de rayonnement",
+      "Réceptionner les sources avec le physicien : nombre et activité conformes au bordereau",
+      "Préparer le conteneur plombé, les pinces longues et le registre des sources",
+      "Monter la sonde endorectale sur son support gradué avec la grille périnéale, vérifier la stabilité",
+      "Tester l'échographe et le système de planification",
+      "Vérifier la préparation rectale et préparer la sonde urinaire",
+      "Installer en position de la taille, protéger les nerfs fibulaires",
+      "Tenir le cystoscope et l'amplificateur disponibles selon l'équipe"
+    ],
+    "mat": [
+      ["Sonde d'échographie endorectale avec housse et gel", "1"],
+      ["Support gradué et grille périnéale", "1"],
+      ["Aiguilles d'implantation ou aiguilles préchargées", "selon la planification"],
+      ["Sources scellées", "selon la planification"],
+      ["Applicateur de sources", "1, selon la technique"],
+      ["Conteneur plombé", "1"],
+      ["Pinces longues", "2"],
+      ["Détecteur de rayonnement", "1"],
+      ["Sonde urinaire", "1"],
+      ["Cystoscope", "selon l'équipe"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Pansement périnéal", "1"]
+    ]
+  },
+  "radiotherapie-peroperatoire-sein": {
+    "prep": [
+      "Vérifier le côté et le repérage préopératoire de la lésion",
+      "Vérifier que la salle est autorisée et que l'appareil a été contrôlé par le physicien médical",
+      "Vérifier la présence du radiothérapeute et du physicien",
+      "Préparer la housse stérile de l'appareil et le jeu d'applicateurs stériles de plusieurs tailles",
+      "Faire porter les dosimètres et placer les protections plombées selon l'appareil",
+      "Préparer la surveillance anesthésique à distance",
+      "Prévenir l'anatomopathologie : extemporané du ganglion sentinelle et des berges",
+      "Vérifier la sonde de détection du ganglion sentinelle",
+      "Préparer le compte des compresses de protection laissées dans le champ"
+    ],
+    "mat": [
+      ["Boîte de chirurgie du sein", "1"],
+      ["Écarteurs", "2 à 4"],
+      ["Sonde de détection avec housse stérile", "1"],
+      ["Applicateurs stériles", "1 de chaque taille en salle"],
+      ["Housse stérile de l'appareil d'irradiation", "1"],
+      ["Protections plombées", "selon l'appareil"],
+      ["Fil pour bourse", "1"],
+      ["Fils de repérage", "2 à 3"],
+      ["Pots à pièce", "2 à 3"],
+      ["Lame de bistouri", "1"],
+      ["Sérum physiologique", "1 flacon"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Drain", "selon l'équipe"],
+      ["Fils résorbables", "2 à 3"],
+      ["Pansement", "1"]
+    ]
+  }
+}

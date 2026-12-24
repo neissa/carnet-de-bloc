@@ -1,0 +1,646 @@
+{
+  "lobo-isthmectomie-thyroidienne": {
+    "prep": [
+      "Vérifier l'identité, le dossier, le consentement et le côté à opérer",
+      "Préparer le billot, la têtière ou le rond de tête et la protection des yeux",
+      "Tester le bistouri électrique, la pince bipolaire ou le générateur de thermofusion et l'aspiration",
+      "Vérifier le montage du neuromonitorage du nerf récurrent avant le champage, si l'équipe l'utilise",
+      "Préparer à l'avance ligatures fines et clips pour le pédicule supérieur",
+      "Anticiper l'examen extemporané : pot, bon et laboratoire prévenu selon le protocole",
+      "Prévoir un pansement non circulaire pour surveiller le cou"
+    ],
+    "mat": [
+      ["Boîte de cervicotomie (thyroïde)", "1"],
+      ["Écarteur autostatique cervical", "1"],
+      ["Lame de bistouri froid", "1"],
+      ["Manche de bistouri électrique", "1"],
+      ["Pince bipolaire fine avec câble", "1"],
+      ["Pince de thermofusion", "selon l'équipe"],
+      ["Sonde de stimulation du neuromonitorage", "selon l'équipe"],
+      ["Clips fins avec pince à clips", "1 chargeur"],
+      ["Ligatures fines résorbables", "2 sachets"],
+      ["Tampons montés", "1 paquet de 5"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Hémostatique local", "selon l'équipe"],
+      ["Drain aspiratif avec flacon", "selon l'équipe"],
+      ["Fils résorbables de fermeture et surjet intradermique", "2"],
+      ["Pot et bon d'anatomopathologie", "1"],
+      ["Pansement non circulaire", "1"]
+    ]
+  },
+  "parathyroidectomie": {
+    "prep": [
+      "Vérifier l'identité, le dossier, le consentement et le côté de l'adénome",
+      "Afficher en salle l'imagerie de repérage préopératoire",
+      "Préparer le billot, la têtière et la protection des yeux",
+      "Tester le bistouri électrique, la pince bipolaire fine et l'aspiration fine",
+      "Organiser l'examen extemporané et le dosage peropératoire de parathormone : tubes, bons, horaires selon le protocole",
+      "Préparer plusieurs pots étiquetables, un par glande",
+      "Prévoir du sérum froid stérile en cas de réimplantation d'un fragment"
+    ],
+    "mat": [
+      ["Boîte de cervicotomie (thyroïde)", "1"],
+      ["Écarteur autostatique cervical", "1"],
+      ["Lame de bistouri froid", "1"],
+      ["Manche de bistouri électrique", "1"],
+      ["Pince bipolaire fine avec câble", "1"],
+      ["Canule d'aspiration fine", "1"],
+      ["Clips fins avec pince à clips", "1 chargeur"],
+      ["Ligatures fines résorbables", "1 à 2 sachets"],
+      ["Tampons montés", "1 paquet de 5"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Pots et bons d'anatomopathologie", "4"],
+      ["Tubes de prélèvement sanguin pour la parathormone", "selon le protocole"],
+      ["Drain aspiratif avec flacon", "selon l'équipe"],
+      ["Fils résorbables de fermeture et surjet intradermique", "2"],
+      ["Pansement non circulaire", "1"]
+    ]
+  },
+  "curage-ganglionnaire-cervical-thyroide": {
+    "prep": [
+      "Vérifier l'identité, le dossier, le consentement et le ou les côtés du curage",
+      "Préparer le billot et la têtière, tête tournée du côté opposé pour un curage latéral",
+      "Prévoir un champage large jusqu'à la mandibule et à la mastoïde",
+      "Tester le bistouri électrique, la pince bipolaire et l'aspiration",
+      "Vérifier le neuromonitorage avant le champage, si l'équipe l'utilise",
+      "Préparer et étiqueter à l'avance de nombreux pots d'anatomopathologie, un par secteur",
+      "Tenir disponibles clamps vasculaires et fils vasculaires fins en cas de plaie veineuse"
+    ],
+    "mat": [
+      ["Boîte de cervicotomie (thyroïde)", "1"],
+      ["Boîte vasculaire fine avec clamps", "1 en salle"],
+      ["Lame de bistouri froid", "1"],
+      ["Manche de bistouri électrique", "1"],
+      ["Pince bipolaire fine avec câble", "1"],
+      ["Sonde de stimulation du neuromonitorage", "selon l'équipe"],
+      ["Lacs vasculaires", "2 à 4"],
+      ["Clips avec pince à clips", "2 chargeurs"],
+      ["Ligatures fines résorbables", "2 à 3 sachets"],
+      ["Fil vasculaire fin monofilament", "1 en salle"],
+      ["Compresses radio-opaques", "3 paquets de 10"],
+      ["Pots et bons d'anatomopathologie", "6 à 10"],
+      ["Drains aspiratifs avec flacons", "1 à 2"],
+      ["Fils résorbables de fermeture", "2 à 3"],
+      ["Surjet intradermique ou agrafeuse cutanée", "1"],
+      ["Pansement non circulaire", "1"]
+    ]
+  },
+  "tracheotomie-chirurgicale": {
+    "prep": [
+      "Vérifier l'identité, le dossier et le consentement",
+      "Préparer le billot sous les épaules, tête en extension strictement dans l'axe",
+      "Mettre en salle des canules de plusieurs tailles et tester le ballonnet de la canule choisie avant l'incision",
+      "Préparer le raccord de ventilation stérile et lubrifier la canule",
+      "Tester l'aspiration et le bistouri électrique",
+      "Se coordonner avec l'anesthésiste : gestion de la sonde d'intubation, baisse de l'oxygène à l'ouverture trachéale",
+      "Prévoir une lame froide neuve pour la trachée, sans bistouri électrique à ce temps"
+    ],
+    "mat": [
+      ["Boîte de trachéotomie", "1"],
+      ["Écarteur trachéal à trois branches", "1"],
+      ["Crochet trachéal", "1"],
+      ["Lames de bistouri froid", "2"],
+      ["Manche de bistouri électrique", "1"],
+      ["Pince bipolaire avec câble", "1"],
+      ["Canule de trachéotomie à ballonnet avec mandrin", "1 de chaque taille en salle"],
+      ["Seringue pour le ballonnet", "1"],
+      ["Raccord de ventilation stérile", "1"],
+      ["Lubrifiant stérile", "1"],
+      ["Ligatures ou fil serti pour l'isthme", "1 à 2"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Fils non résorbables cutanés", "1 à 2"],
+      ["Cordon ou collier de fixation", "1"],
+      ["Compresse fendue", "1"]
+    ]
+  },
+  "lobectomie-pulmonaire-vats": {
+    "prep": [
+      "Vérifier l'identité, le dossier, le consentement, le côté et le lobe",
+      "Préparer le matériel de décubitus latéral : appui-bras, appuis ou matelas à dépression, coussins",
+      "Tester la colonne vidéo, les écrans, la source de lumière et l'optique à vision oblique",
+      "Tester le bistouri électrique, le générateur de thermofusion et l'aspiration",
+      "Vérifier en salle les agrafeuses et les recharges vasculaires et parenchymateuses",
+      "Ouvrir ou tenir immédiatement disponibles la boîte de thoracotomie et les clamps vasculaires pour une conversion",
+      "Préparer le système de drainage thoracique et le sérum tiède",
+      "Préparer les pots numérotés pour le curage et anticiper l'examen extemporané"
+    ],
+    "mat": [
+      ["Boîte de vidéothoracoscopie", "1"],
+      ["Boîte de thoracotomie avec clamps vasculaires", "1 en salle"],
+      ["Optique à vision oblique, câble de lumière et housse de caméra", "1"],
+      ["Trocart d'optique", "1"],
+      ["Protecteur de paroi souple", "1"],
+      ["Agrafeuse endoscopique", "1"],
+      ["Recharges vasculaires", "3 à 4"],
+      ["Recharges parenchymateuses", "3 à 5"],
+      ["Tampons montés endoscopiques", "1 paquet de 5"],
+      ["Lacs", "2"],
+      ["Clips endoscopiques", "1 chargeur"],
+      ["Sac d'extraction", "1"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Drain thoracique", "1"],
+      ["Système de recueil thoracique", "1"],
+      ["Fils de fixation du drain et fils résorbables de fermeture", "3 à 4"]
+    ]
+  },
+  "lobectomie-pulmonaire-thoracotomie": {
+    "prep": [
+      "Vérifier l'identité, le dossier, le consentement, le côté et le lobe",
+      "Préparer le matériel de décubitus latéral et placer la plaque de bistouri à distance du champ",
+      "Tester le bistouri électrique et l'aspiration",
+      "Vérifier la boîte de thoracotomie : écarteur intercostal, clamps vasculaires et bronchiques, rapprocheur de côtes",
+      "Vérifier en salle les agrafeuses et les recharges vasculaires et parenchymateuses",
+      "Monter d'avance des fils vasculaires sur porte-aiguilles longs",
+      "Préparer deux drains thoraciques, le système de recueil et le sérum tiède",
+      "Préparer les pots pour le curage et anticiper l'examen extemporané de la tranche bronchique"
+    ],
+    "mat": [
+      ["Boîte de thoracotomie", "1"],
+      ["Écarteur intercostal", "1"],
+      ["Clamps vasculaires et clamp bronchique", "1 jeu"],
+      ["Rapprocheur de côtes", "1"],
+      ["Agrafeuse", "1"],
+      ["Recharges vasculaires", "2 à 3"],
+      ["Recharges parenchymateuses", "3 à 4"],
+      ["Fils vasculaires monofilament", "2 à 4"],
+      ["Ligatures", "2 sachets"],
+      ["Lacs", "2 à 3"],
+      ["Compresses abdominales radio-opaques", "2 paquets de 5"],
+      ["Tampons montés", "1 paquet de 5"],
+      ["Drains thoraciques", "1 à 2"],
+      ["Système de recueil thoracique", "1"],
+      ["Gros fils résorbables péricostaux", "3 à 4"],
+      ["Fils résorbables musculaires et fil ou agrafes cutanées", "3 à 4"]
+    ]
+  },
+  "lobectomie-pulmonaire-robot-assistee": {
+    "prep": [
+      "Vérifier l'identité, le dossier, le consentement, le côté et le lobe",
+      "Mettre le robot sous tension, contrôler la console, la colonne vidéo et le plan de salle",
+      "Housser stérilement les bras du chariot patient",
+      "Vérifier le nombre d'utilisations restantes des instruments robotiques",
+      "Contrôler tous les points d'appui et la tête avant l'arrimage",
+      "Ouvrir ou tenir immédiatement disponible la boîte de thoracotomie et rappeler la procédure de désarrimage en urgence",
+      "Vérifier les agrafeuses et les recharges, l'insufflateur et la tubulure si du dioxyde de carbone est utilisé",
+      "Préparer le système de drainage thoracique, le sérum tiède et les pots de curage"
+    ],
+    "mat": [
+      ["Housses stériles des bras du robot", "1 jeu"],
+      ["Trocarts robotiques", "3 à 4"],
+      ["Trocart d'assistance", "1"],
+      ["Optique robotique", "1"],
+      ["Instruments robotiques (pince bipolaire, pince à préhension, dissecteur)", "1 de chaque"],
+      ["Boîte de thoracotomie avec clamps vasculaires", "1 en salle"],
+      ["Tubulure d'insufflation", "selon l'équipe"],
+      ["Agrafeuse (robotique ou tenue par l'aide)", "1"],
+      ["Recharges vasculaires", "3 à 4"],
+      ["Recharges parenchymateuses et bronchiques", "3 à 5"],
+      ["Clips", "1 chargeur"],
+      ["Tampons montés endoscopiques", "1 paquet de 5"],
+      ["Sac d'extraction", "1"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Drain thoracique et système de recueil", "1"],
+      ["Fils résorbables et fil cutané ou colle", "2 à 3"]
+    ]
+  },
+  "pneumonectomie": {
+    "prep": [
+      "Vérifier l'identité, le dossier, le consentement et surtout le côté : erreur irréversible",
+      "Vérifier la disponibilité des produits sanguins selon le protocole",
+      "Préparer le matériel de décubitus latéral",
+      "Tester le bistouri électrique et deux aspirations",
+      "Vérifier la boîte de thoracotomie, les clamps vasculaires et bronchiques",
+      "Vérifier en salle les agrafeuses avec recharges vasculaires et bronchiques",
+      "Monter d'avance des fils vasculaires sur porte-aiguilles longs",
+      "Préparer le drain et le système de recueil, sans aspiration, selon le protocole",
+      "Anticiper les examens extemporanés et les pots de curage"
+    ],
+    "mat": [
+      ["Boîte de thoracotomie", "1"],
+      ["Écarteur intercostal", "1"],
+      ["Clamps vasculaires et clamp bronchique", "1 jeu"],
+      ["Rapprocheur de côtes", "1"],
+      ["Agrafeuse", "1"],
+      ["Recharges vasculaires", "3"],
+      ["Recharge bronchique", "1 à 2"],
+      ["Fils vasculaires monofilament", "3 à 4"],
+      ["Fils fins pour le moignon bronchique ou le péricarde", "2"],
+      ["Lacs", "3"],
+      ["Clips", "1 chargeur"],
+      ["Compresses abdominales radio-opaques", "2 paquets de 5"],
+      ["Tampons montés", "1 paquet de 5"],
+      ["Drain thoracique et système de recueil", "1"],
+      ["Gros fils résorbables péricostaux", "3 à 4"],
+      ["Fils résorbables de fermeture", "3 à 4"]
+    ]
+  },
+  "segmentectomie-pulmonaire-vats": {
+    "prep": [
+      "Vérifier l'identité, le dossier, le consentement, le côté et le segment prévu",
+      "Afficher l'imagerie en salle",
+      "Préparer le matériel de décubitus latéral",
+      "Tester la colonne vidéo, l'optique à vision oblique et le mode fluorescence si l'équipe l'utilise",
+      "Vérifier les agrafeuses, les recharges vasculaires fines et parenchymateuses, les clips de petite taille",
+      "Anticiper avec l'anesthésiste le repérage du plan intersegmentaire (réventilation ou colorant)",
+      "Prévenir le laboratoire pour l'examen extemporané",
+      "Tenir la boîte de thoracotomie disponible et préparer le drainage thoracique"
+    ],
+    "mat": [
+      ["Boîte de vidéothoracoscopie", "1"],
+      ["Boîte de thoracotomie", "1 en salle"],
+      ["Optique à vision oblique, câble de lumière et housse de caméra", "1"],
+      ["Trocart d'optique", "1"],
+      ["Protecteur de paroi", "1"],
+      ["Agrafeuse endoscopique", "1"],
+      ["Recharges vasculaires fines", "2 à 3"],
+      ["Recharges parenchymateuses", "4 à 6"],
+      ["Clips endoscopiques fins", "1 chargeur"],
+      ["Lacs", "2"],
+      ["Tampons montés endoscopiques", "1 paquet de 5"],
+      ["Sac d'extraction", "1"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Drain thoracique et système de recueil", "1"],
+      ["Fils de fixation du drain et fils résorbables", "3"]
+    ]
+  },
+  "resection-pulmonaire-atypique-vats": {
+    "prep": [
+      "Vérifier l'identité, le dossier, le consentement et le côté",
+      "Préparer le matériel de décubitus latéral",
+      "Tester la colonne vidéo et l'optique à vision oblique",
+      "Vérifier l'agrafeuse endoscopique et un stock suffisant de recharges parenchymateuses",
+      "Se renseigner sur un repérage préopératoire du nodule (harpon, colorant)",
+      "Organiser le circuit des prélèvements : extemporané, pièce fraîche, bactériologie selon l'indication",
+      "Tenir le matériel de lobectomie disponible si un geste complémentaire est prévu",
+      "Préparer le système de drainage thoracique et le sérum tiède"
+    ],
+    "mat": [
+      ["Boîte de vidéothoracoscopie", "1"],
+      ["Optique à vision oblique, câble de lumière et housse de caméra", "1"],
+      ["Trocarts", "2 à 3"],
+      ["Lame de bistouri froid", "1"],
+      ["Agrafeuse endoscopique", "1"],
+      ["Recharges parenchymateuses", "3 à 4"],
+      ["Tampons montés endoscopiques", "1 paquet de 5"],
+      ["Sac d'extraction", "1"],
+      ["Dispositif d'aspiration-irrigation", "1"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Pots, flacons de bactériologie et bons", "selon l'indication"],
+      ["Drain thoracique", "1"],
+      ["Système de recueil thoracique", "1"],
+      ["Fil de fixation du drain", "1"],
+      ["Fils résorbables de fermeture", "2"]
+    ]
+  },
+  "pneumothorax-bullectomie-symphyse-vats": {
+    "prep": [
+      "Vérifier l'identité, le dossier, le consentement et le côté",
+      "Garder le drain déjà en place raccordé et non clampé pendant le transfert et l'installation, selon la consigne médicale",
+      "Préparer le matériel de décubitus latéral",
+      "Tester la colonne vidéo et l'optique à vision oblique",
+      "Vérifier l'agrafeuse endoscopique et les recharges parenchymateuses",
+      "Préparer le matériel de symphyse choisi par l'équipe : tampons abrasifs ou talc stérile",
+      "Préparer le sérum tiède pour l'épreuve sous eau",
+      "Préparer le système de drainage et la source d'aspiration"
+    ],
+    "mat": [
+      ["Boîte de vidéothoracoscopie", "1"],
+      ["Optique à vision oblique, câble de lumière et housse de caméra", "1"],
+      ["Trocarts", "2 à 3"],
+      ["Agrafeuse endoscopique", "1"],
+      ["Recharges parenchymateuses", "2 à 3"],
+      ["Tampons abrasifs", "selon l'équipe"],
+      ["Talc stérile avec dispositif de pulvérisation", "selon l'équipe"],
+      ["Tampons montés endoscopiques", "1 paquet de 5"],
+      ["Sac d'extraction", "1"],
+      ["Dispositif d'aspiration-irrigation", "1"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Pot d'anatomopathologie", "1"],
+      ["Drain thoracique", "1"],
+      ["Système de recueil thoracique", "1"],
+      ["Fil de fixation du drain et fils résorbables", "3"]
+    ]
+  },
+  "thoracoscopie-biopsies-pleurales-talcage": {
+    "prep": [
+      "Vérifier l'identité, le dossier, le consentement et le côté",
+      "Installer en coordination avec l'anesthésiste un patient dyspnéique, en limitant le temps à plat",
+      "Tester la colonne vidéo et l'optique",
+      "Prévoir des bocaux d'aspiration de grande capacité pour mesurer le volume évacué",
+      "Préparer les flacons de cytologie, de biochimie et de bactériologie du liquide",
+      "Préparer plusieurs pots pour les biopsies et vérifier la demande : fixateur ou état frais",
+      "Tenir le talc stérile en salle sans l'ouvrir avant la demande",
+      "Préparer le système de drainage thoracique"
+    ],
+    "mat": [
+      ["Boîte de vidéothoracoscopie", "1"],
+      ["Optique, câble de lumière et housse de caméra", "1"],
+      ["Trocarts mousses", "2"],
+      ["Lame de bistouri froid", "1"],
+      ["Pince à biopsie", "1"],
+      ["Canule d'aspiration longue", "1"],
+      ["Bocaux d'aspiration de grande capacité", "2 à 3"],
+      ["Flacons de prélèvement du liquide", "3 à 4"],
+      ["Pots et bons d'anatomopathologie", "3 à 5"],
+      ["Talc stérile avec dispositif de pulvérisation", "1 en salle"],
+      ["Tampons montés endoscopiques", "1 paquet de 5"],
+      ["Compresses radio-opaques", "1 à 2 paquets de 10"],
+      ["Drain thoracique", "1"],
+      ["Système de recueil thoracique", "1"],
+      ["Fil de fixation du drain et fils de fermeture", "2 à 3"]
+    ]
+  },
+  "decortication-pleuropulmonaire": {
+    "prep": [
+      "Vérifier l'identité, le dossier, le consentement et le côté",
+      "Vérifier la disponibilité des produits sanguins selon le protocole",
+      "Préparer le matériel de décubitus latéral",
+      "Tenir prêtes à la fois la colonne vidéo et la boîte de thoracotomie",
+      "Prévoir de grands volumes de sérum tiède et une aspiration de grande capacité",
+      "Préparer les flacons de bactériologie pour un envoi sans délai",
+      "Organiser le suivi des pertes : volumes aspirés, volumes de lavage, compresses",
+      "Préparer deux drains thoraciques de gros calibre et leurs systèmes de recueil"
+    ],
+    "mat": [
+      ["Boîte de thoracotomie", "1"],
+      ["Boîte de vidéothoracoscopie", "1"],
+      ["Optique, câble de lumière et housse de caméra", "1"],
+      ["Trocarts", "2 à 3"],
+      ["Pinces à faux anneaux et curettes", "1 jeu"],
+      ["Canule d'aspiration de gros calibre", "1 à 2"],
+      ["Bocaux d'aspiration de grande capacité", "3 à 4"],
+      ["Sérum tiède de lavage", "plusieurs litres"],
+      ["Flacons de bactériologie", "3 à 4"],
+      ["Tampons montés", "2 paquets de 5"],
+      ["Compresses abdominales radio-opaques", "2 à 3 paquets de 5"],
+      ["Hémostatiques locaux", "selon l'équipe"],
+      ["Drains thoraciques de gros calibre", "2"],
+      ["Systèmes de recueil thoracique", "1 à 2"],
+      ["Fils péricostaux si thoracotomie", "3 à 4"],
+      ["Fils résorbables et fil cutané", "3 à 4"]
+    ]
+  },
+  "drainage-thoracique": {
+    "prep": [
+      "Vérifier l'identité, le dossier et le côté avec l'imagerie et, si possible, avec le patient",
+      "Rassurer le patient, vérifier l'oxygène et la surveillance",
+      "Préparer et vérifier le système de recueil avant l'incision : niveaux d'eau, source d'aspiration",
+      "Mettre en salle des drains de plusieurs calibres",
+      "Préparer l'anesthésique local prescrit et en prévoir la traçabilité",
+      "Prévoir flacons de prélèvement et aspiration si demandés",
+      "Préparer le pansement et de quoi noter calibre, repère à la peau, heure et volume évacué"
+    ],
+    "mat": [
+      ["Boîte de petite chirurgie ou plateau de drainage", "1"],
+      ["Pince hémostatique longue", "1"],
+      ["Lame de bistouri froid", "1"],
+      ["Seringue et aiguilles pour l'anesthésie locale", "1 jeu"],
+      ["Anesthésique local prescrit", "selon la prescription"],
+      ["Antiseptique et champs stériles", "1 jeu"],
+      ["Drain thoracique", "1 de chaque calibre en salle"],
+      ["Clamp à drain", "1"],
+      ["Système de recueil thoracique à valve antiretour", "1"],
+      ["Raccord et tubulure d'aspiration", "1"],
+      ["Flacons de prélèvement", "selon la demande"],
+      ["Compresses radio-opaques", "1 paquet de 10"],
+      ["Fil non résorbable de fixation", "1"],
+      ["Fil d'attente", "selon l'équipe"],
+      ["Pansement", "1"]
+    ]
+  },
+  "mediastinoscopie": {
+    "prep": [
+      "Vérifier l'identité, le dossier et le consentement",
+      "Préparer le billot et la têtière, prévoir un champage du cou et de tout le thorax",
+      "Tester le médiastinoscope avec sa source de lumière ou la colonne vidéo",
+      "Tester l'aspiration-coagulation longue et le bistouri électrique",
+      "Mettre en salle la boîte de sternotomie et tester la scie sternale",
+      "Préparer des mèches ou compresses longues pour un tamponnement",
+      "Préparer les pots par site ganglionnaire et demander avant de fixer : extemporané, frais, bactériologie"
+    ],
+    "mat": [
+      ["Boîte de médiastinoscopie", "1"],
+      ["Médiastinoscope avec câble de lumière", "1"],
+      ["Housse de caméra", "1"],
+      ["Canule d'aspiration-coagulation longue", "1"],
+      ["Pince à biopsie longue", "1"],
+      ["Aiguille de ponction longue", "selon l'équipe"],
+      ["Boîte de sternotomie et scie sternale", "1 en salle"],
+      ["Lame de bistouri froid", "1"],
+      ["Manche de bistouri électrique", "1"],
+      ["Tampons montés", "1 paquet de 5"],
+      ["Mèches ou compresses longues radio-opaques", "1 paquet"],
+      ["Compresses radio-opaques", "1 à 2 paquets de 10"],
+      ["Hémostatique local", "selon l'équipe"],
+      ["Pots et bons d'anatomopathologie", "3 à 5"],
+      ["Fils résorbables et surjet intradermique", "2"]
+    ]
+  },
+  "thymectomie-sternotomie": {
+    "prep": [
+      "Vérifier l'identité, le dossier et le consentement",
+      "Préparer le billot sous les épaules et un champage du menton à l'ombilic",
+      "Tester la scie sternale avant l'incision",
+      "Tester le bistouri électrique, la pince bipolaire fine et l'aspiration",
+      "Vérifier l'écarteur sternal, les clamps vasculaires et les fils d'acier",
+      "Monter d'avance un fil vasculaire fin en cas de plaie veineuse",
+      "Préparer les drains médiastinal et pleural avec le système de recueil",
+      "Prévoir plateau et fils de repérage pour orienter la pièce"
+    ],
+    "mat": [
+      ["Boîte de sternotomie", "1"],
+      ["Scie sternale avec lame", "1"],
+      ["Écarteur sternal", "1"],
+      ["Clamps vasculaires", "1 jeu en salle"],
+      ["Cire à os ou hémostatique", "selon l'équipe"],
+      ["Pince bipolaire fine avec câble", "1"],
+      ["Clips avec pince à clips", "1 chargeur"],
+      ["Ligatures fines", "2 sachets"],
+      ["Fils vasculaires fins monofilament", "2 en salle"],
+      ["Lacs", "2"],
+      ["Tampons montés", "1 paquet de 5"],
+      ["Compresses radio-opaques", "3 paquets de 10"],
+      ["Drain médiastinal et drain pleural si besoin", "1 à 2"],
+      ["Système de recueil thoracique", "1"],
+      ["Fils d'acier", "6 à 8"],
+      ["Fils résorbables et fil cutané", "3"]
+    ]
+  },
+  "exerese-tumeur-mediastin-vats": {
+    "prep": [
+      "Vérifier l'identité, le dossier, le consentement et le côté d'abord",
+      "Préparer l'installation selon le siège : billot sous le côté abordé ou décubitus latéral",
+      "Prévoir un champage large permettant une conversion",
+      "Tester la colonne vidéo, l'optique à vision oblique et l'insufflateur si du dioxyde de carbone est utilisé",
+      "Tester le bistouri électrique, la pince bipolaire ou le générateur de thermofusion",
+      "Tenir disponible la boîte de sternotomie ou de thoracotomie",
+      "Prévoir un sac d'extraction de taille suffisante",
+      "Préparer le système de drainage thoracique"
+    ],
+    "mat": [
+      ["Boîte de vidéothoracoscopie", "1"],
+      ["Optique à vision oblique, câble de lumière et housse de caméra", "1"],
+      ["Trocarts", "3"],
+      ["Tubulure d'insufflation", "selon l'équipe"],
+      ["Crochet ou ciseaux coagulateurs", "1"],
+      ["Pince de thermofusion", "selon l'équipe"],
+      ["Clips endoscopiques", "1 chargeur"],
+      ["Tampons montés endoscopiques", "1 paquet de 5"],
+      ["Dispositif d'aspiration-irrigation", "1"],
+      ["Sac d'extraction", "1"],
+      ["Boîte de sternotomie ou de thoracotomie", "1 en salle"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Pot et bon d'anatomopathologie", "1"],
+      ["Drain thoracique et système de recueil", "1"],
+      ["Fils résorbables et fil cutané", "2 à 3"]
+    ]
+  },
+  "resection-paroi-thoracique": {
+    "prep": [
+      "Vérifier l'identité, le dossier, le consentement, le côté et le niveau",
+      "Afficher l'imagerie en salle",
+      "Préparer l'installation selon le siège de la tumeur et un champage très large incluant le site du lambeau",
+      "Tester le bistouri électrique et l'aspiration",
+      "Vérifier la boîte de thoracotomie, le costotome et les rugines",
+      "Vérifier en salle le matériel de reconstruction prévu : treillis ou plaque, ostéosynthèse",
+      "Prévoir des gants de rechange pour la pose de l'implant et la traçabilité",
+      "Préparer fils de repérage et schéma pour orienter la pièce, prévenir pour l'extemporané des marges",
+      "Préparer le drain thoracique et les drains aspiratifs"
+    ],
+    "mat": [
+      ["Boîte de thoracotomie", "1"],
+      ["Costotome et rugines", "1 jeu"],
+      ["Optique de thoracoscopie", "selon l'équipe"],
+      ["Agrafeuse avec recharges parenchymateuses", "1 en salle"],
+      ["Treillis ou plaque prothétique", "1"],
+      ["Matériel d'ostéosynthèse", "selon l'équipe"],
+      ["Fils non résorbables de fixation de la prothèse", "4 à 6"],
+      ["Ligatures et clips", "2 sachets et 1 chargeur"],
+      ["Cire à os", "selon l'équipe"],
+      ["Compresses abdominales radio-opaques", "2 paquets de 5"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Drain thoracique et système de recueil", "1"],
+      ["Drains aspiratifs sous-cutanés avec flacons", "1 à 2"],
+      ["Fils résorbables de fermeture", "3 à 4"],
+      ["Fil ou agrafes cutanées", "1"],
+      ["Pansement", "1"]
+    ]
+  },
+  "pectus-excavatum-nuss": {
+    "prep": [
+      "Vérifier l'identité, le dossier et le consentement",
+      "Préparer deux appui-bras et les protections, bras en abduction sans dépasser l'angle droit",
+      "Tester la colonne vidéo et l'optique",
+      "Vérifier l'ancillaire spécifique complet : gabarit, cintreuse, introducteur, instrument de retournement",
+      "Mettre en salle barres et stabilisateurs de plusieurs tailles, sans les ouvrir avant le choix",
+      "Tenir disponible le matériel d'ouverture thoracique en urgence selon le protocole",
+      "Préparer crayon dermographique et règle pour les repérages",
+      "Préparer la traçabilité des implants"
+    ],
+    "mat": [
+      ["Ancillaire de barre rétrosternale", "1"],
+      ["Barre rétrosternale", "1 de chaque taille en salle"],
+      ["Stabilisateurs", "1 à 2"],
+      ["Boîte de parties molles", "1"],
+      ["Optique, câble de lumière et housse de caméra", "1"],
+      ["Trocart", "1"],
+      ["Tubulure d'insufflation", "selon l'équipe"],
+      ["Lacs ou ruban de traction", "1 à 2"],
+      ["Crayon dermographique et règle", "1"],
+      ["Fils non résorbables ou fils d'acier de fixation", "selon l'équipe"],
+      ["Boîte de sternotomie", "1 en salle"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Drain thoracique ou tubulure d'exsufflation sous eau", "selon l'équipe"],
+      ["Fils résorbables et surjet intradermique", "3 à 4"],
+      ["Pansements", "2"]
+    ]
+  },
+  "osteosynthese-costale": {
+    "prep": [
+      "Vérifier l'identité, le dossier, le consentement, le côté et les côtes à fixer",
+      "Afficher l'imagerie en salle",
+      "Vérifier les autres lésions avant de choisir les appuis et mobiliser le patient en bloc",
+      "Garder le drain thoracique en place raccordé et déclive pendant l'installation",
+      "Vérifier l'ancillaire d'ostéosynthèse costale complet : plaques, vis, gabarits",
+      "Tester le moteur et ses batteries",
+      "Tenir disponibles la boîte de thoracotomie et la colonne vidéo selon l'équipe",
+      "Préparer la feuille de traçabilité des plaques et des vis, côte par côte"
+    ],
+    "mat": [
+      ["Ancillaire d'ostéosynthèse costale", "1"],
+      ["Plaques costales", "selon le nombre de foyers"],
+      ["Vis", "selon les plaques posées"],
+      ["Moteur avec mèche, guide et butée", "1"],
+      ["Daviers à côtes et fers à cintrer", "1 jeu"],
+      ["Boîte de thoracotomie", "1"],
+      ["Écarteur autostatique", "1"],
+      ["Rugine", "1"],
+      ["Optique de thoracoscopie", "selon l'équipe"],
+      ["Sérum tiède de lavage", "1 à 2 litres"],
+      ["Compresses radio-opaques", "3 paquets de 10"],
+      ["Drain thoracique et système de recueil", "1"],
+      ["Drain aspiratif sous-musculaire", "selon l'équipe"],
+      ["Fils résorbables de fermeture", "3 à 4"],
+      ["Fil ou agrafes cutanées", "1"]
+    ]
+  },
+  "sympathectomie-thoracique-thoracoscopie": {
+    "prep": [
+      "Vérifier l'identité, le dossier et le consentement, en rappelant que le geste est bilatéral",
+      "Préparer la position demi-assise : deux appui-bras, sangles, protections",
+      "Tester la colonne vidéo et l'optique de petit diamètre",
+      "Tester le bistouri électrique et l'aspiration",
+      "Vérifier l'insufflateur et la tubulure si du dioxyde de carbone est utilisé",
+      "Préparer des instruments de thoracoscopie fins et des clips selon l'équipe",
+      "Prévoir de quoi évacuer l'air : petit drain ou sonde plongée sous eau",
+      "Organiser un comptage séparé pour chaque côté"
+    ],
+    "mat": [
+      ["Boîte de thoracoscopie fine", "1"],
+      ["Optique de petit diamètre, câble de lumière et housse de caméra", "1"],
+      ["Trocarts fins", "2 à 4"],
+      ["Lame de bistouri froid", "1"],
+      ["Crochet coagulateur ou ciseaux", "1"],
+      ["Clips endoscopiques", "selon l'équipe"],
+      ["Tubulure d'insufflation", "selon l'équipe"],
+      ["Tampons montés endoscopiques", "1 paquet de 5"],
+      ["Canule d'aspiration longue", "1"],
+      ["Petit drain ou sonde d'exsufflation avec cupule de sérum", "selon l'équipe"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Fils résorbables de fermeture", "2"],
+      ["Colle ou bandelettes adhésives", "selon l'équipe"],
+      ["Pansements", "2 à 4"]
+    ]
+  },
+  "thoracotomie-hemostase-urgence": {
+    "prep": [
+      "Vérifier au minimum l'identité et le côté : check-list adaptée à l'urgence",
+      "Organiser avec l'anesthésie les produits sanguins et le réchauffement du patient",
+      "Brancher et tester deux aspirations",
+      "Mettre en place la récupération du sang épanché selon le protocole",
+      "Ouvrir la boîte de thoracotomie et les clamps vasculaires",
+      "Brancher et tester la scie sternale dès l'installation",
+      "Monter d'avance plusieurs fils vasculaires sur porte-aiguilles longs",
+      "Prévoir du sérum tiède en quantité et de grandes compresses, en notant les paquets ouverts",
+      "Préparer les drains thoraciques de gros calibre et les systèmes de recueil"
+    ],
+    "mat": [
+      ["Boîte de thoracotomie", "1"],
+      ["Écarteur intercostal", "1"],
+      ["Clamps vasculaires et clamp de hile pulmonaire", "1 jeu"],
+      ["Scie sternale avec lame et écarteur sternal", "1 en salle"],
+      ["Agrafeuse", "1"],
+      ["Recharges parenchymateuses et vasculaires", "2 à 3 de chaque"],
+      ["Fils vasculaires monofilament", "4 à 6"],
+      ["Fils sertis d'hémostase", "3 à 4"],
+      ["Clips", "1 à 2 chargeurs"],
+      ["Pastilles de renfort", "selon l'équipe"],
+      ["Grandes compresses radio-opaques", "4 paquets de 5"],
+      ["Dispositif de récupération du sang", "selon le protocole"],
+      ["Sérum tiède de lavage", "plusieurs litres"],
+      ["Drains thoraciques de gros calibre", "2"],
+      ["Systèmes de recueil thoracique", "1 à 2"],
+      ["Fils péricostaux, fils résorbables et agrafes cutanées", "1 jeu"]
+    ]
+  }
+}

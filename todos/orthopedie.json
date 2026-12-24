@@ -1,0 +1,3216 @@
+{
+ "ptg": {
+  "prep": [
+   "Vérifier le côté, le dossier et les radiographies du genou affichées",
+   "Vérifier la présence en salle des implants de toutes les tailles et de l'ancillaire complet, du bon côté",
+   "Tester le garrot pneumatique et protéger la peau sous le manchon",
+   "Installer la cale de pied et l'appui latéral de cuisse, genou tenu fléchi",
+   "Tester le moteur, la scie oscillante et vérifier les batteries chargées",
+   "Préparer le ciment, le bol de mélange et le lavage pulsé",
+   "Protéger le talon controlatéral, le sacrum et les appuis des bras"
+  ],
+  "mat": [
+   [
+    "Ancillaire de prothèse totale de genou",
+    "1"
+   ],
+   [
+    "Boîte d'orthopédie de base",
+    "1"
+   ],
+   [
+    "Implants d'essai et implants définitifs",
+    "1 de chaque taille en salle"
+   ],
+   [
+    "Moteur avec scie oscillante et batteries",
+    "1 moteur, 2 batteries"
+   ],
+   [
+    "Lame de scie oscillante",
+    "1"
+   ],
+   [
+    "Mèche et broches de fixation des guides",
+    "1 jeu"
+   ],
+   [
+    "Ciment et bol de mélange",
+    "selon l'équipe"
+   ],
+   [
+    "Lavage pulsé",
+    "1"
+   ],
+   [
+    "Garrot pneumatique et manchon",
+    "1"
+   ],
+   [
+    "Lames de bistouri",
+    "2"
+   ],
+   [
+    "Compresses radio-opaques",
+    "2 paquets de 10"
+   ],
+   [
+    "Drain de Redon",
+    "selon l'équipe"
+   ],
+   [
+    "Fils résorbables de fermeture",
+    "selon l'équipe"
+   ],
+   [
+    "Agrafeuse cutanée ou fil cutané",
+    "1"
+   ],
+   [
+    "Pansement absorbant et bandes",
+    "1"
+   ]
+  ]
+ },
+ "prothese-unicompartimentale-genou": {
+  "prep": [
+   "Vérifier le côté, le compartiment atteint et les radiographies affichées",
+   "Vérifier l'ancillaire spécifique du compartiment et du côté, et les implants de toutes les tailles",
+   "Tester le garrot pneumatique",
+   "Installer la cale et l'appui latéral, ou le support de jambe pendante selon l'équipe",
+   "Tester le moteur avec scie oscillante et scie sagittale, batteries chargées",
+   "Préparer le ciment et le lavage pulsé",
+   "Protéger le talon controlatéral et les appuis des bras"
+  ],
+  "mat": [
+   [
+    "Ancillaire de prothèse unicompartimentale",
+    "1"
+   ],
+   [
+    "Boîte d'orthopédie de base",
+    "1"
+   ],
+   [
+    "Implants d'essai et définitifs du côté et du compartiment",
+    "1 de chaque taille en salle"
+   ],
+   [
+    "Moteur avec batteries",
+    "1 moteur, 2 batteries"
+   ],
+   [
+    "Lame de scie oscillante",
+    "1"
+   ],
+   [
+    "Lame de scie sagittale",
+    "1"
+   ],
+   [
+    "Mèches, fraises et broches de l'ancillaire",
+    "1 jeu"
+   ],
+   [
+    "Ciment et bol de mélange",
+    "selon l'équipe"
+   ],
+   [
+    "Lavage pulsé",
+    "1"
+   ],
+   [
+    "Garrot pneumatique et manchon",
+    "1"
+   ],
+   [
+    "Lames de bistouri",
+    "2"
+   ],
+   [
+    "Compresses radio-opaques",
+    "2 paquets de 10"
+   ],
+   [
+    "Fils résorbables de fermeture",
+    "selon l'équipe"
+   ],
+   [
+    "Agrafeuse cutanée ou fil cutané",
+    "1"
+   ],
+   [
+    "Pansement absorbant",
+    "1"
+   ]
+  ]
+ },
+ "pth-anterieure": {
+  "prep": [
+   "Vérifier le côté, le dossier, les radiographies et la planification affichées",
+   "Vérifier les implants de toutes les tailles (cupules, inserts, tiges, têtes) et l'ancillaire à manches décalés",
+   "Préparer la table orthopédique ou la table ordinaire selon l'équipe, bottines et appui pubien rembourré",
+   "Contrôler le calage des pieds dans les bottines et les tractions",
+   "Installer l'amplificateur de brillance et les tabliers plombés si l'équipe l'utilise",
+   "Tester le moteur, la scie oscillante et le moteur de fraisage, batteries chargées",
+   "Prévoir le ciment si une tige cimentée est possible",
+   "Protéger le périnée, les talons et les membres supérieurs"
+  ],
+  "mat": [
+   [
+    "Ancillaire de prothèse de hanche à manches décalés",
+    "1"
+   ],
+   [
+    "Boîte d'orthopédie de base",
+    "1"
+   ],
+   [
+    "Écarteurs à cotyle et à fémur",
+    "1 jeu"
+   ],
+   [
+    "Fraises de cotyle et porte-fraise décalé",
+    "1 jeu"
+   ],
+   [
+    "Râpes fémorales et porte-râpe décalé",
+    "1 jeu"
+   ],
+   [
+    "Implants d'essai et définitifs (cupule, insert, tige, tête)",
+    "1 de chaque taille en salle"
+   ],
+   [
+    "Vis de cotyle",
+    "selon le cas"
+   ],
+   [
+    "Moteur avec batteries",
+    "1 moteur, 2 batteries"
+   ],
+   [
+    "Lame de scie oscillante",
+    "1"
+   ],
+   [
+    "Tire-bouchon extracteur de tête",
+    "1"
+   ],
+   [
+    "Bistouri électrique à manche long",
+    "1"
+   ],
+   [
+    "Housse stérile d'amplificateur",
+    "selon l'équipe"
+   ],
+   [
+    "Compresses radio-opaques",
+    "2 paquets de 10"
+   ],
+   [
+    "Drain",
+    "selon l'équipe"
+   ],
+   [
+    "Fils résorbables, agrafeuse ou fil cutané",
+    "selon l'équipe"
+   ],
+   [
+    "Pansement absorbant",
+    "1"
+   ]
+  ]
+ },
+ "prothese-intermediaire-hanche": {
+  "prep": [
+   "Vérifier le côté, le dossier et les radiographies de la fracture",
+   "Vérifier les tiges, têtes et cupules mobiles de toutes les tailles et l'ancillaire",
+   "Préparer les appuis pubien et sacré et le billot axillaire, ou l'installation en décubitus dorsal selon la voie",
+   "Mobiliser le patient avec douceur et protéger tous les points d'appui",
+   "Mettre en route le réchauffement du patient",
+   "Tester le moteur et la scie oscillante, batteries chargées",
+   "Préparer le ciment, l'obturateur diaphysaire et le lavage pulsé"
+  ],
+  "mat": [
+   [
+    "Ancillaire de prothèse intermédiaire de hanche",
+    "1"
+   ],
+   [
+    "Boîte d'orthopédie de base",
+    "1"
+   ],
+   [
+    "Calibreur de tête et cupules d'essai",
+    "1 jeu"
+   ],
+   [
+    "Râpes fémorales et porte-râpe",
+    "1 jeu"
+   ],
+   [
+    "Tiges, têtes et cupules mobiles",
+    "1 de chaque taille en salle"
+   ],
+   [
+    "Moteur avec batteries",
+    "1 moteur, 2 batteries"
+   ],
+   [
+    "Lame de scie oscillante",
+    "1"
+   ],
+   [
+    "Tire-bouchon et cuillère à tête",
+    "1 de chaque"
+   ],
+   [
+    "Ciment, bol de mélange et obturateur diaphysaire",
+    "selon l'équipe"
+   ],
+   [
+    "Lavage pulsé",
+    "1"
+   ],
+   [
+    "Compresses radio-opaques",
+    "2 paquets de 10"
+   ],
+   [
+    "Fil transosseux",
+    "selon la voie"
+   ],
+   [
+    "Drain",
+    "selon l'équipe"
+   ],
+   [
+    "Fils résorbables et agrafeuse cutanée",
+    "selon l'équipe"
+   ],
+   [
+    "Pansement absorbant",
+    "1"
+   ]
+  ]
+ },
+ "reprise-pth": {
+  "prep": [
+   "Vérifier le côté, le dossier, les radiographies et la référence des implants en place",
+   "Vérifier l'ancillaire d'extraction adapté à la prothèse en place et les implants de reprise commandés",
+   "Vérifier la disponibilité des greffes osseuses, armatures et cerclages",
+   "Préparer des appuis solides pour une intervention longue et renforcer la protection des points d'appui",
+   "Mettre en route le réchauffement, sonde urinaire selon le protocole",
+   "Préparer le récupérateur de sang selon l'équipe, hors infection",
+   "Installer l'amplificateur de brillance et les tabliers plombés à disposition",
+   "Tester les moteurs (scie, fraise) et le lavage pulsé",
+   "Préparer les pots de prélèvements bactériologiques étiquetés"
+  ],
+  "mat": [
+   [
+    "Ancillaire d'extraction de prothèse",
+    "1"
+   ],
+   [
+    "Ancillaire et implants de reprise (tige, cupule, insert, tête)",
+    "1 de chaque taille en salle"
+   ],
+   [
+    "Boîte d'orthopédie de base",
+    "1"
+   ],
+   [
+    "Ciseaux à frapper fins et ciseaux à ciment",
+    "1 jeu"
+   ],
+   [
+    "Curettes longues",
+    "1 jeu"
+   ],
+   [
+    "Marteau à inertie",
+    "1"
+   ],
+   [
+    "Moteur avec scie et fraise, batteries",
+    "1 moteur, 2 batteries"
+   ],
+   [
+    "Fraises de cotyle, alésoirs et râpes de reprise",
+    "1 jeu"
+   ],
+   [
+    "Armature ou cupule de reprise et vis",
+    "selon le cas"
+   ],
+   [
+    "Greffe osseuse",
+    "selon le cas"
+   ],
+   [
+    "Cerclages",
+    "selon le cas"
+   ],
+   [
+    "Ciment",
+    "selon le cas"
+   ],
+   [
+    "Lavage pulsé",
+    "1"
+   ],
+   [
+    "Pots de prélèvement stériles, pinces et lames de rechange",
+    "selon le protocole"
+   ],
+   [
+    "Drains de Redon",
+    "2"
+   ],
+   [
+    "Fils résorbables et agrafeuse cutanée",
+    "selon l'équipe"
+   ]
+  ]
+ },
+ "vissage-col-femoral": {
+  "prep": [
+   "Vérifier le côté, le dossier et les radiographies de la fracture",
+   "Préparer la table orthopédique, la bottine et l'appui pubien rembourré",
+   "Écarter ou surélever le membre controlatéral pour le passage de l'amplificateur",
+   "Installer et tester l'amplificateur de brillance de face et de profil avant le champage",
+   "Distribuer les tabliers plombés et les protège-thyroïde",
+   "Vérifier l'ancillaire et les vis canulées de toutes les longueurs",
+   "Tester le moteur et les batteries",
+   "Protéger le périnée, le pied et le creux poplité controlatéral"
+  ],
+  "mat": [
+   [
+    "Ancillaire de vis canulées",
+    "1"
+   ],
+   [
+    "Vis canulées",
+    "1 de chaque longueur en salle"
+   ],
+   [
+    "Rondelles",
+    "selon le cas"
+   ],
+   [
+    "Broches-guides filetées",
+    "1 jeu"
+   ],
+   [
+    "Guide parallèle",
+    "1"
+   ],
+   [
+    "Mesureur, mèche canulée et taraud canulé",
+    "1 de chaque"
+   ],
+   [
+    "Tournevis canulé",
+    "1"
+   ],
+   [
+    "Petite boîte d'orthopédie (écarteurs de Farabeuf, rugine)",
+    "1"
+   ],
+   [
+    "Moteur avec batteries",
+    "1 moteur, 2 batteries"
+   ],
+   [
+    "Housse stérile d'amplificateur",
+    "1"
+   ],
+   [
+    "Lame de bistouri",
+    "1"
+   ],
+   [
+    "Compresses radio-opaques",
+    "1 paquet de 10"
+   ],
+   [
+    "Fil cutané ou agrafeuse",
+    "1"
+   ],
+   [
+    "Pansement",
+    "1"
+   ]
+  ]
+ },
+ "clou-trochanterien": {
+  "prep": [
+   "Vérifier le côté, le dossier et les radiographies de la fracture",
+   "Préparer la table orthopédique, la bottine et l'appui pubien rembourré",
+   "Incliner le tronc du côté opposé pour dégager le grand trochanter",
+   "Écarter le membre controlatéral, protéger le périnée et les pieds",
+   "Installer et tester l'amplificateur de face et de profil avant le champage",
+   "Distribuer les tabliers plombés",
+   "Vérifier l'ancillaire, les clous du bon côté et les vis cervicales de toutes les longueurs",
+   "Tester le moteur et les batteries"
+  ],
+  "mat": [
+   [
+    "Ancillaire de clou trochantérien avec viseur",
+    "1"
+   ],
+   [
+    "Clous trochantériens",
+    "1 de chaque taille en salle"
+   ],
+   [
+    "Vis cervico-céphaliques",
+    "1 de chaque longueur en salle"
+   ],
+   [
+    "Vis de blocage et vis de verrouillage",
+    "1 jeu"
+   ],
+   [
+    "Bouchon de clou",
+    "selon l'équipe"
+   ],
+   [
+    "Broches-guides",
+    "1 jeu"
+   ],
+   [
+    "Alésoir proximal et mèche étagée",
+    "1 de chaque"
+   ],
+   [
+    "Petite boîte d'orthopédie",
+    "1"
+   ],
+   [
+    "Moteur avec batteries",
+    "1 moteur, 2 batteries"
+   ],
+   [
+    "Housse stérile d'amplificateur",
+    "1"
+   ],
+   [
+    "Lames de bistouri",
+    "2"
+   ],
+   [
+    "Compresses radio-opaques",
+    "2 paquets de 10"
+   ],
+   [
+    "Fils résorbables, agrafeuse ou fil cutané",
+    "selon l'équipe"
+   ],
+   [
+    "Pansements",
+    "3"
+   ]
+  ]
+ },
+ "vis-plaque-hanche": {
+  "prep": [
+   "Vérifier le côté, le dossier et les radiographies de la fracture",
+   "Préparer la table orthopédique, la bottine et l'appui pubien rembourré",
+   "Écarter le membre controlatéral, protéger le périnée, les pieds et les bras",
+   "Installer et tester l'amplificateur de face et de profil avant le champage",
+   "Distribuer les tabliers plombés",
+   "Vérifier l'ancillaire, les vis cervicales et les plaques à canon de toutes les tailles",
+   "Tester le moteur et les batteries"
+  ],
+  "mat": [
+   [
+    "Ancillaire de vis-plaque dynamique",
+    "1"
+   ],
+   [
+    "Vis cervicales",
+    "1 de chaque longueur en salle"
+   ],
+   [
+    "Plaques à canon",
+    "1 de chaque taille en salle"
+   ],
+   [
+    "Vis corticales",
+    "1 boîte"
+   ],
+   [
+    "Viseur d'angle et broches-guides filetées",
+    "1 jeu"
+   ],
+   [
+    "Mèche triple réglable et taraud",
+    "1 de chaque"
+   ],
+   [
+    "Boîte d'orthopédie de base (Hohmann, rugine, davier)",
+    "1"
+   ],
+   [
+    "Moteur avec batteries",
+    "1 moteur, 2 batteries"
+   ],
+   [
+    "Housse stérile d'amplificateur",
+    "1"
+   ],
+   [
+    "Lames de bistouri",
+    "2"
+   ],
+   [
+    "Compresses radio-opaques",
+    "2 paquets de 10"
+   ],
+   [
+    "Drain de Redon",
+    "selon l'équipe"
+   ],
+   [
+    "Fils résorbables et agrafeuse cutanée",
+    "selon l'équipe"
+   ],
+   [
+    "Pansement absorbant",
+    "1"
+   ]
+  ]
+ },
+ "enclouage-femur": {
+  "prep": [
+   "Vérifier le côté, le dossier et les radiographies du fémur entier",
+   "Préparer la table orthopédique (clou antérograde) ou la table ordinaire avec support de genou (clou rétrograde)",
+   "Préparer la traction par bottine ou par broche transosseuse selon le cas, appui pubien rembourré",
+   "Protéger le périnée, le nerf fibulaire controlatéral et les membres supérieurs",
+   "Installer et tester l'amplificateur de face et de profil, distribuer les tabliers plombés",
+   "Vérifier les clous de toutes les longueurs et de tous les diamètres, et les vis de verrouillage",
+   "Vérifier les alésoirs souples complets et tester le moteur d'alésage"
+  ],
+  "mat": [
+   [
+    "Ancillaire de clou fémoral avec viseur",
+    "1"
+   ],
+   [
+    "Clous fémoraux",
+    "1 de chaque taille en salle"
+   ],
+   [
+    "Vis de verrouillage",
+    "1 boîte"
+   ],
+   [
+    "Bouchon de clou",
+    "1"
+   ],
+   [
+    "Alésoirs souples de diamètre croissant",
+    "1 jeu"
+   ],
+   [
+    "Guide à olive, guide lisse et poignée de guide",
+    "1 de chaque"
+   ],
+   [
+    "Pointe carrée ou alésoir d'entrée et protecteur des parties molles",
+    "1"
+   ],
+   [
+    "Réglette de mesure",
+    "1"
+   ],
+   [
+    "Broche de traction transosseuse et étrier",
+    "selon le cas"
+   ],
+   [
+    "Moteur avec batteries",
+    "1 moteur, 2 batteries"
+   ],
+   [
+    "Housse stérile d'amplificateur",
+    "1"
+   ],
+   [
+    "Lames de bistouri",
+    "2"
+   ],
+   [
+    "Compresses radio-opaques",
+    "2 paquets de 10"
+   ],
+   [
+    "Fils et agrafeuse cutanée",
+    "selon l'équipe"
+   ],
+   [
+    "Pansements",
+    "3"
+   ]
+  ]
+ },
+ "enclouage-tibia": {
+  "prep": [
+   "Vérifier le côté, le dossier et les radiographies de la jambe entière",
+   "Installer la barre ou le support à genou, ou la table orthopédique selon l'équipe",
+   "Poser le garrot sans le gonfler pendant l'alésage, selon l'équipe",
+   "Protéger le creux poplité sur la barre, le talon et le nerf fibulaire",
+   "Placer l'amplificateur du côté opposé au chirurgien et le tester, distribuer les tabliers plombés",
+   "Vérifier les clous de toutes les tailles et les vis de verrouillage",
+   "Vérifier les alésoirs souples et tester le moteur"
+  ],
+  "mat": [
+   [
+    "Ancillaire de clou tibial avec viseur",
+    "1"
+   ],
+   [
+    "Clous tibiaux",
+    "1 de chaque taille en salle"
+   ],
+   [
+    "Vis de verrouillage",
+    "1 boîte"
+   ],
+   [
+    "Bouchon de clou",
+    "1"
+   ],
+   [
+    "Alésoirs souples",
+    "1 jeu"
+   ],
+   [
+    "Guide à olive et poignée",
+    "1"
+   ],
+   [
+    "Pointe carrée ou alésoir d'entrée et protecteur de tendon",
+    "1"
+   ],
+   [
+    "Réglette de mesure",
+    "1"
+   ],
+   [
+    "Moteur avec batteries",
+    "1 moteur, 2 batteries"
+   ],
+   [
+    "Garrot pneumatique et manchon",
+    "1"
+   ],
+   [
+    "Housse stérile d'amplificateur",
+    "1"
+   ],
+   [
+    "Lames de bistouri",
+    "2"
+   ],
+   [
+    "Compresses radio-opaques",
+    "2 paquets de 10"
+   ],
+   [
+    "Fils et agrafeuse cutanée",
+    "selon l'équipe"
+   ],
+   [
+    "Pansements",
+    "3"
+   ]
+  ]
+ },
+ "plaque-femur-distal": {
+  "prep": [
+   "Vérifier le côté, le dossier, les radiographies et le scanner affichés",
+   "Préparer la table radiotransparente, le coussin sous la fesse et le billot sous le genou",
+   "Prévoir le garrot, stérile ou non, selon la hauteur du foyer et l'équipe",
+   "Installer et tester l'amplificateur de face et de profil, distribuer les tabliers plombés",
+   "Vérifier la boîte de plaques verrouillées du bon côté et les vis de toutes les longueurs",
+   "Tester le moteur et les batteries",
+   "Protéger le talon et le membre controlatéral"
+  ],
+  "mat": [
+   [
+    "Boîte de plaques verrouillées de fémur distal",
+    "1"
+   ],
+   [
+    "Plaques anatomiques latérales du bon côté",
+    "1 de chaque longueur en salle"
+   ],
+   [
+    "Vis verrouillées et corticales",
+    "1 boîte"
+   ],
+   [
+    "Vis de traction",
+    "selon le cas"
+   ],
+   [
+    "Viseur externe",
+    "selon le modèle"
+   ],
+   [
+    "Canons de visée, mèches et mesureur",
+    "1 jeu"
+   ],
+   [
+    "Tournevis dynamométrique",
+    "1"
+   ],
+   [
+    "Boîte d'orthopédie de base (Hohmann, rugine, daviers à pointes)",
+    "1"
+   ],
+   [
+    "Broches de Kirschner",
+    "1 jeu"
+   ],
+   [
+    "Moteur avec batteries",
+    "1 moteur, 2 batteries"
+   ],
+   [
+    "Housse stérile d'amplificateur",
+    "1"
+   ],
+   [
+    "Compresses radio-opaques",
+    "2 paquets de 10"
+   ],
+   [
+    "Drain de Redon",
+    "selon l'équipe"
+   ],
+   [
+    "Fils et agrafeuse cutanée",
+    "selon l'équipe"
+   ],
+   [
+    "Pansement absorbant",
+    "1"
+   ]
+  ]
+ },
+ "plaque-plateau-tibial": {
+  "prep": [
+   "Vérifier le côté, le dossier, les radiographies et le scanner affichés",
+   "Préparer la table radiotransparente et le billot sous le genou",
+   "Tester le garrot pneumatique",
+   "Prévoir la crête iliaque du même côté dans le champ si une greffe autologue est prévue",
+   "Installer et tester l'amplificateur, distribuer les tabliers plombés",
+   "Préparer la colonne d'arthroscopie si un contrôle arthroscopique est prévu",
+   "Vérifier les plaques anatomiques du bon côté, les vis et le substitut osseux",
+   "Tester le moteur et les batteries"
+  ],
+  "mat": [
+   [
+    "Boîte de plaques de plateau tibial",
+    "1"
+   ],
+   [
+    "Plaques anatomiques du bon côté",
+    "1 de chaque taille en salle"
+   ],
+   [
+    "Vis",
+    "1 boîte"
+   ],
+   [
+    "Boîte d'orthopédie de base (Hohmann, rugine, daviers, spatule)",
+    "1"
+   ],
+   [
+    "Chasse-greffon et marteau",
+    "1"
+   ],
+   [
+    "Broches de Kirschner",
+    "1 jeu"
+   ],
+   [
+    "Mèches et mesureur",
+    "1 jeu"
+   ],
+   [
+    "Substitut osseux ou greffon iliaque",
+    "selon le cas"
+   ],
+   [
+    "Moteur avec batteries",
+    "1 moteur, 2 batteries"
+   ],
+   [
+    "Garrot pneumatique et manchon",
+    "1"
+   ],
+   [
+    "Housse stérile d'amplificateur",
+    "1"
+   ],
+   [
+    "Fil tracteur pour le ménisque",
+    "1"
+   ],
+   [
+    "Compresses radio-opaques",
+    "2 paquets de 10"
+   ],
+   [
+    "Drain de Redon",
+    "1"
+   ],
+   [
+    "Fils et agrafeuse cutanée",
+    "selon l'équipe"
+   ],
+   [
+    "Attelle",
+    "selon l'équipe"
+   ]
+  ]
+ },
+ "osteosynthese-rotule": {
+  "prep": [
+   "Vérifier le côté, le dossier et les radiographies du genou",
+   "Tester le garrot pneumatique",
+   "Installer le coussin sous le genou, protéger le talon et le membre controlatéral",
+   "Vérifier la disponibilité de l'amplificateur et des tabliers plombés",
+   "Vérifier les broches et le fil métallique, tester le moteur",
+   "Prévoir l'attelle d'extension à la bonne taille"
+  ],
+  "mat": [
+   [
+    "Boîte d'orthopédie de base",
+    "1"
+   ],
+   [
+    "Daviers à pointes et davier de rotule",
+    "1 jeu"
+   ],
+   [
+    "Broches de Kirschner",
+    "1 jeu"
+   ],
+   [
+    "Fil d'acier",
+    "1"
+   ],
+   [
+    "Passe-fil, pince à torsader, pince à recourber et pince coupante",
+    "1 de chaque"
+   ],
+   [
+    "Moteur avec batteries",
+    "1 moteur, 2 batteries"
+   ],
+   [
+    "Garrot pneumatique et manchon",
+    "1"
+   ],
+   [
+    "Sérum de lavage",
+    "selon l'équipe"
+   ],
+   [
+    "Housse stérile d'amplificateur",
+    "selon l'équipe"
+   ],
+   [
+    "Compresses radio-opaques",
+    "2 paquets de 10"
+   ],
+   [
+    "Fils résorbables",
+    "selon l'équipe"
+   ],
+   [
+    "Agrafeuse cutanée ou fil cutané",
+    "1"
+   ],
+   [
+    "Pansement",
+    "1"
+   ],
+   [
+    "Attelle d'extension",
+    "1"
+   ]
+  ]
+ },
+ "osteosynthese-cheville": {
+  "prep": [
+   "Vérifier le côté, le dossier et les radiographies de la cheville",
+   "Tester le garrot pneumatique de cuisse",
+   "Installer le coussin sous la fesse du côté opéré, pied en bout de table",
+   "Protéger le talon controlatéral",
+   "Installer et tester l'amplificateur, distribuer les tabliers plombés",
+   "Vérifier la boîte petits fragments, les plaques et les vis malléolaires ou canulées",
+   "Tester le moteur et les batteries",
+   "Prévoir l'attelle ou le matériel de botte selon l'équipe"
+  ],
+  "mat": [
+   [
+    "Boîte petits fragments",
+    "1"
+   ],
+   [
+    "Plaques tiers de tube ou anatomiques de fibula",
+    "1 de chaque taille en salle"
+   ],
+   [
+    "Vis corticales, spongieuses et de syndesmose",
+    "1 boîte"
+   ],
+   [
+    "Vis malléolaires ou canulées",
+    "1 jeu"
+   ],
+   [
+    "Broches de Kirschner",
+    "1 jeu"
+   ],
+   [
+    "Fil d'acier",
+    "selon le cas"
+   ],
+   [
+    "Daviers à pointes, crochet et fer à cintrer",
+    "1 de chaque"
+   ],
+   [
+    "Petite boîte d'orthopédie (Farabeuf, rugine fine, curette)",
+    "1"
+   ],
+   [
+    "Moteur avec batteries",
+    "1 moteur, 2 batteries"
+   ],
+   [
+    "Garrot pneumatique et manchon",
+    "1"
+   ],
+   [
+    "Housse stérile d'amplificateur",
+    "1"
+   ],
+   [
+    "Compresses radio-opaques",
+    "2 paquets de 10"
+   ],
+   [
+    "Fils de fermeture",
+    "selon l'équipe"
+   ],
+   [
+    "Pansement",
+    "2"
+   ],
+   [
+    "Attelle ou botte",
+    "selon l'équipe"
+   ]
+  ]
+ },
+ "fixateur-externe": {
+  "prep": [
+   "Vérifier le côté, le dossier et l'imagerie du segment fracturé",
+   "Préparer la table radiotransparente, membre entièrement dégagé",
+   "Installer avec prudence le patient polytraumatisé, maintien du rachis et réchauffement",
+   "Poser le garrot sans le gonfler, selon l'équipe",
+   "Installer et tester l'amplificateur, distribuer les tabliers plombés",
+   "Vérifier la boîte de fixateur complète : fiches, étaux, barres, clés",
+   "Prévoir le sérum en grande quantité et le lavage pulsé pour une fracture ouverte",
+   "Préparer les pots de prélèvement et tester le moteur"
+  ],
+  "mat": [
+   [
+    "Boîte de fixateur externe (étaux, barres, clés)",
+    "1"
+   ],
+   [
+    "Fiches de fixateur",
+    "1 jeu de chaque taille en salle"
+   ],
+   [
+    "Canon protecteur, mèche et poignée en T",
+    "1 de chaque"
+   ],
+   [
+    "Boîte de parage (bistouri, ciseaux, curette, pince de Halstead)",
+    "1"
+   ],
+   [
+    "Moteur avec batteries",
+    "1 moteur, 2 batteries"
+   ],
+   [
+    "Lavage pulsé",
+    "1"
+   ],
+   [
+    "Sérum de lavage",
+    "en grande quantité"
+   ],
+   [
+    "Pots de prélèvement",
+    "selon le protocole"
+   ],
+   [
+    "Housse stérile d'amplificateur",
+    "1"
+   ],
+   [
+    "Lames de bistouri",
+    "2"
+   ],
+   [
+    "Compresses radio-opaques",
+    "2 paquets de 10"
+   ],
+   [
+    "Fils de fermeture",
+    "selon l'équipe"
+   ],
+   [
+    "Pansement gras ou pansement à pression négative",
+    "selon l'équipe"
+   ],
+   [
+    "Compresses fendues pour les fiches",
+    "1 par fiche"
+   ]
+  ]
+ },
+ "arthroscopie-genou-menisque": {
+  "prep": [
+   "Vérifier le côté, le dossier et l'imagerie par résonance magnétique affichée",
+   "Installer la cale de pied et l'appui latéral de cuisse, ou l'étau de jambe pendante",
+   "Tester le garrot pneumatique, selon l'équipe",
+   "Placer la colonne d'arthroscopie face au chirurgien et tester caméra, source de lumière et enregistrement",
+   "Suspendre les poches d'irrigation en hauteur ou préparer l'arthropompe",
+   "Tester le moteur du couteau motorisé",
+   "Vérifier les implants ou fils de suture méniscale si une suture est envisagée",
+   "Protéger le membre controlatéral et le nerf fibulaire"
+  ],
+  "mat": [
+   [
+    "Boîte d'arthroscopie de genou (chemise, mandrin mousse, crochet palpeur)",
+    "1"
+   ],
+   [
+    "Optique 30 degrés",
+    "1"
+   ],
+   [
+    "Caméra et câble de lumière, ou housse de caméra",
+    "1"
+   ],
+   [
+    "Pinces basket et pince préhensive",
+    "1 jeu"
+   ],
+   [
+    "Lame de couteau motorisé",
+    "1"
+   ],
+   [
+    "Tubulure d'irrigation",
+    "1"
+   ],
+   [
+    "Poches de sérum d'irrigation",
+    "selon l'équipe"
+   ],
+   [
+    "Implants ou fils de suture méniscale",
+    "selon le cas"
+   ],
+   [
+    "Aiguille de repérage",
+    "1"
+   ],
+   [
+    "Lame de bistouri 11",
+    "1"
+   ],
+   [
+    "Garrot pneumatique et manchon",
+    "1"
+   ],
+   [
+    "Champ d'arthroscopie avec poche de recueil",
+    "1"
+   ],
+   [
+    "Fil cutané ou bandelettes adhésives",
+    "1"
+   ],
+   [
+    "Pansement compressif",
+    "1"
+   ]
+  ]
+ },
+ "ligamentoplastie-lca": {
+  "prep": [
+   "Vérifier le côté, le dossier et l'imagerie affichée",
+   "Installer la cale de pied et l'appui latéral, genou tenu fléchi à angle droit",
+   "Tester le garrot pneumatique",
+   "Placer et tester la colonne d'arthroscopie, l'irrigation et le couteau motorisé",
+   "Préparer la table de préparation du greffon",
+   "Vérifier l'ancillaire de visée et les fixations (vis d'interférence ou boutons corticaux) de toutes les tailles",
+   "Tester le moteur, la scie oscillante si prélèvement du tendon rotulien, et la radiofréquence",
+   "Prévoir l'attelle selon l'équipe"
+  ],
+  "mat": [
+   [
+    "Boîte d'arthroscopie de genou et optique 30 degrés",
+    "1"
+   ],
+   [
+    "Ancillaire de ligamentoplastie (viseurs tibial et fémoral, mèches canulées)",
+    "1"
+   ],
+   [
+    "Table de préparation du greffon et calibreur",
+    "1"
+   ],
+   [
+    "Stripper à tendons",
+    "1"
+   ],
+   [
+    "Petite boîte d'orthopédie (écarteurs, dissecteur)",
+    "1"
+   ],
+   [
+    "Broche-guide et broche à chas",
+    "1 de chaque"
+   ],
+   [
+    "Vis d'interférence ou boutons corticaux",
+    "1 de chaque taille en salle"
+   ],
+   [
+    "Agrafe",
+    "selon l'équipe"
+   ],
+   [
+    "Fils de traction solides et fils relais",
+    "selon l'équipe"
+   ],
+   [
+    "Lame de couteau motorisé et sonde de radiofréquence",
+    "1 de chaque"
+   ],
+   [
+    "Moteur avec batteries",
+    "1 moteur, 2 batteries"
+   ],
+   [
+    "Tubulure et poches d'irrigation",
+    "selon l'équipe"
+   ],
+   [
+    "Garrot pneumatique et manchon",
+    "1"
+   ],
+   [
+    "Drain",
+    "selon l'équipe"
+   ],
+   [
+    "Fils de fermeture et pansement",
+    "selon l'équipe"
+   ],
+   [
+    "Attelle",
+    "selon l'équipe"
+   ]
+  ]
+ },
+ "osteotomie-tibiale-valgisation": {
+  "prep": [
+   "Vérifier le côté, le dossier, les grands clichés d'axe et la correction planifiée",
+   "Préparer la table radiotransparente",
+   "Tester le garrot pneumatique",
+   "Vérifier que hanche, genou et cheville sont visibles à l'amplificateur",
+   "Installer et tester l'amplificateur, distribuer les tabliers plombés",
+   "Vérifier les plaques d'ostéotomie, les vis, les cales et le substitut osseux",
+   "Tester le moteur et la scie oscillante, batteries chargées"
+  ],
+  "mat": [
+   [
+    "Ancillaire d'ostéotomie tibiale (écarteur d'ostéotomie, cales d'essai)",
+    "1"
+   ],
+   [
+    "Plaques d'ostéotomie",
+    "1 de chaque taille en salle"
+   ],
+   [
+    "Vis verrouillées",
+    "1 boîte"
+   ],
+   [
+    "Boîte d'orthopédie de base (Hohmann, rugine)",
+    "1"
+   ],
+   [
+    "Ciseaux à frapper de largeur croissante et marteau",
+    "1 jeu"
+   ],
+   [
+    "Broches-guides",
+    "1 jeu"
+   ],
+   [
+    "Barre d'alignement",
+    "1"
+   ],
+   [
+    "Mèches et mesureur",
+    "1 jeu"
+   ],
+   [
+    "Substitut osseux ou greffon",
+    "selon l'équipe"
+   ],
+   [
+    "Moteur avec batteries",
+    "1 moteur, 2 batteries"
+   ],
+   [
+    "Lame de scie oscillante",
+    "1"
+   ],
+   [
+    "Garrot pneumatique et manchon",
+    "1"
+   ],
+   [
+    "Housse stérile d'amplificateur",
+    "1"
+   ],
+   [
+    "Compresses radio-opaques",
+    "2 paquets de 10"
+   ],
+   [
+    "Drain de Redon",
+    "1"
+   ],
+   [
+    "Fils et agrafeuse cutanée",
+    "selon l'équipe"
+   ]
+  ]
+ },
+ "prothese-totale-epaule": {
+  "prep": [
+   "Vérifier le côté, le dossier, les radiographies et le scanner, et le type de prothèse prévu",
+   "Vérifier l'ancillaire et les implants de toutes les tailles, anatomiques ou inversés",
+   "Préparer la position demi-assise avec têtière, rachis cervical neutre",
+   "Faire déborder l'épaule opérée, bras libre ou sur appui articulé",
+   "Protéger les yeux, le nerf ulnaire controlatéral et les talons, genoux légèrement fléchis",
+   "Tester le moteur et la scie oscillante, batteries chargées",
+   "Prévoir le ciment selon l'implant",
+   "Prévoir l'écharpe coude au corps"
+  ],
+  "mat": [
+   [
+    "Ancillaire de prothèse d'épaule",
+    "1"
+   ],
+   [
+    "Boîte d'orthopédie de base",
+    "1"
+   ],
+   [
+    "Écarteurs à glène",
+    "1 jeu"
+   ],
+   [
+    "Implants d'essai et définitifs (tige, embase, sphère ou glène, insert ou tête)",
+    "1 de chaque taille en salle"
+   ],
+   [
+    "Vis d'embase",
+    "1 jeu"
+   ],
+   [
+    "Alésoirs, râpes et fraise de glène",
+    "1 jeu"
+   ],
+   [
+    "Moteur avec batteries",
+    "1 moteur, 2 batteries"
+   ],
+   [
+    "Lame de scie oscillante",
+    "1"
+   ],
+   [
+    "Ciment",
+    "selon l'implant"
+   ],
+   [
+    "Fils non résorbables pour le sous-scapulaire",
+    "selon l'équipe"
+   ],
+   [
+    "Compresses radio-opaques",
+    "2 paquets de 10"
+   ],
+   [
+    "Drain",
+    "selon l'équipe"
+   ],
+   [
+    "Fils de fermeture",
+    "selon l'équipe"
+   ],
+   [
+    "Pansement absorbant",
+    "1"
+   ],
+   [
+    "Écharpe coude au corps",
+    "1"
+   ]
+  ]
+ },
+ "arthroscopie-epaule-coiffe": {
+  "prep": [
+   "Vérifier le côté, le dossier et l'imagerie affichée",
+   "Préparer la position demi-assise avec têtière, ou le décubitus latéral avec traction du bras selon l'équipe",
+   "Maintenir la tête et le rachis cervical neutres, protéger les yeux",
+   "Protéger le nerf fibulaire et les appuis, contrôler la traction sur le bras",
+   "Placer et tester la colonne d'arthroscopie et l'arthropompe",
+   "Tester le couteau motorisé et la radiofréquence",
+   "Vérifier les ancres de toutes les tailles et les canules",
+   "Prévoir l'écharpe ou le coussin d'abduction"
+  ],
+  "mat": [
+   [
+    "Boîte d'arthroscopie d'épaule (chemise, mandrin mousse, crochet palpeur)",
+    "1"
+   ],
+   [
+    "Optique 30 degrés",
+    "1"
+   ],
+   [
+    "Tubulure d'arthropompe",
+    "1"
+   ],
+   [
+    "Poches de sérum d'irrigation",
+    "selon l'équipe"
+   ],
+   [
+    "Canules",
+    "selon l'équipe"
+   ],
+   [
+    "Lame de couteau motorisé et fraise motorisée",
+    "1 de chaque"
+   ],
+   [
+    "Sonde de radiofréquence",
+    "1"
+   ],
+   [
+    "Ancres",
+    "selon le cas, plusieurs tailles en salle"
+   ],
+   [
+    "Pince passe-fil, pince à fil, pousse-nœud et coupe-fil",
+    "1 de chaque"
+   ],
+   [
+    "Pointe carrée ou taraud d'ancre",
+    "1"
+   ],
+   [
+    "Ciseaux d'arthroscopie",
+    "1"
+   ],
+   [
+    "Lame de bistouri 11",
+    "1"
+   ],
+   [
+    "Champ d'arthroscopie d'épaule avec poche de recueil",
+    "1"
+   ],
+   [
+    "Fil cutané",
+    "1"
+   ],
+   [
+    "Pansements absorbants",
+    "selon le nombre d'orifices"
+   ],
+   [
+    "Écharpe ou coussin d'abduction",
+    "1"
+   ]
+  ]
+ },
+ "butee-coracoidienne": {
+  "prep": [
+   "Vérifier le côté, le dossier et l'imagerie affichée",
+   "Préparer la position demi-assise avec têtière et le coussin sous l'omoplate",
+   "Laisser le bras libre dans le champ pour le mobiliser",
+   "Protéger les yeux, les points d'appui et le rachis cervical",
+   "Tester le moteur et la scie, batteries chargées",
+   "Vérifier les vis malléolaires ou canulées et les rondelles",
+   "Prévoir l'écharpe coude au corps"
+  ],
+  "mat": [
+   [
+    "Boîte d'orthopédie de base",
+    "1"
+   ],
+   [
+    "Écarteur autostatique et écarteur à glène",
+    "1 de chaque"
+   ],
+   [
+    "Ciseau courbe ou ostéotome et ciseau à frapper",
+    "1 jeu"
+   ],
+   [
+    "Pince gouge, curette et davier",
+    "1 de chaque"
+   ],
+   [
+    "Moteur avec batteries",
+    "1 moteur, 2 batteries"
+   ],
+   [
+    "Lame de scie oscillante",
+    "1"
+   ],
+   [
+    "Mèche, mesureur et tournevis",
+    "1 jeu"
+   ],
+   [
+    "Vis malléolaires ou canulées",
+    "1 de chaque longueur en salle"
+   ],
+   [
+    "Rondelles",
+    "selon l'équipe"
+   ],
+   [
+    "Compresses radio-opaques",
+    "2 paquets de 10"
+   ],
+   [
+    "Drain",
+    "selon l'équipe"
+   ],
+   [
+    "Fils résorbables et fil cutané",
+    "selon l'équipe"
+   ],
+   [
+    "Pansement",
+    "1"
+   ],
+   [
+    "Écharpe coude au corps",
+    "1"
+   ]
+  ]
+ },
+ "plaque-humerus-proximal": {
+  "prep": [
+   "Vérifier le côté, le dossier, les radiographies et le scanner",
+   "Préparer la position demi-assise, épaule débordant de la table, tête maintenue",
+   "Placer l'amplificateur et tester face et profil avant le champage",
+   "Distribuer les tabliers plombés",
+   "Vérifier les plaques anatomiques, les vis verrouillées et les fils non résorbables solides",
+   "Tester le moteur et les batteries",
+   "Protéger les yeux, les appuis et le rachis cervical",
+   "Prévoir l'écharpe"
+  ],
+  "mat": [
+   [
+    "Boîte de plaques d'humérus proximal",
+    "1"
+   ],
+   [
+    "Plaques anatomiques",
+    "1 de chaque longueur en salle"
+   ],
+   [
+    "Vis corticales et verrouillées",
+    "1 boîte"
+   ],
+   [
+    "Canons, mèches et mesureur",
+    "1 jeu"
+   ],
+   [
+    "Tournevis dynamométrique",
+    "1"
+   ],
+   [
+    "Broches de Kirschner",
+    "1 jeu"
+   ],
+   [
+    "Boîte d'orthopédie de base (écarteurs, spatule, rugine)",
+    "1"
+   ],
+   [
+    "Fils non résorbables solides pour les tubérosités",
+    "selon l'équipe"
+   ],
+   [
+    "Moteur avec batteries",
+    "1 moteur, 2 batteries"
+   ],
+   [
+    "Housse stérile d'amplificateur",
+    "1"
+   ],
+   [
+    "Compresses radio-opaques",
+    "2 paquets de 10"
+   ],
+   [
+    "Drain",
+    "selon l'équipe"
+   ],
+   [
+    "Fils de fermeture",
+    "selon l'équipe"
+   ],
+   [
+    "Pansement",
+    "1"
+   ],
+   [
+    "Écharpe",
+    "1"
+   ]
+  ]
+ },
+ "enclouage-humerus": {
+  "prep": [
+   "Vérifier le côté, le dossier et les radiographies de l'humérus entier",
+   "Préparer la position demi-assise, épaule dégagée en arrière pour l'extension du bras",
+   "Installer et tester l'amplificateur avant le champage, distribuer les tabliers plombés",
+   "Vérifier les clous de toutes les tailles et les vis de verrouillage",
+   "Vérifier les alésoirs souples si l'équipe alèse, tester le moteur",
+   "Maintenir la tête, protéger les yeux et les appuis"
+  ],
+  "mat": [
+   [
+    "Ancillaire de clou huméral avec viseur",
+    "1"
+   ],
+   [
+    "Clous huméraux",
+    "1 de chaque taille en salle"
+   ],
+   [
+    "Vis de verrouillage",
+    "1 boîte"
+   ],
+   [
+    "Broche-guide et guide d'alésage",
+    "1 de chaque"
+   ],
+   [
+    "Alésoir d'entrée ou pointe carrée",
+    "1"
+   ],
+   [
+    "Alésoirs souples",
+    "selon l'équipe"
+   ],
+   [
+    "Canons, mèches et mesureur",
+    "1 jeu"
+   ],
+   [
+    "Petite boîte d'orthopédie",
+    "1"
+   ],
+   [
+    "Moteur avec batteries",
+    "1 moteur, 2 batteries"
+   ],
+   [
+    "Housse stérile d'amplificateur",
+    "1"
+   ],
+   [
+    "Compresses radio-opaques",
+    "2 paquets de 10"
+   ],
+   [
+    "Fils non résorbables pour la coiffe",
+    "selon l'équipe"
+   ],
+   [
+    "Fils résorbables et fil cutané",
+    "selon l'équipe"
+   ],
+   [
+    "Pansements",
+    "2"
+   ]
+  ]
+ },
+ "osteosynthese-clavicule": {
+  "prep": [
+   "Vérifier le côté, le dossier et les radiographies",
+   "Préparer la position demi-assise, coussin entre les omoplates, tête tournée du côté opposé",
+   "Vérifier la sonde d'intubation fixée du côté opposé et la protection des yeux",
+   "Placer le bras le long du corps, dans le champ selon l'équipe",
+   "Vérifier la disponibilité de l'amplificateur et des tabliers plombés",
+   "Vérifier les plaques anatomiques du bon côté et les vis, tester le moteur",
+   "Prévoir l'écharpe"
+  ],
+  "mat": [
+   [
+    "Boîte de plaques de clavicule",
+    "1"
+   ],
+   [
+    "Plaques anatomiques du bon côté",
+    "1 de chaque taille en salle"
+   ],
+   [
+    "Vis",
+    "1 boîte"
+   ],
+   [
+    "Mèche avec butée ou canon protecteur et mesureur",
+    "1 jeu"
+   ],
+   [
+    "Petite boîte d'orthopédie (Farabeuf, petits Hohmann, rugine, ciseaux fins)",
+    "1"
+   ],
+   [
+    "Daviers à pointes et curette",
+    "1 jeu"
+   ],
+   [
+    "Fer à cintrer",
+    "1"
+   ],
+   [
+    "Moteur avec batteries",
+    "1 moteur, 2 batteries"
+   ],
+   [
+    "Housse stérile d'amplificateur",
+    "selon l'équipe"
+   ],
+   [
+    "Compresses radio-opaques",
+    "1 paquet de 10"
+   ],
+   [
+    "Fils résorbables et fil de surjet intradermique",
+    "selon l'équipe"
+   ],
+   [
+    "Pansement",
+    "1"
+   ],
+   [
+    "Écharpe",
+    "1"
+   ]
+  ]
+ },
+ "osteosynthese-olecrane": {
+  "prep": [
+   "Vérifier le côté, le dossier et les radiographies du coude",
+   "Préparer l'appui-bras et le billot axillaire en décubitus latéral, ou l'installation dorsale bras sur le thorax",
+   "Tester le garrot pneumatique de bras",
+   "Protéger tous les points d'appui",
+   "Vérifier la disponibilité de l'amplificateur et des tabliers plombés",
+   "Vérifier les broches et le fil d'acier, tester le moteur",
+   "Prévoir l'attelle selon l'équipe"
+  ],
+  "mat": [
+   [
+    "Boîte d'orthopédie de base",
+    "1"
+   ],
+   [
+    "Daviers à pointes et curette",
+    "1 jeu"
+   ],
+   [
+    "Broches de Kirschner",
+    "1 jeu"
+   ],
+   [
+    "Fil d'acier",
+    "1"
+   ],
+   [
+    "Mèche fine",
+    "1"
+   ],
+   [
+    "Passe-fil, pince à torsader, pince à recourber et pince coupante",
+    "1 de chaque"
+   ],
+   [
+    "Chasse-broche",
+    "1"
+   ],
+   [
+    "Moteur avec batteries",
+    "1 moteur, 2 batteries"
+   ],
+   [
+    "Garrot pneumatique et manchon",
+    "1"
+   ],
+   [
+    "Housse stérile d'amplificateur",
+    "selon l'équipe"
+   ],
+   [
+    "Sérum de lavage",
+    "selon l'équipe"
+   ],
+   [
+    "Compresses radio-opaques",
+    "1 paquet de 10"
+   ],
+   [
+    "Fils de fermeture",
+    "selon l'équipe"
+   ],
+   [
+    "Pansement",
+    "1"
+   ],
+   [
+    "Attelle",
+    "selon l'équipe"
+   ]
+  ]
+ },
+ "embrochage-supracondylien-enfant": {
+  "prep": [
+   "Vérifier l'identité, le côté, l'autorisation d'opérer et les radiographies du coude",
+   "Préparer la table à bras radiotransparente ou la protection de l'amplificateur selon l'équipe",
+   "Mettre en route le réchauffement et prévoir le matériel adapté à la taille de l'enfant",
+   "Poser la protection plombée de l'enfant hors zone opérée",
+   "Installer et tester l'amplificateur, distribuer les tabliers plombés",
+   "Vérifier les broches de petit diamètre et tester le moteur",
+   "Préparer le matériel d'immobilisation plâtrée"
+  ],
+  "mat": [
+   [
+    "Moteur avec batteries",
+    "1 moteur, 2 batteries"
+   ],
+   [
+    "Broches de Kirschner de petit diamètre",
+    "1 jeu"
+   ],
+   [
+    "Pince à recourber et pince coupante",
+    "1 de chaque"
+   ],
+   [
+    "Petite boîte d'instruments",
+    "1"
+   ],
+   [
+    "Housse stérile d'amplificateur",
+    "1"
+   ],
+   [
+    "Jersey stérile",
+    "1"
+   ],
+   [
+    "Champs de membre supérieur",
+    "1 jeu"
+   ],
+   [
+    "Compresses",
+    "1 paquet de 10"
+   ],
+   [
+    "Jersey, coton et bandes plâtrées ou résine",
+    "selon la taille de l'enfant"
+   ],
+   [
+    "Protection plombée pédiatrique",
+    "1"
+   ]
+  ]
+ },
+ "embrochage-elastique-enfant": {
+  "prep": [
+   "Vérifier l'identité, le côté, l'autorisation d'opérer et les radiographies de l'os entier",
+   "Préparer la table orthopédique pédiatrique (fémur) ou la table à bras (avant-bras) selon l'équipe",
+   "Mettre en route le réchauffement et protéger les points d'appui",
+   "Poser la protection plombée de l'enfant hors zone opérée",
+   "Installer et tester l'amplificateur, distribuer les tabliers plombés",
+   "Vérifier les broches élastiques de plusieurs diamètres et de longueur suffisante",
+   "Vérifier la poignée en T, la pointe carrée et l'impacteur"
+  ],
+  "mat": [
+   [
+    "Ancillaire d'embrochage élastique (poignée en T, pointe carrée, impacteur)",
+    "1"
+   ],
+   [
+    "Broches élastiques",
+    "2 de chaque diamètre en salle"
+   ],
+   [
+    "Marteau",
+    "1"
+   ],
+   [
+    "Pince coupante",
+    "1"
+   ],
+   [
+    "Petite boîte d'instruments (bistouri, pince de Halstead)",
+    "1"
+   ],
+   [
+    "Housse stérile d'amplificateur",
+    "1"
+   ],
+   [
+    "Lame de bistouri",
+    "1"
+   ],
+   [
+    "Compresses radio-opaques",
+    "1 paquet de 10"
+   ],
+   [
+    "Fil résorbable",
+    "1"
+   ],
+   [
+    "Pansements",
+    "2"
+   ],
+   [
+    "Immobilisation",
+    "selon l'équipe"
+   ],
+   [
+    "Protection plombée pédiatrique",
+    "1"
+   ]
+  ]
+ },
+ "osteosynthese-avant-bras": {
+  "prep": [
+   "Vérifier le côté, le dossier et les radiographies de l'avant-bras entier",
+   "Installer la table à bras, épaule sans abduction excessive",
+   "Tester le garrot pneumatique de bras",
+   "Protéger le nerf ulnaire controlatéral",
+   "Vérifier la disponibilité de l'amplificateur et des tabliers plombés",
+   "Vérifier la boîte petits fragments, les plaques et les vis en nombre suffisant pour deux os",
+   "Tester le moteur et les batteries"
+  ],
+  "mat": [
+   [
+    "Boîte petits fragments",
+    "1"
+   ],
+   [
+    "Plaques",
+    "2, plusieurs longueurs en salle"
+   ],
+   [
+    "Vis",
+    "1 boîte"
+   ],
+   [
+    "Mèches et mesureur",
+    "1 jeu"
+   ],
+   [
+    "Daviers et fer à cintrer",
+    "1 jeu"
+   ],
+   [
+    "Boîte d'instruments fins (rugine, petits Hohmann, ciseaux à disséquer)",
+    "1"
+   ],
+   [
+    "Lacs",
+    "selon le cas"
+   ],
+   [
+    "Moteur avec batteries",
+    "1 moteur, 2 batteries"
+   ],
+   [
+    "Garrot pneumatique et manchon",
+    "1"
+   ],
+   [
+    "Housse stérile d'amplificateur",
+    "1"
+   ],
+   [
+    "Compresses radio-opaques",
+    "2 paquets de 10"
+   ],
+   [
+    "Drains",
+    "selon l'équipe"
+   ],
+   [
+    "Fils cutanés",
+    "selon l'équipe"
+   ],
+   [
+    "Pansements",
+    "2"
+   ],
+   [
+    "Attelle",
+    "selon l'équipe"
+   ]
+  ]
+ },
+ "plaque-radius-distal": {
+  "prep": [
+   "Vérifier le côté, le dossier et les radiographies du poignet",
+   "Installer la table à bras, main en supination",
+   "Tester le garrot pneumatique de bras",
+   "Veiller au calme et au confort du patient éveillé sous anesthésie locorégionale",
+   "Installer et tester l'amplificateur ou le mini-amplificateur, distribuer les tabliers plombés",
+   "Vérifier la boîte de plaques de radius du bon côté et les vis",
+   "Tester le moteur et les batteries",
+   "Prévoir l'attelle selon l'équipe"
+  ],
+  "mat": [
+   [
+    "Boîte de plaques de radius distal",
+    "1"
+   ],
+   [
+    "Plaques anatomiques du bon côté",
+    "1 de chaque taille en salle"
+   ],
+   [
+    "Vis verrouillées et corticales",
+    "1 boîte"
+   ],
+   [
+    "Canons verrouillés, mèche et mesureur",
+    "1 jeu"
+   ],
+   [
+    "Broches de Kirschner",
+    "1 jeu"
+   ],
+   [
+    "Boîte d'instruments fins (Farabeuf, petits Hohmann, rugine, spatule)",
+    "1"
+   ],
+   [
+    "Moteur avec batteries",
+    "1 moteur, 2 batteries"
+   ],
+   [
+    "Garrot pneumatique et manchon",
+    "1"
+   ],
+   [
+    "Housse stérile d'amplificateur",
+    "1"
+   ],
+   [
+    "Lame de bistouri",
+    "1"
+   ],
+   [
+    "Compresses radio-opaques",
+    "1 paquet de 10"
+   ],
+   [
+    "Fils de fermeture",
+    "selon l'équipe"
+   ],
+   [
+    "Pansement",
+    "1"
+   ],
+   [
+    "Attelle",
+    "selon l'équipe"
+   ]
+  ]
+ },
+ "embrochage-radius-distal": {
+  "prep": [
+   "Vérifier le côté, le dossier et les radiographies du poignet",
+   "Installer la table à bras",
+   "Poser le garrot de bras selon l'équipe",
+   "Installer et tester l'amplificateur, distribuer les tabliers plombés",
+   "Vérifier les broches et tester le moteur",
+   "Préparer l'attelle ou la manchette"
+  ],
+  "mat": [
+   [
+    "Moteur avec batteries",
+    "1 moteur, 2 batteries"
+   ],
+   [
+    "Broches de Kirschner",
+    "1 jeu"
+   ],
+   [
+    "Pince à recourber et pince coupante",
+    "1 de chaque"
+   ],
+   [
+    "Petite boîte d'instruments (pince de Halstead)",
+    "1"
+   ],
+   [
+    "Lame de bistouri 15",
+    "1"
+   ],
+   [
+    "Garrot pneumatique et manchon",
+    "selon l'équipe"
+   ],
+   [
+    "Housse stérile d'amplificateur",
+    "1"
+   ],
+   [
+    "Compresses",
+    "1 paquet de 10"
+   ],
+   [
+    "Fil cutané",
+    "1"
+   ],
+   [
+    "Attelle ou manchette",
+    "1"
+   ]
+  ]
+ },
+ "vissage-scaphoide": {
+  "prep": [
+   "Vérifier le côté, le dossier, les radiographies et le scanner du poignet",
+   "Installer la table à bras et le petit billot, poignet en extension",
+   "Tester le garrot pneumatique de bras",
+   "Installer et tester l'amplificateur ou le mini-amplificateur, distribuer les tabliers plombés",
+   "Vérifier l'ancillaire et les vis canulées de petit diamètre de toutes les longueurs",
+   "Tester le moteur et les batteries"
+  ],
+  "mat": [
+   [
+    "Ancillaire de vis canulées de petit diamètre",
+    "1"
+   ],
+   [
+    "Vis canulées à compression",
+    "1 de chaque longueur en salle"
+   ],
+   [
+    "Broches-guides fines",
+    "1 jeu"
+   ],
+   [
+    "Canon, mesureur et mèche canulée",
+    "1 de chaque"
+   ],
+   [
+    "Tournevis canulé",
+    "1"
+   ],
+   [
+    "Boîte de chirurgie de la main",
+    "1"
+   ],
+   [
+    "Moteur avec batteries",
+    "1 moteur, 2 batteries"
+   ],
+   [
+    "Garrot pneumatique et manchon",
+    "1"
+   ],
+   [
+    "Housse stérile d'amplificateur",
+    "1"
+   ],
+   [
+    "Lame de bistouri 15",
+    "1"
+   ],
+   [
+    "Compresses",
+    "1 paquet de 10"
+   ],
+   [
+    "Fil cutané",
+    "1"
+   ],
+   [
+    "Pansement",
+    "1"
+   ],
+   [
+    "Attelle",
+    "selon l'équipe"
+   ]
+  ]
+ },
+ "canal-carpien": {
+  "prep": [
+   "Vérifier l'identité, le côté et le dossier",
+   "Installer la table à bras, main en supination",
+   "Tester le garrot pneumatique, au bras ou à l'avant-bras selon l'équipe",
+   "Limiter le bruit et expliquer les gestes au patient éveillé",
+   "Préparer et tester la colonne et l'ancillaire d'endoscopie si technique endoscopique",
+   "Tester la pince bipolaire"
+  ],
+  "mat": [
+   [
+    "Boîte de chirurgie de la main",
+    "1"
+   ],
+   [
+    "Crochets de Gillies ou petits écarteurs",
+    "1 jeu"
+   ],
+   [
+    "Sonde cannelée",
+    "1"
+   ],
+   [
+    "Optique, canule et lame rétrograde d'endoscopie",
+    "selon la technique"
+   ],
+   [
+    "Pince bipolaire et son câble",
+    "1"
+   ],
+   [
+    "Lame de bistouri 15",
+    "1"
+   ],
+   [
+    "Garrot pneumatique et manchon",
+    "1"
+   ],
+   [
+    "Champ de main",
+    "1"
+   ],
+   [
+    "Compresses",
+    "1 paquet de 10"
+   ],
+   [
+    "Fil cutané fin",
+    "1"
+   ],
+   [
+    "Pansement de main doigts libres et bande",
+    "1"
+   ]
+  ]
+ },
+ "doigt-a-ressaut": {
+  "prep": [
+   "Vérifier l'identité, le côté, le doigt concerné et le dossier",
+   "Installer la table à bras, main en supination maintenue à plat",
+   "Tester le garrot, au bras ou à l'avant-bras selon l'équipe",
+   "Expliquer les gestes au patient éveillé et limiter le bruit",
+   "Vérifier la boîte de chirurgie de la main"
+  ],
+  "mat": [
+   [
+    "Boîte de chirurgie de la main",
+    "1"
+   ],
+   [
+    "Petits écarteurs",
+    "1 jeu"
+   ],
+   [
+    "Crochet mousse",
+    "1"
+   ],
+   [
+    "Lame de bistouri 15",
+    "1"
+   ],
+   [
+    "Garrot pneumatique et manchon",
+    "1"
+   ],
+   [
+    "Champ de main",
+    "1"
+   ],
+   [
+    "Compresses",
+    "1 paquet de 10"
+   ],
+   [
+    "Fil cutané fin",
+    "1"
+   ],
+   [
+    "Pansement léger doigts libres",
+    "1"
+   ]
+  ]
+ },
+ "aponevrectomie-dupuytren": {
+  "prep": [
+   "Vérifier l'identité, le côté, les rayons atteints et le dossier",
+   "Installer la table à bras et la main de plomb ou le support de main",
+   "Tester le garrot pneumatique de bras",
+   "Régler l'éclairage et préparer les loupes grossissantes du chirurgien",
+   "Tester la pince bipolaire fine",
+   "Prévoir l'attelle en extension selon l'équipe"
+  ],
+  "mat": [
+   [
+    "Boîte de chirurgie de la main",
+    "1"
+   ],
+   [
+    "Main de plomb ou support de main",
+    "1"
+   ],
+   [
+    "Crochets de Gillies",
+    "2"
+   ],
+   [
+    "Pince bipolaire fine et son câble",
+    "1"
+   ],
+   [
+    "Crayon dermographique",
+    "1"
+   ],
+   [
+    "Lames de bistouri 15",
+    "2"
+   ],
+   [
+    "Lacs fins",
+    "selon l'équipe"
+   ],
+   [
+    "Fils de traction",
+    "selon l'équipe"
+   ],
+   [
+    "Garrot pneumatique et manchon",
+    "1"
+   ],
+   [
+    "Champ de main",
+    "1"
+   ],
+   [
+    "Compresses",
+    "2 paquets de 10"
+   ],
+   [
+    "Fil cutané fin",
+    "selon l'équipe"
+   ],
+   [
+    "Drain fin",
+    "selon l'équipe"
+   ],
+   [
+    "Pansement gras et bandes",
+    "1"
+   ],
+   [
+    "Attelle en extension",
+    "selon l'équipe"
+   ]
+  ]
+ },
+ "trapezectomie": {
+  "prep": [
+   "Vérifier l'identité, le côté, le dossier et les radiographies du pouce",
+   "Installer la table à bras",
+   "Tester le garrot pneumatique de bras",
+   "Veiller au confort du patient éveillé sous anesthésie locorégionale",
+   "Vérifier les petits ostéotomes et le matériel de stabilisation ou d'interposition selon l'équipe",
+   "Installer le mini-amplificateur et les tabliers plombés selon l'équipe",
+   "Prévoir l'attelle du pouce ou la résine"
+  ],
+  "mat": [
+   [
+    "Boîte de chirurgie de la main",
+    "1"
+   ],
+   [
+    "Petits ostéotomes, pince gouge fine et rugine fine",
+    "1 jeu"
+   ],
+   [
+    "Tire-fond",
+    "selon l'équipe"
+   ],
+   [
+    "Passe-tendon et mèche fine",
+    "selon l'équipe"
+   ],
+   [
+    "Moteur avec batteries",
+    "selon l'équipe"
+   ],
+   [
+    "Pince bipolaire et son câble",
+    "1"
+   ],
+   [
+    "Lacs fins",
+    "2"
+   ],
+   [
+    "Lames de bistouri 15",
+    "2"
+   ],
+   [
+    "Garrot pneumatique et manchon",
+    "1"
+   ],
+   [
+    "Champ de main",
+    "1"
+   ],
+   [
+    "Compresses",
+    "2 paquets de 10"
+   ],
+   [
+    "Fils non résorbables de stabilisation",
+    "selon l'équipe"
+   ],
+   [
+    "Fils résorbables fins et fil cutané",
+    "selon l'équipe"
+   ],
+   [
+    "Pansement",
+    "1"
+   ],
+   [
+    "Attelle du pouce ou résine",
+    "1"
+   ]
+  ]
+ },
+ "neurolyse-nerf-ulnaire-coude": {
+  "prep": [
+   "Vérifier l'identité, le côté et le dossier",
+   "Installer la table à bras et le coussin sous le coude fléchi",
+   "Placer le bras en abduction et rotation externe sans forcer sur l'épaule",
+   "Poser le garrot pneumatique haut à la racine du bras et le tester",
+   "Tester la pince bipolaire",
+   "Vérifier la boîte de chirurgie de la main ou des nerfs"
+  ],
+  "mat": [
+   [
+    "Boîte de chirurgie de la main ou des nerfs",
+    "1"
+   ],
+   [
+    "Écarteurs de Farabeuf",
+    "2"
+   ],
+   [
+    "Pince bipolaire et son câble",
+    "1"
+   ],
+   [
+    "Lacs en silicone",
+    "2"
+   ],
+   [
+    "Lame de bistouri",
+    "1"
+   ],
+   [
+    "Garrot pneumatique et manchon",
+    "1"
+   ],
+   [
+    "Champ de membre supérieur",
+    "1"
+   ],
+   [
+    "Compresses",
+    "1 paquet de 10"
+   ],
+   [
+    "Fils résorbables",
+    "selon l'équipe"
+   ],
+   [
+    "Fil cutané",
+    "1"
+   ],
+   [
+    "Pansement",
+    "1"
+   ]
+  ]
+ },
+ "reparation-tendons-flechisseurs": {
+  "prep": [
+   "Vérifier l'identité, le côté, le dossier et le statut vaccinal antitétanique noté",
+   "Installer la table à bras et la main de plomb",
+   "Tester le garrot pneumatique de bras",
+   "Préparer les loupes ou le microscope opératoire et sa housse selon les lésions",
+   "Vérifier les instruments de microchirurgie et les fils fins disponibles",
+   "Préparer le sérum de lavage",
+   "Prévoir l'attelle dorsale selon le protocole"
+  ],
+  "mat": [
+   [
+    "Boîte de chirurgie de la main",
+    "1"
+   ],
+   [
+    "Main de plomb",
+    "1"
+   ],
+   [
+    "Instruments de microchirurgie",
+    "selon les lésions"
+   ],
+   [
+    "Housse stérile de microscope",
+    "selon les lésions"
+   ],
+   [
+    "Passe-tendon ou tubulure",
+    "selon le cas"
+   ],
+   [
+    "Aiguille ou broche de blocage du tendon",
+    "1"
+   ],
+   [
+    "Pince bipolaire et son câble",
+    "1"
+   ],
+   [
+    "Lames de bistouri 15",
+    "2"
+   ],
+   [
+    "Sérum de lavage",
+    "selon l'équipe"
+   ],
+   [
+    "Fil non résorbable pour le point axial",
+    "selon l'équipe"
+   ],
+   [
+    "Fil fin pour le surjet périphérique",
+    "selon l'équipe"
+   ],
+   [
+    "Fils très fins de microchirurgie",
+    "selon les lésions"
+   ],
+   [
+    "Garrot pneumatique et manchon",
+    "1"
+   ],
+   [
+    "Compresses",
+    "2 paquets de 10"
+   ],
+   [
+    "Fil cutané fin et pansement gras",
+    "selon l'équipe"
+   ],
+   [
+    "Attelle dorsale",
+    "selon le protocole"
+   ]
+  ]
+ },
+ "hallux-valgus": {
+  "prep": [
+   "Vérifier le côté, le dossier et les radiographies du pied en charge",
+   "Installer le patient pieds en bout de table",
+   "Poser et tester le garrot, à la cheville, à la jambe ou à la cuisse selon l'équipe",
+   "Protéger le talon controlatéral",
+   "Tester le moteur avec scie fine ou fraises, batteries chargées",
+   "Vérifier les vis à compression ou agrafes de petit diamètre de toutes les tailles",
+   "Installer le mini-amplificateur et les tabliers plombés selon la technique"
+  ],
+  "mat": [
+   [
+    "Boîte de chirurgie du pied",
+    "1"
+   ],
+   [
+    "Moteur avec batteries",
+    "1 moteur, 2 batteries"
+   ],
+   [
+    "Lame de scie oscillante fine",
+    "1"
+   ],
+   [
+    "Ancillaire de vis à compression de petit diamètre",
+    "1"
+   ],
+   [
+    "Vis à compression ou agrafes",
+    "1 de chaque taille en salle"
+   ],
+   [
+    "Broches-guides et mèche canulée",
+    "1 jeu"
+   ],
+   [
+    "Pince gouge, râpe et daviers",
+    "1 de chaque"
+   ],
+   [
+    "Garrot pneumatique et manchon",
+    "1"
+   ],
+   [
+    "Housse de mini-amplificateur",
+    "selon l'équipe"
+   ],
+   [
+    "Lames de bistouri 15",
+    "2"
+   ],
+   [
+    "Compresses radio-opaques",
+    "2 paquets de 10"
+   ],
+   [
+    "Fils résorbables et fil cutané",
+    "selon l'équipe"
+   ],
+   [
+    "Compresses et bandes pour le pansement de maintien",
+    "selon l'équipe"
+   ],
+   [
+    "Chaussure postopératoire",
+    "selon l'équipe"
+   ]
+  ]
+ },
+ "orteil-en-griffe": {
+  "prep": [
+   "Vérifier le côté, l'orteil concerné et le dossier",
+   "Installer le patient pieds en bout de table",
+   "Poser et tester le garrot, à la cheville ou à la jambe selon l'équipe",
+   "Protéger le talon controlatéral",
+   "Tester le petit moteur",
+   "Vérifier les broches ou l'implant intramédullaire prévu"
+  ],
+  "mat": [
+   [
+    "Boîte de chirurgie du pied",
+    "1"
+   ],
+   [
+    "Pince gouge fine et curette fine",
+    "1 de chaque"
+   ],
+   [
+    "Petit moteur avec batteries",
+    "1 moteur, 2 batteries"
+   ],
+   [
+    "Lame de scie fine",
+    "selon l'équipe"
+   ],
+   [
+    "Broches de Kirschner",
+    "1 jeu"
+   ],
+   [
+    "Implant intramédullaire",
+    "selon l'équipe"
+   ],
+   [
+    "Pince coupante",
+    "1"
+   ],
+   [
+    "Protège-broche",
+    "1 par broche"
+   ],
+   [
+    "Lame de bistouri 15",
+    "1"
+   ],
+   [
+    "Garrot pneumatique et manchon",
+    "1"
+   ],
+   [
+    "Compresses",
+    "1 paquet de 10"
+   ],
+   [
+    "Fils résorbables fins et fil cutané",
+    "selon l'équipe"
+   ],
+   [
+    "Pansement",
+    "1"
+   ]
+  ]
+ },
+ "arthrodese-cheville": {
+  "prep": [
+   "Vérifier le côté, le dossier et les radiographies de la cheville",
+   "Installer le coussin sous la fesse du côté opéré, pied en bout de table",
+   "Tester le garrot pneumatique de cuisse",
+   "Laisser le genou visible dans le champ pour régler la rotation du pied",
+   "Installer et tester l'amplificateur, distribuer les tabliers plombés",
+   "Vérifier les vis canulées de gros diamètre ou la plaque, et le greffon ou substitut osseux",
+   "Tester le moteur et les batteries",
+   "Prévoir le matériel de botte plâtrée ou en résine"
+  ],
+  "mat": [
+   [
+    "Boîte d'orthopédie de base",
+    "1"
+   ],
+   [
+    "Écarteur à crémaillère ou distracteur",
+    "1"
+   ],
+   [
+    "Ciseaux à frapper et curettes",
+    "1 jeu"
+   ],
+   [
+    "Moteur avec batteries",
+    "1 moteur, 2 batteries"
+   ],
+   [
+    "Fraise ou lame de scie",
+    "selon l'équipe"
+   ],
+   [
+    "Ancillaire de vis canulées de gros diamètre",
+    "1"
+   ],
+   [
+    "Vis canulées ou plaque et vis",
+    "1 de chaque taille en salle"
+   ],
+   [
+    "Broches-guides",
+    "1 jeu"
+   ],
+   [
+    "Greffon autologue ou substitut osseux et chasse-greffon",
+    "selon le cas"
+   ],
+   [
+    "Lacs",
+    "selon le cas"
+   ],
+   [
+    "Garrot pneumatique et manchon",
+    "1"
+   ],
+   [
+    "Housse stérile d'amplificateur",
+    "1"
+   ],
+   [
+    "Compresses radio-opaques",
+    "2 paquets de 10"
+   ],
+   [
+    "Drain de Redon",
+    "1"
+   ],
+   [
+    "Fils de fermeture",
+    "selon l'équipe"
+   ],
+   [
+    "Botte plâtrée ou en résine",
+    "1"
+   ]
+  ]
+ },
+ "suture-tendon-achille": {
+  "prep": [
+   "Vérifier le côté, le dossier et l'imagerie si elle existe",
+   "Poser le garrot pneumatique de cuisse avant le retournement et le tester",
+   "Préparer les billots de thorax et de bassin pour le décubitus ventral",
+   "Prévoir l'aide nécessaire au retournement",
+   "Protéger le visage, les yeux, les seins ou les organes génitaux et les genoux",
+   "Placer les bras en avant sur appuis sans étirer les épaules, pieds dépassant du bout de table",
+   "Prévoir la botte ou l'attelle en flexion plantaire"
+  ],
+  "mat": [
+   [
+    "Boîte d'instruments fins (écarteurs fins, ciseaux fins)",
+    "1"
+   ],
+   [
+    "Lame de bistouri",
+    "1"
+   ],
+   [
+    "Fil solide pour le tendon, résorbable ou non",
+    "selon l'équipe"
+   ],
+   [
+    "Fils repères",
+    "2"
+   ],
+   [
+    "Fil résorbable fin pour la gaine",
+    "1"
+   ],
+   [
+    "Fil cutané",
+    "1"
+   ],
+   [
+    "Sérum de lavage",
+    "selon l'équipe"
+   ],
+   [
+    "Garrot pneumatique et manchon",
+    "1"
+   ],
+   [
+    "Compresses radio-opaques",
+    "1 paquet de 10"
+   ],
+   [
+    "Pansement",
+    "1"
+   ],
+   [
+    "Botte ou attelle en flexion plantaire",
+    "1"
+   ]
+  ]
+ },
+ "amputation-transtibiale": {
+  "prep": [
+   "Vérifier l'identité, le côté, le niveau d'amputation et le consentement",
+   "Vérifier le devenir de la pièce opératoire selon le protocole de l'établissement",
+   "Préparer le support stérile pour surélever le membre",
+   "Poser le garrot de cuisse selon l'équipe, souvent non gonflé chez le patient artéritique",
+   "Prévoir le sac ou le jersey étanche pour isoler le pied",
+   "Tester le moteur et la scie oscillante, ou vérifier la scie fil",
+   "Préparer les ligatures et les fils sertis",
+   "Préparer le pot ou le sac pour la pièce"
+  ],
+  "mat": [
+   [
+    "Boîte d'amputation ou boîte d'orthopédie de base",
+    "1"
+   ],
+   [
+    "Couteau à amputation",
+    "1"
+   ],
+   [
+    "Pinces de Kelly",
+    "1 jeu"
+   ],
+   [
+    "Rugine et râpe",
+    "1 de chaque"
+   ],
+   [
+    "Moteur avec scie oscillante et batteries, ou scie fil",
+    "1"
+   ],
+   [
+    "Lame de scie oscillante",
+    "1"
+   ],
+   [
+    "Crayon dermographique",
+    "1"
+   ],
+   [
+    "Lames de bistouri",
+    "3"
+   ],
+   [
+    "Jersey ou sac étanche pour le pied",
+    "1"
+   ],
+   [
+    "Ligatures et fils sertis",
+    "selon l'équipe"
+   ],
+   [
+    "Sérum de lavage",
+    "selon l'équipe"
+   ],
+   [
+    "Garrot pneumatique et manchon",
+    "selon l'équipe"
+   ],
+   [
+    "Compresses radio-opaques",
+    "3 paquets de 10"
+   ],
+   [
+    "Drain de Redon",
+    "1"
+   ],
+   [
+    "Fils résorbables et fil cutané",
+    "selon l'équipe"
+   ],
+   [
+    "Pot ou sac pour la pièce et pansement de moignon non compressif",
+    "1 de chaque"
+   ]
+  ]
+ },
+ "amputation-transfemorale": {
+  "prep": [
+   "Vérifier l'identité, le côté, le niveau d'amputation et le consentement",
+   "Vérifier le devenir de la pièce opératoire selon le protocole de l'établissement",
+   "Installer le coussin sous la fesse et prévoir un aide ou un support pour soulever le membre",
+   "Prévoir le garrot stérile selon l'équipe, souvent absent",
+   "Prévoir le jersey ou le sac étanche pour isoler la jambe et le pied",
+   "Tester le moteur et la scie",
+   "Préparer les ligatures solides et les fils sertis",
+   "Préparer le sac pour la pièce"
+  ],
+  "mat": [
+   [
+    "Boîte d'amputation ou boîte d'orthopédie de base",
+    "1"
+   ],
+   [
+    "Couteau à amputation",
+    "1"
+   ],
+   [
+    "Dissecteur et pinces d'hémostase",
+    "1 jeu"
+   ],
+   [
+    "Rugine et râpe",
+    "1 de chaque"
+   ],
+   [
+    "Moteur avec scie et batteries",
+    "1 moteur, 2 batteries"
+   ],
+   [
+    "Lame de scie",
+    "1"
+   ],
+   [
+    "Mèche fine pour points transosseux",
+    "selon l'équipe"
+   ],
+   [
+    "Crayon dermographique",
+    "1"
+   ],
+   [
+    "Lames de bistouri",
+    "3"
+   ],
+   [
+    "Jersey ou sac étanche pour la jambe",
+    "1"
+   ],
+   [
+    "Ligatures solides et fils sertis",
+    "selon l'équipe"
+   ],
+   [
+    "Garrot stérile",
+    "selon l'équipe"
+   ],
+   [
+    "Compresses radio-opaques",
+    "3 paquets de 10"
+   ],
+   [
+    "Drain de Redon",
+    "1"
+   ],
+   [
+    "Fils résorbables et fil cutané",
+    "selon l'équipe"
+   ],
+   [
+    "Sac pour la pièce et pansement de moignon",
+    "1 de chaque"
+   ]
+  ]
+ },
+ "amputation-orteil-transmetatarsienne": {
+  "prep": [
+   "Vérifier l'identité, le côté, l'orteil ou le niveau et le consentement",
+   "Vérifier le devenir de la pièce opératoire selon le protocole de l'établissement",
+   "Installer le pied en bout de table, protéger le talon controlatéral et la peau fragile",
+   "Prévoir le garrot selon l'équipe, souvent non utilisé chez le patient artéritique",
+   "Préparer les pots de prélèvements bactériologiques étiquetés",
+   "Tester le moteur avec scie fine si section osseuse",
+   "Préparer le sérum pour un lavage abondant"
+  ],
+  "mat": [
+   [
+    "Petite boîte d'instruments (ciseaux, pinces, curette, rugine)",
+    "1"
+   ],
+   [
+    "Pince de Liston",
+    "1"
+   ],
+   [
+    "Pince gouge",
+    "2, dont 1 propre pour les prélèvements"
+   ],
+   [
+    "Moteur avec scie fine et batteries",
+    "selon le geste"
+   ],
+   [
+    "Pince bipolaire ou bistouri électrique",
+    "1"
+   ],
+   [
+    "Lames de bistouri",
+    "2"
+   ],
+   [
+    "Pots de prélèvement stériles",
+    "selon le protocole"
+   ],
+   [
+    "Sérum de lavage",
+    "selon l'équipe"
+   ],
+   [
+    "Garrot pneumatique et manchon",
+    "selon l'équipe"
+   ],
+   [
+    "Compresses radio-opaques",
+    "2 paquets de 10"
+   ],
+   [
+    "Fil cutané",
+    "selon l'équipe"
+   ],
+   [
+    "Mèche",
+    "selon l'équipe"
+   ],
+   [
+    "Pansement gras et bandes",
+    "1"
+   ]
+  ]
+ },
+ "ablation-materiel-osteosynthese": {
+  "prep": [
+   "Vérifier le côté, le dossier et les radiographies récentes montrant le matériel",
+   "Retrouver la référence du matériel en place dans le compte rendu de pose",
+   "Vérifier le tournevis de l'empreinte exacte et la boîte universelle d'extraction",
+   "Prévoir l'extracteur de clou et le marteau à inertie pour un clou",
+   "Refaire l'installation de la pose selon le site",
+   "Poser et tester le garrot lorsque le site le permet",
+   "Vérifier la disponibilité de l'amplificateur et des tabliers plombés",
+   "Préparer des pots de prélèvement en cas de suspicion d'infection"
+  ],
+  "mat": [
+   [
+    "Boîte d'orthopédie de base",
+    "1"
+   ],
+   [
+    "Tournevis de l'empreinte exacte",
+    "1"
+   ],
+   [
+    "Boîte universelle d'extraction",
+    "1"
+   ],
+   [
+    "Pince à vis et pince à broche",
+    "1 de chaque"
+   ],
+   [
+    "Extracteur de clou et marteau à inertie",
+    "selon le matériel"
+   ],
+   [
+    "Ciseau à frapper fin, rugine et curette",
+    "1 de chaque"
+   ],
+   [
+    "Moteur avec batteries",
+    "selon le cas"
+   ],
+   [
+    "Garrot pneumatique et manchon",
+    "selon le site"
+   ],
+   [
+    "Housse stérile d'amplificateur",
+    "selon le cas"
+   ],
+   [
+    "Pots de prélèvement",
+    "selon le cas"
+   ],
+   [
+    "Sérum de lavage",
+    "selon l'équipe"
+   ],
+   [
+    "Lames de bistouri",
+    "2"
+   ],
+   [
+    "Compresses radio-opaques",
+    "2 paquets de 10"
+   ],
+   [
+    "Drain",
+    "selon l'équipe"
+   ],
+   [
+    "Fils de fermeture et pansement",
+    "selon l'équipe"
+   ]
+  ]
+ },
+ "lavage-articulaire-arthrite-septique": {
+  "prep": [
+   "Vérifier le côté, l'articulation, le dossier et l'heure prévue de l'antibiothérapie par rapport aux prélèvements",
+   "Organiser le circuit septique selon le protocole de l'établissement",
+   "Installer selon l'articulation ; pour le genou, cale de pied et appui latéral",
+   "Poser le garrot selon l'équipe, sans vidange du membre par bande élastique",
+   "Préparer et tester la colonne d'arthroscopie, ou la boîte d'arthrotomie",
+   "Prévoir le sérum en grande quantité",
+   "Préparer les pots et flacons de prélèvement étiquetés et leur acheminement rapide"
+  ],
+  "mat": [
+   [
+    "Boîte d'arthroscopie et optique, ou boîte d'arthrotomie",
+    "1"
+   ],
+   [
+    "Crochet palpeur, pince préhensive, curette et pince gouge",
+    "1 de chaque"
+   ],
+   [
+    "Lame de couteau motorisé",
+    "1"
+   ],
+   [
+    "Tubulure d'irrigation",
+    "1"
+   ],
+   [
+    "Canule de gros calibre ou lavage pulsé",
+    "1"
+   ],
+   [
+    "Sérum de lavage",
+    "en grande quantité"
+   ],
+   [
+    "Seringue et aiguille de ponction",
+    "1 de chaque"
+   ],
+   [
+    "Pots et flacons de prélèvement stériles",
+    "selon le protocole"
+   ],
+   [
+    "Lame de bistouri 11",
+    "1"
+   ],
+   [
+    "Garrot pneumatique et manchon",
+    "selon l'équipe"
+   ],
+   [
+    "Compresses radio-opaques",
+    "2 paquets de 10"
+   ],
+   [
+    "Drain de Redon",
+    "selon l'équipe"
+   ],
+   [
+    "Fils cutanés",
+    "selon l'équipe"
+   ],
+   [
+    "Pansement absorbant",
+    "1"
+   ],
+   [
+    "Attelle",
+    "selon l'équipe"
+   ]
+  ]
+ }
+}

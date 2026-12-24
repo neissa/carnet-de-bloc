@@ -1,0 +1,1086 @@
+{
+  "aerateurs-transtympaniques": {
+    "prep": [
+      "Vérifier l'identité, le ou les côtés à opérer et l'audiométrie au dossier",
+      "Régler et équilibrer le microscope avant l'entrée du patient, housse selon le protocole",
+      "Vérifier le modèle d'aérateur demandé et sa présence en nombre suffisant",
+      "Tester l'aspiration et monter les micro-aspirations fines",
+      "Préparer le rond de tête et prévoir le retournement de la tête avec l'anesthésiste",
+      "Prévoir un support pour présenter l'aérateur et les étiquettes de traçabilité (modèle, côté)",
+      "Tenir prêt le matériel de prélèvement bactériologique"
+    ],
+    "mat": [
+      ["Boîte de micro-instruments d'oreille (paracentèse)", "1"],
+      ["Spéculums d'oreille", "1 jeu de tailles"],
+      ["Couteau à paracentèse", "1"],
+      ["Micro-aspirations fines", "2 tailles"],
+      ["Tubulure d'aspiration", "1"],
+      ["Anse ou curette à cérumen", "1"],
+      ["Micro-pince d'oreille", "1"],
+      ["Pointe mousse", "1"],
+      ["Aérateurs transtympaniques du modèle demandé", "1 par oreille + 1 en réserve"],
+      ["Housse de microscope", "selon l'équipe"],
+      ["Gouttes auriculaires", "selon prescription"],
+      ["Coton", "1 sachet"],
+      ["Écouvillon ou pot de prélèvement", "1 en salle"]
+    ]
+  },
+  "tympanoplastie": {
+    "prep": [
+      "Vérifier l'identité, le côté, l'audiométrie et le consentement",
+      "Houser et équilibrer le microscope, le placer face au chirurgien",
+      "Poser les électrodes de monitorage du nerf facial avant le champage, selon l'équipe",
+      "Dégager ou tondre les cheveux rétro-auriculaires selon le protocole",
+      "Sangler le patient et vérifier l'inclinaison latérale de la table",
+      "Étiqueter toutes les seringues et cupules",
+      "Convenir de l'emplacement du greffon sur la table",
+      "Préparer le pansement compressif d'oreille"
+    ],
+    "mat": [
+      ["Boîte de micro-instruments d'otologie", "1"],
+      ["Boîte de parties molles (abord rétro-auriculaire)", "1"],
+      ["Écarteur autostatique", "1 à 2"],
+      ["Lame de bistouri 15", "2"],
+      ["Bistouri bipolaire et câble", "1"],
+      ["Micro-aspirations", "1 jeu"],
+      ["Seringue et aiguille fine pour infiltration", "1"],
+      ["Housse de microscope", "1"],
+      ["Électrodes de monitorage du nerf facial", "selon l'équipe"],
+      ["Éponge résorbable", "1 boîte"],
+      ["Mèche de conduit", "selon l'équipe"],
+      ["Fils résorbables", "2"],
+      ["Fil cutané", "1"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Pansement compressif d'oreille", "1"]
+    ]
+  },
+  "mastoidectomie-cholesteatome": {
+    "prep": [
+      "Vérifier l'identité, le côté, le scanner des rochers et l'audiométrie",
+      "Houser et équilibrer le microscope ; préparer les optiques d'otoendoscopie selon l'équipe",
+      "Monter et tester le moteur d'otologie avec son irrigation, pédale au pied de l'opérateur",
+      "Poser les électrodes de monitorage du nerf facial avant le champage et prévenir l'anesthésiste pour la curarisation",
+      "Sangler le patient, vérifier l'inclinaison latérale de la table",
+      "Classer les fraises coupantes et diamantées par diamètre décroissant",
+      "Vérifier la disponibilité des prothèses ossiculaires, à n'ouvrir qu'à la demande",
+      "Préparer le pot d'anatomopathologie et l'emplacement des greffons"
+    ],
+    "mat": [
+      ["Boîte de micro-instruments d'otologie", "1"],
+      ["Boîte de parties molles (abord rétro-auriculaire)", "1"],
+      ["Écarteurs autostatiques", "2"],
+      ["Moteur d'otologie avec pièce à main", "1"],
+      ["Fraises coupantes", "1 jeu de diamètres"],
+      ["Fraises diamantées", "1 jeu de diamètres"],
+      ["Tubulure d'irrigation et poche de sérum", "1"],
+      ["Canules d'irrigation-aspiration et micro-aspirations", "1 jeu"],
+      ["Sonde de stimulation et électrodes du nerf facial", "1 jeu"],
+      ["Optiques 0° et 30°", "selon l'équipe"],
+      ["Housse de microscope", "1"],
+      ["Bistouri électrique mono et bipolaire", "1 de chaque"],
+      ["Prothèse ossiculaire", "1 de chaque taille en salle"],
+      ["Éponge résorbable et mèche de conduit", "1 de chaque"],
+      ["Fils résorbables et fil cutané", "2 + 1"],
+      ["Pansement compressif d'oreille", "1"]
+    ]
+  },
+  "chirurgie-otospongiose": {
+    "prep": [
+      "Vérifier l'identité, le côté et l'audiométrie au dossier",
+      "Houser et équilibrer le microscope",
+      "Si laser : le tester avant l'entrée du patient, signalisation des portes et lunettes pour l'équipe",
+      "Vérifier le jeu de pistons disponible dans toutes les longueurs",
+      "Sangler le patient ; rappeler le calme en salle et l'absence de choc sur la table",
+      "Préparer les micro-aspirations les plus fines",
+      "Annoncer la taille du piston à voix haute avant ouverture et préparer la traçabilité"
+    ],
+    "mat": [
+      ["Boîte de micro-instruments d'otologie (étrier)", "1"],
+      ["Spéculum d'oreille autostatique", "1"],
+      ["Curette à os", "1"],
+      ["Moteur avec micro-fraise diamantée fine", "1"],
+      ["Tréphine manuelle", "1 jeu"],
+      ["Laser otologique et fibre", "selon l'équipe"],
+      ["Mesureur de piston", "1"],
+      ["Pistons", "1 de chaque taille en salle"],
+      ["Pince à sertir", "1"],
+      ["Micro-aspirations très fines", "1 jeu"],
+      ["Seringue et aiguille fine pour infiltration", "1"],
+      ["Housse de microscope", "1"],
+      ["Éponge résorbable", "1 boîte"],
+      ["Mèche de conduit et pansement d'oreille", "1 de chaque"]
+    ]
+  },
+  "implant-cochleaire": {
+    "prep": [
+      "Vérifier l'identité, le côté, l'imagerie et le modèle d'implant prévu",
+      "Vérifier la présence en salle de l'implant, de l'implant de secours et du matériel de mesure du fabricant",
+      "Confirmer la venue du technicien ou de l'audioprothésiste pour les tests",
+      "Poser les électrodes de monitorage du nerf facial avant le champage",
+      "Houser le microscope ; monter et tester le moteur d'otologie avec irrigation",
+      "Préparer la housse stérile de l'antenne de test",
+      "Rappeler la consigne : plus de monopolaire une fois l'implant en place",
+      "Préparer la traçabilité de l'implant et la carte à remettre au dossier"
+    ],
+    "mat": [
+      ["Boîte de micro-instruments d'otologie", "1"],
+      ["Boîte de parties molles (abord rétro-auriculaire)", "1"],
+      ["Ancillaire du fabricant (gabarits, pince d'insertion)", "1"],
+      ["Écarteurs autostatiques", "2"],
+      ["Moteur d'otologie avec pièce à main", "1"],
+      ["Fraises coupantes et diamantées", "1 jeu de chaque"],
+      ["Tubulure d'irrigation et poche de sérum", "1"],
+      ["Sonde de stimulation et électrodes du nerf facial", "1 jeu"],
+      ["Bistouri électrique mono et bipolaire", "1 de chaque"],
+      ["Implant cochléaire", "1 + 1 de secours en salle"],
+      ["Housse stérile pour antenne de test", "1"],
+      ["Housse de microscope", "1"],
+      ["Fils résorbables", "2 à 3"],
+      ["Fil cutané", "1"],
+      ["Pansement compressif d'oreille", "1"]
+    ]
+  },
+  "otoplastie": {
+    "prep": [
+      "Vérifier l'identité, le caractère bilatéral et le consentement (photographies au dossier)",
+      "Installer la tête sur un rond, mobile d'un côté à l'autre",
+      "Dégager les cheveux et protéger les yeux",
+      "Champer avec les deux oreilles visibles pour comparer la symétrie",
+      "Étiqueter la seringue d'infiltration",
+      "Vérifier avec l'opérateur le type de fil de plicature",
+      "Préparer le pansement gras modelant et le bandage en casque"
+    ],
+    "mat": [
+      ["Boîte de chirurgie plastique fine", "1"],
+      ["Crayon dermographique", "1"],
+      ["Seringue et aiguille fine pour infiltration", "1"],
+      ["Lame de bistouri 15", "2"],
+      ["Crochets fins", "2"],
+      ["Bistouri bipolaire et câble", "1"],
+      ["Râpe à cartilage", "1"],
+      ["Aiguilles de repérage", "4 à 6"],
+      ["Fils de plicature (non résorbables ou résorption lente)", "selon l'équipe"],
+      ["Fil cutané", "2"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Pansement gras", "2"],
+      ["Bandes pour casque", "2"]
+    ]
+  },
+  "septoplastie": {
+    "prep": [
+      "Vérifier l'identité, le dossier et le consentement",
+      "Tester la lumière frontale ou la colonne d'endoscopie selon l'opérateur",
+      "Protéger et occlure les yeux, vérifier la fixation de la sonde vers le bas",
+      "Compter les mèches et le packing pharyngé, les inscrire au tableau",
+      "Étiqueter les cupules et la seringue d'infiltration",
+      "Prévoir une cupule humide pour conserver le cartilage retiré",
+      "Vérifier le type de contention endonasale souhaité"
+    ],
+    "mat": [
+      ["Boîte de septoplastie", "1"],
+      ["Spéculums nasaux court et long", "1 de chaque"],
+      ["Décolleur et décolleur-aspirateur", "1 de chaque"],
+      ["Ciseaux à cloison et pince emporte-pièce", "1 de chaque"],
+      ["Ostéotome fin et maillet", "1 de chaque"],
+      ["Lame de bistouri 15", "1"],
+      ["Mèches ou cotons vasoconstricteurs", "1 paquet compté"],
+      ["Packing pharyngé", "1"],
+      ["Seringue et aiguille pour infiltration", "1"],
+      ["Tubulure et canule d'aspiration", "1"],
+      ["Fil résorbable fin", "1 à 2"],
+      ["Lames de silicone", "2"],
+      ["Mèches ou tampons nasaux", "selon l'équipe"],
+      ["Pansement sous-narinaire (moustache)", "1"]
+    ]
+  },
+  "turbinoplastie": {
+    "prep": [
+      "Vérifier l'identité, le dossier et le consentement",
+      "Confirmer la technique avec l'opérateur : radiofréquence, bipolaire, microdébrideur ou ciseaux",
+      "Tester la colonne d'endoscopie et l'optique 0°, ou la lumière frontale",
+      "Tester le générateur et vérifier ses réglages avec l'opérateur",
+      "Protéger les yeux ; compter les mèches et le packing pharyngé",
+      "Prévoir le méchage éventuel de fin d'intervention"
+    ],
+    "mat": [
+      ["Boîte d'instruments endonasaux", "1"],
+      ["Spéculum nasal et pince coudée", "1 de chaque"],
+      ["Optique 0° avec câble de lumière et caméra", "1"],
+      ["Antibuée", "1"],
+      ["Électrode de radiofréquence, microdébrideur ou ciseaux à cornet", "selon l'équipe"],
+      ["Bistouri bipolaire endonasal et câble", "1"],
+      ["Aspiration coagulante", "1"],
+      ["Tubulure d'aspiration", "1"],
+      ["Mèches ou cotons vasoconstricteurs", "1 paquet compté"],
+      ["Packing pharyngé", "selon l'équipe"],
+      ["Mèches ou tampons nasaux", "selon l'équipe"],
+      ["Pansement sous-narinaire (moustache)", "1"]
+    ]
+  },
+  "rhinoplastie": {
+    "prep": [
+      "Vérifier l'identité, le consentement et les photographies au dossier",
+      "Tester la lumière frontale et l'écarteur à valve éclairante",
+      "Protéger les yeux par pommade et occlusion fine ; vérifier que la sonde ne déforme pas la lèvre",
+      "Champer le visage entier",
+      "Compter les mèches et le packing pharyngé, les inscrire au tableau",
+      "Vérifier le tranchant des ostéotomes et la présence des râpes",
+      "Prévoir une cupule humide et la plaque de taille pour les greffons de cartilage",
+      "Préparer bandelettes adhésives et attelle nasale"
+    ],
+    "mat": [
+      ["Boîte de rhinoplastie", "1"],
+      ["Boîte de septoplastie", "1"],
+      ["Ostéotomes fins droits et courbes", "1 jeu"],
+      ["Maillet", "1"],
+      ["Râpes", "1 jeu"],
+      ["Écarteur à valve éclairante et câble de lumière", "1"],
+      ["Crochets doubles", "2"],
+      ["Lame de bistouri 15", "2"],
+      ["Plaque de taille pour greffons", "1"],
+      ["Mèches vasoconstrictrices et packing pharyngé", "1 paquet compté + 1"],
+      ["Seringue et aiguille pour infiltration", "1"],
+      ["Fils résorbables fins", "2 à 3"],
+      ["Fil cutané fin", "1 si voie externe"],
+      ["Lames de silicone ou mèches", "selon l'équipe"],
+      ["Bandelettes adhésives", "1 paquet"],
+      ["Attelle nasale", "1"]
+    ]
+  },
+  "meatotomie-moyenne": {
+    "prep": [
+      "Vérifier l'identité et le côté, afficher le scanner des sinus en salle",
+      "Tester la colonne d'endoscopie, la placer face à l'opérateur",
+      "Vérifier les optiques 0° et angulées et l'antibuée",
+      "Tester le microdébrideur si l'équipe l'utilise",
+      "Protéger les yeux en les laissant accessibles ; compter les mèches et le packing",
+      "Préparer les pots identifiés : bactériologie, mycologie, anatomopathologie",
+      "Préparer le sérum de lavage"
+    ],
+    "mat": [
+      ["Boîte de chirurgie endoscopique des sinus", "1"],
+      ["Optique 0°", "1"],
+      ["Optique angulée", "1 à 2"],
+      ["Caméra, câble de lumière et housse", "1"],
+      ["Antibuée", "1"],
+      ["Faucille et pince rétrograde", "1 de chaque"],
+      ["Pinces droites, coudées et coupantes", "1 jeu"],
+      ["Canules d'aspiration courbes", "1 jeu"],
+      ["Microdébrideur et lame", "selon l'équipe"],
+      ["Bistouri bipolaire endonasal", "1"],
+      ["Mèches ou cotons vasoconstricteurs", "1 paquet compté"],
+      ["Packing pharyngé", "selon l'équipe"],
+      ["Sérum de lavage et seringue", "1"],
+      ["Pots de prélèvement", "3"],
+      ["Mèche ou tampon résorbable", "selon l'équipe"]
+    ]
+  },
+  "ethmoidectomie-endoscopique": {
+    "prep": [
+      "Vérifier l'identité, afficher le scanner des sinus",
+      "Installer et calibrer le système de navigation avant le champage, selon l'équipe",
+      "Tester la colonne d'endoscopie et les optiques 0° et angulées",
+      "Monter et tester le microdébrideur avec son irrigation",
+      "Protéger les yeux en les laissant accessibles au contrôle",
+      "Compter les mèches et le packing pharyngé, les inscrire au tableau",
+      "Préparer des pots d'anatomopathologie séparés droite et gauche"
+    ],
+    "mat": [
+      ["Boîte de chirurgie endoscopique des sinus", "1"],
+      ["Optique 0°", "1"],
+      ["Optiques angulées", "1 à 2"],
+      ["Caméra, câble de lumière et housse", "1"],
+      ["Antibuée", "1"],
+      ["Microdébrideur, pièce à main et lame", "1"],
+      ["Tubulure d'irrigation et poche de sérum", "1"],
+      ["Pinces droites et angulées, pinces coupantes", "1 jeu"],
+      ["Curette et pince emporte-pièce", "1 de chaque"],
+      ["Instruments et repères de navigation", "selon l'équipe"],
+      ["Bistouri bipolaire endonasal", "1"],
+      ["Mèches ou cotons vasoconstricteurs", "1 paquet compté"],
+      ["Packing pharyngé", "selon l'équipe"],
+      ["Mèches ou tampons résorbables", "selon l'équipe"],
+      ["Pots d'anatomopathologie", "2"]
+    ]
+  },
+  "reduction-fracture-os-propres-nez": {
+    "prep": [
+      "Vérifier l'identité, le délai depuis le traumatisme et l'imagerie éventuelle",
+      "Préparer l'attelle nasale avant le début du geste (eau si attelle plâtrée ou thermoformable)",
+      "Vérifier l'aspiration, à garder prête jusqu'au réveil",
+      "Protéger les yeux",
+      "Compter les mèches et le packing éventuel",
+      "Vérifier le type de méchage endonasal souhaité"
+    ],
+    "mat": [
+      ["Boîte de réduction des os du nez", "1"],
+      ["Élévateur à os du nez", "1"],
+      ["Pince à réduction", "1"],
+      ["Pince à cloison", "1"],
+      ["Spéculum nasal et pince coudée", "1 de chaque"],
+      ["Mèches vasoconstrictrices", "1 paquet compté"],
+      ["Mèches ou tampons nasaux", "2"],
+      ["Tubulure et canule d'aspiration", "1"],
+      ["Bandelettes adhésives", "1 paquet"],
+      ["Attelle plâtrée ou thermoformable", "1"],
+      ["Compresses", "1 paquet de 10"]
+    ]
+  },
+  "ligature-artere-sphenopalatine": {
+    "prep": [
+      "Vérifier l'identité, le côté et la disponibilité des produits sanguins selon la prescription",
+      "Monter deux aspirations fonctionnelles avant l'induction",
+      "Tester la colonne d'endoscopie et l'optique 0°",
+      "Vérifier la pince à clips endonasale et les clips adaptés, ou la bipolaire endonasale",
+      "Préparer de quoi compter les mèches retirées et les nouvelles",
+      "Préparer le sérum de lavage et les mèches vasoconstrictrices",
+      "Préparer la traçabilité des clips"
+    ],
+    "mat": [
+      ["Boîte de chirurgie endoscopique des sinus", "1"],
+      ["Optique 0° avec caméra et câble de lumière", "1"],
+      ["Antibuée", "1"],
+      ["Aspirations (tubulures et canules)", "2"],
+      ["Décolleur-aspirateur", "1"],
+      ["Bistouri ou pointe coagulante", "1"],
+      ["Pince à clips endonasale", "1"],
+      ["Clips", "1 chargeur + 1 en réserve"],
+      ["Pince bipolaire endonasale et câble", "1"],
+      ["Mèches vasoconstrictrices", "1 paquet compté"],
+      ["Packing pharyngé", "selon l'équipe"],
+      ["Sérum de lavage et seringue", "1"],
+      ["Tampon résorbable", "selon l'équipe"]
+    ]
+  },
+  "adenoidectomie": {
+    "prep": [
+      "Vérifier l'identité de l'enfant, l'autorisation parentale et le bilan d'hémostase selon le protocole",
+      "Choisir l'ouvre-bouche et les lames selon l'âge",
+      "Vérifier l'aspiration",
+      "Vérifier la technique : curette, aspiration coagulante ou microdébrideur",
+      "Repérer les dents de lait mobiles avec l'anesthésiste",
+      "Compter les tampons montés avant le geste",
+      "Préparer le billot sous les épaules selon l'équipe"
+    ],
+    "mat": [
+      ["Boîte d'adénoïdectomie", "1"],
+      ["Ouvre-bouche à abaisse-langue", "1"],
+      ["Lames d'ouvre-bouche", "1 jeu de tailles"],
+      ["Curettes à végétations", "1 jeu de tailles"],
+      ["Miroir ou optique", "1"],
+      ["Pince longue porte-tampon", "2"],
+      ["Tampons montés", "1 paquet compté"],
+      ["Tubulure et canule d'aspiration", "1"],
+      ["Aspiration coagulante ou microdébrideur", "selon l'équipe"],
+      ["Compresses radio-opaques", "1 paquet de 10"],
+      ["Pot d'anatomopathologie", "sur demande"]
+    ]
+  },
+  "amygdalectomie": {
+    "prep": [
+      "Vérifier l'identité, le consentement et le bilan d'hémostase selon le protocole",
+      "Monter deux aspirations",
+      "Tester la lumière frontale et le bistouri électrique",
+      "Préparer l'ouvre-bouche, le jeu de lames et son appui de suspension",
+      "Repérer les dents mobiles ; vérifier la sonde avec l'anesthésiste",
+      "Rappeler le risque de feu des voies aériennes : oxygène au plus bas, compresses humides",
+      "Compter les tampons montés",
+      "Préparer deux pots droite et gauche si l'anatomopathologie est demandée"
+    ],
+    "mat": [
+      ["Boîte d'amygdalectomie", "1"],
+      ["Ouvre-bouche à abaisse-langue avec jeu de lames", "1"],
+      ["Appui de suspension", "1"],
+      ["Pince à amygdale", "1"],
+      ["Décolleur à amygdale et ciseaux courbes", "1 de chaque"],
+      ["Serre-nœud et anse", "1"],
+      ["Pince bipolaire longue et câble", "1"],
+      ["Bistouri électrique", "1"],
+      ["Aspirations (tubulures et canules)", "2"],
+      ["Tampons montés", "1 paquet compté"],
+      ["Fil résorbable", "selon l'équipe"],
+      ["Compresses radio-opaques", "1 paquet de 10"],
+      ["Pots d'anatomopathologie", "2 si demandé"]
+    ]
+  },
+  "uvulo-palato-pharyngoplastie": {
+    "prep": [
+      "Vérifier l'identité, le consentement et le bilan du sommeil au dossier",
+      "Vérifier avec l'anesthésiste la présence du matériel d'intubation difficile",
+      "Monter deux aspirations ; tester la lumière frontale",
+      "Préparer l'ouvre-bouche et son appui de suspension",
+      "Rappeler le risque de feu près de la sonde",
+      "Compter les tampons montés",
+      "Prévoir les instruments longs de suture"
+    ],
+    "mat": [
+      ["Boîte d'amygdalectomie", "1"],
+      ["Ouvre-bouche à abaisse-langue avec jeu de lames", "1"],
+      ["Appui de suspension", "1"],
+      ["Pince à amygdale et décolleur", "1 de chaque"],
+      ["Pince à disséquer longue", "1"],
+      ["Porte-aiguille long", "1"],
+      ["Ciseaux longs", "1"],
+      ["Pince bipolaire longue et câble", "1"],
+      ["Bistouri électrique", "1"],
+      ["Aspirations (tubulures et canules)", "2"],
+      ["Tampons montés", "1 paquet compté"],
+      ["Fil résorbable", "3 à 4"],
+      ["Compresses radio-opaques", "1 paquet de 10"]
+    ]
+  },
+  "microlaryngoscopie-en-suspension": {
+    "prep": [
+      "Vérifier l'identité, le consentement et noter l'état dentaire",
+      "Régler le microscope en longue focale et le houser, ou préparer les optiques rigides",
+      "Tester la source de lumière froide et les câbles",
+      "Installer la tablette d'appui du bras de suspension",
+      "Préparer le protège-dents et la protection des yeux",
+      "Vérifier avec l'anesthésiste le mode de ventilation (petite sonde ou jet-ventilation)",
+      "Compter les cotons montés destinés au larynx",
+      "Préparer les pots identifiés avec le côté"
+    ],
+    "mat": [
+      ["Boîte de microchirurgie laryngée", "1"],
+      ["Laryngoscopes rigides", "1 jeu de tailles"],
+      ["Bras de suspension et tablette d'appui", "1"],
+      ["Câble de lumière froide", "1"],
+      ["Protège-dents", "1"],
+      ["Micro-pinces et micro-ciseaux droits et courbes", "1 jeu"],
+      ["Bistouri de microchirurgie laryngée", "1"],
+      ["Micro-aspirations longues", "2"],
+      ["Optiques 0° et 30°", "selon l'équipe"],
+      ["Housse de microscope", "1"],
+      ["Cotons montés", "1 paquet compté"],
+      ["Cupule pour vasoconstricteur", "1"],
+      ["Pots de prélèvement", "2"]
+    ]
+  },
+  "panendoscopie-vads": {
+    "prep": [
+      "Vérifier l'identité, le consentement, l'imagerie et l'état dentaire",
+      "Tester avant l'induction laryngoscopes, hypopharyngoscope, œsophagoscopes, optiques et lumière froide",
+      "Vérifier le bronchoscope rigide ou le fibroscope si une bronchoscopie est prévue",
+      "Préparer le protège-dents et la protection des yeux",
+      "Préparer le lubrifiant et les aspirations longues",
+      "Préparer et étiqueter les pots à l'avance : un par site, siège et côté",
+      "Compter les cotons montés"
+    ],
+    "mat": [
+      ["Boîte d'endoscopie rigide des voies aérodigestives", "1"],
+      ["Laryngoscopes", "1 jeu de tailles"],
+      ["Hypopharyngoscope", "1"],
+      ["Œsophagoscopes rigides", "1 jeu de tailles"],
+      ["Bronchoscope rigide ou fibroscope", "selon l'équipe"],
+      ["Optiques 0° et angulées", "1 de chaque"],
+      ["Câbles de lumière froide", "2"],
+      ["Aspirations longues", "2"],
+      ["Pinces à biopsie longues", "2"],
+      ["Protège-dents", "1"],
+      ["Ouvre-bouche et abaisse-langue", "1 de chaque"],
+      ["Lubrifiant stérile", "1"],
+      ["Cotons montés", "1 paquet compté"],
+      ["Pots de prélèvement", "4 à 6"],
+      ["Gants pour la palpation", "2 paires"]
+    ]
+  },
+  "cordectomie-laser": {
+    "prep": [
+      "Vérifier l'identité, le côté de la lésion et l'état dentaire",
+      "Tester le laser avant l'entrée du patient et le coupler au microscope (micromanipulateur)",
+      "Poser la signalisation laser sur les portes et distribuer les lunettes adaptées à toute l'équipe",
+      "Vérifier la sonde d'intubation spéciale laser, ballonnet rempli de sérum selon le protocole",
+      "Occlure les yeux et les couvrir de compresses humides ; champs humides autour de la bouche",
+      "Brancher l'aspiration des fumées sur le laryngoscope",
+      "Poser sur la table une seringue de sérum prête en cas de feu des voies aériennes",
+      "Compter les cotons humides montés sur fil",
+      "Préparer le support d'orientation, le schéma et les pots des recoupes"
+    ],
+    "mat": [
+      ["Boîte de microchirurgie laryngée", "1"],
+      ["Laryngoscope pour laser avec canal d'aspiration des fumées", "1 jeu de tailles"],
+      ["Bras de suspension et tablette d'appui", "1"],
+      ["Protège-dents", "1"],
+      ["Laser et micromanipulateur", "1"],
+      ["Lunettes de protection laser", "1 par personne en salle"],
+      ["Housse de microscope", "1"],
+      ["Pince coagulante de microchirurgie", "1"],
+      ["Micro-aspirations longues", "2"],
+      ["Tubulure d'aspiration des fumées", "1"],
+      ["Cotons montés sur fil", "1 paquet compté"],
+      ["Seringue de sérum de secours", "1"],
+      ["Compresses et champs à humidifier", "2 paquets de 10"],
+      ["Support d'orientation et aiguilles ou encre", "1"],
+      ["Pots de prélèvement", "3 à 4"]
+    ]
+  },
+  "laryngectomie-totale": {
+    "prep": [
+      "Vérifier l'identité, le consentement, l'imagerie et la réservation de produits sanguins selon la prescription",
+      "Protéger tous les points d'appui, installer le réchauffement et la sonde vésicale selon le protocole",
+      "Préparer sur la table la sonde armée stérile et les raccords stériles pour l'intubation par le champ",
+      "Vérifier les canules de trachéotomie dans plusieurs tailles",
+      "Vérifier le kit de prothèse phonatoire si prévu et sa traçabilité",
+      "Prévenir le laboratoire pour l'examen extemporané selon la demande",
+      "Préparer et étiqueter les pots des curages par côté et par niveau",
+      "Faire le compte initial des compresses, instruments et aiguilles"
+    ],
+    "mat": [
+      ["Boîte de cervicotomie", "1"],
+      ["Boîte de dissection fine", "1"],
+      ["Bistouri électrique mono et bipolaire", "1 de chaque"],
+      ["Pince à clips et clips", "2 chargeurs"],
+      ["Ligatures résorbables", "1 boîte"],
+      ["Sonde d'intubation armée stérile", "1 + 1 en réserve"],
+      ["Raccords de ventilation stériles", "1 jeu"],
+      ["Sonde nasogastrique", "1"],
+      ["Kit de prothèse phonatoire", "selon l'équipe"],
+      ["Canule de trachéotomie", "1 de chaque taille en salle"],
+      ["Fils résorbables pour le pharynx", "4 à 6"],
+      ["Fils pour le trachéostome et la peau", "4 à 6"],
+      ["Drains aspiratifs", "2"],
+      ["Agrafeuse cutanée", "selon l'équipe"],
+      ["Compresses radio-opaques", "4 paquets de 10"],
+      ["Pots de prélèvement", "6 à 8"]
+    ]
+  },
+  "extraction-corps-etranger-endoscopie-rigide": {
+    "prep": [
+      "Vérifier l'identité, la nature supposée du corps étranger et l'imagerie",
+      "Choisir les tubes rigides selon l'âge, avec une taille au-dessus et une au-dessous",
+      "Monter et tester tout le matériel avant l'induction : optiques, lumière froide, pinces, aspirations",
+      "Vérifier le raccord de ventilation du bronchoscope avec l'anesthésiste",
+      "Essayer la pince sur un objet identique si l'on en dispose",
+      "Préparer la protection des dents et des gencives et le lubrifiant",
+      "Prévoir la réintroduction immédiate du tube après extraction",
+      "Préparer le pot identifié pour le corps étranger"
+    ],
+    "mat": [
+      ["Bronchoscopes ou œsophagoscopes rigides", "1 jeu de tailles selon l'âge"],
+      ["Optiques rigides adaptées aux tubes", "2"],
+      ["Câble de lumière froide", "2"],
+      ["Raccord de ventilation", "1"],
+      ["Pinces à corps étranger", "1 jeu de formes"],
+      ["Pince optique", "selon l'équipe"],
+      ["Laryngoscope", "1"],
+      ["Aspirations rigides longues", "2"],
+      ["Sondes d'aspiration souples", "2"],
+      ["Protège-dents ou compresse", "1"],
+      ["Lubrifiant stérile", "1"],
+      ["Antibuée", "1"],
+      ["Pot identifié", "1"]
+    ]
+  },
+  "parotidectomie": {
+    "prep": [
+      "Vérifier l'identité, le côté, l'imagerie et l'état du nerf facial avant l'intervention au dossier",
+      "Poser les électrodes de monitorage du nerf facial avant le champage et tester le signal",
+      "Prévenir l'anesthésiste pour la curarisation",
+      "Champer en laissant visibles l'œil et la commissure des lèvres (champ transparent selon l'équipe)",
+      "Préparer les loupes ou le microscope selon l'opérateur",
+      "Tester la bipolaire fine et le stimulateur de nerf",
+      "Prévenir le laboratoire pour l'examen extemporané selon la demande",
+      "Faire le compte initial"
+    ],
+    "mat": [
+      ["Boîte de cervicotomie", "1"],
+      ["Boîte de dissection fine", "1"],
+      ["Pince bipolaire fine et câble", "1"],
+      ["Stimulateur de nerf et électrodes de monitorage", "1 jeu"],
+      ["Champ transparent", "selon l'équipe"],
+      ["Crochets et écarteurs", "1 jeu"],
+      ["Lame de bistouri", "2"],
+      ["Tampons montés", "1 paquet compté"],
+      ["Lacs", "2"],
+      ["Ligatures fines", "1 boîte"],
+      ["Sérum de lavage", "1 flacon"],
+      ["Drain aspiratif", "1"],
+      ["Fils résorbables", "2"],
+      ["Fil cutané", "1 à 2"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Pot d'anatomopathologie et fil repère", "1"]
+    ]
+  },
+  "sous-maxillectomie": {
+    "prep": [
+      "Vérifier l'identité, le côté et l'imagerie",
+      "Installer le billot, tête en extension tournée du côté opposé",
+      "Laisser la commissure des lèvres visible selon l'équipe",
+      "Poser le monitorage nerveux selon l'équipe",
+      "Tester la bipolaire fine",
+      "Préparer le pot d'anatomopathologie et prévoir de signaler un calcul éventuel",
+      "Faire le compte initial"
+    ],
+    "mat": [
+      ["Boîte de cervicotomie", "1"],
+      ["Pince à disséquer fine et ciseaux à disséquer", "1 de chaque"],
+      ["Pince bipolaire fine et câble", "1"],
+      ["Bistouri électrique", "1"],
+      ["Écarteurs", "2"],
+      ["Crochets", "2"],
+      ["Pinces hémostatiques", "1 jeu"],
+      ["Ligatures résorbables", "1 boîte"],
+      ["Lame de bistouri", "1"],
+      ["Drain aspiratif", "1"],
+      ["Fils résorbables", "2"],
+      ["Fil cutané", "1"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Pot d'anatomopathologie", "1"]
+    ]
+  },
+  "curage-ganglionnaire-cervical": {
+    "prep": [
+      "Vérifier l'identité, le côté, le type de curage et l'imagerie",
+      "Protéger les points d'appui, bras le long du corps",
+      "Préparer un champ large de la mandibule à la clavicule, épaule incluse selon l'équipe",
+      "Préparer les pots étiquetés par niveau et par côté, ou le support d'orientation",
+      "Vérifier la présence en salle du matériel vasculaire en cas de plaie de la jugulaire",
+      "Tester la bipolaire fine et le stimulateur selon l'équipe",
+      "Mettre le sérum de lavage à tiédir",
+      "Faire le compte initial"
+    ],
+    "mat": [
+      ["Boîte de cervicotomie", "1"],
+      ["Boîte de dissection fine", "1"],
+      ["Boîte vasculaire", "1 en salle, non ouverte"],
+      ["Bistouri électrique mono et bipolaire fine", "1 de chaque"],
+      ["Stimulateur de nerf", "selon l'équipe"],
+      ["Pince à clips et clips", "2 chargeurs"],
+      ["Ligatures", "1 boîte"],
+      ["Lacs vasculaires", "2 à 3"],
+      ["Sérum tiède", "1 litre"],
+      ["Drains aspiratifs", "1 à 2"],
+      ["Fils résorbables", "2 à 3"],
+      ["Fil cutané ou agrafeuse", "selon l'équipe"],
+      ["Compresses radio-opaques", "3 paquets de 10"],
+      ["Fils repères", "2"],
+      ["Pots de prélèvement", "4 à 6"]
+    ]
+  },
+  "kyste-tractus-thyreoglosse": {
+    "prep": [
+      "Vérifier l'identité et l'échographie cervicale au dossier (thyroïde en place)",
+      "Installer le billot, tête en extension dans l'axe",
+      "Champer du menton au sternum en gardant un accès à la bouche selon l'équipe",
+      "Prévoir un gant stérile supplémentaire pour le contrôle au doigt de la base de langue",
+      "Vérifier la pince coupante à os pour l'os hyoïde",
+      "Garder l'aspiration prête en cas d'ouverture du kyste",
+      "Préparer le pot d'anatomopathologie et faire le compte initial"
+    ],
+    "mat": [
+      ["Boîte de cervicotomie", "1"],
+      ["Ciseaux à disséquer et pinces fines", "1 jeu"],
+      ["Rugine", "1"],
+      ["Pince coupante à os ou ciseaux forts", "1"],
+      ["Pince bipolaire et câble", "1"],
+      ["Bistouri électrique", "1"],
+      ["Écarteurs et crochets", "1 jeu"],
+      ["Ligatures résorbables", "1 boîte"],
+      ["Tubulure et canule d'aspiration", "1"],
+      ["Drain aspiratif ou lame", "1"],
+      ["Fils résorbables", "2"],
+      ["Fil cutané", "1"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Pot d'anatomopathologie", "1"]
+    ]
+  },
+  "adenectomie-cervicale": {
+    "prep": [
+      "Vérifier l'identité, le côté et le marquage du ganglion avant le champage",
+      "Prévenir le laboratoire si la pièce doit partir à l'état frais",
+      "Vérifier sur la demande la répartition des prélèvements : frais, fixé, bactériologie",
+      "Préparer pots, compresse humide et milieux de transport",
+      "Organiser l'acheminement sans délai de la pièce",
+      "Étiqueter la seringue d'infiltration"
+    ],
+    "mat": [
+      ["Boîte de petite chirurgie cervicale", "1"],
+      ["Crayon dermographique", "1"],
+      ["Seringue et aiguille pour infiltration", "1"],
+      ["Lame de bistouri", "1"],
+      ["Bistouri électrique et pince bipolaire", "1 de chaque"],
+      ["Crochets et écarteurs", "1 jeu"],
+      ["Ciseaux à disséquer et pinces fines", "1 jeu"],
+      ["Ligature fine", "1 à 2"],
+      ["Pots et milieux de transport", "2 à 3"],
+      ["Fils résorbables", "1 à 2"],
+      ["Fil cutané", "1"],
+      ["Compresses radio-opaques", "1 paquet de 10"],
+      ["Pansement", "1"]
+    ]
+  },
+  "glossectomie-partielle": {
+    "prep": [
+      "Vérifier l'identité, le côté de la lésion, l'imagerie et le consentement",
+      "Vérifier l'intubation nasotrachéale fixée vers le front et protéger les yeux",
+      "Tester la lumière frontale",
+      "Si laser : test, signalisation et lunettes pour l'équipe",
+      "Compter le packing pharyngé et l'inscrire au tableau",
+      "Rappeler le risque de feu près de la sonde",
+      "Prévenir le laboratoire pour l'examen extemporané selon la demande",
+      "Préparer support d'orientation, schéma et pots étiquetés des recoupes"
+    ],
+    "mat": [
+      ["Boîte de chirurgie buccale", "1"],
+      ["Ouvre-bouche et cale", "1 de chaque"],
+      ["Packing pharyngé", "1"],
+      ["Pince longue", "1"],
+      ["Fil tracteur de langue", "1 à 2"],
+      ["Réglet et crayon", "1 de chaque"],
+      ["Bistouri électrique", "1"],
+      ["Pince bipolaire et câble", "1"],
+      ["Laser", "selon l'équipe"],
+      ["Pinces hémostatiques", "1 jeu"],
+      ["Ligatures résorbables", "1 boîte"],
+      ["Fil résorbable", "3 à 4"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Support d'orientation et fils repères", "1"],
+      ["Pots de prélèvement", "4 à 6"]
+    ]
+  },
+  "exerese-buccale-lambeau-libre": {
+    "prep": [
+      "Vérifier l'identité, le site de prélèvement du lambeau, l'imagerie et la réservation de produits sanguins selon la prescription",
+      "Installer le matelas adapté, protéger tous les points d'appui, réchauffement et sonde vésicale",
+      "Monter deux tables d'instruments distinctes : temps tumoral et prélèvement",
+      "Houser et équilibrer le microscope, vérifier les micro-instruments et les clamps",
+      "Tester le garrot pneumatique sur le membre prélevé, selon l'équipe",
+      "Vérifier les plaques et vis commandées, le moteur et la scie si lambeau osseux",
+      "Préparer les canules de trachéotomie et les pots des curages par côté et niveau",
+      "Prévoir le relevé des heures : garrot, section du pédicule, durée d'ischémie",
+      "Faire le compte initial sur chaque table"
+    ],
+    "mat": [
+      ["Boîte de cervicotomie", "1"],
+      ["Boîte dédiée au prélèvement du lambeau", "1"],
+      ["Boîte de micro-instruments vasculaires", "1"],
+      ["Clamps vasculaires de microchirurgie", "1 jeu"],
+      ["Moteur avec scie", "1"],
+      ["Boîte d'ostéosynthèse maxillo-faciale (plaques et vis)", "1 si lambeau osseux"],
+      ["Bistouri électrique mono et bipolaire fine", "2 de chaque"],
+      ["Pince à clips et clips", "2 à 3 chargeurs"],
+      ["Lacs vasculaires", "4"],
+      ["Garrot pneumatique", "selon l'équipe"],
+      ["Canule de trachéotomie", "1 de chaque taille en salle"],
+      ["Fils très fins de microchirurgie", "4 à 6"],
+      ["Sérum hépariné", "selon prescription"],
+      ["Housse de microscope", "1"],
+      ["Drains aspiratifs", "3 à 4"],
+      ["Compresses radio-opaques", "6 paquets de 10"]
+    ]
+  },
+  "avulsion-dents-de-sagesse": {
+    "prep": [
+      "Vérifier l'identité, le nombre et la position des dents à extraire, afficher la radiographie panoramique",
+      "Monter et tester le moteur chirurgical avec son irrigation",
+      "Vérifier le type d'intubation et protéger les yeux",
+      "Compter le packing pharyngé et l'inscrire au tableau",
+      "Étiqueter la seringue d'infiltration",
+      "Prévoir une cupule pour compter les dents et fragments extraits",
+      "Préparer l'ouvre-bouche ou la cale"
+    ],
+    "mat": [
+      ["Boîte d'avulsion dentaire", "1"],
+      ["Ouvre-bouche ou cale", "1"],
+      ["Écarteur de joue", "1 à 2"],
+      ["Moteur chirurgical et pièce à main", "1"],
+      ["Fraise à os et fraise à sectionner", "1 de chaque"],
+      ["Tubulure d'irrigation et poche de sérum", "1"],
+      ["Syndesmotome et élévateurs", "1 jeu"],
+      ["Daviers", "1 jeu"],
+      ["Curette", "1"],
+      ["Lame de bistouri 15", "1"],
+      ["Packing pharyngé", "1"],
+      ["Seringue et aiguille pour infiltration", "1"],
+      ["Tubulure et canule d'aspiration", "1"],
+      ["Fil résorbable", "2"],
+      ["Compresses radio-opaques", "2 paquets de 10"]
+    ]
+  },
+  "enucleation-kyste-maxillaires": {
+    "prep": [
+      "Vérifier l'identité, le siège du kyste et la dent en cause, afficher l'imagerie",
+      "Monter et tester le moteur avec son irrigation",
+      "Vérifier le type d'intubation selon le siège",
+      "Compter le packing pharyngé et l'inscrire au tableau",
+      "Étiqueter la seringue d'infiltration",
+      "Préparer le pot d'anatomopathologie",
+      "Préparer ouvre-bouche, cale et écarteurs de joue"
+    ],
+    "mat": [
+      ["Boîte de chirurgie buccale", "1"],
+      ["Ouvre-bouche ou cale", "1"],
+      ["Écarteurs de joue", "2"],
+      ["Moteur chirurgical et pièce à main", "1"],
+      ["Fraises à os", "2"],
+      ["Tubulure d'irrigation et poche de sérum", "1"],
+      ["Pince à os", "1"],
+      ["Curettes", "1 jeu"],
+      ["Davier et élévateurs", "1 jeu"],
+      ["Lame de bistouri 15", "1"],
+      ["Packing pharyngé", "1"],
+      ["Seringue et aiguille pour infiltration", "1"],
+      ["Fil résorbable", "2"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Pot d'anatomopathologie", "1"]
+    ]
+  },
+  "osteosynthese-fracture-mandibule": {
+    "prep": [
+      "Vérifier l'identité, le siège du ou des foyers, afficher l'imagerie",
+      "Vérifier la boîte d'ostéosynthèse : mini-plaques, vis, forets et tournevis au complet",
+      "Vérifier le matériel de blocage : arcs ou vis, fils d'acier, élastiques",
+      "Monter et tester le moteur avec irrigation ; prévoir le guide transjugal selon le siège",
+      "Vérifier l'intubation nasotrachéale ; compter le packing pharyngé",
+      "Prévoir un récipient pour compter les chutes de fil d'acier",
+      "Prévoir la pince coupante qui accompagne le patient si le blocage est maintenu",
+      "Préparer la traçabilité des plaques et des vis"
+    ],
+    "mat": [
+      ["Boîte d'ostéosynthèse maxillo-faciale", "1"],
+      ["Mini-plaques", "selon le foyer, réassort en salle"],
+      ["Vis", "selon le foyer, réassort en salle"],
+      ["Moteur et pièce à main", "1"],
+      ["Forets", "2"],
+      ["Tubulure d'irrigation et poche de sérum", "1"],
+      ["Guide transjugal", "selon le siège"],
+      ["Arcs ou vis de blocage", "selon l'équipe"],
+      ["Fils d'acier", "1 paquet"],
+      ["Porte-fil et pince coupante", "1 de chaque"],
+      ["Élastiques de blocage", "1 sachet"],
+      ["Boîte de chirurgie buccale (décolleurs, écarteurs, daviers)", "1"],
+      ["Packing pharyngé", "1"],
+      ["Fil résorbable", "2 à 3"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Pince coupante pour la salle de réveil", "1"]
+    ]
+  },
+  "fracture-os-zygomatique": {
+    "prep": [
+      "Vérifier l'identité, le côté et le scanner de la face",
+      "Vérifier l'examen ophtalmologique au dossier",
+      "Champer avec les deux pommettes visibles",
+      "Protéger les yeux en laissant l'œil du côté opéré accessible",
+      "Vérifier la présence de la boîte d'ostéosynthèse même pour une réduction simple",
+      "Monter le moteur avec irrigation si une ostéosynthèse est prévue",
+      "Préparer la traçabilité des implants"
+    ],
+    "mat": [
+      ["Boîte de traumatologie faciale", "1"],
+      ["Crochet à os zygomatique ou élévateur", "1"],
+      ["Crayon dermographique", "1"],
+      ["Lame de bistouri 11", "1"],
+      ["Lame de bistouri 15", "1"],
+      ["Écarteurs fins et décolleur", "1 jeu"],
+      ["Protecteur de cornée", "1"],
+      ["Boîte d'ostéosynthèse maxillo-faciale", "1 en salle"],
+      ["Mini-plaques et vis", "selon la stabilité"],
+      ["Moteur, foret et irrigation", "1"],
+      ["Pince fine pour test de mobilité", "1"],
+      ["Fils fins résorbables", "2"],
+      ["Fil cutané fin", "1"],
+      ["Compresses radio-opaques", "1 paquet de 10"]
+    ]
+  },
+  "fracture-plancher-orbite": {
+    "prep": [
+      "Vérifier l'identité, le côté, le scanner et le bilan ophtalmologique",
+      "Vérifier les implants de plancher disponibles en plusieurs tailles",
+      "Tester la lumière frontale ; loupes selon l'opérateur",
+      "Préparer le protecteur de cornée",
+      "Champer les deux yeux selon l'équipe",
+      "Prévenir l'anesthésiste du risque de ralentissement du cœur à la traction sur l'œil",
+      "Préparer la traçabilité de l'implant"
+    ],
+    "mat": [
+      ["Boîte de chirurgie orbito-palpébrale", "1"],
+      ["Protecteur de cornée", "1"],
+      ["Lame de bistouri 15", "1"],
+      ["Ciseaux fins et crochets fins", "1 jeu"],
+      ["Décolleur fin", "1"],
+      ["Lames malléables", "2 tailles"],
+      ["Aspiration fine", "1"],
+      ["Pince fine pour test de mobilité", "1"],
+      ["Pince bipolaire fine et câble", "1"],
+      ["Implant de plancher", "1 de chaque taille en salle"],
+      ["Ciseaux à implant", "1"],
+      ["Vis et tournevis", "selon le cas"],
+      ["Fils fins", "2"],
+      ["Compresses radio-opaques", "1 paquet de 10"]
+    ]
+  },
+  "osteotomie-le-fort-1": {
+    "prep": [
+      "Vérifier l'identité, la planification et les gouttières au nom du patient",
+      "Identifier et ranger les gouttières dans l'ordre des temps",
+      "Monter et tester le moteur, la scie ou l'instrument à ultrasons avec irrigation",
+      "Vérifier la boîte d'ostéosynthèse : mini-plaques, vis, forets au complet",
+      "Vérifier la fixation de la sonde nasotrachéale vers le front ; protéger les yeux",
+      "Compter le packing pharyngé et l'inscrire au tableau",
+      "Monter une aspiration efficace et vérifier la réservation de sang selon la prescription",
+      "Prévoir un récipient pour les chutes de fil et la pince coupante qui suit le patient",
+      "Faire le compte initial des compresses"
+    ],
+    "mat": [
+      ["Boîte de chirurgie orthognathique", "1"],
+      ["Moteur avec scie ou instrument à ultrasons", "1"],
+      ["Lames de scie ou inserts", "2"],
+      ["Tubulure d'irrigation et poche de sérum", "1"],
+      ["Ostéotomes droits et courbes, ostéotome à cloison", "1 jeu"],
+      ["Maillet", "1"],
+      ["Pinces de mobilisation du maxillaire", "1 paire"],
+      ["Gouttières", "celles de la planification"],
+      ["Fils d'acier ou élastiques", "1 paquet"],
+      ["Porte-fil et pince coupante", "1 de chaque"],
+      ["Boîte d'ostéosynthèse maxillo-faciale", "1"],
+      ["Mini-plaques et vis", "4 plaques, vis selon l'équipe"],
+      ["Packing pharyngé", "1"],
+      ["Bistouri électrique", "1"],
+      ["Fil résorbable", "2 à 3"],
+      ["Compresses radio-opaques", "4 paquets de 10"]
+    ]
+  },
+  "osteotomie-sagittale-mandibulaire": {
+    "prep": [
+      "Vérifier l'identité, la planification et la gouttière au nom du patient",
+      "Monter et tester la scie ou le moteur avec irrigation",
+      "Vérifier les ostéotomes fins et l'écarteur de clivage",
+      "Vérifier la boîte d'ostéosynthèse et le guide transjugal",
+      "Vérifier la fixation de la sonde nasotrachéale vers le front ; protéger les yeux",
+      "Compter le packing pharyngé et l'inscrire au tableau",
+      "Prévoir un récipient pour les chutes de fil",
+      "Préparer la traçabilité des implants"
+    ],
+    "mat": [
+      ["Boîte de chirurgie orthognathique", "1"],
+      ["Écarteurs de branche montante", "1 jeu"],
+      ["Moteur avec scie ou fraise", "1"],
+      ["Lames de scie ou fraises", "2"],
+      ["Tubulure d'irrigation et poche de sérum", "1"],
+      ["Ostéotomes fins", "1 jeu"],
+      ["Maillet", "1"],
+      ["Écarteur de clivage", "1"],
+      ["Gouttière", "celle de la planification"],
+      ["Fils d'acier ou élastiques", "1 paquet"],
+      ["Pince coupante", "1"],
+      ["Boîte d'ostéosynthèse maxillo-faciale", "1"],
+      ["Mini-plaques et vis, ou vis seules", "selon l'équipe"],
+      ["Guide transjugal", "1"],
+      ["Packing pharyngé", "1"],
+      ["Fil résorbable", "2 à 3"]
+    ]
+  },
+  "genioplastie": {
+    "prep": [
+      "Vérifier l'identité, la planification du déplacement et l'imagerie",
+      "Monter et tester la scie avec irrigation",
+      "Vérifier la plaque préformée ou les vis prévues, dans les tailles voisines",
+      "Champer le visage pour juger du profil ; protéger les yeux",
+      "Compter le packing pharyngé et l'inscrire au tableau",
+      "Préparer les bandes adhésives compressives du menton",
+      "Préparer la traçabilité des implants"
+    ],
+    "mat": [
+      ["Boîte de chirurgie orthognathique", "1"],
+      ["Moteur avec scie", "1"],
+      ["Lame de scie", "1 à 2"],
+      ["Fraise pour le repère médian", "1"],
+      ["Tubulure d'irrigation et poche de sérum", "1"],
+      ["Ostéotome et maillet", "1 de chaque"],
+      ["Écarteurs fins et décolleur", "1 jeu"],
+      ["Pince de préhension osseuse", "1"],
+      ["Plaque préformée de génioplastie", "1, tailles voisines en salle"],
+      ["Vis, foret et tournevis", "selon l'équipe"],
+      ["Bistouri électrique", "1"],
+      ["Packing pharyngé", "1"],
+      ["Fils résorbables", "2 à 3"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Bandes adhésives compressives", "1 rouleau"]
+    ]
+  },
+  "drainage-cellulite-cervico-faciale": {
+    "prep": [
+      "Vérifier l'identité, le scanner et la dent en cause",
+      "Vérifier avec l'anesthésiste le matériel d'intubation difficile",
+      "Placer la boîte de trachéotomie et les canules en salle, non ouvertes",
+      "S'assurer de la présence du chirurgien à l'induction",
+      "Organiser la salle selon le protocole des interventions septiques",
+      "Préparer les prélèvements bactériologiques et leur acheminement rapide",
+      "Préparer un grand volume de sérum de lavage",
+      "Préparer un champ large de la face au thorax"
+    ],
+    "mat": [
+      ["Boîte de parties molles cervicales", "1"],
+      ["Boîte de trachéotomie", "1 en salle, non ouverte"],
+      ["Canule de trachéotomie", "1 de chaque taille en salle"],
+      ["Lame de bistouri", "2"],
+      ["Bistouri électrique", "1"],
+      ["Pince mousse", "1 à 2"],
+      ["Écarteurs", "2"],
+      ["Tubulure et canule d'aspiration", "1"],
+      ["Écouvillons et flacons de bactériologie", "2 à 3"],
+      ["Sérum de lavage", "2 à 3 litres"],
+      ["Seringue de lavage", "1"],
+      ["Davier, élévateur et syndesmotome", "1 jeu"],
+      ["Lames ou drains", "selon les loges ouvertes"],
+      ["Fil de fixation", "2"],
+      ["Compresses radio-opaques", "3 paquets de 10"],
+      ["Pansement absorbant", "2"]
+    ]
+  },
+  "cheiloplastie-fente-labiale": {
+    "prep": [
+      "Vérifier l'identité du nourrisson, l'autorisation parentale, le côté et le poids",
+      "Réchauffer la salle et installer le matelas chauffant",
+      "Installer le nourrisson en bout de table sur un petit rond",
+      "Vérifier que la sonde ne déforme pas la lèvre ; compter le packing s'il est posé",
+      "Préparer compas, réglet et crayon fin ; loupes pour l'opérateur",
+      "Étiqueter la seringue d'infiltration et annoncer les volumes à l'anesthésiste",
+      "Vérifier le conformateur de narine et sa traçabilité, selon l'équipe"
+    ],
+    "mat": [
+      ["Boîte de chirurgie plastique pédiatrique fine", "1"],
+      ["Crayon fin ou encre", "1"],
+      ["Compas et réglet", "1 de chaque"],
+      ["Seringue et aiguille fine pour infiltration", "1"],
+      ["Lame de bistouri 11", "1"],
+      ["Lame de bistouri 15", "1 à 2"],
+      ["Crochets fins", "2"],
+      ["Pince bipolaire fine et câble", "1"],
+      ["Packing", "selon l'équipe"],
+      ["Fils résorbables fins", "3 à 4"],
+      ["Fil cutané très fin", "1 à 2"],
+      ["Conformateur de narine", "selon l'équipe"],
+      ["Compresses radio-opaques", "1 paquet de 10"],
+      ["Pansement léger", "1"]
+    ]
+  },
+  "palatoplastie-fente-palatine": {
+    "prep": [
+      "Vérifier l'identité de l'enfant, l'autorisation parentale et le poids",
+      "Réchauffer la salle et installer le matelas chauffant",
+      "Installer l'enfant en bout de table, billot sous les épaules",
+      "Choisir l'ouvre-bouche pédiatrique et la lame adaptés, avec écarteurs de joue",
+      "Vérifier la sonde avec l'anesthésiste après la pose de l'ouvre-bouche",
+      "Compter le packing pharyngé et l'inscrire au tableau",
+      "Compter les aiguilles, petites et difficiles à retrouver en bouche",
+      "Noter l'heure de pose de l'ouvre-bouche pour la transmission"
+    ],
+    "mat": [
+      ["Boîte de chirurgie des fentes palatines", "1"],
+      ["Ouvre-bouche pédiatrique à abaisse-langue", "1 avec jeu de lames"],
+      ["Écarteurs de joue", "2"],
+      ["Packing pharyngé", "1"],
+      ["Seringue et aiguille fine pour infiltration", "1"],
+      ["Lames de bistouri 15 et 11", "1 de chaque"],
+      ["Bistouri coudé", "selon l'équipe"],
+      ["Décolleurs coudés", "1 jeu"],
+      ["Ciseaux fins et pince fine", "1 de chaque"],
+      ["Pince bipolaire fine et câble", "1"],
+      ["Aspiration fine", "1"],
+      ["Porte-aiguille long et fin", "1"],
+      ["Fils résorbables fins", "4 à 6"],
+      ["Compresses radio-opaques", "2 paquets de 10"]
+    ]
+  }
+}

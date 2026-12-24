@@ -252,4 +252,4 @@ const INSTRUMENTS = [
 ];
 
 // Numéros des instruments (position dans INSTRUMENTS) qui ont une illustration img/<numéro>.jpg. Liste régénérée par script.
-const IMAGES = [27];
+const IMAGES = [...Array(63).keys()];

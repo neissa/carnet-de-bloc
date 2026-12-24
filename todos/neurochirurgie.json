@@ -1,0 +1,927 @@
+{
+  "hematome-sous-dural-chronique": {
+    "prep": [
+      "Vérifier l'identité, le dossier, le consentement et le côté de l'hématome",
+      "Afficher l'imagerie en salle",
+      "Vérifier le traitement anticoagulant et le bilan de coagulation avec l'anesthésie",
+      "Préparer la têtière en fer à cheval ou le rond de tête et le billot d'épaule",
+      "Tester le moteur de trépanation ou préparer le trépan manuel",
+      "Tester la coagulation bipolaire et l'aspiration",
+      "Mettre le sérum de lavage à tiédir",
+      "Préparer le drain souple et sa poche de recueil"
+    ],
+    "mat": [
+      ["Boîte de trépanation", "1"],
+      ["Moteur avec fraise à débrayage automatique, ou trépan manuel", "1"],
+      ["Pince bipolaire et son câble", "1"],
+      ["Écarteur autostatique", "1"],
+      ["Lames de bistouri (peau et lame fine)", "1 de chaque"],
+      ["Cire à os", "1"],
+      ["Seringue d'irrigation", "2"],
+      ["Sonde souple de lavage", "1"],
+      ["Sérum physiologique tiède", "2 à 3 litres"],
+      ["Drain souple avec passe-drain et poche de recueil", "1 par trou de trépan drainé"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Fil de fixation du drain", "1"],
+      ["Fil résorbable sous-cutané", "1"],
+      ["Agrafeuse cutanée ou fil à peau", "1"],
+      ["Pansement", "1"]
+    ]
+  },
+  "hematome-sous-dural-aigu": {
+    "prep": [
+      "Vérifier l'identité, le côté et l'imagerie malgré l'urgence",
+      "S'assurer que le sang est disponible avec l'équipe d'anesthésie",
+      "Préparer la têtière (à pointes ou en fer à cheval) et le billot d'épaule",
+      "Respecter le rachis cervical tant qu'il n'est pas contrôlé",
+      "Tester le moteur : perforateur et craniotome montés",
+      "Tester la bipolaire et les deux aspirations",
+      "Mettre le sérum à tiédir et sortir les hémostatiques résorbables",
+      "Prévoir le champ humide identifié et le protocole de conservation du volet"
+    ],
+    "mat": [
+      ["Boîte de craniotomie", "1"],
+      ["Moteur avec perforateur et craniotome", "1"],
+      ["Pince bipolaire et son câble", "1"],
+      ["Tuyau et canule d'aspiration", "2"],
+      ["Clips à scalp avec leur pince", "1 boîte"],
+      ["Cire à os", "2"],
+      ["Cotonoïdes de plusieurs tailles", "1 paquet de chaque taille"],
+      ["Hémostatiques résorbables", "2, d'autres en salle"],
+      ["Sérum physiologique tiède", "2 à 3 litres"],
+      ["Fils de suspension durale", "2"],
+      ["Fil fin de suture durale", "2"],
+      ["Substitut dural", "1 en salle"],
+      ["Plaques et vis crâniennes", "1 boîte"],
+      ["Drain avec flacon de recueil", "1"],
+      ["Compresses radio-opaques", "3 paquets de 10"],
+      ["Fil résorbable et agrafeuse cutanée", "2 fils, 1 agrafeuse"]
+    ]
+  },
+  "hematome-extradural": {
+    "prep": [
+      "Ouvrir et préparer le matériel de craniotomie avant l'arrivée du patient",
+      "Vérifier l'identité, le côté et l'imagerie malgré l'urgence",
+      "S'assurer que le sang est disponible",
+      "Préparer la têtière et le billot d'épaule, rachis cervical respecté",
+      "Tester le moteur : perforateur et craniotome montés",
+      "Tester la bipolaire et les deux aspirations",
+      "Mettre le sérum à tiédir, sortir cire à os et hémostatiques"
+    ],
+    "mat": [
+      ["Boîte de craniotomie", "1"],
+      ["Moteur avec perforateur, craniotome et mèche fine", "1"],
+      ["Pince bipolaire et son câble", "1"],
+      ["Tuyau et canule d'aspiration", "2"],
+      ["Clips à scalp avec leur pince", "1 boîte"],
+      ["Écarteur autostatique", "1"],
+      ["Cire à os", "2"],
+      ["Hémostatiques résorbables", "2"],
+      ["Cotonoïdes", "1 paquet"],
+      ["Sérum physiologique tiède", "2 litres"],
+      ["Fils de suspension durale", "2 à 3"],
+      ["Plaques et vis crâniennes avec tournevis", "1 boîte"],
+      ["Drain avec flacon de recueil", "1"],
+      ["Compresses radio-opaques", "3 paquets de 10"],
+      ["Fil résorbable et agrafeuse cutanée", "2 fils, 1 agrafeuse"],
+      ["Pansement", "1"]
+    ]
+  },
+  "evacuation-hematome-intracerebral": {
+    "prep": [
+      "Vérifier l'identité, le dossier, le côté et afficher l'imagerie",
+      "Préparer la têtière à pointes et vérifier les pointes avec le chirurgien",
+      "Installer et équilibrer le microscope, ou préparer les loupes",
+      "Charger l'imagerie dans la neuronavigation si l'équipe l'utilise",
+      "Tester le moteur : perforateur et craniotome",
+      "Tester la bipolaire et la double aspiration réglable",
+      "Mettre le sérum à tiédir et sortir les hémostatiques résorbables",
+      "Préparer un pot pour l'anatomopathologie"
+    ],
+    "mat": [
+      ["Boîte de craniotomie", "1"],
+      ["Boîte de microchirurgie (microciseaux, spatules)", "1"],
+      ["Moteur avec perforateur et craniotome", "1"],
+      ["Housse stérile de microscope", "1"],
+      ["Pince bipolaire et son câble", "1"],
+      ["Tuyau et canule d'aspiration réglable", "2"],
+      ["Écarteur cérébral autostatique", "1"],
+      ["Clips à scalp avec leur pince", "1 boîte"],
+      ["Cire à os", "1"],
+      ["Cotonoïdes de plusieurs tailles", "1 paquet de chaque taille"],
+      ["Hémostatiques résorbables", "2"],
+      ["Fils de suspension et fil fin dural", "2 de chaque"],
+      ["Plaques et vis crâniennes", "1 boîte"],
+      ["Drain", "selon l'équipe"],
+      ["Compresses radio-opaques", "3 paquets de 10"],
+      ["Fil résorbable et agrafeuse cutanée", "2 fils, 1 agrafeuse"]
+    ]
+  },
+  "craniectomie-decompressive": {
+    "prep": [
+      "Vérifier l'identité, le côté et afficher l'imagerie",
+      "S'assurer que le sang est disponible",
+      "Préparer la têtière et le billot d'épaule, tête légèrement surélevée",
+      "Tester le moteur : perforateur, craniotome et fraise",
+      "Tester la bipolaire et les deux aspirations",
+      "Vérifier le substitut dural en salle (grande taille)",
+      "Préparer le conditionnement du volet : double emballage, étiquettes patient, protocole de conservation",
+      "Prévoir la mention « absence de volet » pour le pansement et les transmissions"
+    ],
+    "mat": [
+      ["Boîte de craniotomie", "1"],
+      ["Moteur avec perforateur, craniotome et fraise", "1"],
+      ["Pince gouge et pinces emporte-pièce", "1 jeu"],
+      ["Pince bipolaire et son câble", "1"],
+      ["Tuyau et canule d'aspiration", "2"],
+      ["Clips à scalp avec leur pince", "1 à 2 boîtes"],
+      ["Cire à os", "2"],
+      ["Cotonoïdes", "1 paquet de chaque taille"],
+      ["Hémostatiques résorbables", "2"],
+      ["Substitut dural de grande taille", "1"],
+      ["Fil fin de suture durale", "2 à 3"],
+      ["Double emballage stérile et étiquettes pour le volet", "1 jeu"],
+      ["Drain avec flacon de recueil", "1"],
+      ["Compresses radio-opaques", "4 paquets de 10"],
+      ["Fil résorbable et agrafeuse cutanée", "3 fils, 2 agrafeuses"],
+      ["Pansement de tête", "1"]
+    ]
+  },
+  "cranioplastie": {
+    "prep": [
+      "Vérifier avant l'induction l'implant ou le volet autologue : identité, côté, intégrité de l'emballage",
+      "Vérifier l'identité, le dossier et afficher l'imagerie",
+      "Préparer la têtière sans appui sur la zone sans os",
+      "Tester le moteur avec fraise pour l'ajustement des berges",
+      "Vérifier la boîte de fixation crânienne (plaques, vis, tournevis)",
+      "Tester la bipolaire et l'aspiration",
+      "Limiter les passages en salle et prévoir le changement de gants avant l'implant"
+    ],
+    "mat": [
+      ["Boîte de craniotomie", "1"],
+      ["Implant sur mesure ou volet autologue conservé", "1"],
+      ["Moteur avec fraise", "1"],
+      ["Plaques et vis crâniennes avec tournevis", "1 boîte"],
+      ["Pince bipolaire et son câble", "1"],
+      ["Clips à scalp avec leur pince", "1 boîte"],
+      ["Cotonoïdes", "1 paquet"],
+      ["Cupule de sérum pour l'implant", "1"],
+      ["Fils de suspension durale", "2 à 3"],
+      ["Gants stériles de rechange", "1 paire par opérateur"],
+      ["Drain avec flacon de recueil", "1"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Fil résorbable", "2"],
+      ["Agrafeuse cutanée ou fil à peau", "1"],
+      ["Pansement de tête", "1"]
+    ]
+  },
+  "craniotomie-tumeur-sus-tentorielle": {
+    "prep": [
+      "Vérifier l'identité, le dossier, le côté et afficher l'imagerie",
+      "Charger l'imagerie dans la neuronavigation et la recaler avant le drapage",
+      "Préparer la têtière à pointes et fixer la référence de navigation",
+      "Installer, équilibrer et housser le microscope",
+      "Tester l'aspirateur ultrasonique et le moteur (perforateur, craniotome)",
+      "Tester la bipolaire et les aspirations réglables",
+      "Prévenir l'anatomopathologie pour l'examen extemporané, préparer pots et étiquettes",
+      "Mettre le sérum à tiédir",
+      "Prévoir le champ humide identifié pour le volet"
+    ],
+    "mat": [
+      ["Boîte de craniotomie", "1"],
+      ["Boîte de microchirurgie", "1"],
+      ["Moteur avec perforateur et craniotome", "1"],
+      ["Pointeur et référence de neuronavigation", "1 jeu"],
+      ["Housse stérile de microscope", "1"],
+      ["Pièce à main et tubulures de l'aspirateur ultrasonique", "1"],
+      ["Pinces bipolaires (standard et fine)", "2"],
+      ["Écarteur cérébral autostatique", "1"],
+      ["Clips à scalp avec leur pince", "1 boîte"],
+      ["Cire à os", "1"],
+      ["Cotonoïdes de plusieurs tailles", "1 paquet de chaque taille"],
+      ["Hémostatiques résorbables", "2"],
+      ["Pots de prélèvement (frais et fixé)", "selon l'équipe"],
+      ["Substitut dural et colle biologique", "selon l'équipe"],
+      ["Plaques et vis crâniennes", "1 boîte"],
+      ["Fils (suspension, dure-mère, résorbable) et agrafeuse", "2 de chaque, 1 agrafeuse"]
+    ]
+  },
+  "exerese-meningiome": {
+    "prep": [
+      "Vérifier l'identité, le dossier, le côté et afficher l'imagerie",
+      "S'assurer que le sang est disponible si la tumeur est volumineuse ou proche d'un sinus",
+      "Préparer la têtière à pointes, zone tumorale au point le plus haut",
+      "Recaler la neuronavigation avant le drapage",
+      "Installer, équilibrer et housser le microscope",
+      "Tester l'aspirateur ultrasonique, le moteur, la bipolaire et les aspirations",
+      "Vérifier le substitut dural en salle",
+      "Préparer le pot pour l'anatomopathologie et mettre le sérum à tiédir"
+    ],
+    "mat": [
+      ["Boîte de craniotomie", "1"],
+      ["Boîte de microchirurgie", "1"],
+      ["Moteur avec perforateur et craniotome", "1"],
+      ["Pointeur et référence de neuronavigation", "1 jeu"],
+      ["Housse stérile de microscope", "1"],
+      ["Pièce à main et tubulures de l'aspirateur ultrasonique", "1"],
+      ["Pinces bipolaires (standard et fine)", "2"],
+      ["Anse coupante", "selon l'équipe"],
+      ["Clips à scalp avec leur pince", "1 boîte"],
+      ["Cire à os", "2"],
+      ["Cotonoïdes de plusieurs tailles", "1 paquet de chaque taille"],
+      ["Hémostatiques résorbables", "2 à 3"],
+      ["Substitut dural", "1"],
+      ["Fils de suspension et fil fin dural", "2 à 3 de chaque"],
+      ["Plaques et vis crâniennes", "1 boîte"],
+      ["Drain, fil résorbable et agrafeuse", "1 drain, 2 fils, 1 agrafeuse"]
+    ]
+  },
+  "chirurgie-fosse-posterieure": {
+    "prep": [
+      "Vérifier l'identité, le dossier et afficher l'imagerie",
+      "Préparer le matériel d'installation : têtière à pointes, coussins thoraciques et iliaques ou support de position assise",
+      "Vérifier l'espace menton-sternum et les appuis du visage avant le drapage",
+      "Installer, équilibrer et housser le microscope",
+      "Tester l'aspirateur ultrasonique, le moteur, la bipolaire et les aspirations",
+      "Recaler la neuronavigation si l'équipe l'utilise",
+      "Garder le matériel de dérivation ventriculaire externe disponible en salle",
+      "Préparer les pots pour l'anatomopathologie et mettre le sérum à tiédir"
+    ],
+    "mat": [
+      ["Boîte de craniotomie", "1"],
+      ["Boîte de microchirurgie", "1"],
+      ["Moteur avec perforateur, craniotome et fraise", "1"],
+      ["Pince gouge et pinces emporte-pièce", "1 jeu"],
+      ["Housse stérile de microscope", "1"],
+      ["Pièce à main et tubulures de l'aspirateur ultrasonique", "1"],
+      ["Bistouri électrique et pinces bipolaires", "1 et 2"],
+      ["Écarteurs autostatiques et écarteur cérébral", "2 et 1"],
+      ["Cire à os", "2"],
+      ["Cotonoïdes de plusieurs tailles", "1 paquet de chaque taille"],
+      ["Hémostatiques résorbables", "2"],
+      ["Substitut dural et colle", "1, colle selon l'équipe"],
+      ["Fils de suspension et fil fin dural", "2 à 3 de chaque"],
+      ["Kit de dérivation ventriculaire externe", "1 en salle"],
+      ["Plaques et vis ou implant de reconstruction", "selon l'équipe"],
+      ["Fil résorbable fort et fil à peau", "3 et 1"]
+    ]
+  },
+  "biopsie-cerebrale-stereotaxique": {
+    "prep": [
+      "Vérifier l'identité, le dossier, le côté et la planification chargée sur la station",
+      "Préparer le cadre de stéréotaxie, le robot ou la neuronavigation selon l'équipement",
+      "Faire le double contrôle des coordonnées avec le chirurgien",
+      "Prévenir l'anatomopathologie et préparer pots, milieux et étiquettes numérotées",
+      "Vérifier le trocart à biopsie et sa fenêtre latérale",
+      "Tester le moteur et régler la butée de la mèche",
+      "Tester la coagulation et l'aspiration"
+    ],
+    "mat": [
+      ["Boîte de stéréotaxie ou de petite chirurgie crânienne", "1"],
+      ["Cadre, arc ou bras de guidage avec housses stériles", "1 jeu"],
+      ["Trocart à biopsie à fenêtre latérale", "1"],
+      ["Moteur avec mèche fine à butée et guide de perçage", "1"],
+      ["Petit écarteur autostatique", "1"],
+      ["Lames de bistouri (peau et lame fine)", "1 de chaque"],
+      ["Pointe de coagulation fine", "1"],
+      ["Seringue d'aspiration pour le trocart", "2"],
+      ["Compresses non tissées et aiguille de recueil", "1 paquet, 1 aiguille"],
+      ["Pots de prélèvement étiquetés", "selon l'équipe"],
+      ["Sérum physiologique", "1 cupule"],
+      ["Compresses radio-opaques", "1 paquet de 10"],
+      ["Fil à peau ou agrafeuse", "1"],
+      ["Pansement", "1"]
+    ]
+  },
+  "adenome-hypophysaire-voie-transsphenoidale": {
+    "prep": [
+      "Vérifier l'identité, le dossier et afficher l'imagerie",
+      "Installer la colonne d'endoscopie face à l'opérateur et faire la balance des blancs",
+      "Vérifier les optiques droite et angulée et le système de nettoyage",
+      "Recaler la neuronavigation si l'équipe l'utilise",
+      "Tester le moteur à fraise longue et l'aspiration coagulante",
+      "Préparer le champ abdominal ou de cuisse et une table dédiée pour le prélèvement de graisse",
+      "Préparer mèches et cotonoïdes à fil pour le nez et ouvrir la feuille de compte",
+      "Préparer les pots pour l'anatomopathologie"
+    ],
+    "mat": [
+      ["Boîte de chirurgie hypophysaire endoscopique (instruments longs et fins)", "1"],
+      ["Optiques droite et angulée", "1 de chaque"],
+      ["Câble de lumière, caméra et housse stérile", "1 jeu"],
+      ["Moteur avec fraises longues (coupante et diamantée)", "1"],
+      ["Curettes annulaires de plusieurs angles", "1 jeu"],
+      ["Aspirations fines et aspiration coagulante", "1 jeu"],
+      ["Bistouri à lame rétractable ou coudée", "1"],
+      ["Cotonoïdes à fil", "2 paquets"],
+      ["Mèches nasales", "selon l'équipe"],
+      ["Hémostatiques résorbables", "2"],
+      ["Petite boîte et gants dédiés au prélèvement de graisse", "1 jeu"],
+      ["Substitut dural et colle", "selon l'équipe"],
+      ["Pots de prélèvement", "2"],
+      ["Attelles ou mèches de fin d'intervention", "selon l'équipe"],
+      ["Fil à peau pour le site de prélèvement", "1"]
+    ]
+  },
+  "clippage-anevrisme-intracranien": {
+    "prep": [
+      "Vérifier l'identité, le dossier, le côté et afficher l'imagerie vasculaire",
+      "S'assurer que le sang est disponible",
+      "Ouvrir et contrôler la boîte de clips avant l'incision : clips temporaires et définitifs, porte-clips adaptés",
+      "Préparer la têtière à pointes",
+      "Installer, équilibrer et housser le microscope ; vérifier le module de fluorescence si utilisé",
+      "Tester le moteur, la bipolaire fine et les deux aspirations",
+      "Vérifier le micro-Doppler et sa sonde stérile",
+      "Préparer la feuille de relevé des heures de clippage temporaire"
+    ],
+    "mat": [
+      ["Boîte de craniotomie", "1"],
+      ["Boîte de microchirurgie vasculaire", "1"],
+      ["Boîte de clips d'anévrisme complète avec porte-clips", "1"],
+      ["Clips temporaires", "plusieurs tailles en salle"],
+      ["Moteur avec perforateur, craniotome et fraise", "1"],
+      ["Housse stérile de microscope", "1"],
+      ["Pinces bipolaires (standard et fine)", "2"],
+      ["Tuyaux et canules d'aspiration fines", "2"],
+      ["Écarteur cérébral autostatique", "1"],
+      ["Sonde de micro-Doppler stérile", "1"],
+      ["Clips à scalp avec leur pince", "1 boîte"],
+      ["Cotonoïdes de plusieurs tailles", "1 paquet de chaque taille"],
+      ["Hémostatiques résorbables", "2"],
+      ["Fils de suspension et fil fin dural", "2 de chaque"],
+      ["Plaques et vis crâniennes", "1 boîte"],
+      ["Fil résorbable et agrafeuse cutanée", "2 fils, 1 agrafeuse"]
+    ]
+  },
+  "derivation-ventriculaire-externe": {
+    "prep": [
+      "Vérifier l'identité, la prescription du côté et afficher l'imagerie",
+      "Installer la tête droite en position neutre, légèrement surélevée",
+      "Vérifier le kit de drainage ventriculaire externe et sa date de péremption",
+      "Préparer le système de recueil et son support, prêt à être purgé",
+      "Tester le trépan ou le moteur et la bipolaire",
+      "Préparer les tubes de prélèvement de liquide cérébrospinal et leurs étiquettes",
+      "Prévoir le niveau zéro et le clampage pour le transfert"
+    ],
+    "mat": [
+      ["Boîte de trépanation", "1"],
+      ["Trépan manuel ou moteur avec fraise à débrayage", "1"],
+      ["Kit de dérivation ventriculaire externe (cathéter, mandrin, tunnellisateur)", "1, un second en salle"],
+      ["Système de recueil clos avec poche", "1"],
+      ["Pince bipolaire et son câble", "1"],
+      ["Écarteur autostatique", "1"],
+      ["Lames de bistouri (peau et lame fine)", "1 de chaque"],
+      ["Crayon dermographique", "1"],
+      ["Cire à os", "1"],
+      ["Tubes de prélèvement", "selon la prescription"],
+      ["Compresses radio-opaques", "1 paquet de 10"],
+      ["Fil de fixation du cathéter", "1"],
+      ["Fil à peau ou agrafeuse", "1"],
+      ["Pansement occlusif", "2"]
+    ]
+  },
+  "derivation-ventriculo-peritoneale": {
+    "prep": [
+      "Vérifier l'identité, le dossier, le côté et afficher l'imagerie",
+      "Vérifier la valve et les cathéters avant ouverture : modèle, réglage, péremption",
+      "Préparer le billot d'épaule pour aligner tête, cou, thorax et abdomen",
+      "Prévoir un champ continu du crâne à l'abdomen",
+      "Tester le trépan ou le moteur et la bipolaire",
+      "Vérifier le tunnellisateur long",
+      "Préparer la colonne de cœlioscopie si le temps abdominal se fait ainsi",
+      "Limiter les entrées en salle et prévoir le changement de gants avant la valve"
+    ],
+    "mat": [
+      ["Boîte de trépanation", "1"],
+      ["Boîte de petite chirurgie abdominale", "1"],
+      ["Trépan manuel ou moteur avec fraise à débrayage", "1"],
+      ["Valve de dérivation", "1"],
+      ["Cathéter ventriculaire avec mandrin", "1"],
+      ["Cathéter distal péritonéal", "1"],
+      ["Tunnellisateur long", "1"],
+      ["Pinces protégées", "2"],
+      ["Pince bipolaire et son câble", "1"],
+      ["Cire à os", "1"],
+      ["Fil non résorbable pour les ligatures des raccords", "2"],
+      ["Gants stériles de rechange", "1 paire par opérateur"],
+      ["Trocarts de cœlioscopie", "selon l'équipe"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Fil résorbable et fil à peau ou agrafeuse", "2 et 1"],
+      ["Pansements", "3"]
+    ]
+  },
+  "ventriculocisternostomie-endoscopique": {
+    "prep": [
+      "Vérifier l'identité, le dossier et afficher l'imagerie",
+      "Installer la colonne d'endoscopie face à l'opérateur",
+      "Tester caméra, lumière et irrigation avant l'incision",
+      "Vérifier le neuroendoscope rigide, sa chemise et son canal opérateur",
+      "Mettre le liquide d'irrigation à tiédir et vérifier que la voie de sortie est libre",
+      "Tester la sonde à ballonnet avant de la donner",
+      "Tester le trépan et la bipolaire",
+      "Garder le matériel de dérivation ventriculaire externe disponible en salle"
+    ],
+    "mat": [
+      ["Boîte de trépanation", "1"],
+      ["Trépan manuel ou moteur avec fraise à débrayage", "1"],
+      ["Neuroendoscope rigide avec chemise et mandrin", "1"],
+      ["Câble de lumière, caméra et housse stérile", "1 jeu"],
+      ["Pinces et palpateur endoscopiques", "1 jeu"],
+      ["Électrode de coagulation endoscopique", "selon l'équipe"],
+      ["Sonde à ballonnet avec seringue", "1, une seconde en salle"],
+      ["Tubulure d'irrigation", "1"],
+      ["Liquide d'irrigation tiède", "selon le protocole"],
+      ["Pince bipolaire et son câble", "1"],
+      ["Cire à os", "1"],
+      ["Hémostatique résorbable pour le trajet", "1"],
+      ["Kit de dérivation ventriculaire externe", "1 en salle"],
+      ["Compresses radio-opaques", "1 paquet de 10"],
+      ["Fil résorbable et fil à peau ou agrafeuse", "1 de chaque"]
+    ]
+  },
+  "capteur-pression-intracranienne": {
+    "prep": [
+      "Vérifier l'identité, la prescription du côté et afficher l'imagerie",
+      "Vérifier la compatibilité du kit du capteur avec le moniteur",
+      "Brancher et tester le moniteur et le câble de liaison",
+      "Lire la notice pour la mise à zéro avant l'introduction",
+      "Installer la tête droite, légèrement surélevée",
+      "Régler la butée de la mèche avec le chirurgien",
+      "Prévoir la fixation de la fibre sans coudure pour le transfert"
+    ],
+    "mat": [
+      ["Kit de capteur de pression intracrânienne (mèche à main, vis creuse, capteur)", "1, un second en salle"],
+      ["Moniteur de pression intracrânienne", "1"],
+      ["Câble de liaison capteur-moniteur", "1"],
+      ["Petite boîte de suture", "1"],
+      ["Petit écarteur", "1"],
+      ["Lame de bistouri", "1"],
+      ["Champ troué stérile", "1"],
+      ["Compresses radio-opaques", "1 paquet de 10"],
+      ["Sérum physiologique", "1 cupule"],
+      ["Fil de fixation", "1"],
+      ["Pansement", "1"],
+      ["Étiquettes de traçabilité du capteur", "1 jeu"]
+    ]
+  },
+  "decompression-malformation-chiari": {
+    "prep": [
+      "Vérifier l'identité, le dossier et afficher l'imagerie",
+      "Préparer la têtière à pointes et les coussins thoraciques et iliaques pour le décubitus ventral",
+      "Vérifier l'espace menton-sternum et l'absence d'appui sur le visage",
+      "Tester le moteur avec perforateur et fraise",
+      "Installer et housser le microscope, ou préparer les loupes",
+      "Tester le bistouri électrique, la bipolaire et l'aspiration",
+      "Vérifier le substitut dural et la colle en salle"
+    ],
+    "mat": [
+      ["Boîte de craniotomie", "1"],
+      ["Boîte de rachis cervical postérieur (rugines, pinces emporte-pièce)", "1"],
+      ["Moteur avec perforateur et fraise", "1"],
+      ["Pince gouge et pinces emporte-pièce", "1 jeu"],
+      ["Bistouri électrique et pince bipolaire", "1 de chaque"],
+      ["Écarteurs autostatiques", "2"],
+      ["Housse stérile de microscope", "1"],
+      ["Cire à os", "2"],
+      ["Cotonoïdes", "1 paquet de chaque taille"],
+      ["Clips ou bipolaire pour le sinus occipital", "selon l'équipe"],
+      ["Substitut dural", "1"],
+      ["Colle biologique", "selon l'équipe"],
+      ["Fils de suspension et fil fin dural", "2 à 3 de chaque"],
+      ["Compresses radio-opaques", "3 paquets de 10"],
+      ["Fil résorbable fort et fil à peau", "3 et 1"]
+    ]
+  },
+  "decompression-vasculaire-microchirurgicale": {
+    "prep": [
+      "Vérifier l'identité et le côté de la douleur avec le dossier, afficher l'imagerie",
+      "Laisser poser les électrodes de monitorage avant le drapage si l'équipe l'utilise",
+      "Préparer la têtière à pointes et le matériel de décubitus latéral (billot axillaire, appuis)",
+      "Installer, équilibrer et housser le microscope",
+      "Vérifier les instruments de microchirurgie longs et l'endoscope d'assistance éventuel",
+      "Tester le moteur, la bipolaire fine et les aspirations fines",
+      "Vérifier le matériau d'interposition et la colle en salle"
+    ],
+    "mat": [
+      ["Boîte de craniotomie", "1"],
+      ["Boîte de microchirurgie à instruments longs", "1"],
+      ["Moteur avec perforateur et fraise", "1"],
+      ["Pinces emporte-pièce", "1 jeu"],
+      ["Housse stérile de microscope", "1"],
+      ["Bistouri électrique et pince bipolaire fine", "1 de chaque"],
+      ["Canules d'aspiration fines", "2"],
+      ["Écarteur autostatique et écarteur cérébral", "1 de chaque"],
+      ["Cire à os", "2"],
+      ["Cotonoïdes de petite taille", "2 paquets"],
+      ["Matériau synthétique non résorbable d'interposition", "1"],
+      ["Colle biologique", "1"],
+      ["Substitut dural", "1 en salle"],
+      ["Fils de suspension et fil fin dural", "2 de chaque"],
+      ["Plaque, ciment ou vis de reconstruction", "selon l'équipe"],
+      ["Fil résorbable et fil à peau", "2 et 1"]
+    ]
+  },
+  "stimulation-cerebrale-profonde": {
+    "prep": [
+      "Vérifier l'identité, le dossier, la cible et le côté de chaque trajectoire",
+      "Vérifier avant l'incision tout le matériel implantable : électrodes, extensions, neurostimulateur",
+      "Préparer le cadre de stéréotaxie ou le robot et faire la double lecture des coordonnées",
+      "Soigner le confort et les appuis : intervention longue, patient parfois éveillé",
+      "Installer l'imagerie peropératoire, tabliers plombés et dosimètres",
+      "Tester le trépan, la bipolaire et le stimulateur de test",
+      "Préparer le matériel d'enregistrement par micro-électrodes si l'équipe l'utilise",
+      "Préparer le second temps thoracique : champ et instruments pour la loge"
+    ],
+    "mat": [
+      ["Boîte de stéréotaxie", "1"],
+      ["Arc stéréotaxique ou bras robotisé avec housses", "1 jeu"],
+      ["Trépan ou moteur avec fraise à débrayage", "1"],
+      ["Électrode de stimulation définitive", "1 par côté"],
+      ["Anneau ou capuchon de fixation de l'électrode", "1 par côté"],
+      ["Tubes guides", "1 jeu"],
+      ["Micro-électrodes et micro-descendeur", "selon l'équipe"],
+      ["Câble et stimulateur de test", "1"],
+      ["Extensions", "1 par électrode"],
+      ["Neurostimulateur avec clé dynamométrique", "1"],
+      ["Tunnellisateur", "1"],
+      ["Housse stérile d'amplificateur de brillance", "1"],
+      ["Pince bipolaire et petite boîte de parties molles", "1 de chaque"],
+      ["Colle ou hémostatique pour le trou de trépan", "selon l'équipe"],
+      ["Fil non résorbable de fixation du boîtier", "1"],
+      ["Fil résorbable et fil à peau", "3 et 2"]
+    ]
+  },
+  "stimulation-medullaire": {
+    "prep": [
+      "Vérifier l'identité, le dossier, le niveau d'entrée et le niveau cible",
+      "Repérer le site de la loge du générateur avant le drapage",
+      "Préparer la table radiotransparente et les coussins de décubitus ventral",
+      "Installer l'amplificateur de brillance face et profil, tabliers plombés et dosimètres",
+      "Vérifier l'électrode (percutanée ou chirurgicale), le générateur et le câble de test",
+      "Vérifier le stimulateur externe et le programmateur",
+      "Tester le bistouri électrique et l'aspiration"
+    ],
+    "mat": [
+      ["Boîte de petite chirurgie du rachis", "1"],
+      ["Électrode épidurale avec mandrin", "1 ou 2 selon l'équipe"],
+      ["Aiguille épidurale et seringue du kit", "1"],
+      ["Pinces emporte-pièce pour une laminotomie", "1 jeu en salle"],
+      ["Ancre de fixation de l'électrode", "1 par électrode"],
+      ["Câble de test stérile", "1"],
+      ["Générateur avec clé du kit", "1"],
+      ["Extension", "selon l'équipe"],
+      ["Tunnellisateur", "1"],
+      ["Housse stérile d'amplificateur de brillance", "1"],
+      ["Repère métallique et crayon dermographique", "1 de chaque"],
+      ["Bistouri électrique et pince bipolaire", "1 de chaque"],
+      ["Fil non résorbable pour l'ancrage", "2"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Fil résorbable et fil à peau", "2 et 1"],
+      ["Pansements", "2"]
+    ]
+  },
+  "pompe-intrathecale": {
+    "prep": [
+      "Vérifier l'identité, le dossier et la prescription du médicament",
+      "Repérer le site de la loge abdominale avant le drapage, à distance de la ceinture et des côtes",
+      "Préparer le décubitus latéral : billot axillaire, appuis, installation douce du patient spastique",
+      "Installer l'amplificateur de brillance, tabliers plombés et dosimètres",
+      "Vérifier la pompe, le cathéter, le kit de remplissage et le programmateur",
+      "Faire le double contrôle du médicament et de la concentration selon le protocole",
+      "Tester la bipolaire et l'aspiration"
+    ],
+    "mat": [
+      ["Boîte de petite chirurgie (parties molles)", "1"],
+      ["Pompe implantable programmable", "1"],
+      ["Cathéter intrathécal avec mandrin et aiguille de ponction", "1 kit"],
+      ["Ancre de fixation du cathéter", "1"],
+      ["Raccord cathéter-pompe", "1"],
+      ["Kit de remplissage de la pompe", "1"],
+      ["Médicament prescrit", "selon la prescription"],
+      ["Programmateur avec housse stérile", "1"],
+      ["Tunnellisateur", "1"],
+      ["Housse stérile d'amplificateur de brillance", "1"],
+      ["Écarteur autostatique et écarteurs à main", "1 et 2"],
+      ["Pince bipolaire et son câble", "1"],
+      ["Fil non résorbable (ancrage et fixation de la pompe)", "3"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Fil résorbable et fil à peau", "2 et 2"],
+      ["Pansements", "2"]
+    ]
+  },
+  "arthrodese-cervicale-anterieure": {
+    "prep": [
+      "Vérifier l'identité, le dossier, le niveau et le côté de l'abord, afficher l'imagerie",
+      "Vérifier l'ancillaire et les implants commandés : cages, plaque, vis, substitut osseux",
+      "Préparer le billot sous les épaules, le rond de tête et les bandes adhésives pour abaisser les épaules",
+      "Installer l'amplificateur de brillance de profil, tabliers plombés et dosimètres",
+      "Installer, équilibrer et housser le microscope",
+      "Tester le moteur avec fraise, la bipolaire et l'aspiration",
+      "Préparer l'aiguille ou le repère métallique pour le contrôle du niveau"
+    ],
+    "mat": [
+      ["Boîte de rachis cervical antérieur", "1"],
+      ["Écarteur autostatique cervical à valves", "1"],
+      ["Distracteur intersomatique avec broches", "1"],
+      ["Moteur avec fraises", "1"],
+      ["Pinces à disque, curettes et pinces emporte-pièce fines", "1 jeu"],
+      ["Ancillaire de la cage (râpes, cages d'essai, impacteur)", "1"],
+      ["Cages intersomatiques", "1 de chaque taille en salle"],
+      ["Plaque cervicale, vis, mèche et tournevis", "selon l'équipe"],
+      ["Substitut osseux", "1"],
+      ["Housses stériles de microscope et d'amplificateur de brillance", "1 de chaque"],
+      ["Pince bipolaire et son câble", "1"],
+      ["Tampons montés", "1 paquet"],
+      ["Cotonoïdes", "1 paquet"],
+      ["Hémostatiques résorbables et cire à os", "1 de chaque"],
+      ["Drain", "selon l'équipe"],
+      ["Fil résorbable et fil à peau", "2 et 1"]
+    ]
+  },
+  "corporectomie-cervicale": {
+    "prep": [
+      "Vérifier l'identité, le dossier, les niveaux et afficher l'imagerie",
+      "Vérifier les implants commandés : cage de corporectomie ou greffon, plaque, vis",
+      "En traumatologie, organiser la mobilisation en bloc et le retrait de la minerve avec le chirurgien",
+      "Préparer le billot sous les épaules et le site de prélèvement iliaque si un greffon est prévu",
+      "Installer l'amplificateur de brillance, tabliers plombés et dosimètres",
+      "Installer et housser le microscope ; laisser poser le monitorage si utilisé",
+      "Tester le moteur avec fraise, la bipolaire et l'aspiration",
+      "Préparer une cupule pour l'os retiré et un pot pour l'anatomopathologie",
+      "Prévoir le collier cervical selon la prescription"
+    ],
+    "mat": [
+      ["Boîte de rachis cervical antérieur", "1"],
+      ["Écarteur autostatique cervical à valves", "1"],
+      ["Distracteur à broches", "1"],
+      ["Moteur avec fraises", "1"],
+      ["Pince gouge, curettes et pinces emporte-pièce", "1 jeu"],
+      ["Mesureur et ancillaire de la cage", "1"],
+      ["Cage de corporectomie ou greffon", "1, tailles en salle"],
+      ["Plaque cervicale, vis, mèche et tournevis", "1 jeu"],
+      ["Substitut osseux", "1"],
+      ["Housses stériles de microscope et d'amplificateur de brillance", "1 de chaque"],
+      ["Pince bipolaire et son câble", "1"],
+      ["Cotonoïdes", "1 paquet de chaque taille"],
+      ["Hémostatiques résorbables", "2"],
+      ["Cire à os", "1"],
+      ["Drain avec flacon de recueil", "1"],
+      ["Fil résorbable et fil à peau", "2 et 1"]
+    ]
+  },
+  "laminectomie-cervicale-posterieure": {
+    "prep": [
+      "Vérifier l'identité, le dossier, les niveaux et afficher l'imagerie",
+      "Vérifier les implants commandés si une ostéosynthèse ou une laminoplastie est prévue",
+      "Préparer la têtière à pointes, les coussins thoraciques et iliaques et les bandes pour les épaules",
+      "Organiser le retournement en bloc et contrôler les yeux et les appuis",
+      "Installer l'amplificateur de brillance, tabliers plombés et dosimètres",
+      "Laisser poser le monitorage neurophysiologique si l'équipe l'utilise",
+      "Tester le moteur avec fraise, le bistouri électrique, la bipolaire et l'aspiration"
+    ],
+    "mat": [
+      ["Boîte de rachis postérieur", "1"],
+      ["Moteur avec fraises", "1"],
+      ["Pinces emporte-pièce fines et pince gouge", "1 jeu"],
+      ["Écarteurs autostatiques", "2"],
+      ["Bistouri électrique et pince bipolaire", "1 de chaque"],
+      ["Pince repère", "1"],
+      ["Housse stérile d'amplificateur de brillance", "1"],
+      ["Ancillaire et implants (vis, tiges ou mini-plaques)", "selon l'équipe"],
+      ["Cire à os", "2"],
+      ["Cotonoïdes", "1 paquet de chaque taille"],
+      ["Hémostatiques résorbables", "2"],
+      ["Fil fin dural et substitut dural", "1 de chaque en salle"],
+      ["Drain avec flacon de recueil", "1"],
+      ["Compresses radio-opaques", "3 paquets de 10"],
+      ["Fil résorbable fort et fil à peau", "3 et 1"]
+    ]
+  },
+  "canal-lombaire-etroit": {
+    "prep": [
+      "Vérifier l'identité, le dossier, les niveaux et afficher l'imagerie",
+      "Préparer le cadre ou les coussins de décubitus ventral, abdomen libre",
+      "Contrôler les yeux, le visage et les appuis après le retournement",
+      "Installer l'amplificateur de brillance pour le repérage, tabliers plombés",
+      "Préparer les loupes ou installer et housser le microscope",
+      "Tester le moteur avec fraise, le bistouri électrique, la bipolaire et l'aspiration",
+      "Garder fil fin, colle et substitut dural disponibles en cas de brèche"
+    ],
+    "mat": [
+      ["Boîte de rachis lombaire", "1"],
+      ["Pinces emporte-pièce de plusieurs tailles", "1 jeu"],
+      ["Pince gouge et pince coupante", "1 de chaque"],
+      ["Moteur avec fraise", "selon l'équipe"],
+      ["Écarteurs autostatiques", "2"],
+      ["Écarteur à racine, crochet et palpateur", "1 jeu"],
+      ["Bistouri électrique et pince bipolaire", "1 de chaque"],
+      ["Aiguille repère", "1"],
+      ["Housse stérile d'amplificateur de brillance", "1"],
+      ["Cire à os", "1"],
+      ["Cotonoïdes", "1 paquet de chaque taille"],
+      ["Hémostatiques résorbables", "2"],
+      ["Fil fin dural, colle et substitut dural", "1 de chaque en salle"],
+      ["Compresses radio-opaques", "3 paquets de 10"],
+      ["Drain", "selon l'équipe"],
+      ["Fil résorbable fort et fil à peau ou agrafeuse", "3 et 1"]
+    ]
+  },
+  "arthrodese-lombaire-posterieure": {
+    "prep": [
+      "Vérifier l'identité, le dossier, les niveaux et afficher l'imagerie",
+      "Vérifier avant l'induction l'ancillaire et les implants complets : vis, tiges, bouchons, cages",
+      "Préparer la table radiotransparente et le cadre ou les coussins, hanches en extension",
+      "Contrôler les yeux, le visage et les appuis après le retournement",
+      "Installer l'amplificateur de brillance ou la navigation, tabliers plombés et dosimètres",
+      "Tester le moteur, le bistouri électrique, la bipolaire et l'aspiration",
+      "Préparer le récupérateur de sang si l'équipe l'utilise",
+      "Préparer une cupule pour l'os de greffe et la feuille de traçabilité des implants"
+    ],
+    "mat": [
+      ["Boîte de rachis lombaire", "1"],
+      ["Ancillaire de vis pédiculaires (pointe carrée, sonde, palpateur, tarauds, tournevis)", "1"],
+      ["Vis pédiculaires", "2 par vertèbre, toutes tailles en salle"],
+      ["Tiges", "2"],
+      ["Bouchons ou écrous", "1 par vis"],
+      ["Cintreuse, pinces de compression et clé dynamométrique", "1 jeu"],
+      ["Ancillaire de cage (râpes, distracteurs, cages d'essai, impacteur)", "1"],
+      ["Cage intersomatique", "1 ou 2 selon la technique"],
+      ["Substitut osseux", "selon l'équipe"],
+      ["Moteur avec fraise", "1"],
+      ["Ostéotomes, marteau, pince gouge et pinces emporte-pièce", "1 jeu"],
+      ["Housse stérile d'amplificateur de brillance", "1"],
+      ["Cotonoïdes et hémostatiques résorbables", "1 paquet de chaque taille, 2"],
+      ["Compresses radio-opaques", "4 paquets de 10"],
+      ["Drain avec flacon de recueil", "1"],
+      ["Fil résorbable fort et fil à peau ou agrafeuse", "4 et 1"]
+    ]
+  },
+  "arthrodese-lombaire-anterieure": {
+    "prep": [
+      "Vérifier l'identité, le dossier, le niveau et afficher l'imagerie",
+      "Vérifier l'ancillaire et les implants commandés : cages antérieures, vis ou plaque",
+      "Mettre en salle la boîte de chirurgie vasculaire et les fils vasculaires",
+      "S'assurer de la présence du chirurgien d'abord et de la disponibilité du sang",
+      "Préparer la table radiotransparente et le billot lombaire éventuel",
+      "Installer l'amplificateur de brillance face et profil, tabliers plombés",
+      "Monter le cadre de l'écarteur autostatique et tester les deux aspirations",
+      "Préparer de grandes compresses marquées et ouvrir la feuille de compte"
+    ],
+    "mat": [
+      ["Boîte de laparotomie ou d'abord rétropéritonéal", "1"],
+      ["Boîte de chirurgie vasculaire", "1 en salle"],
+      ["Écarteur autostatique sur cadre avec valves", "1"],
+      ["Broches ou valves d'écartement des vaisseaux", "1 jeu"],
+      ["Instruments longs de discectomie (bistouri à manche long, pinces à disque, curettes)", "1 jeu"],
+      ["Ancillaire de cage antérieure (râpes, distracteurs, cages d'essai, impacteur)", "1"],
+      ["Cage antérieure", "1, toutes tailles en salle"],
+      ["Vis ou plaque de la cage", "selon l'implant"],
+      ["Substitut osseux", "1"],
+      ["Clips vasculaires et ligatures", "1 chargeur, 1 jeu de ligatures"],
+      ["Fils vasculaires", "2 en salle"],
+      ["Tuyau et canule d'aspiration", "2"],
+      ["Tampons montés", "1 paquet"],
+      ["Grandes compresses marquées", "2 paquets de 5"],
+      ["Housse stérile d'amplificateur de brillance", "1"],
+      ["Fil résorbable fort et fil à peau", "3 et 1"]
+    ]
+  },
+  "osteosynthese-rachis-thoraco-lombaire": {
+    "prep": [
+      "Vérifier l'identité, le dossier, le niveau fracturé et les niveaux à instrumenter",
+      "Vérifier l'ancillaire et les implants : voie ouverte ou percutanée, vis, tiges, bouchons",
+      "Organiser le retournement en bloc à plusieurs, coordonné par le chirurgien et l'anesthésiste",
+      "Préparer la table radiotransparente et le cadre ou les coussins, abdomen libre",
+      "Tenir compte des lésions associées pour les appuis",
+      "Installer l'amplificateur de brillance face et profil, tabliers plombés et dosimètres",
+      "Tester le moteur, le bistouri électrique, la bipolaire et l'aspiration",
+      "Préparer le compte des broches guides pour la voie percutanée"
+    ],
+    "mat": [
+      ["Boîte de rachis", "1"],
+      ["Ancillaire de vis pédiculaires, ouvert ou percutané", "1"],
+      ["Trocarts de visée et broches guides", "1 par pédicule"],
+      ["Vis pédiculaires", "2 par vertèbre, toutes tailles en salle"],
+      ["Prolongateurs de vis (voie percutanée)", "1 par vis"],
+      ["Tiges", "2"],
+      ["Bouchons", "1 par vis"],
+      ["Cintreuse, porte-tige, pinces de distraction et de compression, clé dynamométrique", "1 jeu"],
+      ["Marteau", "1"],
+      ["Pince gouge, pinces emporte-pièce et moteur avec fraise", "1 jeu en salle"],
+      ["Housse stérile d'amplificateur de brillance", "1"],
+      ["Bistouri électrique et pince bipolaire", "1 de chaque"],
+      ["Cotonoïdes et hémostatiques résorbables", "1 paquet, 2"],
+      ["Compresses radio-opaques", "3 paquets de 10"],
+      ["Drain (voie ouverte)", "1"],
+      ["Fil résorbable et fil à peau ou agrafeuse", "3 et 1"]
+    ]
+  },
+  "cimentoplastie-vertebrale": {
+    "prep": [
+      "Vérifier l'identité, le dossier, le niveau et afficher l'imagerie",
+      "Vérifier le kit de ciment et sa conservation selon la notice",
+      "Préparer les coussins de décubitus ventral, installation douce du patient ostéoporotique",
+      "Installer un ou deux amplificateurs de brillance face et profil",
+      "Distribuer tabliers, protège-thyroïde et dosimètres",
+      "Vérifier trocarts, ballonnets et seringue à manomètre pour la cyphoplastie",
+      "Préparer le pot d'anatomopathologie si une biopsie est prévue",
+      "Prévoir le chronométrage du mélange du ciment"
+    ],
+    "mat": [
+      ["Petite boîte de chirurgie percutanée", "1"],
+      ["Trocarts transpédiculaires", "2 par vertèbre"],
+      ["Marteau", "1"],
+      ["Trocart à biopsie osseuse", "1 en salle"],
+      ["Mèche manuelle", "1"],
+      ["Ballonnets de cyphoplastie", "2 par vertèbre"],
+      ["Seringue à manomètre", "2"],
+      ["Produit de contraste", "selon le protocole"],
+      ["Kit de mélange et ciment acrylique", "1 par vertèbre"],
+      ["Canules de remplissage et poussoir", "1 jeu"],
+      ["Housse stérile d'amplificateur de brillance", "1 par amplificateur"],
+      ["Repère métallique et crayon dermographique", "1 de chaque"],
+      ["Lame de bistouri fine", "1"],
+      ["Compresses radio-opaques", "1 paquet de 10"],
+      ["Fil à peau ou bandelettes adhésives", "1"],
+      ["Pansements", "2 par vertèbre"]
+    ]
+  },
+  "tumeur-intradurale-rachidienne": {
+    "prep": [
+      "Vérifier l'identité, le dossier, le niveau et afficher l'imagerie",
+      "Laisser poser les électrodes de monitorage avant le drapage si l'équipe l'utilise",
+      "Préparer le cadre ou les coussins, et la têtière à pointes pour les niveaux hauts",
+      "Installer l'amplificateur de brillance pour le repérage, tabliers plombés",
+      "Installer, équilibrer et housser le microscope",
+      "Tester l'aspirateur ultrasonique, le moteur, la bipolaire fine et les aspirations fines",
+      "Vérifier le substitut dural et la colle en salle",
+      "Prévenir l'anatomopathologie et préparer les pots"
+    ],
+    "mat": [
+      ["Boîte de rachis postérieur", "1"],
+      ["Boîte de microchirurgie", "1"],
+      ["Moteur avec fraise ou craniotome fin", "1"],
+      ["Pince gouge et pinces emporte-pièce", "1 jeu"],
+      ["Housses stériles de microscope et d'amplificateur de brillance", "1 de chaque"],
+      ["Pièce à main et tubulures de l'aspirateur ultrasonique", "1"],
+      ["Bistouri électrique et pinces bipolaires (standard et fine)", "1 et 2"],
+      ["Écarteurs autostatiques", "2"],
+      ["Canules d'aspiration fines", "2"],
+      ["Cire à os", "1"],
+      ["Cotonoïdes de petite taille", "2 paquets"],
+      ["Hémostatiques résorbables", "2"],
+      ["Fils de suspension et fil fin dural", "2 à 3 de chaque"],
+      ["Substitut dural et colle", "selon l'équipe"],
+      ["Pots de prélèvement", "2"],
+      ["Fil résorbable fort et fil à peau", "3 et 1"]
+    ]
+  },
+  "canal-carpien": {
+    "prep": [
+      "Vérifier l'identité, le dossier et le côté à opérer",
+      "Installer la table à bras, épaule en abduction à moins de 90 degrés",
+      "Poser le garrot pneumatique sur une protection et tester le générateur",
+      "Tester la bipolaire fine",
+      "Préparer la colonne d'endoscopie et la lame endoscopique si technique endoscopique",
+      "Prévoir le relevé des heures de gonflage et de dégonflage du garrot"
+    ],
+    "mat": [
+      ["Boîte de chirurgie de la main", "1"],
+      ["Garrot pneumatique avec protection", "1"],
+      ["Bande de vidange", "selon l'équipe"],
+      ["Pince bipolaire fine et son câble", "1"],
+      ["Lames de bistouri (peau et lame fine)", "1 de chaque"],
+      ["Crochets ou petits écarteurs", "2"],
+      ["Sonde cannelée ou spatule de protection", "1"],
+      ["Optique et lame endoscopique", "selon l'équipe"],
+      ["Champ de membre supérieur", "1"],
+      ["Compresses radio-opaques", "1 paquet de 10"],
+      ["Fil à peau fin", "1"],
+      ["Pansement et bande", "1 de chaque"]
+    ]
+  },
+  "neurolyse-nerf-ulnaire-coude": {
+    "prep": [
+      "Vérifier l'identité, le dossier et le côté à opérer",
+      "Installer la table à bras et le coussin sous le coude fléchi, épaule en rotation externe",
+      "Poser le garrot pneumatique haut situé sur une protection et tester le générateur",
+      "Tester la bipolaire fine",
+      "Préparer les lacs souples et les inscrire au compte",
+      "Prévoir le relevé des heures de gonflage et de dégonflage du garrot"
+    ],
+    "mat": [
+      ["Boîte de chirurgie de la main", "1"],
+      ["Garrot pneumatique avec protection", "1"],
+      ["Bande de vidange", "selon l'équipe"],
+      ["Pince bipolaire fine et son câble", "1"],
+      ["Lames de bistouri (peau et lame fine)", "1 de chaque"],
+      ["Crochets et petits écarteurs", "2 de chaque"],
+      ["Lacs souples", "1 à 2"],
+      ["Champ de membre supérieur", "1"],
+      ["Compresses radio-opaques", "1 paquet de 10"],
+      ["Fil résorbable", "2"],
+      ["Fil à peau", "1"],
+      ["Drain", "selon l'équipe"],
+      ["Pansement et bande", "1 de chaque"]
+    ]
+  }
+}

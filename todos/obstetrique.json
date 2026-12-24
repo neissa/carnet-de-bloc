@@ -1,0 +1,461 @@
+{
+  "cesarienne-urgence": {
+    "prep": [
+      "Faire préciser le code couleur, noter l'heure de décision et l'heure d'entrée en salle",
+      "Ouvrir la boîte de césarienne en priorité et mettre l'aspiration en marche",
+      "Vérifier la table de réanimation néonatale et que le pédiatre est prévenu",
+      "Incliner la table sur la gauche et installer les appuis-bras",
+      "Poser la plaque de bistouri électrique, poser ou vérifier la sonde vésicale",
+      "Faire le comptage initial des compresses et champs abdominaux, à voix haute si besoin",
+      "Préparer les seringues pour les gaz du sang au cordon et le champ pour l'enfant"
+    ],
+    "mat": [
+      ["Boîte de césarienne", "1"],
+      ["Set de champs de césarienne avec poche de recueil", "1"],
+      ["Lame de bistouri froid", "2"],
+      ["Manche de bistouri électrique et plaque", "1"],
+      ["Tuyau et canule d'aspiration", "1"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Champs abdominaux radio-opaques", "1 paquet de 5"],
+      ["Champ stérile pour l'enfant", "1"],
+      ["Seringues pour gaz du sang au cordon", "2"],
+      ["Cupule", "1"],
+      ["Fil résorbable pour l'hystérorraphie", "2"],
+      ["Fil résorbable pour l'aponévrose", "1"],
+      ["Fil ou agrafeuse cutanée", "1"],
+      ["Récipient pour le placenta", "1"],
+      ["Pansement", "1"]
+    ]
+  },
+  "cesarienne-iterative": {
+    "prep": [
+      "Vérifier au dossier la localisation du placenta et les césariennes antérieures",
+      "Vérifier la disponibilité des produits sanguins si un risque hémorragique est annoncé",
+      "Compléter la boîte de césarienne par des ciseaux de dissection et des écarteurs profonds",
+      "S'assurer que la boîte d'hystérectomie d'hémostase est en salle ou à proximité",
+      "Incliner la table sur la gauche et poser la plaque de bistouri électrique",
+      "Vérifier que la sonde vésicale est en place et perméable",
+      "Vérifier la table de réanimation néonatale",
+      "Faire le comptage initial des compresses et champs abdominaux"
+    ],
+    "mat": [
+      ["Boîte de césarienne", "1"],
+      ["Ciseaux de Metzenbaum", "1"],
+      ["Valves ou écarteurs profonds", "1 jeu"],
+      ["Boîte d'hystérectomie d'hémostase", "1 disponible, non ouverte"],
+      ["Lame de bistouri froid", "2"],
+      ["Manche de bistouri électrique et plaque", "1"],
+      ["Tuyau et canule d'aspiration", "1"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Champs abdominaux radio-opaques", "2 paquets de 5"],
+      ["Tampons montés", "1 paquet"],
+      ["Champ stérile pour l'enfant", "1"],
+      ["Cupule (placenta, cicatrice excisée)", "2"],
+      ["Fil résorbable pour l'hystérorraphie", "2"],
+      ["Fil résorbable pour l'aponévrose", "1"],
+      ["Fil ou agrafeuse cutanée, pansement", "1"],
+      ["Drain", "selon l'équipe"]
+    ]
+  },
+  "cesarienne-placenta-accreta": {
+    "prep": [
+      "Faire préciser la stratégie prévue (hystérectomie ou conservation) et les intervenants à appeler",
+      "Vérifier que les produits sanguins sont disponibles et contrôlés avant l'incision",
+      "Préparer le récupérateur de sang selon le protocole et monter deux aspirations",
+      "Installer les jambières, renforcer la protection des appuis, mettre en route le réchauffement",
+      "Ouvrir la boîte de césarienne et la boîte d'hystérectomie, matériel vasculaire et urologique en salle",
+      "Préparer le matériel de pose des sondes urétérales si l'équipe le prévoit",
+      "Glisser le sac de recueil gradué sous les fesses",
+      "Vérifier la table de réanimation néonatale",
+      "Faire un comptage initial rigoureux des compresses et des champs"
+    ],
+    "mat": [
+      ["Boîte de césarienne", "1"],
+      ["Boîte d'hystérectomie", "1"],
+      ["Écarteur autostatique", "1"],
+      ["Clamps vasculaires", "1 jeu"],
+      ["Compresses radio-opaques", "4 paquets de 10"],
+      ["Champs abdominaux radio-opaques", "4 paquets de 5"],
+      ["Champs de bordure", "2"],
+      ["Tuyau et canule d'aspiration", "2"],
+      ["Manche de bistouri électrique et plaque", "1"],
+      ["Champ stérile pour l'enfant", "1"],
+      ["Ligatures résorbables", "selon l'équipe"],
+      ["Fil résorbable de gros calibre", "4"],
+      ["Sondes urétérales", "2, selon l'équipe"],
+      ["Seringue et colorant, ou cystoscope", "selon l'équipe"],
+      ["Drain", "1, selon l'équipe"],
+      ["Fil ou agrafeuse cutanée, pansement", "1"]
+    ]
+  },
+  "cerclage-col": {
+    "prep": [
+      "Vérifier le terme et le contrôle de la vitalité fœtale avant le geste, selon le protocole",
+      "Faire préciser le fil ou la bandelette prévu par l'opérateur",
+      "Régler les jambières sans compression du creux poplité ni de la tête du péroné",
+      "Centrer l'éclairage sur le périnée, prévoir le tabouret de l'opérateur",
+      "Préparer un antiseptique adapté à la grossesse, selon le protocole",
+      "Faire le comptage initial des compresses vaginales",
+      "Préparer l'étiquette de traçabilité du fil ou de la bandelette"
+    ],
+    "mat": [
+      ["Boîte de voie basse", "1"],
+      ["Valves vaginales", "2"],
+      ["Pinces en cœur", "3"],
+      ["Porte-aiguille long", "1"],
+      ["Pince à disséquer longue", "1"],
+      ["Ciseaux longs", "1"],
+      ["Bandelette ou fil non résorbable de cerclage", "1, plus 1 en réserve"],
+      ["Compresses vaginales radio-opaques", "1 paquet de 10"],
+      ["Tampons montés", "1 paquet"],
+      ["Cupule pour l'antiseptique", "1"],
+      ["Set de champs pour voie basse", "1"],
+      ["Sonde vésicale évacuatrice", "selon le protocole"],
+      ["Garniture", "1"]
+    ]
+  },
+  "cerclage-cervico-isthmique": {
+    "prep": [
+      "Faire préciser la voie d'abord (laparotomie ou cœlioscopie), si la patiente est enceinte et le terme",
+      "Vérifier le contrôle de la vitalité fœtale selon le protocole si la patiente est enceinte",
+      "Préparer la table selon la voie : épaulières ou matelas antidérapant si Trendelenburg",
+      "Tester la colonne de cœlioscopie et l'insufflateur si cette voie est retenue",
+      "Poser la sonde vésicale ; ne pas préparer de manipulateur utérin si la patiente est enceinte",
+      "Vérifier que la bandelette de cerclage est en salle",
+      "Tenir prêts l'aspiration, les clips et les ligatures pour le temps des pédicules utérins",
+      "Faire le comptage initial"
+    ],
+    "mat": [
+      ["Boîte de laparotomie gynécologique ou instruments de cœlioscopie", "1"],
+      ["Écarteur autostatique (laparotomie)", "1"],
+      ["Trocarts et optique (cœlioscopie)", "selon l'équipe"],
+      ["Bandelette non résorbable de cerclage", "1"],
+      ["Dissecteur", "1"],
+      ["Passe-fil", "1"],
+      ["Clips hémostatiques", "1 pince chargée"],
+      ["Ligatures résorbables", "2"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Champs abdominaux radio-opaques (laparotomie)", "1 paquet de 5"],
+      ["Tampons montés", "1 paquet"],
+      ["Tuyau et canule d'aspiration", "1"],
+      ["Manche de bistouri électrique et plaque", "1"],
+      ["Sonde vésicale avec poche", "1"],
+      ["Fil résorbable (péritoine, aponévrose)", "2"],
+      ["Fil ou agrafeuse cutanée, pansement", "1"]
+    ]
+  },
+  "revision-uterine": {
+    "prep": [
+      "Noter l'heure du diagnostic d'hémorragie et l'heure du geste",
+      "S'assurer que l'anesthésie est présente pour l'analgésie du geste",
+      "Installer en position gynécologique, jambières sans compression du creux poplité",
+      "Glisser le sac de recueil gradué sous les fesses et vérifier qu'il est lisible",
+      "Rapprocher le chariot d'hémorragie du post-partum",
+      "Dégager l'abdomen pour la main qui abaisse le fond utérin",
+      "Préparer le plateau pour l'examen du placenta",
+      "Tenir les valves prêtes pour un examen de la filière si le saignement persiste"
+    ],
+    "mat": [
+      ["Casaque stérile", "1"],
+      ["Gants longs de révision utérine", "2 paires"],
+      ["Set de champs stériles pour voie basse", "1"],
+      ["Antiseptique et cupule", "1"],
+      ["Sonde vésicale évacuatrice", "1"],
+      ["Sac de recueil gradué", "1"],
+      ["Plateau ou cupule pour le placenta", "1"],
+      ["Valves vaginales", "2"],
+      ["Pinces en cœur", "4"],
+      ["Compresses vaginales radio-opaques", "1 paquet de 10"],
+      ["Fil résorbable", "1 à disposition"],
+      ["Récipient pour le placenta (anatomopathologie)", "selon la prescription"],
+      ["Garniture", "1"]
+    ]
+  },
+  "tamponnement-intra-uterin": {
+    "prep": [
+      "S'assurer que la révision utérine et l'examen de la filière ont été faits",
+      "Lire la notice du ballonnet : liquide de remplissage et volume maximal",
+      "Vérifier l'intégrité du ballonnet avant la pose",
+      "Placer le chariot d'hémorragie du post-partum en salle, échographe selon l'équipe",
+      "Poser ou vérifier la sonde vésicale à demeure",
+      "Glisser le sac de recueil gradué sous les fesses",
+      "Préparer la feuille pour noter l'heure de pose et le volume injecté",
+      "Anticiper l'ouverture de la boîte de laparotomie en cas d'échec"
+    ],
+    "mat": [
+      ["Ballonnet de tamponnement intra-utérin", "1"],
+      ["Seringue de grand volume", "1"],
+      ["Sérum physiologique stérile", "selon la notice"],
+      ["Poche de recueil pour le drain du ballonnet", "1"],
+      ["Valves vaginales", "2"],
+      ["Pinces en cœur", "3"],
+      ["Gants longs stériles", "1 paire"],
+      ["Mèche ou compresses vaginales", "selon l'équipe"],
+      ["Sonde vésicale à demeure avec poche", "1"],
+      ["Sac de recueil gradué", "1"],
+      ["Set de champs stériles pour voie basse", "1"],
+      ["Antiseptique et cupule", "1"],
+      ["Protection stérile de sonde d'échographie", "selon l'équipe"],
+      ["Boîte de laparotomie", "1 disponible, non ouverte"]
+    ]
+  },
+  "ligatures-vasculaires-hpp": {
+    "prep": [
+      "Noter l'heure de décision ; faire préciser s'il s'agit d'une reprise de césarienne",
+      "Vérifier la disponibilité des produits sanguins avec l'anesthésie",
+      "Installer les jambières selon l'équipe, protéger les appuis, mettre en route le réchauffement",
+      "Glisser le sac de recueil gradué sous les fesses",
+      "Compléter la boîte par des valves profondes, un dissecteur et des fils de gros calibre",
+      "Mettre clamps et fils vasculaires à disposition, boîte d'hystérectomie en salle",
+      "Faire le comptage initial ou reprendre celui de la césarienne sans mélanger les lots",
+      "Préparer un relevé écrit des champs abdominaux utilisés"
+    ],
+    "mat": [
+      ["Boîte de césarienne ou de laparotomie", "1"],
+      ["Écarteur autostatique", "1"],
+      ["Valves profondes", "2"],
+      ["Dissecteur", "1"],
+      ["Lacs", "2"],
+      ["Fil résorbable de gros calibre sur grande aiguille", "4"],
+      ["Clamps vasculaires", "1 jeu à disposition"],
+      ["Fils vasculaires", "selon l'équipe"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Champs abdominaux radio-opaques", "3 paquets de 5"],
+      ["Tuyau et canule d'aspiration", "1"],
+      ["Boîte d'hystérectomie d'hémostase", "1 disponible, non ouverte"],
+      ["Drain", "selon l'équipe"],
+      ["Fil résorbable pour l'aponévrose", "1"],
+      ["Fil ou agrafeuse cutanée, pansement", "1"]
+    ]
+  },
+  "compression-uterine-b-lynch": {
+    "prep": [
+      "Noter l'heure ; faire préciser s'il s'agit d'une reprise de césarienne",
+      "Vérifier la disponibilité des produits sanguins avec l'anesthésie",
+      "Installer les jambières pour qu'un aide surveille le saignement vaginal",
+      "Glisser le sac de recueil gradué sous les fesses",
+      "Faire préciser la technique : bretelles sur aiguille courbe ou capitonnage sur aiguille droite",
+      "Préparer plusieurs fils résorbables identiques de gros calibre",
+      "S'assurer que la boîte d'hystérectomie est disponible",
+      "Faire le comptage initial ou poursuivre le comptage en cours"
+    ],
+    "mat": [
+      ["Boîte de césarienne ou de laparotomie", "1"],
+      ["Écarteur autostatique", "1"],
+      ["Lame de bistouri froid", "1"],
+      ["Pinces en cœur", "4"],
+      ["Fil résorbable de gros calibre sur grande aiguille courbe", "3"],
+      ["Aiguille droite pour capitonnage", "selon l'équipe"],
+      ["Fil résorbable pour l'hystérotomie", "2"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Champs abdominaux radio-opaques", "2 paquets de 5"],
+      ["Tuyau et canule d'aspiration", "1"],
+      ["Boîte d'hystérectomie d'hémostase", "1 disponible, non ouverte"],
+      ["Drain", "selon l'équipe"],
+      ["Fil résorbable pour l'aponévrose", "1"],
+      ["Fil ou agrafeuse cutanée, pansement", "1"]
+    ]
+  },
+  "hysterectomie-hemostase": {
+    "prep": [
+      "Noter l'heure de décision et appeler les renforts prévus par le protocole",
+      "Vérifier la disponibilité des produits sanguins avec l'anesthésie",
+      "Ouvrir la boîte d'hystérectomie par voie haute et monter deux aspirations",
+      "Installer les jambières selon l'équipe, protéger les appuis, réchauffer la patiente",
+      "Vérifier la sonde vésicale et glisser le sac de recueil gradué sous les fesses",
+      "Préparer ligatures et fils résorbables de gros calibre en nombre",
+      "Organiser un comptage en continu des champs abdominaux, noté par écrit",
+      "Préparer le récipient et le bon d'anatomopathologie pour l'utérus"
+    ],
+    "mat": [
+      ["Boîte d'hystérectomie par voie haute", "1"],
+      ["Écarteur autostatique", "1"],
+      ["Valves profondes", "2"],
+      ["Pinces de Jean-Louis Faure", "6"],
+      ["Tuyau et canule d'aspiration", "2"],
+      ["Manche de bistouri électrique et plaque", "1"],
+      ["Compresses radio-opaques", "4 paquets de 10"],
+      ["Champs abdominaux radio-opaques", "4 paquets de 5"],
+      ["Tampons montés", "1 paquet"],
+      ["Ligatures résorbables", "selon l'équipe"],
+      ["Fil résorbable de gros calibre serti", "6"],
+      ["Agents hémostatiques locaux", "selon l'équipe"],
+      ["Grand récipient pour la pièce", "1"],
+      ["Drain", "1, selon l'équipe"],
+      ["Fil résorbable pour l'aponévrose", "1"],
+      ["Fil ou agrafeuse cutanée, pansement", "1"]
+    ]
+  },
+  "rupture-uterine": {
+    "prep": [
+      "Noter l'heure de décision et l'heure d'entrée en salle",
+      "Ouvrir la boîte de césarienne en premier et monter deux aspirations",
+      "Vérifier la table de réanimation néonatale et l'appel du pédiatre si l'enfant est à naître",
+      "Incliner la table sur la gauche si l'enfant n'est pas né",
+      "Poser la plaque de bistouri électrique, poser ou vérifier la sonde vésicale",
+      "S'assurer que la boîte d'hystérectomie est disponible en salle",
+      "Vérifier la disponibilité des produits sanguins avec l'anesthésie",
+      "Faire le comptage initial, même dans l'urgence"
+    ],
+    "mat": [
+      ["Boîte de césarienne", "1"],
+      ["Boîte d'hystérectomie d'hémostase", "1 disponible, non ouverte"],
+      ["Valves", "2"],
+      ["Tuyau et canule d'aspiration", "2"],
+      ["Manche de bistouri électrique et plaque", "1"],
+      ["Compresses radio-opaques", "3 paquets de 10"],
+      ["Champs abdominaux radio-opaques", "3 paquets de 5"],
+      ["Champ stérile pour l'enfant", "1"],
+      ["Cupule", "1"],
+      ["Sérum tiède pour la toilette péritonéale", "selon l'équipe"],
+      ["Fil résorbable pour la suture utérine", "3"],
+      ["Fil résorbable fin (plaie vésicale)", "1 à disposition"],
+      ["Seringue et colorant pour test d'étanchéité", "selon l'équipe"],
+      ["Drain", "selon l'équipe"],
+      ["Fil résorbable pour l'aponévrose", "1"],
+      ["Fil ou agrafeuse cutanée, pansement", "1"]
+    ]
+  },
+  "geu-coelioscopie": {
+    "prep": [
+      "Vérifier le côté annoncé et l'état hémodynamique avec l'anesthésie",
+      "Tester la colonne de cœlioscopie, l'insufflateur et la source de lumière",
+      "Monter et tester l'aspiration-lavage de gros débit, sérum tiède prêt",
+      "Installer jambières basses, bras le long du corps, épaulières ou matelas antidérapant",
+      "Poser la sonde vésicale ; canulation utérine selon l'équipe",
+      "Vérifier l'intégrité des gaines isolantes des instruments",
+      "Mettre une boîte de laparotomie en salle si la patiente est instable",
+      "Faire le comptage initial des compresses et des aiguilles"
+    ],
+    "mat": [
+      ["Boîte de cœlioscopie gynécologique", "1"],
+      ["Optique, câble de lumière et tuyau d'insufflation", "1"],
+      ["Trocart optique", "1"],
+      ["Trocarts opérateurs", "2 ou 3"],
+      ["Lame de bistouri froid", "1"],
+      ["Pince bipolaire et câble", "1"],
+      ["Ciseaux et câble monopolaire", "1"],
+      ["Pinces atraumatiques fenêtrées", "2"],
+      ["Canule et tubulure d'aspiration-lavage", "1"],
+      ["Poches de sérum tiède", "selon l'équipe"],
+      ["Sac d'extraction", "1"],
+      ["Sonde vésicale", "1"],
+      ["Compresses radio-opaques", "1 paquet de 10"],
+      ["Fil résorbable pour l'aponévrose", "1"],
+      ["Fil ou colle cutanée, pansements", "1"],
+      ["Pot pour anatomopathologie", "1"]
+    ]
+  },
+  "aspiration-endo-uterine": {
+    "prep": [
+      "Vérifier l'identité, l'indication et le terme",
+      "Vérifier si une préparation du col a été faite et si un prélèvement est prévu",
+      "Monter et tester le système d'aspiration avec son bocal avant l'installation",
+      "Installer en position gynécologique, jambières sans compression",
+      "Centrer l'éclairage sur le périnée, échographe disponible selon l'équipe",
+      "Sortir des canules de plusieurs diamètres adaptés au terme",
+      "Faire le comptage initial des compresses",
+      "Préparer le pot et la procédure de l'établissement pour le produit d'aspiration"
+    ],
+    "mat": [
+      ["Boîte de curetage", "1"],
+      ["Spéculum ou valves vaginales", "1"],
+      ["Pince de Pozzi", "1"],
+      ["Bougies de Hegar", "1 jeu"],
+      ["Canules d'aspiration", "1 de chaque diamètre en salle"],
+      ["Tuyau d'aspiration stérile", "1"],
+      ["Bocal de recueil", "1"],
+      ["Curette mousse", "selon l'équipe"],
+      ["Protection stérile de sonde d'échographie", "selon l'équipe"],
+      ["Tampons montés", "1 paquet"],
+      ["Compresses vaginales radio-opaques", "1 paquet de 10"],
+      ["Antiseptique et cupule", "1"],
+      ["Pot de prélèvement", "1"],
+      ["Garniture", "1"]
+    ]
+  },
+  "curetage-retention-post-partum": {
+    "prep": [
+      "Vérifier le délai depuis l'accouchement et la prescription d'antibioprophylaxie",
+      "Installer l'échographe en salle, écran visible par l'opérateur",
+      "Monter et tester le système d'aspiration",
+      "Installer en position gynécologique, bras accessibles pour l'anesthésie",
+      "Glisser le sac de recueil gradué sous les fesses si le saignement est actif",
+      "Préparer une grande curette mousse et des canules de gros diamètre",
+      "Faire le comptage initial des compresses",
+      "Préparer le pot d'anatomopathologie et l'écouvillon selon la prescription"
+    ],
+    "mat": [
+      ["Boîte de curetage", "1"],
+      ["Valves vaginales", "2"],
+      ["Pinces en cœur", "2"],
+      ["Bougies de Hegar", "1 jeu"],
+      ["Grande curette mousse", "1"],
+      ["Canules d'aspiration de gros diamètre", "1 de chaque diamètre en salle"],
+      ["Tuyau d'aspiration stérile et bocal", "1"],
+      ["Pince à faux germes", "selon l'équipe"],
+      ["Gel et protection pour la sonde d'échographie", "1"],
+      ["Tampons montés", "1 paquet"],
+      ["Compresses vaginales radio-opaques", "1 paquet de 10"],
+      ["Sac de recueil gradué", "1 si saignement actif"],
+      ["Pot de prélèvement", "1"],
+      ["Écouvillon bactériologique", "selon la prescription"]
+    ]
+  },
+  "suture-perinee-complet": {
+    "prep": [
+      "S'assurer avec l'anesthésie que l'analgésie est efficace",
+      "Installer en position gynécologique, fesses dépassant légèrement le bord de la table",
+      "Centrer un bon éclairage sur le périnée, prévoir le tabouret de l'opérateur et un aide",
+      "Refaire la désinfection périnéale et le drapage stérile",
+      "Préparer le sondage vésical selon le protocole",
+      "Faire le comptage initial ; noter le tampon vaginal à fil repère s'il est posé",
+      "Prévoir gants et instruments de rechange après le temps anal"
+    ],
+    "mat": [
+      ["Boîte de suture périnéale", "1"],
+      ["Valves vaginales", "2"],
+      ["Pinces d'Allis", "4"],
+      ["Porte-aiguille fin et pince à disséquer fine", "1"],
+      ["Tampon vaginal avec fil repère", "1"],
+      ["Compresses vaginales radio-opaques", "2 paquets de 10"],
+      ["Fil résorbable fin (muqueuse anale)", "1"],
+      ["Fil résorbable à résorption lente (sphincter)", "2"],
+      ["Fil résorbable (muscles, vagin)", "2"],
+      ["Fil résorbable fin (peau)", "1"],
+      ["Gants stériles de rechange", "3 paires"],
+      ["Lubrifiant", "1"],
+      ["Sonde vésicale", "selon le protocole"],
+      ["Set de champs stériles pour voie basse", "1"]
+    ]
+  },
+  "dechirure-cervico-vaginale-thrombus": {
+    "prep": [
+      "Noter l'heure de début de l'hémorragie et l'heure du geste",
+      "S'assurer avec l'anesthésie d'une analgésie efficace pour l'exposition",
+      "Installer en position gynécologique, sac de recueil gradué sous les fesses",
+      "Régler un éclairage puissant et orientable, prévoir un ou deux aides pour les valves",
+      "Rapprocher le chariot d'hémorragie du post-partum",
+      "Sortir des valves de plusieurs tailles et au moins quatre pinces en cœur",
+      "Faire le comptage initial des compresses",
+      "Préparer la traçabilité d'une mèche laissée en place et anticiper un transfert en embolisation"
+    ],
+    "mat": [
+      ["Boîte de voie basse", "1"],
+      ["Valves vaginales", "1 de chaque taille"],
+      ["Pinces en cœur", "4"],
+      ["Porte-aiguille long", "1"],
+      ["Pince à disséquer longue et ciseaux longs", "1"],
+      ["Pinces hémostatiques", "4"],
+      ["Lame de bistouri froid", "1"],
+      ["Tuyau et canule d'aspiration", "1"],
+      ["Cupule pour les caillots", "1"],
+      ["Fil résorbable", "4"],
+      ["Tampons montés", "1 paquet"],
+      ["Compresses vaginales radio-opaques", "2 paquets de 10"],
+      ["Mèche vaginale", "1, selon l'équipe"],
+      ["Sonde vésicale à demeure avec poche", "1"],
+      ["Sac de recueil gradué", "1"]
+    ]
+  }
+}

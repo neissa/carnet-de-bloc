@@ -1,0 +1,665 @@
+{
+  "pontage-coronarien-coeur-battant": {
+    "prep": [
+      "Vérifier l'identité, le dossier, le consentement et les greffons prévus (mammaire, saphène, radiale)",
+      "Coller les plaques de défibrillation externes avant le champage",
+      "Mettre en route le réchauffement actif : matelas, air pulsé, solutés tièdes",
+      "Vérifier la scie sternale et sa batterie avant l'incision",
+      "Confirmer la présence du perfusionniste, du circuit et des canules de CEC en salle pour une conversion",
+      "Vérifier le stabilisateur, le positionneur apical et la source de vide",
+      "Préparer les shunts intracoronaires de plusieurs tailles et le souffleur à gaz humidifié",
+      "Préparer deux tables et deux comptages si un prélèvement veineux est prévu",
+      "Tester le débitmètre et sa sonde stérile"
+    ],
+    "mat": [
+      ["Boîte de chirurgie cardiaque", "1"],
+      ["Boîte de pontage coronarien (instruments fins)", "1"],
+      ["Scie sternale avec lame", "1"],
+      ["Écarteur sternal et écarteur à mammaire", "1 de chaque"],
+      ["Boîte de prélèvement de greffon", "1"],
+      ["Stabilisateur de paroi et positionneur apical à succion", "1 de chaque"],
+      ["Shunts intracoronaires", "1 de chaque taille en salle"],
+      ["Lacs siliconés", "2 à 4"],
+      ["Souffleur à gaz humidifié", "1"],
+      ["Fil monofilament 7/0 ou 8/0", "1 par anastomose distale"],
+      ["Fil monofilament 6/0", "1 par anastomose proximale"],
+      ["Punch aortique", "1"],
+      ["Clips fins", "2 chargeurs"],
+      ["Sonde de débitmétrie stérile", "1"],
+      ["Drains thoraciques avec bocal et électrodes épicardiques", "2 à 3 drains, 2 électrodes"],
+      ["Fils d'acier", "6 à 8"]
+    ]
+  },
+  "remplacement-valvulaire-aortique": {
+    "prep": [
+      "Vérifier l'identité, le dossier, le consentement et le type de prothèse prévu (biologique ou mécanique)",
+      "Tester la scie sternale avant l'incision",
+      "Vérifier le défibrillateur et les palettes internes stériles",
+      "Se coordonner avec le perfusionniste : côté de la machine, tailles des canules, fixation des lignes au champ",
+      "Mettre en salle les prothèses de toutes les tailles, sans les ouvrir avant la mesure",
+      "Vérifier que le jeu de calibreurs correspond au modèle de prothèse",
+      "Prévoir le sérum de rinçage de la bioprothèse selon la notice",
+      "Préparer le pot ou le flacon pour la valve selon la prescription et les étiquettes de traçabilité"
+    ],
+    "mat": [
+      ["Boîte de chirurgie cardiaque", "1"],
+      ["Boîte valvulaire avec rongeur à calcaire", "1"],
+      ["Scie sternale avec lame", "1"],
+      ["Écarteur sternal", "1"],
+      ["Canule aortique et canule veineuse atrio-cave", "1 de chaque"],
+      ["Canule de cardioplégie et canule de décharge gauche", "1 de chaque"],
+      ["Canules de cardioplégie ostiale", "selon l'équipe"],
+      ["Bourses monofilament avec tirettes", "4 à 5"],
+      ["Jeu de calibreurs du modèle de prothèse", "1"],
+      ["Prothèse valvulaire aortique", "1 de chaque taille en salle"],
+      ["Fils tressés 2/0 avec ou sans attelles", "12 à 20"],
+      ["Guide-fils", "1"],
+      ["Fil monofilament 4/0", "2"],
+      ["Palettes de défibrillation internes", "1 paire"],
+      ["Drains avec bocal et électrodes épicardiques", "2 drains, 2 électrodes"],
+      ["Fils d'acier", "6 à 8"]
+    ]
+  },
+  "remplacement-valvulaire-mitral": {
+    "prep": [
+      "Vérifier l'identité, le dossier, le consentement et le type de prothèse prévu",
+      "Tester la scie sternale avant l'incision",
+      "Vérifier le défibrillateur et les palettes internes stériles",
+      "Confirmer avec le perfusionniste la double canulation veineuse et les tailles des canules",
+      "Vérifier l'écarteur atrial et son système de fixation",
+      "Mettre en salle les prothèses mitrales de toutes les tailles, non ouvertes avant la mesure",
+      "Vérifier que les calibreurs correspondent au modèle choisi",
+      "Préparer le pot pour la pièce et la traçabilité de la prothèse"
+    ],
+    "mat": [
+      ["Boîte de chirurgie cardiaque", "1"],
+      ["Boîte valvulaire", "1"],
+      ["Scie sternale avec lame", "1"],
+      ["Écarteur sternal et écarteur atrial autostatique", "1 de chaque"],
+      ["Canule aortique", "1"],
+      ["Canules veineuses", "2"],
+      ["Lacs caves avec tirettes", "2"],
+      ["Canule de cardioplégie", "1"],
+      ["Bourses monofilament avec tirettes", "4 à 5"],
+      ["Jeu de calibreurs du modèle choisi", "1"],
+      ["Prothèse valvulaire mitrale", "1 de chaque taille en salle"],
+      ["Fils tressés 2/0 avec attelles", "12 à 20"],
+      ["Guide-fils", "1"],
+      ["Fil monofilament 3/0 ou 4/0", "2"],
+      ["Palettes internes et électrodes épicardiques", "1 paire, 2 électrodes"],
+      ["Drains avec bocal et fils d'acier", "2 drains, 6 à 8 fils"]
+    ]
+  },
+  "plastie-mitrale": {
+    "prep": [
+      "Vérifier l'identité, le dossier et le consentement",
+      "Tester la scie sternale avant l'incision",
+      "Vérifier le défibrillateur et les palettes internes stériles",
+      "Confirmer avec le perfusionniste la canulation bicave",
+      "Mettre en salle les anneaux de toutes les tailles et les prothèses mitrales en cas d'échec de la réparation",
+      "Vérifier les calibreurs d'anneau du modèle prévu",
+      "Préparer la seringue à poire et le sérum froid pour le test à l'eau",
+      "Vérifier la disponibilité du fil pour néocordages et organiser un comptage en continu des aiguilles fines"
+    ],
+    "mat": [
+      ["Boîte de chirurgie cardiaque", "1"],
+      ["Boîte valvulaire avec crochets à valve", "1"],
+      ["Scie sternale avec lame", "1"],
+      ["Écarteur sternal et écarteur atrial", "1 de chaque"],
+      ["Canule aortique", "1"],
+      ["Canules veineuses avec lacs caves", "2"],
+      ["Canule et ligne de cardioplégie", "1"],
+      ["Bourses monofilament avec tirettes", "4 à 5"],
+      ["Seringue à poire", "1"],
+      ["Fil monofilament 5/0", "2 à 4"],
+      ["Fil de PTFE pour néocordages", "selon l'équipe"],
+      ["Calibreurs d'anneau", "1 jeu"],
+      ["Anneau prothétique mitral", "1 de chaque taille en salle"],
+      ["Fils tressés 2/0", "10 à 16"],
+      ["Fil monofilament 3/0 ou 4/0", "2"],
+      ["Drains, électrodes épicardiques et fils d'acier", "1 jeu"]
+    ]
+  },
+  "plastie-tricuspide": {
+    "prep": [
+      "Vérifier l'identité, le dossier, le consentement et le geste valvulaire gauche associé",
+      "Tester la scie sternale avant l'incision",
+      "Vérifier le défibrillateur et les palettes internes stériles",
+      "Confirmer avec le perfusionniste la canulation bicave et préparer les lacs caves",
+      "Mettre en salle les anneaux tricuspides de toutes les tailles avec leurs calibreurs",
+      "Préparer les électrodes épicardiques et tester le boîtier de stimulation externe",
+      "Préparer la seringue à poire et le sérum pour le test à l'eau"
+    ],
+    "mat": [
+      ["Boîte de chirurgie cardiaque", "1"],
+      ["Boîte valvulaire avec crochets à valve", "1"],
+      ["Scie sternale avec lame", "1"],
+      ["Écarteur sternal", "1"],
+      ["Canule aortique", "1"],
+      ["Canules veineuses", "2"],
+      ["Lacs caves avec tirettes", "2"],
+      ["Canule de cardioplégie", "1"],
+      ["Calibreurs d'anneau tricuspide", "1 jeu"],
+      ["Anneau ou bande prothétique tricuspide", "1 de chaque taille en salle"],
+      ["Fils tressés 2/0", "8 à 12"],
+      ["Guide-fils", "1"],
+      ["Seringue à poire", "1"],
+      ["Fil monofilament 4/0 ou 5/0", "2"],
+      ["Électrodes épicardiques et boîtier de stimulation externe", "2 électrodes, 1 boîtier"],
+      ["Drains avec bocal et fils d'acier", "2 drains, 6 à 8 fils"]
+    ]
+  },
+  "intervention-de-bentall": {
+    "prep": [
+      "Vérifier l'identité, le dossier et le consentement",
+      "Prévoir un champ large incluant les plis inguinaux pour une canulation fémorale",
+      "Tester la scie sternale avant l'incision",
+      "Vérifier le défibrillateur et les palettes internes stériles",
+      "Confirmer avec le perfusionniste le site de canulation artérielle et que la CEC est prête à partir",
+      "Installer le récupérateur de sang selon le protocole",
+      "Mettre en salle tubes valvés et prothèses vasculaires de plusieurs tailles, avec les calibreurs",
+      "Vérifier le thermocautère stérile",
+      "Anticiper les produits sanguins et les agents hémostatiques avec l'anesthésie"
+    ],
+    "mat": [
+      ["Boîte de chirurgie cardiaque", "1"],
+      ["Boîte valvulaire", "1"],
+      ["Scie sternale avec lame", "1"],
+      ["Canule artérielle et canule veineuse", "1 de chaque"],
+      ["Canule de décharge gauche", "1"],
+      ["Canules de cardioplégie ostiale", "2"],
+      ["Calibreurs", "1 jeu"],
+      ["Tube valvé", "1 de chaque taille en salle"],
+      ["Fils tressés 2/0 avec attelles", "15 à 20"],
+      ["Thermocautère stérile", "1"],
+      ["Fil monofilament 5/0 ou 6/0", "2 à 4"],
+      ["Fil monofilament 4/0", "2 à 3"],
+      ["Bandelettes de feutre et colle chirurgicale", "selon l'équipe"],
+      ["Agents hémostatiques locaux", "selon le protocole"],
+      ["Palettes internes et électrodes épicardiques", "1 paire, 2 électrodes"],
+      ["Drains avec bocal et fils d'acier", "2 à 3 drains, 6 à 8 fils"]
+    ]
+  },
+  "remplacement-aorte-ascendante": {
+    "prep": [
+      "Vérifier l'identité, le dossier et le consentement",
+      "Prévoir les plis inguinaux dans le champ selon l'équipe",
+      "Tester la scie sternale avant l'incision",
+      "Vérifier le défibrillateur et les palettes internes stériles",
+      "Confirmer avec le perfusionniste le site de canulation artérielle",
+      "Installer le récupérateur de sang selon le protocole",
+      "Mettre en salle les prothèses vasculaires tubulaires de plusieurs diamètres avec leurs calibreurs",
+      "Préparer le pot pour la pièce et la traçabilité de la prothèse"
+    ],
+    "mat": [
+      ["Boîte de chirurgie cardiaque", "1"],
+      ["Scie sternale avec lame", "1"],
+      ["Écarteur sternal", "1"],
+      ["Canule artérielle et canule veineuse", "1 de chaque"],
+      ["Canule de décharge gauche et canule de cardioplégie", "1 de chaque"],
+      ["Bourses monofilament avec tirettes", "4 à 5"],
+      ["Calibreurs de prothèse vasculaire", "1 jeu"],
+      ["Tube prothétique", "1 de chaque diamètre en salle"],
+      ["Ciseaux à prothèse", "1"],
+      ["Fil monofilament 4/0", "3 à 4"],
+      ["Bandelettes de feutre", "selon l'équipe"],
+      ["Colle chirurgicale", "selon l'équipe"],
+      ["Fils avec attelles pour l'hémostase", "2 à 4"],
+      ["Palettes internes et électrodes épicardiques", "1 paire, 2 électrodes"],
+      ["Drains avec bocal", "2"],
+      ["Fils d'acier", "6 à 8"]
+    ]
+  },
+  "dissection-aortique-type-a": {
+    "prep": [
+      "Vérifier l'identité et le dossier sans retarder l'urgence",
+      "Tout préparer avant l'induction, équipe habillée, tables montées",
+      "Anticiper les produits sanguins avec l'anesthésie",
+      "Coller les plaques de défibrillation externes et prévoir un champ très large : thorax, creux sous-claviculaires, deux plis inguinaux",
+      "Tester la scie sternale et vérifier les palettes internes",
+      "Confirmer avec le perfusionniste le site de canulation, l'hypothermie et la perfusion cérébrale",
+      "Installer le récupérateur de sang et la surveillance des températures",
+      "Mettre en salle le matériel de Bentall et les prothèses vasculaires de toutes tailles",
+      "Préparer de quoi noter les heures de clampage, d'arrêt circulatoire et de perfusion cérébrale"
+    ],
+    "mat": [
+      ["Boîte de chirurgie cardiaque", "1"],
+      ["Boîte vasculaire avec clamps", "1"],
+      ["Scie sternale avec lame", "1"],
+      ["Canule artérielle ou prothèse de canulation", "1"],
+      ["Canule veineuse et décharge gauche", "1 de chaque"],
+      ["Canules de cardioplégie ostiale", "2"],
+      ["Canules de perfusion cérébrale à ballonnet", "2"],
+      ["Tube prothétique", "1 de chaque taille en salle"],
+      ["Matériel de Bentall (tube valvé, calibreurs)", "en salle"],
+      ["Bandelettes de feutre", "1 à 2 plaques"],
+      ["Colle chirurgicale", "selon l'équipe"],
+      ["Fil monofilament 4/0, avec et sans attelles", "6 à 8"],
+      ["Fil monofilament 5/0", "2"],
+      ["Agents hémostatiques", "selon le protocole"],
+      ["Drains, électrodes épicardiques et fils d'acier", "1 jeu"],
+      ["Pansement de thorax ouvert", "1 en salle"]
+    ]
+  },
+  "remplacement-crosse-aortique": {
+    "prep": [
+      "Vérifier l'identité, le dossier et le consentement",
+      "Prévoir un champ incluant creux sous-claviculaires et plis inguinaux",
+      "Renforcer la protection des points d'appui : intervention longue, têtière et talons",
+      "Tester la scie sternale et vérifier les palettes internes",
+      "Confirmer avec le perfusionniste l'hypothermie, la perfusion cérébrale sélective et la surveillance cérébrale",
+      "Installer le récupérateur de sang",
+      "Mettre en salle les prothèses de crosse de plusieurs tailles",
+      "Prévoir la salle hybride et la radioprotection si une prothèse avec endoprothèse est prévue",
+      "Préparer de quoi noter les heures de clampage et d'arrêt circulatoire"
+    ],
+    "mat": [
+      ["Boîte de chirurgie cardiaque", "1"],
+      ["Boîte vasculaire avec clamps fins", "1"],
+      ["Scie sternale avec lame", "1"],
+      ["Canule artérielle", "1"],
+      ["Canule veineuse et décharge gauche", "1 de chaque"],
+      ["Canule de cardioplégie", "1"],
+      ["Canules de perfusion cérébrale à ballonnet", "2 à 3"],
+      ["Lacs", "4 à 6"],
+      ["Clips", "1 chargeur"],
+      ["Prothèse de crosse", "1 de chaque taille en salle"],
+      ["Fil monofilament 3/0 ou 4/0", "4 à 6"],
+      ["Fil monofilament 5/0", "3 à 4"],
+      ["Bandelettes de feutre", "1 à 2 plaques"],
+      ["Agents hémostatiques", "selon le protocole"],
+      ["Palettes internes et électrodes épicardiques", "1 paire, 2 électrodes"],
+      ["Drains avec bocal et fils d'acier", "2 à 3 drains, 6 à 8 fils"]
+    ]
+  },
+  "tavi": {
+    "prep": [
+      "Vérifier l'identité, le dossier, le consentement et la voie d'abord prévue",
+      "Préparer la salle hybride : arceau, écrans, injecteur de contraste",
+      "Distribuer tabliers, protège-thyroïde et dosimètres, placer les paravents",
+      "Coller les plaques de défibrillation externes et tester le boîtier de stimulation externe",
+      "Monter une table séparée pour la préparation de la valve",
+      "Vérifier en salle les valves des tailles prévues et le système de sertissage, sans ouvrir avant confirmation",
+      "Préparer l'échographe avec sa housse stérile",
+      "Vérifier le matériel de conversion chirurgicale et la CEC selon le protocole de l'établissement"
+    ],
+    "mat": [
+      ["Kit de champage de salle hybride", "1"],
+      ["Housse stérile d'échographe", "1"],
+      ["Aiguilles de ponction et introducteurs", "2 à 3"],
+      ["Guides (droit, standard, rigide préformé)", "1 de chaque"],
+      ["Sondes diagnostiques dont queue de cochon", "2 à 3"],
+      ["Sonde d'entraînement temporaire", "selon l'équipe"],
+      ["Boîtier de stimulation externe", "1"],
+      ["Gaine d'introduction de gros calibre", "1"],
+      ["Ballon de valvuloplastie avec seringue de gonflage", "selon l'équipe"],
+      ["Bioprothèse aortique percutanée avec cathéter porteur", "1, tailles en salle"],
+      ["Système de sertissage et cupules de sérum de rinçage", "1 jeu"],
+      ["Produit de contraste et tubulure d'injecteur", "1"],
+      ["Système de fermeture percutanée", "selon l'équipe"],
+      ["Boîte vasculaire", "1 en réserve"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Pansement compressif", "1 à 2"]
+    ]
+  },
+  "chirurgie-mitrale-mini-invasive": {
+    "prep": [
+      "Vérifier l'identité, le dossier et le consentement",
+      "Coller les plaques de défibrillation externes : les palettes internes ne passent pas",
+      "Préparer le billot sous l'hémithorax droit et prévenir l'anesthésie pour la ventilation sélective",
+      "Tester la colonne vidéo, l'optique et la ligne de dioxyde de carbone",
+      "Confirmer avec le perfusionniste la canulation fémorale et les canules longues",
+      "Vérifier la boîte d'instruments longs, le clamp transthoracique et le pousse-nœud",
+      "Mettre en salle anneaux et prothèses mitrales de toutes les tailles avec leurs calibreurs",
+      "Mettre en salle la boîte de sternotomie et la scie pour une conversion",
+      "Organiser deux comptages : thorax et abord fémoral"
+    ],
+    "mat": [
+      ["Boîte d'instruments longs de chirurgie mini-invasive", "1"],
+      ["Boîte vasculaire ou kit de ponction fémorale", "1"],
+      ["Optique, trocart d'optique et housse de caméra", "1"],
+      ["Écarteur de parties molles et petit écarteur costal", "1 de chaque"],
+      ["Canules fémorales longues artérielle et veineuse", "1 de chaque"],
+      ["Guides et dilatateurs", "1 jeu"],
+      ["Clamp aortique transthoracique", "1"],
+      ["Longue aiguille de cardioplégie", "1"],
+      ["Écarteur atrial à tige transthoracique", "1"],
+      ["Calibreurs, anneau ou prothèse mitrale", "1 de chaque taille en salle"],
+      ["Fils tressés 2/0", "10 à 16"],
+      ["Fil de PTFE", "selon l'équipe"],
+      ["Fil monofilament 3/0 ou 4/0 et 5/0", "2 de chaque"],
+      ["Boîte de sternotomie et scie sternale", "1 en salle"],
+      ["Drain thoracique et électrode épicardique", "1 de chaque"],
+      ["Fils de rapprochement costal et fils de paroi", "3 à 4"]
+    ]
+  },
+  "fermeture-communication-interauriculaire": {
+    "prep": [
+      "Vérifier l'identité, le dossier, le consentement et la voie d'abord retenue",
+      "Tester la scie sternale avant l'incision",
+      "Vérifier le défibrillateur et les palettes internes stériles",
+      "Confirmer avec le perfusionniste la canulation bicave",
+      "Préparer une cupule de sérum pour conserver le fragment de péricarde",
+      "Tenir un patch synthétique disponible en salle et prévoir sa traçabilité",
+      "Préparer lacs caves et tirettes"
+    ],
+    "mat": [
+      ["Boîte de chirurgie cardiaque", "1"],
+      ["Scie sternale avec lame", "1"],
+      ["Écarteur sternal", "1"],
+      ["Canule aortique", "1"],
+      ["Canules veineuses", "2"],
+      ["Lacs caves avec tirettes", "2"],
+      ["Canule de cardioplégie", "1"],
+      ["Bourses monofilament avec tirettes", "4 à 5"],
+      ["Cupule de sérum pour le péricarde", "1"],
+      ["Patch synthétique", "1 en salle"],
+      ["Fil monofilament 4/0 ou 5/0", "3 à 4"],
+      ["Aiguille de purge", "1"],
+      ["Électrodes épicardiques", "2"],
+      ["Drains avec bocal", "2"],
+      ["Fils d'acier", "6 à 8"],
+      ["Fils de paroi", "3"]
+    ]
+  },
+  "exerese-myxome-oreillette": {
+    "prep": [
+      "Vérifier l'identité, le dossier et le consentement",
+      "Tester la scie sternale avant l'incision",
+      "Vérifier le défibrillateur et les palettes internes stériles",
+      "Confirmer avec le perfusionniste la canulation bicave",
+      "Préparer le pot et le bon d'anatomopathologie",
+      "Prévoir une cuillère ou une cupule pour recueillir la tumeur entière",
+      "Préparer le sérum de lavage et la seringue à poire",
+      "Tenir un patch disponible pour la réparation du septum"
+    ],
+    "mat": [
+      ["Boîte de chirurgie cardiaque", "1"],
+      ["Scie sternale avec lame", "1"],
+      ["Écarteur sternal et écarteur atrial", "1 de chaque"],
+      ["Canule aortique", "1"],
+      ["Canules veineuses avec lacs caves", "2"],
+      ["Canule de cardioplégie", "1"],
+      ["Bourses monofilament avec tirettes", "4 à 5"],
+      ["Lame de bistouri 15", "1"],
+      ["Cuillère ou cupule de recueil", "1"],
+      ["Seringue à poire", "1"],
+      ["Patch de péricarde ou synthétique", "selon le besoin"],
+      ["Fil monofilament 3/0 ou 4/0", "3 à 4"],
+      ["Pot et bon d'anatomopathologie", "1"],
+      ["Électrodes épicardiques", "2"],
+      ["Drains avec bocal", "2"],
+      ["Fils d'acier", "6 à 8"]
+    ]
+  },
+  "ablation-chirurgicale-fibrillation-atriale": {
+    "prep": [
+      "Vérifier l'identité, le dossier, le consentement et l'intervention principale associée",
+      "Installer le générateur d'ablation, ses câbles et sa pédale, et le tester avant l'incision",
+      "Vérifier la bouteille de gaz si une cryoablation est prévue",
+      "Mettre en salle les dispositifs d'exclusion de l'auricule de plusieurs tailles avec le calibreur",
+      "Tester la scie sternale et vérifier les palettes internes",
+      "Confirmer avec le perfusionniste la canulation bicave",
+      "Tester le boîtier de stimulation externe et préparer les électrodes atriales et ventriculaires",
+      "Vérifier le matériel du geste valvulaire associé"
+    ],
+    "mat": [
+      ["Boîte de chirurgie cardiaque", "1"],
+      ["Scie sternale avec lame", "1"],
+      ["Écarteur sternal et écarteur atrial", "1 de chaque"],
+      ["Canule aortique et canules veineuses", "1 et 2"],
+      ["Lacs caves et lacs pour les veines pulmonaires", "4"],
+      ["Canule de cardioplégie", "1"],
+      ["Pince d'ablation bipolaire ou sonde de cryoablation", "1"],
+      ["Stylet d'ablation", "selon l'équipe"],
+      ["Câble stérile du générateur", "1"],
+      ["Calibreur d'auricule", "1"],
+      ["Clip d'auricule", "1 de chaque taille en salle"],
+      ["Fil monofilament 3/0 ou 4/0", "3 à 4"],
+      ["Matériel du geste valvulaire associé", "selon l'intervention"],
+      ["Électrodes épicardiques atriales et ventriculaires", "4"],
+      ["Drains avec bocal", "2"],
+      ["Fils d'acier", "6 à 8"]
+    ]
+  },
+  "pericardectomie": {
+    "prep": [
+      "Vérifier l'identité, le dossier et le consentement",
+      "Coller les plaques de défibrillation externes",
+      "Tester la scie sternale avant l'incision",
+      "Confirmer la CEC en attente et la disponibilité du perfusionniste selon le protocole",
+      "Installer le récupérateur de sang selon le protocole",
+      "Monter d'avance des fils monofilament avec attelles sur porte-aiguille",
+      "Régler le bistouri électrique à basse puissance",
+      "Préparer pots d'anatomopathologie et flacons de bactériologie selon la prescription"
+    ],
+    "mat": [
+      ["Boîte de chirurgie cardiaque", "1"],
+      ["Scie sternale avec lame", "1"],
+      ["Écarteur sternal", "1"],
+      ["Cire à os", "1"],
+      ["Lames de bistouri 15", "2"],
+      ["Rongeur ou pince gouge", "1"],
+      ["Tampons montés", "1 à 2 paquets de 5"],
+      ["Fils monofilament avec attelles", "3 à 4"],
+      ["Clips", "1 chargeur"],
+      ["Agents hémostatiques", "selon le protocole"],
+      ["Compresses radio-opaques", "3 à 4 paquets de 10"],
+      ["Pots et flacons de prélèvement", "2"],
+      ["Drains médiastinaux et pleuraux avec bocal", "2 à 3"],
+      ["Électrodes épicardiques", "selon l'équipe"],
+      ["Fils d'acier", "6 à 8"],
+      ["Fils de paroi", "3"]
+    ]
+  },
+  "drainage-pericardique-chirurgical": {
+    "prep": [
+      "Vérifier l'identité, le dossier et le consentement",
+      "En cas de tamponnade : champ posé et chirurgien habillé avant l'induction, selon le protocole",
+      "Coller les plaques de défibrillation externes",
+      "Mettre en salle la boîte de sternotomie et la scie",
+      "Prévoir une aspiration avec bocal gradué pour noter la quantité évacuée",
+      "Préparer seringues et flacons étiquetés : bactériologie, cytologie, biochimie",
+      "Préparer le pot pour la biopsie du péricarde",
+      "Préparer le drain péricardique et son système de recueil"
+    ],
+    "mat": [
+      ["Boîte de parties molles", "1"],
+      ["Écarteurs de Farabeuf et écarteur autostatique", "1 jeu"],
+      ["Valve étroite", "1"],
+      ["Pince gouge", "1"],
+      ["Lames de bistouri (dont lame 11)", "2"],
+      ["Tampons montés", "1 paquet de 5"],
+      ["Bocal d'aspiration gradué", "1 à 2"],
+      ["Seringues et flacons de prélèvement", "3 à 4"],
+      ["Pot d'anatomopathologie", "1"],
+      ["Boîte de sternotomie et scie sternale", "1 en salle"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Drain péricardique", "1"],
+      ["Système de recueil", "1"],
+      ["Fil de fixation du drain", "1"],
+      ["Fils de paroi et fil cutané", "2 à 3"],
+      ["Pansement", "1"]
+    ]
+  },
+  "reprise-pour-saignement-tamponnade": {
+    "prep": [
+      "Vérifier l'identité et prendre connaissance de la première intervention, compresses éventuellement laissées comprises",
+      "Sécuriser le transfert : drains, électrodes épicardiques, perfusions, assistance éventuelle",
+      "Coller les plaques de défibrillation externes et poser les palettes internes stériles sur la table",
+      "Prévenir le perfusionniste et installer le récupérateur de sang selon le protocole",
+      "Anticiper les produits sanguins avec l'anesthésie",
+      "Préparer une aspiration de gros calibre et du sérum chaud",
+      "Monter d'avance des aiguilles fines sur porte-aiguille",
+      "Prévoir de nouveaux drains et des fils d'acier"
+    ],
+    "mat": [
+      ["Boîte de chirurgie cardiaque ou boîte de reprise", "1"],
+      ["Pince coupante à fils d'acier et porte-fils d'acier", "1 de chaque"],
+      ["Écarteur sternal", "1"],
+      ["Canule d'aspiration de gros calibre", "1 à 2"],
+      ["Sérum chaud de lavage", "plusieurs litres"],
+      ["Palettes de défibrillation internes", "1 paire"],
+      ["Tampons montés", "1 paquet de 5"],
+      ["Fils monofilament avec attelles", "4 à 6"],
+      ["Clips", "1 chargeur"],
+      ["Cire à os", "1"],
+      ["Agents hémostatiques", "selon le protocole"],
+      ["Compresses radio-opaques", "4 paquets de 10"],
+      ["Drains avec bocal", "2 en salle"],
+      ["Fils d'acier", "6 à 8"],
+      ["Fils de paroi", "3"]
+    ]
+  },
+  "ecmo-veino-arterielle-peripherique": {
+    "prep": [
+      "Vérifier l'identité malgré l'urgence et le lieu du geste : bloc, réanimation ou salle de cathétérisme",
+      "Confirmer avec le perfusionniste que la console et le circuit sont préparés et purgés",
+      "Préparer largement les deux plis inguinaux",
+      "Mettre l'échographe en salle avec sa housse stérile",
+      "Mettre en salle des canules artérielles et veineuses de plusieurs tailles",
+      "Préparer le sérum pour le raccord sous eau et les clamps à tubulure",
+      "Prévoir la canule de reperfusion du membre inférieur et son raccord",
+      "Prévenir l'hypothermie et préparer la traçabilité des canules et du circuit"
+    ],
+    "mat": [
+      ["Boîte vasculaire", "1"],
+      ["Écarteur autostatique", "1"],
+      ["Lacs", "2 à 4"],
+      ["Aiguille de ponction et guides", "1 jeu"],
+      ["Dilatateurs", "1 jeu"],
+      ["Canule veineuse longue", "1, tailles en salle"],
+      ["Canule artérielle", "1, tailles en salle"],
+      ["Introducteur ou petite canule de reperfusion avec raccord", "1"],
+      ["Fil monofilament 5/0 avec tirettes", "2 à 4"],
+      ["Clamps à tubulure", "4"],
+      ["Ciseaux stériles à tubulure", "1"],
+      ["Colliers de serrage", "4 à 6"],
+      ["Housse stérile d'échographe", "1"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Fils de fixation solides", "4 à 6"],
+      ["Fils de paroi et pansements", "1 jeu"]
+    ]
+  },
+  "assistance-ventriculaire-gauche": {
+    "prep": [
+      "Vérifier l'identité, le dossier et le consentement",
+      "Vérifier avant l'incision la console, le contrôleur et les batteries avec le référent technique",
+      "Prévoir un champ incluant l'abdomen pour la sortie du câble et les plis inguinaux",
+      "Coller les plaques de défibrillation externes et tester la scie sternale",
+      "Monter une table séparée pour la préparation de la pompe",
+      "Relever les numéros de série de tous les composants pour la traçabilité",
+      "Confirmer avec le chirurgien et le perfusionniste la stratégie de CEC, avec ou sans clampage",
+      "Préparer le pot pour le fragment de myocarde"
+    ],
+    "mat": [
+      ["Boîte de chirurgie cardiaque", "1"],
+      ["Scie sternale avec lame", "1"],
+      ["Écarteur sternal", "1"],
+      ["Canules de CEC avec bourses", "1 jeu"],
+      ["Kit d'implantation de la pompe (pompe, anneau, tube d'éjection, câble)", "1"],
+      ["Couteau circulaire et clé du dispositif", "1 de chaque"],
+      ["Câbles stériles de test", "1 jeu"],
+      ["Tunnelisateur", "1"],
+      ["Fils avec attelles pour l'anneau de fixation", "8 à 12"],
+      ["Clamp aortique latéral et punch aortique", "1 de chaque"],
+      ["Fil monofilament 4/0 ou 5/0", "2 à 3"],
+      ["Clamp à prothèse et aiguille de purge", "1 de chaque"],
+      ["Pot d'anatomopathologie", "1"],
+      ["Drains avec bocal", "2 à 3"],
+      ["Fils d'acier et fils de paroi", "6 à 8 et 3"],
+      ["Pansement du point de sortie du câble", "1"]
+    ]
+  },
+  "transplantation-cardiaque": {
+    "prep": [
+      "Vérifier l'identité, le dossier et le consentement du receveur",
+      "Coordonner les horaires avec l'équipe de prélèvement : l'incision dépend de l'heure d'arrivée du greffon",
+      "Appliquer une asepsie renforcée",
+      "Monter une table séparée avec cuvette de sérum glacé stérile pour le greffon",
+      "Préparer la vérification des documents du greffon et de la compatibilité selon la procédure",
+      "Tester la scie sternale et prévoir la scie oscillante en cas de reprise",
+      "Coller les plaques de défibrillation externes et vérifier les palettes internes",
+      "Tester le boîtier de stimulation externe et préparer les électrodes atriales et ventriculaires",
+      "Préparer de quoi noter les heures de clampage, de sortie de la glace et de déclampage"
+    ],
+    "mat": [
+      ["Boîte de chirurgie cardiaque", "1"],
+      ["Scie sternale et scie oscillante avec lames", "1 de chaque"],
+      ["Écarteur sternal", "1"],
+      ["Canule aortique", "1"],
+      ["Canules veineuses avec lacs caves", "2"],
+      ["Bourses monofilament avec tirettes", "4 à 5"],
+      ["Cuvette stérile et sérum glacé", "1"],
+      ["Fil monofilament 3/0 long", "2"],
+      ["Fil monofilament 4/0", "4 à 6"],
+      ["Fil monofilament 5/0", "2 à 4"],
+      ["Aiguille de purge", "1"],
+      ["Palettes de défibrillation internes", "1 paire"],
+      ["Électrodes épicardiques atriales et ventriculaires", "4"],
+      ["Boîtier de stimulation externe", "1"],
+      ["Drains avec bocal", "2 à 3"],
+      ["Fils d'acier", "6 à 8"]
+    ]
+  },
+  "implantation-stimulateur-cardiaque": {
+    "prep": [
+      "Vérifier l'identité, le dossier, le consentement et le côté d'implantation",
+      "Rassurer le patient éveillé et le protéger du froid",
+      "Installer l'arceau de radioscopie sur table radiotransparente",
+      "Distribuer tabliers, protège-thyroïde et dosimètres",
+      "Coller les plaques de défibrillation externes",
+      "Vérifier la présence du programmateur du fabricant et de l'analyseur",
+      "Vérifier en salle le boîtier et les sondes prévus, sans les ouvrir avant confirmation",
+      "Préparer l'anesthésique local prescrit et la carte de porteur"
+    ],
+    "mat": [
+      ["Boîte de stimulateur cardiaque", "1"],
+      ["Écarteur autostatique", "1"],
+      ["Housse stérile d'arceau", "1"],
+      ["Seringue, aiguilles et anesthésique local prescrit", "1 jeu"],
+      ["Lève-veine", "1"],
+      ["Aiguille de ponction, guide et introducteur pelable", "1 par sonde"],
+      ["Sondes de stimulation", "1 à 2"],
+      ["Mandrins droits et préformés", "1 jeu"],
+      ["Câbles stériles de mesure", "1"],
+      ["Manchons de fixation", "1 par sonde"],
+      ["Fil non résorbable", "1 à 2"],
+      ["Boîtier de stimulation avec tournevis dynamométrique", "1"],
+      ["Ligatures", "1 sachet"],
+      ["Compresses radio-opaques", "1 à 2 paquets de 10"],
+      ["Fils résorbables et fil cutané", "2"],
+      ["Pansement", "1"]
+    ]
+  },
+  "implantation-defibrillateur-automatique": {
+    "prep": [
+      "Vérifier l'identité, le dossier, le consentement et le côté d'implantation",
+      "Coller les plaques de défibrillation externes et les relier à un défibrillateur vérifié avant l'incision",
+      "Installer l'arceau de radioscopie sur table radiotransparente",
+      "Distribuer tabliers, protège-thyroïde et dosimètres",
+      "Vérifier la présence du programmateur du fabricant",
+      "Vérifier en salle le boîtier et les sondes prévus, sans les ouvrir avant confirmation",
+      "Prévoir produit de contraste et gaines de guidage si une sonde gauche est prévue",
+      "Se coordonner avec l'anesthésie pour un éventuel test de choc sous sédation"
+    ],
+    "mat": [
+      ["Boîte de stimulateur cardiaque", "1"],
+      ["Écarteur autostatique", "1"],
+      ["Housse stérile d'arceau", "1"],
+      ["Seringue, aiguilles et anesthésique local prescrit", "1 jeu"],
+      ["Lève-veine ou aiguille de ponction", "1"],
+      ["Guide et introducteur pelable", "1 par sonde"],
+      ["Sonde de défibrillation", "1"],
+      ["Autres sondes", "selon l'indication"],
+      ["Gaines de guidage et produit de contraste pour sonde gauche", "si resynchronisation"],
+      ["Mandrins", "1 jeu"],
+      ["Câbles stériles de mesure", "1"],
+      ["Manchons de fixation et fil non résorbable", "1 par sonde"],
+      ["Boîtier de défibrillateur avec tournevis dynamométrique", "1"],
+      ["Compresses radio-opaques", "2 paquets de 10"],
+      ["Fils résorbables et fil cutané", "2 à 3"],
+      ["Pansement", "1"]
+    ]
+  }
+}
