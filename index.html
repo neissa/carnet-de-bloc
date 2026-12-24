@@ -153,7 +153,7 @@ dialog img{width:100%;border-radius:14px;background:#fff}
 <script>
 // ---------- Données : un seul objet, enregistré dans le navigateur (localStorage) ----------
 // Numéro de version : à changer à chaque publication. La page compare ce numéro à celui du site pour proposer la mise à jour.
-const VERSION = '1.7.0', VERSION_DATE = '2026-12-24';
+const VERSION = '1.8.0', VERSION_DATE = '2026-12-24';
 const CLE = 'bloc-v1';
 const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 8);
 // Remet une fiche du guide dans la forme attendue ; sert pour tout ce qui vient d'un fichier importé, dont on ne sait rien.
@@ -173,6 +173,7 @@ function migrer() {
   d.guides = [].concat(d.guides ?? []).map(normFiche);
   d.favoris = [].concat(d.favoris ?? []).map(String); // ids des interventions mises en favoris
   d.recents = [].concat(d.recents ?? []).map(String); // ids des dernières fiches ouvertes, la plus récente d'abord
+  d.chariot = [].concat(d.chariot ?? []).map(String); // ids des interventions du jour ; un id répété = l'intervention plusieurs fois
   d.masques = [].concat(d.masques ?? []).map(String); // ids des fiches masquées dans le guide
   d.relues = objet(d.relues); // { id de la fiche: date de relecture }
   // cases cochées des listes de préparation : { id de la fiche: ['p0', 'm3', …] }
@@ -198,6 +199,7 @@ console.assert(JSON.stringify(lireTemps('Incision | bistouri | côté\n\nFermetu
 const ONGLETS = {
   guide: ['Guide', '<path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M5 17a3 3 0 0 1 3-3h11"/>'],
   lexique: ['Lexique', '<path d="M9 6h11M9 12h11M9 18h11M4.5 6h.01M4.5 12h.01M4.5 18h.01"/>'],
+  chariot: ['Chariot', '<path d="M3 4h2l2.4 10.5h10.2L20 7H6.2"/><circle cx="9" cy="19" r="1.5"/><circle cx="17" cy="19" r="1.5"/>'],
   fiches: ['Mon bloc', '<circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/>'],
 };
 // Icônes des actions, dessinées pour cette application. ico(nom, true) donne la version pleine (favori actif).
@@ -255,6 +257,49 @@ console.assert(instrumentsDans('Écarteurs de Farabeuf, porte-aiguille de Mayo-H
 // Vignettes des instruments du lexique reconnus dans un texte (liste du matériel) ; toucher la vignette l'agrandit sans cocher la case.
 const apercus = texte => instrumentsDans(texte).filter(n => IMAGES.includes(n)).map(n =>
   `<button type="button" class="vignette vignette--sm" data-a="zoom" data-id="${n}" aria-label="Voir : ${esc(INSTRUMENTS[n].nom)}"><img src="img/${n}.jpg" alt="" loading="lazy" width="44" height="44"></button>`).join('');
+// ---------- Chariot : le matériel de plusieurs interventions, regroupé par type ----------
+// Le type est deviné d'après les mots du nom, dans cet ordre (le premier qui correspond gagne).
+// shortcut: classement par mots-clés, donc approximatif ; à remplacer par un type saisi dans chaque liste si les erreurs gênent.
+const TYPES = [
+  ["Boîtes et ancillaires", /\bboites?\b|ancillaire|\bplateau|conteneur|instrumentation/],
+  ['Instruments', /^(micro[- ]?)?(pinces?|ciseaux|ecarteurs?|porte-aiguille|canules?|crochets?|daviers?|curettes?|rugines?|clamps?|dissecteurs?|chasse|mesureur|spatules?|valves? (?!card|mec|bio))/],
+  ['Implants et prothèses', /prothese|implant|\bplaques?\b(?! de bistouri| neutre)|\bvis\b|\bclous?\b|broche|ancre|treillis|stent|ciment|greffon|\bcage|filet|patch|bandelette|lentille|anneau|substitut|endoprothese|valve (cardiaque|mecanique|biologique)/],
+  ['Fils, sutures et agrafes', /\bfils?\b|suture|ligature|agraf|\bcolle|steri-?strip|\blacs?\b|\bclips?\b|surjet/],
+  ['Lames et bistouris', /\blames? (de bistouri|\d|n)|bistouri/],
+  ['Drains, sondes et cathéters', /drain|redon|sonde|catheter|\bblake|bocal|poche|collecteur|tubulure|tuyau|\bsac /],
+  ['Champs, casaques et habillage', /champ|casaque|gants?\b|trousse|housse|\bpack|habillage|jersey/],
+  ['Compresses et pansements', /compresse|pansement|meche (a|de|hemo|pro)|\bbandes?\b|tampon|coton|platre|attelle|orthese|echarpe/],
+  ['Solutés, médicaments et antiseptiques', /serum|solute|betadine|povidone|chlorhex|antisept|xylocaine|lidocaine|anesthesi|heparine|\bbleu|contraste|glycocolle|irrigation|\beau\b|antibio|surgicel|eponge|\bcire|adrenaline|visco|lubrifiant|gel\b|formol|flacon|seringue|aiguille/],
+  ['Équipements et installation', /colonne|generateur|amplificateur|microscope|garrot|\btable|appui|\bcales?\b|billot|jambiere|tetiere|aspirateur|console|laser|moniteur|couverture|rechauff|contention|compression|insufflat|camera|source|neuromonitor|echograph|scope|moteur|\bbras\b|coussin|geloses?|sangle/],
+  ['Instruments', /./], // tout le reste se prend en général dans une boîte ou à l'unité
+];
+const typeDe = m => { const t = sans(m); return TYPES.find(([, re]) => re.test(t))[0]; };
+console.assert(typeDe('Fil résorbable 2-0') === 'Fils, sutures et agrafes' && typeDe('Ancillaire de prothèse de genou') === 'Boîtes et ancillaires' && typeDe('Drain de Redon') === 'Drains, sondes et cathéters' && typeDe('Écarteurs de Farabeuf') === 'Instruments', 'typeDe');
+const nbChariot = id => d.chariot.filter(x => x === id).length;
+function chariotHtml() {
+  const fiches = guideTous().filter(g => nbChariot(g.id));
+  if (!fiches.length) return '<p class="t-secondary">Le chariot est vide. Cherchez ci-dessus les interventions de la journée et touchez-les pour les ajouter. Vous pouvez aussi ajouter une intervention depuis sa fiche.</p>';
+  // un même matériel demandé par plusieurs interventions ne fait qu'une ligne, avec le détail par intervention
+  const mat = new Map();
+  for (const g of fiches) for (const [m, q] of todoDe(g)?.mat || []) {
+    const k = sans(m).trim();
+    if (!k) continue;
+    if (!mat.has(k)) mat.set(k, { k, nom: m, type: typeDe(m), pour: [] });
+    mat.get(k).pour.push({ titre: g.titre, q, n: nbChariot(g.id) });
+  }
+  const total = l => l.every(p => /^\d+$/.test(p.q)) ? l.reduce((t, p) => t + p.q * p.n, 0) : ''; // « selon besoin » ne s'additionne pas
+  const sansListe = fiches.filter(g => !todoDe(g)?.mat.length);
+  return section(`Interventions du jour (${d.chariot.length})`, `<ul class="list">${fiches.map(g => `<li class="list-row"><span style="flex:1">${esc(g.titre)}</span>
+      <button class="btn btn--tinted btn--sm" data-a="chariot-moins" data-id="${esc(g.id)}" aria-label="Retirer une fois : ${esc(g.titre)}">−</button><strong aria-label="${nbChariot(g.id)} fois">${nbChariot(g.id)}</strong>
+      <button class="btn btn--tinted btn--sm" data-a="chariot-plus" data-id="${esc(g.id)}" aria-label="Ajouter une fois : ${esc(g.titre)}">+</button></li>`).join('')}</ul>
+    ${sansListe.length ? `<p class="t-footnote t-secondary" style="padding:0 16px">Sans liste de matériel : ${sansListe.map(g => esc(g.titre)).join(', ')}.</p>` : ''}
+    <p class="actions"><button class="btn btn--tinted btn--sm" data-a="imprimer">Imprimer ou PDF</button><button class="btn btn--plain btn--sm" data-a="decocher" data-id="chariot">Tout décocher</button><button class="btn btn--plain btn--sm danger" data-a="chariot-vider">Vider le chariot</button></p>`)
+    + [...new Set(TYPES.map(t => t[0]))].map(type => {
+      const l = [...mat.values()].filter(x => x.type === type).sort((a, b) => a.nom.localeCompare(b.nom, 'fr'));
+      return l.length ? section(`${type} (${l.length})`, `<div class="list" role="group" aria-label="${type}">${l.map(x => coche('chariot', x.k, `${apercus(x.nom)}<span style="flex:1;display:grid;gap:2px"><span>${esc(x.nom)}</span>
+        <span class="t-footnote t-secondary">${x.pour.map(p => `${esc(p.titre)}${p.n > 1 ? ` ×${p.n}` : ''} : ${esc(p.q || '?')}`).join(' · ')}</span></span><strong>${total(x.pour)}</strong>`)).join('')}</div>`) : '';
+    }).join('');
+}
 const FAMILLES = [...new Set(INSTRUMENTS.map(i => i.fam))]; // ordre d'apparition dans guide.js
 const listes = {
   // Les favoris et les dernières fiches ouvertes sont répétés en tête de liste, dans des groupes à part.
@@ -265,6 +310,9 @@ const listes = {
     return (d.masques.length ? `<p><button class="btn btn--plain btn--sm" data-a="voir-masquees">${vue.masquees ? 'Revenir au guide' : `Voir les fiches masquées (${d.masques.length})`}</button></p>` : '') + groupes([...enTete(d.favoris, 'Favoris'), ...enTete(d.recents, 'Récemment consultées'), ...l], 'spe', g =>
       `<li><button class="list-row" data-a="guide" data-id="${esc(g.id)}"><span>${esc(g.titre)}${d.relues[g.id] ? ` <span class="ok" role="img" aria-label="relue">${ico('relue')}</span>` : ''}</span><span class="chevron">${d.favoris.includes(g.id) ? `<span class="t-secondary" role="img" aria-label="favori">${ico('favori', true)}</span> ` : ''}<span aria-hidden="true">›</span></span></button></li>`);
   },
+  // Chariot : pendant une recherche, les interventions à ajouter ; sinon le contenu du chariot.
+  chariot: q => q.trim() ? groupes(guideTous().filter(g => trouve(`${g.titre} ${g.spe} ${g.mots}`, q)), 'spe', g =>
+    `<li><button class="list-row" data-a="chariot-plus" data-id="${esc(g.id)}">${esc(g.titre)}<span class="t-secondary">${nbChariot(g.id) ? `dans le chariot ×${nbChariot(g.id)} · ` : ''}Ajouter</span></button></li>`) : chariotHtml(),
   // n = position de l'instrument dans guide.js ; son illustration, si elle existe, est img/n.jpg.
   lexique: q => groupes(INSTRUMENTS.map((i, n) => ({ ...i, n })).sort((a, b) => FAMILLES.indexOf(a.fam) - FAMILLES.indexOf(b.fam)).filter(i => trouve(`${i.nom} ${i.fam} ${i.usage}`, q)), 'fam', i =>
     `<li class="list-row instr">${IMAGES.includes(i.n) ? `<button class="vignette" data-a="zoom" data-id="${i.n}" aria-label="Agrandir l'illustration : ${esc(i.nom)}"><img src="img/${i.n}.jpg" alt="" loading="lazy" width="72" height="72"></button>` : ''}
@@ -274,7 +322,7 @@ const vueListe = lib => `<input type="search" class="field" data-q placeholder="
 
 const ficheHtml = (f, ouvert) => `<details class="card"${ouvert ? ' open' : ''}><summary>${esc(f.titre)}${f.chirurgien ? ` — ${esc(f.chirurgien)}` : ''}</summary>${RUBRIQUES.map(([k, lib]) => f[k] ? `<h4>${lib}</h4><pre>${esc(f[k])}</pre>` : '').join('')}
   <p><button class="btn btn--tinted btn--sm" data-a="editer" data-id="${esc(f.id)}">Modifier</button> <button class="btn btn--plain btn--sm danger" data-a="suppr" data-t="fiches" data-id="${esc(f.id)}">Supprimer</button></p></details>`;
-const coche = (fiche, k, html) => `<label class="list-row"><input type="checkbox" data-coche="${k}" data-fiche="${esc(fiche)}"${d.coches[fiche]?.includes(k) ? ' checked' : ''}>${html}</label>`;
+const coche = (fiche, k, html) => `<label class="list-row"><input type="checkbox" data-coche="${esc(k)}" data-fiche="${esc(fiche)}"${d.coches[fiche]?.includes(k) ? ' checked' : ''}>${html}</label>`;
 // e = la fiche en cours de modification, ou les valeurs de départ d'une nouvelle fiche.
 const formFiche = e => `<form class="card form" data-type="fiches"><h2>${e.id ? 'Modifier la fiche' : 'Nouvelle fiche personnelle'}</h2><input type="hidden" name="id" value="${esc(e.id)}">
   ${champ('titre', 'Nom de la fiche', 'required', e.titre)}${champ('chirurgien', 'Chirurgien', '', e.chirurgien)}
@@ -288,6 +336,7 @@ let invite = null; // Android : l'événement qui permet d'ouvrir la fenêtre d'
 
 const vues = {
   guide: () => tete('Guide') + `<p><button class="btn btn--tinted btn--sm" data-a="filtre-relues" aria-pressed="${vue.relues}">${vue.relues ? '✓ ' : ''}Fiches relues uniquement</button></p>` + vueListe('Rechercher une intervention') + '<p style="margin-top:24px"><button class="btn btn--tinted" data-a="edit-guide" data-id="nouveau">Nouvelle intervention</button></p>',
+  chariot: () => tete('Chariot') + '<p class="t-secondary">Choisissez les interventions de la journée : le matériel à prendre est regroupé par type, avec l\'intervention à laquelle il est destiné. Quantités indicatives.</p>' + vueListe('Ajouter une intervention du jour'),
   lexique: () => tete('Lexique') + vueListe('Rechercher un instrument'),
 
   // Formulaire d'ajout ou de modification d'une intervention du guide (vue.editG = son id, ou « nouveau »).
@@ -317,6 +366,7 @@ const vues = {
       <button class="btn btn--tinted btn--sm" data-a="relue" data-id="${esc(g.id)}" aria-pressed="${!!relue}">${ico('relue')} ${relue ? 'Relue (annuler)' : "J'ai relu cette fiche"}</button>
       <button class="btn btn--tinted btn--sm" data-a="edit-guide" data-id="${esc(g.id)}">${ico('modifier')} Modifier</button>
       <button class="btn btn--tinted btn--sm" data-a="masquer" data-id="${esc(g.id)}" aria-pressed="${d.masques.includes(g.id)}">${ico('masquer')} ${d.masques.includes(g.id) ? 'Ne plus masquer' : 'Masquer'}</button>
+      <button class="btn btn--tinted btn--sm" data-a="chariot-plus" data-id="${esc(g.id)}">Ajouter au chariot${nbChariot(g.id) ? ` (${nbChariot(g.id)})` : ''}</button>
       <button class="btn btn--tinted btn--sm" data-a="imprimer">Imprimer ou PDF</button>
       <button class="btn btn--tinted btn--sm" data-a="partager" data-id="${esc(g.id)}">Partager</button>
       ${perso ? `<button class="btn btn--plain btn--sm danger" data-a="suppr" data-t="guides" data-id="${esc(g.id)}">${fourni ? "Rétablir l'original" : 'Supprimer'}</button>` : ''}</p>
@@ -385,6 +435,9 @@ document.addEventListener('click', e => {
   if (a === 'onglet') { vue.onglet = id; vue.guide = vue.edit = vue.editG = null; }
   else if (a === 'guide') { vue.onglet = 'guide'; vue.guide = id; vue.edit = null; d.recents = [id, ...d.recents.filter(x => x !== id)].slice(0, 5); }
   else if (a === 'filtre-relues') vue.relues = !vue.relues;
+  else if (a === 'chariot-plus') { d.chariot.push(id); if (vue.onglet === 'chariot' && $('[data-q]')) $('[data-q]').value = ''; } // retour au contenu du chariot
+  else if (a === 'chariot-moins') d.chariot.splice(d.chariot.indexOf(id), 1);
+  else if (a === 'chariot-vider') { if (!confirm('Vider le chariot ?')) return; d.chariot = []; delete d.coches.chariot; }
   else if (a === 'voir-masquees') vue.masquees = !vue.masquees;
   else if (a === 'masquer') { d.masques = d.masques.includes(id) ? d.masques.filter(x => x !== id) : [...d.masques, id]; if (!d.masques.length) vue.masquees = false; }
   else if (a === 'relue') { if (d.relues[id]) delete d.relues[id]; else d.relues[id] = aujourdhui(); }
@@ -415,10 +468,10 @@ document.addEventListener('click', e => {
   }
   sauver();
   // Action lancée depuis une ligne glissée : on ne redessine que la liste, pour garder la recherche en cours.
-  if ($('#liste') && ['favori', 'relue', 'masquer'].includes(a)) return dessinerListe();
+  if ($('#liste') && ['favori', 'relue', 'masquer', 'chariot-plus', 'chariot-moins', 'chariot-vider', 'decocher'].includes(a)) return dessinerListe();
   render();
   if (a === 'editer') $('form[data-type="fiches"]').scrollIntoView();
-  else if (!['suppr', 'decocher', 'favori', 'relue', 'masquer', 'filtre-relues'].includes(a)) scrollTo(0, 0);
+  else if (!['suppr', 'decocher', 'favori', 'relue', 'masquer', 'filtre-relues', 'chariot-plus'].includes(a)) scrollTo(0, 0);
 });
 
 $('#vue').addEventListener('submit', e => {
