@@ -16,7 +16,7 @@
   --bg-grouped:#f2f2f7;--bg-cell:#fff;--bg-elevated:#f2f2f7;
   --label:#000;--label-2:rgba(60,60,67,.73);--label-3:rgba(60,60,67,.3);--separator:rgba(60,60,67,.29);
   --fill-2:rgba(120,120,128,.12);
-  --accent:#007aff;--accent-fill:#0071ec;--accent-text:#0062ce;--red-text:#d70015;--green-text:#18752f;
+  --orange-text:#a04a00;--accent:#007aff;--accent-fill:#0071ec;--accent-text:#0062ce;--red-text:#d70015;--green-text:#18752f;
   --glass-bg:rgba(255,255,255,.55);--glass-border:rgba(255,255,255,.6);--glass-highlight:rgba(255,255,255,.7);
   --font:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
 }
@@ -24,7 +24,7 @@
   --bg-grouped:#000;--bg-cell:#1c1c1e;--bg-elevated:#1c1c1e;
   --label:#fff;--label-2:rgba(235,235,245,.6);--label-3:rgba(235,235,245,.3);--separator:rgba(84,84,88,.6);
   --fill-2:rgba(120,120,128,.24);
-  --accent:#0a84ff;--accent-fill:#0974df;--accent-text:#3f9eff;--red-text:#ff6961;--green-text:#30d158;
+  --orange-text:#ffb340;--accent:#0a84ff;--accent-fill:#0974df;--accent-text:#3f9eff;--red-text:#ff6961;--green-text:#30d158;
   --glass-bg:rgba(30,30,32,.55);--glass-border:rgba(255,255,255,.12);--glass-highlight:rgba(255,255,255,.12);
 }}
 @media (prefers-contrast:more){:root{--label-2:rgba(60,60,67,.85);--separator:rgba(60,60,67,.7)}}
@@ -70,6 +70,13 @@ pre{white-space:pre-wrap;font:inherit;margin:0}
 .btn--sm{padding:0 12px;font-size:.9375rem}
 .danger{color:var(--red-text)}
 .retour{margin-left:-8px}
+/* Couleur de spécialité : --c est posée sur l'élément. Les teintes ont un contraste d'au moins 3:1 sur fond clair comme sombre. */
+.pastille{flex:none;display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--c)}
+.list-section-header .pastille{margin-right:8px}
+.titre{display:flex;align-items:center;gap:10px}
+.spe{display:inline-flex;align-items:center;gap:8px;padding:5px 12px;border-radius:14px;background:color-mix(in srgb,var(--c) 16%,transparent);font-weight:600}
+.vigilance{display:flex;gap:8px;padding:8px 10px;border-radius:10px;background:color-mix(in srgb,#ff9f0a 16%,transparent)}
+.vigilance .ico{color:var(--orange-text);margin-top:1px}
 .ico{flex:none;width:1.25em;height:1.25em;vertical-align:-.25em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .ico--plein{fill:currentColor}
 .actions{display:flex;flex-wrap:wrap;gap:8px}
@@ -153,7 +160,7 @@ dialog img{width:100%;border-radius:14px;background:#fff}
 <script>
 // ---------- Données : un seul objet, enregistré dans le navigateur (localStorage) ----------
 // Numéro de version : à changer à chaque publication. La page compare ce numéro à celui du site pour proposer la mise à jour.
-const VERSION = '1.8.0', VERSION_DATE = '2026-12-24';
+const VERSION = '1.9.0', VERSION_DATE = '2026-12-24';
 const CLE = 'bloc-v1';
 const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 8);
 // Remet une fiche du guide dans la forme attendue ; sert pour tout ce qui vient d'un fichier importé, dont on ne sait rien.
@@ -207,9 +214,18 @@ const ICONES = {
   favori: '<path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.8z"/>',
   relue: '<path d="M2 12.5l4.5 4.5L16 7.5M11.5 16.5l.5.5L22 7.5"/>', // double coche
   modifier: '<path d="M4 20l1-4L16.5 4.5a2.1 2.1 0 0 1 3 3L8 19zM14.5 6.5l3 3"/>',
+  alerte: '<path d="M12 4l9 16H3zM12 10v4M12 17h.01"/>',
   masquer: '<path d="M3 3l18 18M10.6 6.1A9.6 9.6 0 0 1 12 6c5 0 8.5 4 9.5 6a13 13 0 0 1-2.6 3.4M6.3 7.6A13 13 0 0 0 2.5 12c1 2 4.5 6 9.5 6 1.3 0 2.5-.3 3.6-.7M9.9 9.9a3 3 0 0 0 4.2 4.2"/>',
 };
 const ico = (nom, plein) => `<svg class="ico${plein ? ' ico--plein' : ''}" viewBox="0 0 24 24" aria-hidden="true">${ICONES[nom]}</svg>`;
+// Une teinte par spécialité ; gris pour une spécialité ajoutée par l'utilisateur.
+const COULEURS = {
+  'Chirurgie viscérale et digestive': '#2e9e4f', 'Urologie': '#b98300', 'Gynécologie': '#c2409f', 'Obstétrique': '#e0457b',
+  'Orthopédie et traumatologie': '#d9730d', 'Neurochirurgie et rachis': '#8e5cd9', 'Cou et thorax': '#1a9aa0', 'Chirurgie cardiaque': '#e03131',
+  'Chirurgie vasculaire': '#2f7de1', 'Chirurgie pédiatrique': '#7a9a1c', 'ORL et chirurgie maxillo-faciale': '#a8683a', 'Ophtalmologie': '#1492c9',
+  'Chirurgie plastique et reconstructrice': '#5b6ee1', 'Chirurgie oncologique': '#6f7d8c',
+};
+const pastille = spe => `<span class="pastille" style="--c:${COULEURS[spe] || '#8e8e93'}" aria-hidden="true"></span>`;
 const RUBRIQUES = [['installation', 'Installation du patient'], ['boites', "Boîtes d'instruments"], ['dm', 'DM et consommables'], ['notes', 'Préférences et notes']];
 
 // ---------- Outils ----------
@@ -236,7 +252,7 @@ let limite = PAS;
 function groupes(liste, cle, ligne) {
   let h = '', prec;
   for (const x of liste.slice(0, limite)) {
-    if (x[cle] !== prec) h += `${prec === undefined ? '' : '</ul>'}<h2 class="list-section-header">${esc(prec = x[cle])}</h2><ul class="list">`;
+    if (x[cle] !== prec) h += `${prec === undefined ? '' : '</ul>'}<h2 class="list-section-header">${COULEURS[prec = x[cle]] ? pastille(prec) : ''}${esc(prec)}</h2><ul class="list">`;
     h += ligne(x);
   }
   return h ? h + '</ul>' + (liste.length > limite ? '<div id="suite" class="t-secondary" style="padding:16px;text-align:center">Chargement…</div>' : '') : '<p class="t-secondary">Aucun résultat.</p>';
@@ -289,7 +305,7 @@ function chariotHtml() {
   }
   const total = l => l.every(p => /^\d+$/.test(p.q)) ? l.reduce((t, p) => t + p.q * p.n, 0) : ''; // « selon besoin » ne s'additionne pas
   const sansListe = fiches.filter(g => !todoDe(g)?.mat.length);
-  return section(`Interventions du jour (${d.chariot.length})`, `<ul class="list">${fiches.map(g => `<li class="list-row"><span style="flex:1">${esc(g.titre)}</span>
+  return section(`Interventions du jour (${d.chariot.length})`, `<ul class="list">${fiches.map(g => `<li class="list-row"><span class="titre" style="flex:1">${pastille(g.spe)}<span>${esc(g.titre)}</span></span>
       <button class="btn btn--tinted btn--sm" data-a="chariot-moins" data-id="${esc(g.id)}" aria-label="Retirer une fois : ${esc(g.titre)}">−</button><strong aria-label="${nbChariot(g.id)} fois">${nbChariot(g.id)}</strong>
       <button class="btn btn--tinted btn--sm" data-a="chariot-plus" data-id="${esc(g.id)}" aria-label="Ajouter une fois : ${esc(g.titre)}">+</button></li>`).join('')}</ul>
     ${sansListe.length ? `<p class="t-footnote t-secondary" style="padding:0 16px">Sans liste de matériel : ${sansListe.map(g => esc(g.titre)).join(', ')}.</p>` : ''}
@@ -305,14 +321,14 @@ const listes = {
   // Les favoris et les dernières fiches ouvertes sont répétés en tête de liste, dans des groupes à part.
   guide: q => {
     const l = guideTous().filter(g => d.masques.includes(g.id) === vue.masquees && (!vue.relues || d.relues[g.id]) && trouve(`${g.titre} ${g.spe} ${g.mots}`, q));
-    const enTete = (ids, nom) => ids.flatMap(id => { const g = l.find(x => x.id === id); return g ? [{ ...g, spe: nom }] : []; });
+    const enTete = (ids, nom) => ids.flatMap(id => { const g = l.find(x => x.id === id); return g ? [{ ...g, spe: nom, vraie: g.spe }] : []; }); // vraie = la spécialité, pour la couleur
     // en tête de liste, pour rester accessible sans faire défiler les 400 fiches
     return (d.masques.length ? `<p><button class="btn btn--plain btn--sm" data-a="voir-masquees">${vue.masquees ? 'Revenir au guide' : `Voir les fiches masquées (${d.masques.length})`}</button></p>` : '') + groupes([...enTete(d.favoris, 'Favoris'), ...enTete(d.recents, 'Récemment consultées'), ...l], 'spe', g =>
-      `<li><button class="list-row" data-a="guide" data-id="${esc(g.id)}"><span>${esc(g.titre)}${d.relues[g.id] ? ` <span class="ok" role="img" aria-label="relue">${ico('relue')}</span>` : ''}</span><span class="chevron">${d.favoris.includes(g.id) ? `<span class="t-secondary" role="img" aria-label="favori">${ico('favori', true)}</span> ` : ''}<span aria-hidden="true">›</span></span></button></li>`);
+      `<li><button class="list-row" data-a="guide" data-id="${esc(g.id)}"><span class="titre">${pastille(g.vraie ?? g.spe)}<span>${esc(g.titre)}${d.relues[g.id] ? ` <span class="ok" role="img" aria-label="relue">${ico('relue')}</span>` : ''}</span></span><span class="chevron">${d.favoris.includes(g.id) ? `<span class="t-secondary" role="img" aria-label="favori">${ico('favori', true)}</span> ` : ''}<span aria-hidden="true">›</span></span></button></li>`);
   },
   // Chariot : pendant une recherche, les interventions à ajouter ; sinon le contenu du chariot.
   chariot: q => q.trim() ? groupes(guideTous().filter(g => trouve(`${g.titre} ${g.spe} ${g.mots}`, q)), 'spe', g =>
-    `<li><button class="list-row" data-a="chariot-plus" data-id="${esc(g.id)}">${esc(g.titre)}<span class="t-secondary">${nbChariot(g.id) ? `dans le chariot ×${nbChariot(g.id)} · ` : ''}Ajouter</span></button></li>`) : chariotHtml(),
+    `<li><button class="list-row" data-a="chariot-plus" data-id="${esc(g.id)}"><span class="titre">${pastille(g.spe)}<span>${esc(g.titre)}</span></span><span class="t-secondary">${nbChariot(g.id) ? `dans le chariot ×${nbChariot(g.id)} · ` : ''}Ajouter</span></button></li>`) : chariotHtml(),
   // n = position de l'instrument dans guide.js ; son illustration, si elle existe, est img/n.jpg.
   lexique: q => groupes(INSTRUMENTS.map((i, n) => ({ ...i, n })).sort((a, b) => FAMILLES.indexOf(a.fam) - FAMILLES.indexOf(b.fam)).filter(i => trouve(`${i.nom} ${i.fam} ${i.usage}`, q)), 'fam', i =>
     `<li class="list-row instr">${IMAGES.includes(i.n) ? `<button class="vignette" data-a="zoom" data-id="${i.n}" aria-label="Agrandir l'illustration : ${esc(i.nom)}"><img src="img/${i.n}.jpg" alt="" loading="lazy" width="72" height="72"></button>` : ''}
@@ -361,7 +377,7 @@ const vues = {
     const g = guideTous().find(x => x.id === vue.guide), mes = d.fiches.filter(f => f.guide === g.id);
     const perso = d.guides.includes(g), fourni = GUIDE.some(x => x.id === g.id);
     const todo = todoDe(g), fav = d.favoris.includes(g.id), relue = d.relues[g.id];
-    return `${tete(g.titre, 'Guide')}<p class="t-secondary">${esc(g.spe)}${perso ? ' · fiche modifiée sur cet appareil' : ''}${relue ? ` · <span class="ok">relue le ${dateFr(relue)}</span>` : ' · non relue'}</p>
+    return `${tete(g.titre, 'Guide')}<p class="t-secondary"><span class="spe" style="--c:${COULEURS[g.spe] || '#8e8e93'};color:var(--label)">${pastille(g.spe)}${esc(g.spe)}</span>${perso ? ' · fiche modifiée sur cet appareil' : ''}${relue ? ` · <span class="ok">relue le ${dateFr(relue)}</span>` : ' · non relue'}</p>
     <p class="actions"><button class="btn btn--tinted btn--sm" data-a="favori" data-id="${esc(g.id)}" aria-pressed="${fav}">${ico('favori', fav)} ${fav ? 'Retirer des favoris' : 'Ajouter aux favoris'}</button>
       <button class="btn btn--tinted btn--sm" data-a="relue" data-id="${esc(g.id)}" aria-pressed="${!!relue}">${ico('relue')} ${relue ? 'Relue (annuler)' : "J'ai relu cette fiche"}</button>
       <button class="btn btn--tinted btn--sm" data-a="edit-guide" data-id="${esc(g.id)}">${ico('modifier')} Modifier</button>
@@ -376,7 +392,7 @@ const vues = {
     ${todo?.prep.length || todo?.mat.length ? `<p><button class="btn btn--plain btn--sm" data-a="decocher" data-id="${esc(g.id)}">Tout décocher</button></p>` : ''}
     ${section('Présentation', `<div class="card"><p><strong>Indication.</strong> ${esc(g.indication)}</p><p><strong>Principe.</strong> ${esc(g.principe)}</p></div>`)}
     ${section('Installation', `<ul class="list">${g.installation.map(x => `<li class="list-row">${esc(x)}</li>`).join('')}</ul>`)}
-    ${section('Temps opératoires', `<ol class="list">${g.temps.map((t, n) => `<li class="list-row etape"><span aria-hidden="true">${n + 1}</span><div><strong>${esc(t.t)}</strong>${t.i ? `<span class="t-secondary">Instruments : ${esc(t.i)}</span>` : ''}${t.v ? `<span>Vigilance : ${esc(t.v)}</span>` : ''}
+    ${section('Temps opératoires', `<ol class="list">${g.temps.map((t, n) => `<li class="list-row etape"><span aria-hidden="true">${n + 1}</span><div><strong>${esc(t.t)}</strong>${t.i ? `<span class="t-secondary">Instruments : ${esc(t.i)}</span>` : ''}${t.v ? `<span class="vigilance">${ico('alerte')}<span><strong>Vigilance.</strong> ${esc(t.v)}</span></span>` : ''}
       <span class="puces">${instrumentsDans(t.i).map(n => `<button class="btn btn--tinted puce" data-a="zoom" data-id="${n}">${esc(INSTRUMENTS[n].nom)}</button>`).join('')}</span></div></li>`).join('')}</ol>`)}
     ${section('Mon bloc', `<p class="t-secondary" style="padding:0 16px">Ajoutez ici la variante d'un chirurgien ou de votre établissement : elle s'affichera en haut de cette fiche.</p>`)}
     ${formFiche(d.fiches.find(f => f.id === vue.edit) || { guide: g.id, titre: g.titre })}`;
