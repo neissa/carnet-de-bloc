@@ -2,43 +2,126 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f2f2f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
 <title>Carnet de bloc</title>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon.svg">
 <style>
-:root{color-scheme:light dark;font:16px/1.4 system-ui,sans-serif}
-body{margin:0 auto;max-width:1100px;padding:0 12px 40px}
-nav{display:flex;gap:6px;flex-wrap:wrap}
-button,input,select,textarea{font:inherit;padding:8px;border:1px solid #8886;border-radius:6px}
-button{cursor:pointer}
-[aria-current]{background:#0a6a4a;color:#fff}
-table{border-collapse:collapse;width:100%}
-th,td{border-bottom:1px solid #8884;padding:6px;text-align:left;vertical-align:top}
-form{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:8px;align-items:end;margin:16px 0;padding:12px;border:1px solid #8884;border-radius:8px}
-form h2{grid-column:1/-1;margin:0;font-size:1.1em}
-label{display:grid;gap:2px;font-size:.9em}
-fieldset{margin:12px 0;border:1px solid #8884;border-radius:8px}
-fieldset label{display:flex;gap:8px;align-items:center;font-size:1em;padding:6px 0}
-ul,ol{padding-left:1.4em}
-li{margin:6px 0}
-details{margin:8px 0;padding:8px;border:1px solid #8884;border-radius:8px}
-.alerte{color:#d22;font-weight:700}
-.ok{color:#1a8a3a;font-weight:700}
-.vig{font-weight:600}
-.bandeau{background:#fc03;padding:8px;border-radius:6px}
-.scroll{overflow-x:auto}
+/* Jetons de style inspirés des couleurs et tailles système d'iOS, en clair et en sombre. */
+:root{
+  color-scheme:light dark;
+  --bg-grouped:#f2f2f7;--bg-cell:#fff;--bg-elevated:#f2f2f7;
+  --label:#000;--label-2:rgba(60,60,67,.73);--label-3:rgba(60,60,67,.3);--separator:rgba(60,60,67,.29);
+  --fill-2:rgba(120,120,128,.12);
+  --accent:#007aff;--accent-fill:#0071ec;--accent-text:#0062ce;--red-text:#d70015;--green-text:#18752f;
+  --glass-bg:rgba(255,255,255,.55);--glass-border:rgba(255,255,255,.6);--glass-highlight:rgba(255,255,255,.7);
+  --font:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg-grouped:#000;--bg-cell:#1c1c1e;--bg-elevated:#1c1c1e;
+  --label:#fff;--label-2:rgba(235,235,245,.6);--label-3:rgba(235,235,245,.3);--separator:rgba(84,84,88,.6);
+  --fill-2:rgba(120,120,128,.24);
+  --accent:#0a84ff;--accent-fill:#0974df;--accent-text:#3f9eff;--red-text:#ff6961;--green-text:#30d158;
+  --glass-bg:rgba(30,30,32,.55);--glass-border:rgba(255,255,255,.12);--glass-highlight:rgba(255,255,255,.12);
+}}
+@media (prefers-contrast:more){:root{--label-2:rgba(60,60,67,.85);--separator:rgba(60,60,67,.7)}}
+@media (prefers-contrast:more) and (prefers-color-scheme:dark){:root{--label-2:rgba(235,235,245,.85);--separator:rgba(235,235,245,.5)}}
+
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font:400 1.0625rem/1.3 var(--font);color:var(--label);background:var(--bg-grouped);-webkit-font-smoothing:antialiased}
+h1{font-size:2.125rem;line-height:1.2;font-weight:700;letter-spacing:-.02em;margin:8px 0 16px}
+h3,h4{font-size:1.0625rem;font-weight:600;margin:12px 0 4px}
+p{margin:8px 0}
 pre{white-space:pre-wrap;font:inherit;margin:0}
-input[type=number]{width:5em}
+.t-secondary{color:var(--label-2)}
+.t-footnote{font-size:.8125rem;line-height:1.4}
+.alerte{color:var(--red-text);font-weight:600}
+.ok{color:var(--green-text);font-weight:600}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* Mise en page : barre d'onglets flottante en bas sur écran étroit, barre latérale au-delà de 900 px. */
+.app{min-height:100dvh;padding-bottom:calc(env(safe-area-inset-bottom) + 96px)}
+.screen{padding:calc(env(safe-area-inset-top) + 12px) clamp(16px,4vw,20px) 0;max-width:760px;margin:0 auto}
+#nav{position:fixed;left:50%;bottom:calc(env(safe-area-inset-bottom) + 8px);transform:translateX(-50%);z-index:20;display:flex;gap:4px;padding:4px;border-radius:28px;width:min(94vw,440px);
+  background:var(--glass-bg);-webkit-backdrop-filter:blur(24px) saturate(180%);backdrop-filter:blur(24px) saturate(180%);border:.5px solid var(--glass-border);box-shadow:inset 0 1px 0 var(--glass-highlight),0 1px 2px rgba(0,0,0,.06)}
+.tab{flex:1;min-width:44px;min-height:48px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;background:none;border:0;border-radius:24px;color:var(--label-2);font:500 .6875rem/1 var(--font);cursor:pointer}
+.tab svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.tab[aria-current]{color:var(--accent-text);background:var(--fill-2)}
+@media (min-width:900px){
+  .app{display:grid;grid-template-columns:260px 1fr;padding-bottom:0}
+  #nav{position:sticky;top:0;left:auto;bottom:auto;transform:none;height:100dvh;width:auto;flex-direction:column;border-radius:0;padding:20px 16px;border:0;border-right:.5px solid var(--separator);box-shadow:none}
+  .tab{flex:none;flex-direction:row;justify-content:flex-start;gap:12px;min-height:44px;padding:0 12px;border-radius:10px;font-size:1.0625rem;font-weight:400;color:var(--label)}
+  .tab[aria-current]{font-weight:600}
+  .screen{margin:0;padding-bottom:40px}
+}
+@media (prefers-reduced-transparency:reduce){#nav{background:var(--bg-elevated);-webkit-backdrop-filter:none;backdrop-filter:none}}
+@media (prefers-reduced-motion:reduce){*{transition-duration:.01ms!important}}
+
+/* Boutons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;min-width:44px;padding:0 20px;border:0;border-radius:14px;font:600 1.0625rem/1 var(--font);cursor:pointer;transition:opacity .15s ease-out}
+.btn:active{opacity:.7}
+.btn--prominent{background:var(--accent-fill);color:#fff}
+.btn--tinted{background:var(--fill-2);color:var(--accent-text)}
+.btn--plain{background:none;color:var(--accent-text);font-weight:400;padding:0 8px}
+.btn--sm{padding:0 12px;font-size:.9375rem}
+.danger{color:var(--red-text)}
+.retour{margin-left:-8px}
+
+/* Listes groupées et cartes */
+.list-section-header{margin:24px 0 0;padding:8px 16px;font-size:.8125rem;font-weight:400;color:var(--label-2);text-transform:uppercase}
+.list,.card{background:var(--bg-cell);border-radius:22px}
+.list{list-style:none;margin:0;padding:0;overflow:hidden}
+.list>*+*{border-top:.5px solid var(--separator)}
+.list-row{display:flex;align-items:center;gap:12px;min-height:44px;padding:11px 16px;width:100%;color:var(--label);background:none;border:0;font:inherit;text-align:left}
+button.list-row{cursor:pointer;justify-content:space-between}
+.chevron{color:var(--label-3)}
+.card{padding:16px;margin:8px 0}
+.instr div{display:grid;gap:2px}
+.vignette{flex:none;padding:0;border:0;border-radius:10px;overflow:hidden;background:#fff;cursor:zoom-in;line-height:0}
+.vignette img{width:72px;height:72px;object-fit:cover}
+.etape{align-items:flex-start}
+.etape>span{flex:none;width:28px;height:28px;border-radius:50%;background:var(--fill-2);color:var(--label-2);font-size:.9375rem;font-weight:600;display:grid;place-items:center}
+.etape div{display:grid;gap:4px}
+.list-row input[type=checkbox]{flex:none;width:22px;height:22px;accent-color:var(--accent)}
+details.card summary{cursor:pointer;font-weight:600;min-height:28px}
+
+/* Formulaires et tableaux */
+.field{width:100%;min-height:44px;padding:8px 16px;border:0;border-radius:14px;background:var(--fill-2);color:var(--label);font:400 1.0625rem/1.2 var(--font)}
+.field::placeholder{color:var(--label-2)}
+.field:focus{outline:2px solid var(--accent);outline-offset:0}
+.form{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;align-items:end;margin-top:24px}
+.form h2{grid-column:1/-1;margin:0;font-size:1.25rem}
+.champ{display:grid;gap:4px;font-size:.8125rem;color:var(--label-2)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:.9375rem}
+th,td{padding:10px 8px;text-align:left;vertical-align:middle;border-bottom:.5px solid var(--separator)}
+tbody tr:last-child>*{border-bottom:0}
+thead th{font-size:.8125rem;font-weight:400;color:var(--label-2);text-transform:uppercase;white-space:nowrap}
+td .field{min-width:5.5em;padding:8px 10px}
+td select.field{min-width:8em}
+
+dialog{border:0;border-radius:22px;padding:16px;background:var(--bg-cell);color:var(--label);width:min(92vw,520px)}
+dialog::backdrop{background:rgba(0,0,0,.4)}
+dialog img{width:100%;border-radius:14px;background:#fff}
 </style>
 </head>
 <body>
-<header>
-  <h1>Carnet de bloc</h1>
+<div class="app">
   <nav id="nav" aria-label="Sections"></nav>
-</header>
-<p class="bandeau">Outil d'apprentissage. Le guide est un contenu général rédigé par une IA et <strong>non validé</strong> : les protocoles de l'établissement et les consignes du chirurgien priment. Données <strong>fictives</strong> uniquement, aucun vrai patient.</p>
-<main id="vue"></main>
+  <main class="screen">
+    <div id="vue"></div>
+    <p class="t-footnote t-secondary" style="margin-top:32px">Outil d'apprentissage. Le guide est un contenu général rédigé par une IA et non validé : les protocoles de l'établissement et les consignes du chirurgien priment. Données fictives uniquement, aucun vrai patient.</p>
+  </main>
+</div>
+<dialog id="zoom" aria-labelledby="zoom-nom">
+  <img alt="">
+  <h3 id="zoom-nom"></h3>
+  <p class="t-footnote t-secondary">Illustration générée par IA (Gemini) : forme indicative, à ne pas prendre pour référence.</p>
+  <form method="dialog"><button class="btn btn--tinted" style="width:100%">Fermer</button></form>
+</dialog>
 
 <script src="guide.js"></script>
 <script>
@@ -47,7 +130,14 @@ const CLE = 'bloc-v1';
 let d = JSON.parse(localStorage.getItem(CLE)) || { interventions: [], fiches: [], traces: [] };
 const sauver = () => localStorage.setItem(CLE, JSON.stringify(d));
 
-const ONGLETS = { guide: 'Guide', lexique: 'Lexique', fiches: 'Mon bloc', programme: 'Programme', traces: 'Traçabilité', donnees: 'Données' };
+// Icônes dessinées pour cette application (traits simples), une par onglet.
+const ONGLETS = {
+  guide: ['Guide', '<path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M5 17a3 3 0 0 1 3-3h11"/>'],
+  lexique: ['Lexique', '<path d="M9 6h11M9 12h11M9 18h11M4.5 6h.01M4.5 12h.01M4.5 18h.01"/>'],
+  fiches: ['Mon bloc', '<circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/>'],
+  programme: ['Programme', '<rect x="4" y="5" width="16" height="15" rx="3"/><path d="M4 10h16M8 3v4M16 3v4"/>'],
+  traces: ['Traçabilité', '<path d="M4 6v12M8 6v12M11 6v12M15 6v12M18 6v12M20.5 6v12"/>'],
+};
 const STATUTS = ['Prévue', 'En salle', 'En cours', 'Terminée', 'Annulée'];
 const TYPES_TRACE = ['DMI', 'Boîte stérile', 'Ouverture de salle'];
 const COMPT = ['Compresses', 'Champs abdominaux', 'Aiguilles', 'Lames', 'Instruments'];
@@ -82,9 +172,11 @@ const esc = s => String(s ?? '').replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};
 const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 8);
 // 'sv' (suédois) donne la date locale au format AAAA-MM-JJ, celui des champs <input type="date">.
 const aujourdhui = () => new Date().toLocaleDateString('sv');
-const champ = (nom, lib, attr = '', val = '') => `<label>${lib}<input name="${nom}" value="${esc(val)}" ${attr}></label>`;
+const champ = (nom, lib, attr = '', val = '') => `<label class="champ">${lib}<input class="field" name="${nom}" value="${esc(val)}" ${attr}></label>`;
 const options = (liste, choisi) => liste.map(o => `<option${o === choisi ? ' selected' : ''}>${esc(o)}</option>`).join('');
 const nomInter = id => { const i = d.interventions.find(x => x.id === id); return i ? `${i.intervention} (${i.date}, salle ${i.salle})` : id ? '(intervention supprimée)' : ''; };
+const tete = (titre, retour) => `${retour ? `<button class="btn btn--plain retour" data-a="retour"><span aria-hidden="true">‹</span> ${retour}</button>` : ''}<h1>${esc(titre)}</h1>`;
+const section = (titre, corps) => `<h2 class="list-section-header">${titre}</h2>${corps}`;
 
 // Recherche sans accents : NFD sépare la lettre de son accent, puis on retire les accents. « œ » ne se décompose pas, d'où le cas à part.
 const sans = s => String(s).toLowerCase().replace(/œ/g, 'oe').normalize('NFD').replace(/\p{M}/gu, '');
@@ -107,102 +199,100 @@ console.assert(etatCompt({ compt: { a: { i: 10, a: 0, f: 9 } } }) === 'ÉCART' &
 function groupes(liste, cle, ligne) {
   let h = '', prec;
   for (const x of liste) {
-    if (x[cle] !== prec) h += `${prec === undefined ? '' : '</ul>'}<h2>${esc(prec = x[cle])}</h2><ul>`;
+    if (x[cle] !== prec) h += `${prec === undefined ? '' : '</ul>'}<h2 class="list-section-header">${esc(prec = x[cle])}</h2><ul class="list">`;
     h += ligne(x);
   }
-  return h ? h + '</ul>' : '<p>Aucun résultat.</p>';
+  return h ? h + '</ul>' : '<p class="t-secondary">Aucun résultat.</p>';
 }
 const listes = {
-  guide: q => groupes(GUIDE.filter(g => trouve(`${g.titre} ${g.spe} ${g.mots}`, q)), 'spe', g => `<li><button data-a="guide" data-id="${g.id}">${esc(g.titre)}</button></li>`),
-  lexique: q => groupes(INSTRUMENTS.filter(i => trouve(`${i.nom} ${i.fam} ${i.usage}`, q)), 'fam', i => `<li><strong>${esc(i.nom)}</strong> : ${esc(i.usage)}</li>`),
+  guide: q => groupes(GUIDE.filter(g => trouve(`${g.titre} ${g.spe} ${g.mots}`, q)), 'spe', g =>
+    `<li><button class="list-row" data-a="guide" data-id="${g.id}">${esc(g.titre)}<span class="chevron" aria-hidden="true">›</span></button></li>`),
+  // n = position de l'instrument dans guide.js ; son illustration, si elle existe, est img/n.jpg.
+  lexique: q => groupes(INSTRUMENTS.map((i, n) => ({ ...i, n })).filter(i => trouve(`${i.nom} ${i.fam} ${i.usage}`, q)), 'fam', i =>
+    `<li class="list-row instr">${IMAGES.includes(i.n) ? `<button class="vignette" data-a="zoom" data-id="${i.n}" aria-label="Agrandir l'illustration : ${esc(i.nom)}"><img src="img/${i.n}.jpg" alt="" loading="lazy" width="72" height="72"></button>` : ''}
+      <div><strong>${esc(i.nom)}</strong><span class="t-secondary">${esc(i.usage)}</span></div></li>`),
 };
-const vueListe = lib => `<label>${lib}<input type="search" data-q></label><div id="liste" aria-live="polite">${listes[vue.onglet]('')}</div>`;
+const vueListe = lib => `<input type="search" class="field" data-q placeholder="${lib}" aria-label="${lib}"><div id="liste" aria-live="polite">${listes[vue.onglet]('')}</div>`;
 
-const ficheHtml = f => `<details><summary>${esc(f.titre)}${f.chirurgien ? ` — ${esc(f.chirurgien)}` : ''}</summary>${RUBRIQUES.map(([k, lib]) => f[k] ? `<h4>${lib}</h4><pre>${esc(f[k])}</pre>` : '').join('')}
-  <p><button data-a="editer" data-id="${esc(f.id)}">Modifier</button> <button data-a="suppr" data-t="fiches" data-id="${esc(f.id)}">Supprimer</button></p></details>`;
+const ficheHtml = f => `<details class="card"><summary>${esc(f.titre)}${f.chirurgien ? ` — ${esc(f.chirurgien)}` : ''}</summary>${RUBRIQUES.map(([k, lib]) => f[k] ? `<h4>${lib}</h4><pre>${esc(f[k])}</pre>` : '').join('')}
+  <p><button class="btn btn--tinted btn--sm" data-a="editer" data-id="${esc(f.id)}">Modifier</button> <button class="btn btn--plain btn--sm danger" data-a="suppr" data-t="fiches" data-id="${esc(f.id)}">Supprimer</button></p></details>`;
 // e = la fiche en cours de modification, ou les valeurs de départ d'une nouvelle fiche.
-const formFiche = e => `<form data-type="fiches"><h2>${e.id ? 'Modifier la fiche' : 'Nouvelle fiche personnelle'}</h2><input type="hidden" name="id" value="${esc(e.id)}">
+const formFiche = e => `<form class="card form" data-type="fiches"><h2>${e.id ? 'Modifier la fiche' : 'Nouvelle fiche personnelle'}</h2><input type="hidden" name="id" value="${esc(e.id)}">
   ${champ('titre', 'Nom de la fiche', 'required', e.titre)}${champ('chirurgien', 'Chirurgien', '', e.chirurgien)}
-  <label>Intervention du guide<select name="guide"><option value="">Aucune</option>${GUIDE.map(g => `<option value="${g.id}"${g.id === e.guide ? ' selected' : ''}>${esc(g.titre)}</option>`).join('')}</select></label>
-  ${RUBRIQUES.map(([k, lib]) => `<label>${lib}<textarea name="${k}" rows="3">${esc(e[k])}</textarea></label>`).join('')}
-  <button>Enregistrer</button></form>`;
+  <label class="champ">Intervention du guide<select class="field" name="guide"><option value="">Aucune</option>${GUIDE.map(g => `<option value="${g.id}"${g.id === e.guide ? ' selected' : ''}>${esc(g.titre)}</option>`).join('')}</select></label>
+  ${RUBRIQUES.map(([k, lib]) => `<label class="champ">${lib}<textarea class="field" name="${k}" rows="3">${esc(e[k])}</textarea></label>`).join('')}
+  <button class="btn btn--prominent">Enregistrer</button></form>`;
 
 function tableTraces(liste, avecInter) {
-  return `<div class="scroll"><table><thead><tr><th>Quand</th><th>Type</th><th>Libellé</th><th>Réf. / lot</th><th>Péremption</th><th>Salle</th>${avecInter ? '<th>Intervention</th>' : ''}<th></th></tr></thead><tbody>${
+  return `<div class="card scroll"><table><thead><tr><th>Quand</th><th>Type</th><th>Libellé</th><th>Réf. / lot</th><th>Péremption</th><th>Salle</th>${avecInter ? '<th>Intervention</th>' : ''}<th></th></tr></thead><tbody>${
     liste.map(t => `<tr><td>${new Date(t.quand).toLocaleString('fr-FR', { dateStyle: 'short', timeStyle: 'short' })}</td><td>${esc(t.type)}</td><td>${esc(t.libelle)}</td><td>${esc(t.ref)}</td>
       <td>${esc(t.peremption)}${t.peremption && t.peremption < aujourdhui() ? ' <span class="alerte">PÉRIMÉ</span>' : ''}</td><td>${esc(t.salle)}</td>${avecInter ? `<td>${esc(nomInter(t.inter))}</td>` : ''}
-      <td><button data-a="suppr" data-t="traces" data-id="${esc(t.id)}">Supprimer</button></td></tr>`).join('') || '<tr><td colspan="8">Aucune ligne.</td></tr>'
+      <td><button class="btn btn--plain btn--sm danger" data-a="suppr" data-t="traces" data-id="${esc(t.id)}">Supprimer</button></td></tr>`).join('') || '<tr><td colspan="8" class="t-secondary">Aucune ligne.</td></tr>'
   }</tbody></table></div>`;
 }
-const formTrace = avecSalle => `<form data-type="traces"><h2>Tracer un élément</h2>
-  <label>Type<select name="type">${options(TYPES_TRACE)}</select></label>
+const formTrace = avecSalle => `<form class="card form" data-type="traces"><h2>Tracer un élément</h2>
+  <label class="champ">Type<select class="field" name="type">${options(TYPES_TRACE)}</select></label>
   ${champ('libelle', 'Libellé', 'required')}${champ('ref', 'Référence / lot')}${champ('peremption', 'Péremption', 'type="date"')}${avecSalle ? champ('salle', 'Salle') : ''}
-  <button>Tracer</button></form>`;
+  <button class="btn btn--prominent">Tracer</button></form>`;
 
 // ---------- Vues : chaque fonction renvoie le HTML d'un écran ----------
 const vue = { onglet: 'guide', date: aujourdhui(), inter: null, guide: null, edit: null };
 
 const vues = {
-  guide: () => vueListe('Rechercher une intervention (nom, spécialité, mot-clé)'),
-  lexique: () => vueListe('Rechercher un instrument'),
+  guide: () => tete('Guide') + vueListe('Rechercher une intervention'),
+  lexique: () => tete('Lexique') + vueListe('Rechercher un instrument'),
 
   guideFiche() {
     const g = GUIDE.find(x => x.id === vue.guide), mes = d.fiches.filter(f => f.guide === g.id);
-    return `<p><button data-a="retour">← Guide</button></p>
-    <h2>${esc(g.titre)}</h2><p>${esc(g.spe)}</p>
-    <h3>Présentation</h3><p><strong>Indication :</strong> ${esc(g.indication)}</p><p><strong>Principe :</strong> ${esc(g.principe)}</p>
-    <h3>Installation</h3><ul>${g.installation.map(x => `<li>${esc(x)}</li>`).join('')}</ul>
-    <h3>Temps opératoires</h3><ol>${g.temps.map(t => `<li><strong>${esc(t.t)}</strong>${t.i ? `<br>Instruments : ${esc(t.i)}` : ''}${t.v ? `<br><span class="vig">Vigilance : ${esc(t.v)}</span>` : ''}</li>`).join('')}</ol>
-    <h3>Mon bloc</h3>${mes.map(ficheHtml).join('') || '<p>Aucune fiche personnelle pour cette intervention.</p>'}
+    return `${tete(g.titre, 'Guide')}<p class="t-secondary">${esc(g.spe)}</p>
+    ${section('Présentation', `<div class="card"><p><strong>Indication.</strong> ${esc(g.indication)}</p><p><strong>Principe.</strong> ${esc(g.principe)}</p></div>`)}
+    ${section('Installation', `<ul class="list">${g.installation.map(x => `<li class="list-row">${esc(x)}</li>`).join('')}</ul>`)}
+    ${section('Temps opératoires', `<ol class="list">${g.temps.map((t, n) => `<li class="list-row etape"><span aria-hidden="true">${n + 1}</span><div><strong>${esc(t.t)}</strong>${t.i ? `<span class="t-secondary">Instruments : ${esc(t.i)}</span>` : ''}${t.v ? `<span>Vigilance : ${esc(t.v)}</span>` : ''}</div></li>`).join('')}</ol>`)}
+    ${section('Mon bloc', mes.map(ficheHtml).join('') || '<p class="t-secondary" style="padding:0 16px">Aucune fiche personnelle pour cette intervention.</p>')}
     ${formFiche(d.fiches.find(f => f.id === vue.edit) || { guide: g.id, titre: g.titre })}`;
   },
 
   fiches() {
-    return `<p>Vos fiches personnelles : habitudes d'un chirurgien, matériel propre à votre établissement. Elles restent sur cet appareil.</p>
-    ${d.fiches.map(ficheHtml).join('') || '<p>Aucune fiche.</p>'}${formFiche(d.fiches.find(f => f.id === vue.edit) || {})}`;
+    return `${tete('Mon bloc')}<p class="t-secondary">Vos fiches personnelles : habitudes d'un chirurgien, matériel propre à votre établissement. Elles restent sur cet appareil.</p>
+    ${d.fiches.map(ficheHtml).join('') || '<p class="t-secondary">Aucune fiche.</p>'}${formFiche(d.fiches.find(f => f.id === vue.edit) || {})}
+    ${section('Sauvegarde', `<div class="card"><p>Vos fiches et vos saisies sont enregistrées dans ce navigateur. Vider les données du navigateur les efface : exportez régulièrement une sauvegarde. Un collègue peut importer votre fichier.</p>
+      <p><button class="btn btn--tinted" data-a="export">Exporter une sauvegarde</button></p>
+      <label class="champ">Importer une sauvegarde (remplace tout)<input class="field" type="file" accept=".json,application/json"></label></div>`)}`;
   },
 
   programme() {
     const l = d.interventions.filter(i => i.date === vue.date).sort((a, b) => (a.heure + a.salle).localeCompare(b.heure + b.salle));
-    return `<label>Jour <input type="date" data-date value="${vue.date}"></label>
-    <div class="scroll"><table><thead><tr><th>Heure</th><th>Salle</th><th>Intervention</th><th>Patient</th><th>Chirurgien</th><th>IBODE</th><th>Statut</th><th>Check-list</th><th>Comptage</th><th></th></tr></thead><tbody>${
+    return `${tete('Programme')}<label class="champ" style="max-width:220px">Jour<input class="field" type="date" data-date value="${vue.date}"></label>
+    <div class="card scroll"><table><thead><tr><th>Heure</th><th>Salle</th><th>Intervention</th><th>Patient</th><th>Chirurgien</th><th>IBODE</th><th>Statut</th><th>Check-list</th><th>Comptage</th><th></th></tr></thead><tbody>${
       l.map(i => { const c = etatCompt(i); return `<tr><td>${esc(i.heure)}</td><td>${esc(i.salle)}</td><td>${esc(i.intervention)}</td><td>${esc(i.patient)}</td><td>${esc(i.chirurgien)}</td><td>${esc(i.ibode)}</td>
-        <td><select data-statut="${esc(i.id)}" aria-label="Statut">${options(STATUTS, i.statut)}</select></td>
+        <td><select class="field" data-statut="${esc(i.id)}" aria-label="Statut">${options(STATUTS, i.statut)}</select></td>
         <td>${Object.values(i.check || {}).filter(Boolean).length}/${NB_CHECK}</td><td class="${c === 'ÉCART' ? 'alerte' : ''}">${c}</td>
-        <td><button data-a="ouvrir" data-id="${esc(i.id)}">Ouvrir</button> <button data-a="suppr" data-t="interventions" data-id="${esc(i.id)}">Supprimer</button></td></tr>`; }).join('') || '<tr><td colspan="10">Aucune intervention ce jour.</td></tr>'
+        <td style="white-space:nowrap"><button class="btn btn--tinted btn--sm" data-a="ouvrir" data-id="${esc(i.id)}">Ouvrir</button> <button class="btn btn--plain btn--sm danger" data-a="suppr" data-t="interventions" data-id="${esc(i.id)}">Supprimer</button></td></tr>`; }).join('') || '<tr><td colspan="10" class="t-secondary">Aucune intervention ce jour.</td></tr>'
     }</tbody></table></div>
-    <form data-type="interventions"><h2>Ajouter une intervention</h2>
+    <form class="card form" data-type="interventions"><h2>Ajouter une intervention</h2>
       ${champ('heure', 'Heure', 'type="time" required')}${champ('salle', 'Salle', 'required')}${champ('intervention', 'Intervention', 'required')}
       ${champ('patient', 'Patient (initiales fictives)')}${champ('chirurgien', 'Chirurgien')}${champ('ibode', 'IBODE')}
-      <label>Fiche personnelle<select name="fiche"><option value="">Aucune</option>${d.fiches.map(f => `<option value="${esc(f.id)}">${esc(f.titre)}${f.chirurgien ? ` — ${esc(f.chirurgien)}` : ''}</option>`).join('')}</select></label>
-      <button>Ajouter</button></form>`;
+      <label class="champ">Fiche personnelle<select class="field" name="fiche"><option value="">Aucune</option>${d.fiches.map(f => `<option value="${esc(f.id)}">${esc(f.titre)}${f.chirurgien ? ` — ${esc(f.chirurgien)}` : ''}</option>`).join('')}</select></label>
+      <button class="btn btn--prominent">Ajouter</button></form>`;
   },
 
   inter() {
     const i = d.interventions.find(x => x.id === vue.inter), f = d.fiches.find(x => x.id === i.fiche);
-    return `<p><button data-a="retour">← Programme</button></p>
-    <h2>${esc(i.intervention)} — salle ${esc(i.salle)}, ${esc(i.heure)}</h2>
-    <p>Patient : ${esc(i.patient) || '—'} · Chirurgien : ${esc(i.chirurgien) || '—'} · IBODE : ${esc(i.ibode) || '—'}</p>
-    ${f ? ficheHtml(f) + (f.guide ? `<p><button data-a="guide" data-id="${esc(f.guide)}">Voir cette intervention dans le guide</button></p>` : '') : ''}
-    <h2>Check-list sécurité</h2><p>Version simplifiée, non officielle.</p>
-    ${CHECK.map(([phase, items], p) => `<fieldset><legend>${phase}</legend>${items.map((t, k) => `<label><input type="checkbox" data-check="${p}-${k}"${i.check?.[`${p}-${k}`] ? ' checked' : ''}>${t}</label>`).join('')}</fieldset>`).join('')}
-    <h2>Comptages — <span id="etat"></span></h2>
-    <div class="scroll"><table><thead><tr><th>Élément</th><th>Initial</th><th>Ajouts</th><th>Compte final</th><th>Résultat</th></tr></thead><tbody>${
+    return `${tete(i.intervention, 'Programme')}
+    <p class="t-secondary">Salle ${esc(i.salle)}, ${esc(i.heure)} · Patient : ${esc(i.patient) || '—'} · Chirurgien : ${esc(i.chirurgien) || '—'} · IBODE : ${esc(i.ibode) || '—'}</p>
+    ${f ? ficheHtml(f) + (f.guide ? `<p><button class="btn btn--tinted" data-a="guide" data-id="${esc(f.guide)}">Voir cette intervention dans le guide</button></p>` : '') : ''}
+    <p class="t-footnote t-secondary" style="margin-top:24px">Check-list sécurité : version simplifiée, non officielle.</p>
+    ${CHECK.map(([phase, items], p) => `<h2 class="list-section-header" id="ph${p}">${phase}</h2><div class="list" role="group" aria-labelledby="ph${p}">${items.map((t, k) => `<label class="list-row"><input type="checkbox" data-check="${p}-${k}"${i.check?.[`${p}-${k}`] ? ' checked' : ''}>${t}</label>`).join('')}</div>`).join('')}
+    <h2 class="list-section-header">Comptages : <span id="etat"></span></h2>
+    <div class="card scroll"><table><thead><tr><th>Élément</th><th>Initial</th><th>Ajouts</th><th>Compte final</th><th>Résultat</th></tr></thead><tbody>${
       COMPT.map(n => { const c = i.compt?.[n] || {}; return `<tr><th scope="row">${n}</th>${[['i', 'initial'], ['a', 'ajouts'], ['f', 'final']].map(([k, lib]) =>
-        `<td><input type="number" min="0" inputmode="numeric" data-compt="${n}" data-k="${k}" value="${esc(c[k])}" aria-label="${n} ${lib}"></td>`).join('')}<td data-ecart="${n}" aria-live="polite"></td></tr>`; }).join('')
+        `<td><input class="field" type="number" min="0" inputmode="numeric" data-compt="${n}" data-k="${k}" value="${esc(c[k])}" aria-label="${n} ${lib}"></td>`).join('')}<td data-ecart="${n}" aria-live="polite"></td></tr>`; }).join('')
     }</tbody></table></div>
-    <h2>Traçabilité de l'intervention</h2>
-    ${tableTraces(d.traces.filter(t => t.inter === i.id))}${formTrace(false)}`;
+    ${section("Traçabilité de l'intervention", tableTraces(d.traces.filter(t => t.inter === i.id)))}${formTrace(false)}`;
   },
 
   traces() {
-    return tableTraces([...d.traces].sort((a, b) => b.quand.localeCompare(a.quand)), true) + formTrace(true);
-  },
-
-  donnees() {
-    return `<p>Vos fiches et vos saisies sont enregistrées dans ce navigateur, sur cet appareil. Vider les données du navigateur les efface : exportez régulièrement une sauvegarde. Le fichier exporté peut aussi être importé par un collègue.</p>
-    <p><button data-a="export">Exporter une sauvegarde</button></p>
-    <label>Importer une sauvegarde (remplace tout)<input type="file" accept=".json,application/json"></label>`;
+    return tete('Traçabilité') + tableTraces([...d.traces].sort((a, b) => b.quand.localeCompare(a.quand)), true) + formTrace(true);
   },
 };
 
@@ -219,7 +309,7 @@ function majCompt() {
 }
 
 function render() {
-  $('#nav').innerHTML = Object.entries(ONGLETS).map(([k, lib]) => `<button data-a="onglet" data-id="${k}"${k === vue.onglet ? ' aria-current="page"' : ''}>${lib}</button>`).join('');
+  $('#nav').innerHTML = Object.entries(ONGLETS).map(([k, [lib, icone]]) => `<button class="tab" data-a="onglet" data-id="${k}"${k === vue.onglet ? ' aria-current="page"' : ''}><svg viewBox="0 0 24 24" aria-hidden="true">${icone}</svg>${lib}</button>`).join('');
   $('#vue').innerHTML = vues[vue.inter ? 'inter' : vue.guide ? 'guideFiche' : vue.onglet]();
   if (vue.inter) majCompt();
 }
@@ -229,6 +319,11 @@ document.addEventListener('click', e => {
   const b = e.target.closest('[data-a]');
   if (!b) return;
   const { a, id, t } = b.dataset;
+  if (a === 'zoom') {
+    $('#zoom img').src = `img/${id}.jpg`;
+    $('#zoom img').alt = $('#zoom-nom').textContent = INSTRUMENTS[id].nom;
+    return $('#zoom').showModal();
+  }
   if (a === 'onglet') { vue.onglet = id; vue.inter = vue.guide = vue.edit = null; }
   else if (a === 'guide') { vue.onglet = 'guide'; vue.guide = id; vue.inter = vue.edit = null; }
   else if (a === 'ouvrir') vue.inter = id;
@@ -246,6 +341,7 @@ document.addEventListener('click', e => {
   }
   sauver(); render();
   if (a === 'editer') $('form[data-type="fiches"]').scrollIntoView();
+  else if (a !== 'suppr') scrollTo(0, 0);
 });
 
 $('#vue').addEventListener('submit', e => {

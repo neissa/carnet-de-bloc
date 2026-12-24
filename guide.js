@@ -250,3 +250,6 @@ const INSTRUMENTS = [
   { fam: 'Aspiration', nom: 'Canule de Yankauer', usage: 'canule rigide courbe, pour aspirer dans le champ opératoire.' },
   { fam: 'Aspiration', nom: 'Canule de Poole', usage: "canule à gaine perforée, pour aspirer de grands volumes dans l'abdomen." },
 ];
+
+// Numéros des instruments (position dans INSTRUMENTS) qui ont une illustration img/<numéro>.jpg. Liste régénérée par script.
+const IMAGES = [27];

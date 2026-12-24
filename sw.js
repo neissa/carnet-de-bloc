@@ -1,6 +1,8 @@
 // Réseau d'abord (pour recevoir les mises à jour), cache en secours quand on est hors ligne.
+importScripts('guide.js'); // pour connaître la liste des illustrations à garder hors ligne
 const CACHE = 'bloc-v1';
-self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(['./', 'guide.js', 'manifest.webmanifest', 'icon.svg']))));
+self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c =>
+  c.addAll(['./', 'guide.js', 'manifest.webmanifest', 'icon.svg', ...IMAGES.map(n => `img/${n}.jpg`)]))));
 self.addEventListener('fetch', e => e.respondWith(
   fetch(e.request).then(r => {
     const copie = r.clone();
