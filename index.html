@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Carnet de bloc</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg">
+<style>
+:root{color-scheme:light dark;font:16px/1.4 system-ui,sans-serif}
+body{margin:0 auto;max-width:1100px;padding:0 12px 40px}
+nav{display:flex;gap:6px;flex-wrap:wrap}
+button,input,select,textarea{font:inherit;padding:8px;border:1px solid #8886;border-radius:6px}
+button{cursor:pointer}
+[aria-current]{background:#0a6a4a;color:#fff}
+table{border-collapse:collapse;width:100%}
+th,td{border-bottom:1px solid #8884;padding:6px;text-align:left;vertical-align:top}
+form{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:8px;align-items:end;margin:16px 0;padding:12px;border:1px solid #8884;border-radius:8px}
+form h2{grid-column:1/-1;margin:0;font-size:1.1em}
+label{display:grid;gap:2px;font-size:.9em}
+fieldset{margin:12px 0;border:1px solid #8884;border-radius:8px}
+fieldset label{display:flex;gap:8px;align-items:center;font-size:1em;padding:6px 0}
+ul,ol{padding-left:1.4em}
+li{margin:6px 0}
+details{margin:8px 0;padding:8px;border:1px solid #8884;border-radius:8px}
+.alerte{color:#d22;font-weight:700}
+.ok{color:#1a8a3a;font-weight:700}
+.vig{font-weight:600}
+.bandeau{background:#fc03;padding:8px;border-radius:6px}
+.scroll{overflow-x:auto}
+pre{white-space:pre-wrap;font:inherit;margin:0}
+input[type=number]{width:5em}
+</style>
+</head>
+<body>
+<header>
+  <h1>Carnet de bloc</h1>
+  <nav id="nav" aria-label="Sections"></nav>
+</header>
+<p class="bandeau">Outil d'apprentissage. Le guide est un contenu général rédigé par une IA et <strong>non validé</strong> : les protocoles de l'établissement et les consignes du chirurgien priment. Données <strong>fictives</strong> uniquement, aucun vrai patient.</p>
+<main id="vue"></main>
+
+<script src="guide.js"></script>
+<script>
+// ---------- Données : un seul objet, enregistré dans le navigateur (localStorage) ----------
+const CLE = 'bloc-v1';
+let d = JSON.parse(localStorage.getItem(CLE)) || { interventions: [], fiches: [], traces: [] };
+const sauver = () => localStorage.setItem(CLE, JSON.stringify(d));
+
+const ONGLETS = { guide: 'Guide', lexique: 'Lexique', fiches: 'Mon bloc', programme: 'Programme', traces: 'Traçabilité', donnees: 'Données' };
+const STATUTS = ['Prévue', 'En salle', 'En cours', 'Terminée', 'Annulée'];
+const TYPES_TRACE = ['DMI', 'Boîte stérile', 'Ouverture de salle'];
+const COMPT = ['Compresses', 'Champs abdominaux', 'Aiguilles', 'Lames', 'Instruments'];
+const RUBRIQUES = [['installation', 'Installation du patient'], ['boites', "Boîtes d'instruments"], ['dm', 'DM et consommables'], ['notes', 'Préférences et notes']];
+// Version simplifiée, inspirée de la check-list HAS « Sécurité du patient au bloc » : pas le document officiel.
+const CHECK = [
+  ['Avant induction anesthésique', [
+    'Identité du patient vérifiée',
+    'Intervention et site opératoire confirmés',
+    "Mode d'installation connu et cohérent",
+    'Préparation cutanée documentée',
+    'Matériel nécessaire vérifié et fonctionnel',
+    'Risques du patient vérifiés (allergie, inhalation, saignement)']],
+  ['Avant incision (temps de pause)', [
+    'Vérification ultime croisée en équipe (identité, intervention, site, installation)',
+    'Informations essentielles partagées (durée, points critiques)',
+    'Antibioprophylaxie effectuée selon le protocole',
+    'Préparation du champ opératoire réalisée']],
+  ['Après intervention', [
+    'Intervention enregistrée confirmée oralement',
+    'Compte final des compresses, aiguilles et instruments correct',
+    'Prélèvements et pièces opératoires étiquetés',
+    'Événements indésirables signalés',
+    'Prescriptions postopératoires faites conjointement']],
+];
+const NB_CHECK = CHECK.reduce((n, [, l]) => n + l.length, 0);
+
+// ---------- Outils ----------
+const $ = s => document.querySelector(s);
+// Tout texte saisi passe par esc() avant d'être affiché, pour qu'il ne puisse pas être lu comme du HTML.
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
+const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 8);
+// 'sv' (suédois) donne la date locale au format AAAA-MM-JJ, celui des champs <input type="date">.
+const aujourdhui = () => new Date().toLocaleDateString('sv');
+const champ = (nom, lib, attr = '', val = '') => `<label>${lib}<input name="${nom}" value="${esc(val)}" ${attr}></label>`;
+const options = (liste, choisi) => liste.map(o => `<option${o === choisi ? ' selected' : ''}>${esc(o)}</option>`).join('');
+const nomInter = id => { const i = d.interventions.find(x => x.id === id); return i ? `${i.intervention} (${i.date}, salle ${i.salle})` : id ? '(intervention supprimée)' : ''; };
+
+// Recherche sans accents : NFD sépare la lettre de son accent, puis on retire les accents. « œ » ne se décompose pas, d'où le cas à part.
+const sans = s => String(s).toLowerCase().replace(/œ/g, 'oe').normalize('NFD').replace(/\p{M}/gu, '');
+const trouve = (texte, q) => sans(q).split(/\s+/).every(mot => sans(texte).includes(mot));
+console.assert(sans('Cholécystectomie Cœlio') === 'cholecystectomie coelio' && trouve('Césarienne obstétrique', 'cesar obst') && !trouve('Césarienne', 'hanche'), 'recherche');
+
+// Écart d'un comptage = attendu (initial + ajouts) − retrouvé. null tant que le compte final n'est pas saisi.
+const ecart = c => c.f === '' || c.f == null ? null : (+c.i || 0) + (+c.a || 0) - (+c.f);
+function etatCompt(i) {
+  const utilises = Object.values(i.compt || {}).filter(c => (+c.i || 0) + (+c.a || 0) > 0 || (c.f !== '' && c.f != null));
+  if (!utilises.length) return '—';
+  const e = utilises.map(ecart);
+  return e.some(x => x) ? 'ÉCART' : e.includes(null) ? 'En cours' : 'Conforme';
+}
+console.assert(ecart({ i: 10, a: 5, f: 15 }) === 0 && ecart({ i: 10, a: 5, f: 14 }) === 1 && ecart({ i: 1, a: 0, f: '' }) === null, 'ecart');
+console.assert(etatCompt({ compt: { a: { i: 10, a: 0, f: 9 } } }) === 'ÉCART' && etatCompt({ compt: { a: { i: 10, a: 0, f: '' } } }) === 'En cours' && etatCompt({}) === '—', 'etatCompt');
+
+// ---------- Morceaux d'écran réutilisés ----------
+// Liste à titres de groupe ; suppose les éléments déjà regroupés (c'est le cas dans guide.js).
+function groupes(liste, cle, ligne) {
+  let h = '', prec;
+  for (const x of liste) {
+    if (x[cle] !== prec) h += `${prec === undefined ? '' : '</ul>'}<h2>${esc(prec = x[cle])}</h2><ul>`;
+    h += ligne(x);
+  }
+  return h ? h + '</ul>' : '<p>Aucun résultat.</p>';
+}
+const listes = {
+  guide: q => groupes(GUIDE.filter(g => trouve(`${g.titre} ${g.spe} ${g.mots}`, q)), 'spe', g => `<li><button data-a="guide" data-id="${g.id}">${esc(g.titre)}</button></li>`),
+  lexique: q => groupes(INSTRUMENTS.filter(i => trouve(`${i.nom} ${i.fam} ${i.usage}`, q)), 'fam', i => `<li><strong>${esc(i.nom)}</strong> : ${esc(i.usage)}</li>`),
+};
+const vueListe = lib => `<label>${lib}<input type="search" data-q></label><div id="liste" aria-live="polite">${listes[vue.onglet]('')}</div>`;
+
+const ficheHtml = f => `<details><summary>${esc(f.titre)}${f.chirurgien ? ` — ${esc(f.chirurgien)}` : ''}</summary>${RUBRIQUES.map(([k, lib]) => f[k] ? `<h4>${lib}</h4><pre>${esc(f[k])}</pre>` : '').join('')}
+  <p><button data-a="editer" data-id="${esc(f.id)}">Modifier</button> <button data-a="suppr" data-t="fiches" data-id="${esc(f.id)}">Supprimer</button></p></details>`;
+// e = la fiche en cours de modification, ou les valeurs de départ d'une nouvelle fiche.
+const formFiche = e => `<form data-type="fiches"><h2>${e.id ? 'Modifier la fiche' : 'Nouvelle fiche personnelle'}</h2><input type="hidden" name="id" value="${esc(e.id)}">
+  ${champ('titre', 'Nom de la fiche', 'required', e.titre)}${champ('chirurgien', 'Chirurgien', '', e.chirurgien)}
+  <label>Intervention du guide<select name="guide"><option value="">Aucune</option>${GUIDE.map(g => `<option value="${g.id}"${g.id === e.guide ? ' selected' : ''}>${esc(g.titre)}</option>`).join('')}</select></label>
+  ${RUBRIQUES.map(([k, lib]) => `<label>${lib}<textarea name="${k}" rows="3">${esc(e[k])}</textarea></label>`).join('')}
+  <button>Enregistrer</button></form>`;
+
+function tableTraces(liste, avecInter) {
+  return `<div class="scroll"><table><thead><tr><th>Quand</th><th>Type</th><th>Libellé</th><th>Réf. / lot</th><th>Péremption</th><th>Salle</th>${avecInter ? '<th>Intervention</th>' : ''}<th></th></tr></thead><tbody>${
+    liste.map(t => `<tr><td>${new Date(t.quand).toLocaleString('fr-FR', { dateStyle: 'short', timeStyle: 'short' })}</td><td>${esc(t.type)}</td><td>${esc(t.libelle)}</td><td>${esc(t.ref)}</td>
+      <td>${esc(t.peremption)}${t.peremption && t.peremption < aujourdhui() ? ' <span class="alerte">PÉRIMÉ</span>' : ''}</td><td>${esc(t.salle)}</td>${avecInter ? `<td>${esc(nomInter(t.inter))}</td>` : ''}
+      <td><button data-a="suppr" data-t="traces" data-id="${esc(t.id)}">Supprimer</button></td></tr>`).join('') || '<tr><td colspan="8">Aucune ligne.</td></tr>'
+  }</tbody></table></div>`;
+}
+const formTrace = avecSalle => `<form data-type="traces"><h2>Tracer un élément</h2>
+  <label>Type<select name="type">${options(TYPES_TRACE)}</select></label>
+  ${champ('libelle', 'Libellé', 'required')}${champ('ref', 'Référence / lot')}${champ('peremption', 'Péremption', 'type="date"')}${avecSalle ? champ('salle', 'Salle') : ''}
+  <button>Tracer</button></form>`;
+
+// ---------- Vues : chaque fonction renvoie le HTML d'un écran ----------
+const vue = { onglet: 'guide', date: aujourdhui(), inter: null, guide: null, edit: null };
+
+const vues = {
+  guide: () => vueListe('Rechercher une intervention (nom, spécialité, mot-clé)'),
+  lexique: () => vueListe('Rechercher un instrument'),
+
+  guideFiche() {
+    const g = GUIDE.find(x => x.id === vue.guide), mes = d.fiches.filter(f => f.guide === g.id);
+    return `<p><button data-a="retour">← Guide</button></p>
+    <h2>${esc(g.titre)}</h2><p>${esc(g.spe)}</p>
+    <h3>Présentation</h3><p><strong>Indication :</strong> ${esc(g.indication)}</p><p><strong>Principe :</strong> ${esc(g.principe)}</p>
+    <h3>Installation</h3><ul>${g.installation.map(x => `<li>${esc(x)}</li>`).join('')}</ul>
+    <h3>Temps opératoires</h3><ol>${g.temps.map(t => `<li><strong>${esc(t.t)}</strong>${t.i ? `<br>Instruments : ${esc(t.i)}` : ''}${t.v ? `<br><span class="vig">Vigilance : ${esc(t.v)}</span>` : ''}</li>`).join('')}</ol>
+    <h3>Mon bloc</h3>${mes.map(ficheHtml).join('') || '<p>Aucune fiche personnelle pour cette intervention.</p>'}
+    ${formFiche(d.fiches.find(f => f.id === vue.edit) || { guide: g.id, titre: g.titre })}`;
+  },
+
+  fiches() {
+    return `<p>Vos fiches personnelles : habitudes d'un chirurgien, matériel propre à votre établissement. Elles restent sur cet appareil.</p>
+    ${d.fiches.map(ficheHtml).join('') || '<p>Aucune fiche.</p>'}${formFiche(d.fiches.find(f => f.id === vue.edit) || {})}`;
+  },
+
+  programme() {
+    const l = d.interventions.filter(i => i.date === vue.date).sort((a, b) => (a.heure + a.salle).localeCompare(b.heure + b.salle));
+    return `<label>Jour <input type="date" data-date value="${vue.date}"></label>
+    <div class="scroll"><table><thead><tr><th>Heure</th><th>Salle</th><th>Intervention</th><th>Patient</th><th>Chirurgien</th><th>IBODE</th><th>Statut</th><th>Check-list</th><th>Comptage</th><th></th></tr></thead><tbody>${
+      l.map(i => { const c = etatCompt(i); return `<tr><td>${esc(i.heure)}</td><td>${esc(i.salle)}</td><td>${esc(i.intervention)}</td><td>${esc(i.patient)}</td><td>${esc(i.chirurgien)}</td><td>${esc(i.ibode)}</td>
+        <td><select data-statut="${esc(i.id)}" aria-label="Statut">${options(STATUTS, i.statut)}</select></td>
+        <td>${Object.values(i.check || {}).filter(Boolean).length}/${NB_CHECK}</td><td class="${c === 'ÉCART' ? 'alerte' : ''}">${c}</td>
+        <td><button data-a="ouvrir" data-id="${esc(i.id)}">Ouvrir</button> <button data-a="suppr" data-t="interventions" data-id="${esc(i.id)}">Supprimer</button></td></tr>`; }).join('') || '<tr><td colspan="10">Aucune intervention ce jour.</td></tr>'
+    }</tbody></table></div>
+    <form data-type="interventions"><h2>Ajouter une intervention</h2>
+      ${champ('heure', 'Heure', 'type="time" required')}${champ('salle', 'Salle', 'required')}${champ('intervention', 'Intervention', 'required')}
+      ${champ('patient', 'Patient (initiales fictives)')}${champ('chirurgien', 'Chirurgien')}${champ('ibode', 'IBODE')}
+      <label>Fiche personnelle<select name="fiche"><option value="">Aucune</option>${d.fiches.map(f => `<option value="${esc(f.id)}">${esc(f.titre)}${f.chirurgien ? ` — ${esc(f.chirurgien)}` : ''}</option>`).join('')}</select></label>
+      <button>Ajouter</button></form>`;
+  },
+
+  inter() {
+    const i = d.interventions.find(x => x.id === vue.inter), f = d.fiches.find(x => x.id === i.fiche);
+    return `<p><button data-a="retour">← Programme</button></p>
+    <h2>${esc(i.intervention)} — salle ${esc(i.salle)}, ${esc(i.heure)}</h2>
+    <p>Patient : ${esc(i.patient) || '—'} · Chirurgien : ${esc(i.chirurgien) || '—'} · IBODE : ${esc(i.ibode) || '—'}</p>
+    ${f ? ficheHtml(f) + (f.guide ? `<p><button data-a="guide" data-id="${esc(f.guide)}">Voir cette intervention dans le guide</button></p>` : '') : ''}
+    <h2>Check-list sécurité</h2><p>Version simplifiée, non officielle.</p>
+    ${CHECK.map(([phase, items], p) => `<fieldset><legend>${phase}</legend>${items.map((t, k) => `<label><input type="checkbox" data-check="${p}-${k}"${i.check?.[`${p}-${k}`] ? ' checked' : ''}>${t}</label>`).join('')}</fieldset>`).join('')}
+    <h2>Comptages — <span id="etat"></span></h2>
+    <div class="scroll"><table><thead><tr><th>Élément</th><th>Initial</th><th>Ajouts</th><th>Compte final</th><th>Résultat</th></tr></thead><tbody>${
+      COMPT.map(n => { const c = i.compt?.[n] || {}; return `<tr><th scope="row">${n}</th>${[['i', 'initial'], ['a', 'ajouts'], ['f', 'final']].map(([k, lib]) =>
+        `<td><input type="number" min="0" inputmode="numeric" data-compt="${n}" data-k="${k}" value="${esc(c[k])}" aria-label="${n} ${lib}"></td>`).join('')}<td data-ecart="${n}" aria-live="polite"></td></tr>`; }).join('')
+    }</tbody></table></div>
+    <h2>Traçabilité de l'intervention</h2>
+    ${tableTraces(d.traces.filter(t => t.inter === i.id))}${formTrace(false)}`;
+  },
+
+  traces() {
+    return tableTraces([...d.traces].sort((a, b) => b.quand.localeCompare(a.quand)), true) + formTrace(true);
+  },
+
+  donnees() {
+    return `<p>Vos fiches et vos saisies sont enregistrées dans ce navigateur, sur cet appareil. Vider les données du navigateur les efface : exportez régulièrement une sauvegarde. Le fichier exporté peut aussi être importé par un collègue.</p>
+    <p><button data-a="export">Exporter une sauvegarde</button></p>
+    <label>Importer une sauvegarde (remplace tout)<input type="file" accept=".json,application/json"></label>`;
+  },
+};
+
+function majCompt() {
+  const i = d.interventions.find(x => x.id === vue.inter);
+  for (const n of COMPT) {
+    const e = ecart(i.compt?.[n] || {}), td = $(`[data-ecart="${n}"]`);
+    td.textContent = e == null ? '' : e === 0 ? 'OK' : e > 0 ? `Manque ${e}` : `${-e} en trop`;
+    td.className = e ? 'alerte' : 'ok';
+  }
+  const etat = etatCompt(i);
+  $('#etat').textContent = etat;
+  $('#etat').className = etat === 'ÉCART' ? 'alerte' : '';
+}
+
+function render() {
+  $('#nav').innerHTML = Object.entries(ONGLETS).map(([k, lib]) => `<button data-a="onglet" data-id="${k}"${k === vue.onglet ? ' aria-current="page"' : ''}>${lib}</button>`).join('');
+  $('#vue').innerHTML = vues[vue.inter ? 'inter' : vue.guide ? 'guideFiche' : vue.onglet]();
+  if (vue.inter) majCompt();
+}
+
+// ---------- Actions : un seul écouteur par type d'événement, pour toute la page ----------
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-a]');
+  if (!b) return;
+  const { a, id, t } = b.dataset;
+  if (a === 'onglet') { vue.onglet = id; vue.inter = vue.guide = vue.edit = null; }
+  else if (a === 'guide') { vue.onglet = 'guide'; vue.guide = id; vue.inter = vue.edit = null; }
+  else if (a === 'ouvrir') vue.inter = id;
+  else if (a === 'retour') vue.inter = vue.guide = vue.edit = null;
+  else if (a === 'editer') vue.edit = id;
+  else if (a === 'suppr') {
+    if (!confirm('Supprimer définitivement ?')) return;
+    d[t] = d[t].filter(x => x.id !== id); // les lignes de traçabilité d'une intervention supprimée sont conservées
+  } else if (a === 'export') {
+    const lien = document.createElement('a');
+    lien.href = URL.createObjectURL(new Blob([JSON.stringify(d, null, 1)], { type: 'application/json' }));
+    lien.download = `bloc-${aujourdhui()}.json`;
+    lien.click();
+    return;
+  }
+  sauver(); render();
+  if (a === 'editer') $('form[data-type="fiches"]').scrollIntoView();
+});
+
+$('#vue').addEventListener('submit', e => {
+  e.preventDefault();
+  const t = e.target.dataset.type, v = Object.fromEntries(new FormData(e.target));
+  if (t === 'interventions') { v.date = vue.date; v.statut = STATUTS[0]; }
+  if (t === 'traces') {
+    v.quand = new Date().toISOString();
+    v.inter = vue.inter;
+    if (vue.inter) v.salle = d.interventions.find(x => x.id === vue.inter).salle;
+  }
+  const existant = v.id && d[t].find(x => x.id === v.id);
+  if (existant) Object.assign(existant, v); else d[t].push({ ...v, id: uid() });
+  vue.edit = null;
+  sauver(); render();
+});
+
+// Recherche : on ne redessine que la liste, pour garder le curseur dans le champ.
+$('#vue').addEventListener('input', e => { if ('q' in e.target.dataset) $('#liste').innerHTML = listes[vue.onglet](e.target.value); });
+
+$('#vue').addEventListener('change', async e => {
+  const el = e.target, ds = el.dataset, i = d.interventions.find(x => x.id === vue.inter);
+  if ('date' in ds) { if (el.value) { vue.date = el.value; render(); } return; }
+  if (ds.statut) d.interventions.find(x => x.id === ds.statut).statut = el.value;
+  else if (ds.check) (i.check ??= {})[ds.check] = el.checked;
+  else if (ds.compt) { ((i.compt ??= {})[ds.compt] ??= {})[ds.k] = el.value; majCompt(); } // pas de render() : on garde le curseur dans le tableau
+  else if (el.type === 'file') {
+    try {
+      const n = JSON.parse(await el.files[0].text());
+      if (!['interventions', 'fiches', 'traces'].every(k => Array.isArray(n[k]))) throw 0;
+      if (!confirm('Remplacer toutes les données actuelles ?')) return;
+      d = n; render();
+    } catch { return alert('Fichier invalide.'); }
+  } else return;
+  sauver();
+});
+
+render();
+// Le service worker met la page en cache pour le hors-ligne ; il n'existe que si la page est servie en http(s).
+if ('serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register('sw.js');
+</script>
+</body>
+</html>

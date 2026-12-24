@@ -1,0 +1,9 @@
+{
+  "name": "Carnet de bloc",
+  "short_name": "Carnet de bloc",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0a6a4a",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
