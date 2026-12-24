@@ -79,13 +79,13 @@ pre{white-space:pre-wrap;font:inherit;margin:0}
 .list,.card{background:var(--bg-cell);border-radius:22px}
 .list{list-style:none;margin:0;padding:0;overflow:hidden}
 .list>*+*{border-top:.5px solid var(--separator)}
-/* Glisser une ligne du guide : la ligne se décale et laisse voir l'étoile sur fond jaune. */
+/* Glisser une ligne du guide découvre des actions, comme dans les listes d'iOS : la ligne se décale, les boutons sont dessous. */
 #liste li{position:relative}
-#liste li.glisse{background:#ffcc00}
-#liste li.glisse::before,#liste li.glisse::after{content:'★';position:absolute;top:50%;transform:translateY(-50%);color:#000;font-size:1.25rem}
-#liste li.glisse::before{left:20px}#liste li.glisse::after{right:20px}
-#liste button[data-a=guide]{touch-action:pan-y}
-#liste li.glisse button{background:var(--bg-cell)}
+#liste button[data-a=guide]{touch-action:pan-y;position:relative;z-index:1;background:var(--bg-cell);transition:transform .2s ease-out}
+#liste button.tire{transition:none}
+.gestes{position:absolute;inset:0;display:flex}
+.gestes--fin{justify-content:flex-end}
+.gestes button{border:0;min-width:84px;padding:0 12px;font:600 .8125rem/1.2 var(--font);color:#fff;cursor:pointer}
 .list-row{display:flex;align-items:center;gap:12px;min-height:44px;padding:11px 16px;width:100%;color:var(--label);background:none;border:0;font:inherit;text-align:left}
 button.list-row{cursor:pointer;justify-content:space-between}
 .chevron{color:var(--label-3)}
@@ -151,7 +151,7 @@ dialog img{width:100%;border-radius:14px;background:#fff}
 <script>
 // ---------- Données : un seul objet, enregistré dans le navigateur (localStorage) ----------
 // Numéro de version : à changer à chaque publication. La page compare ce numéro à celui du site pour proposer la mise à jour.
-const VERSION = '1.5.0', VERSION_DATE = '2026-12-24';
+const VERSION = '1.6.0', VERSION_DATE = '2026-12-24';
 const CLE = 'bloc-v1';
 const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 8);
 // Remet une fiche du guide dans la forme attendue ; sert pour tout ce qui vient d'un fichier importé, dont on ne sait rien.
@@ -171,6 +171,7 @@ function migrer() {
   d.guides = [].concat(d.guides ?? []).map(normFiche);
   d.favoris = [].concat(d.favoris ?? []).map(String); // ids des interventions mises en favoris
   d.recents = [].concat(d.recents ?? []).map(String); // ids des dernières fiches ouvertes, la plus récente d'abord
+  d.masques = [].concat(d.masques ?? []).map(String); // ids des fiches masquées dans le guide
   d.relues = objet(d.relues); // { id de la fiche: date de relecture }
   // cases cochées des listes de préparation : { id de la fiche: ['p0', 'm3', …] }
   d.coches = Object.fromEntries(Object.entries(objet(d.coches)).map(([k, v]) => [k, [].concat(v).map(String)]));
@@ -217,13 +218,16 @@ console.assert(sans('Cholécystectomie Cœlio') === 'cholecystectomie coelio' &&
 
 // ---------- Morceaux d'écran réutilisés ----------
 // Liste à titres de groupe ; suppose les éléments déjà regroupés (c'est le cas dans guide.js).
+// Affichage progressif : on ne dessine que les `limite` premières lignes, la suite arrive quand on approche du bas (voir `suite`).
+const PAS = 60;
+let limite = PAS;
 function groupes(liste, cle, ligne) {
   let h = '', prec;
-  for (const x of liste) {
+  for (const x of liste.slice(0, limite)) {
     if (x[cle] !== prec) h += `${prec === undefined ? '' : '</ul>'}<h2 class="list-section-header">${esc(prec = x[cle])}</h2><ul class="list">`;
     h += ligne(x);
   }
-  return h ? h + '</ul>' : '<p class="t-secondary">Aucun résultat.</p>';
+  return h ? h + '</ul>' + (liste.length > limite ? '<div id="suite" class="t-secondary" style="padding:16px;text-align:center">Chargement…</div>' : '') : '<p class="t-secondary">Aucun résultat.</p>';
 }
 // Reconnaître les instruments du lexique dans le texte d'un temps opératoire.
 // Mot-clé = le nom propre s'il n'appartient qu'à un instrument (« Kocher »), sinon le nom entier (« curette de Volkmann »).
@@ -242,9 +246,10 @@ const FAMILLES = [...new Set(INSTRUMENTS.map(i => i.fam))]; // ordre d'apparitio
 const listes = {
   // Les favoris et les dernières fiches ouvertes sont répétés en tête de liste, dans des groupes à part.
   guide: q => {
-    const l = guideTous().filter(g => (!vue.relues || d.relues[g.id]) && trouve(`${g.titre} ${g.spe} ${g.mots}`, q));
+    const l = guideTous().filter(g => d.masques.includes(g.id) === vue.masquees && (!vue.relues || d.relues[g.id]) && trouve(`${g.titre} ${g.spe} ${g.mots}`, q));
     const enTete = (ids, nom) => ids.flatMap(id => { const g = l.find(x => x.id === id); return g ? [{ ...g, spe: nom }] : []; });
-    return groupes([...enTete(d.favoris, 'Favoris'), ...enTete(d.recents, 'Récemment consultées'), ...l], 'spe', g =>
+    // en tête de liste, pour rester accessible sans faire défiler les 400 fiches
+    return (d.masques.length ? `<p><button class="btn btn--plain btn--sm" data-a="voir-masquees">${vue.masquees ? 'Revenir au guide' : `Voir les fiches masquées (${d.masques.length})`}</button></p>` : '') + groupes([...enTete(d.favoris, 'Favoris'), ...enTete(d.recents, 'Récemment consultées'), ...l], 'spe', g =>
       `<li><button class="list-row" data-a="guide" data-id="${esc(g.id)}"><span>${esc(g.titre)}${d.relues[g.id] ? ' <span class="t-footnote ok">relue</span>' : ''}</span><span class="chevron" aria-hidden="true">${d.favoris.includes(g.id) ? '★ ' : ''}›</span></button></li>`);
   },
   // n = position de l'instrument dans guide.js ; son illustration, si elle existe, est img/n.jpg.
@@ -265,7 +270,7 @@ const formFiche = e => `<form class="card form" data-type="fiches"><h2>${e.id ? 
   <button class="btn btn--prominent">Enregistrer</button></form>`;
 
 // ---------- Vues : chaque fonction renvoie le HTML d'un écran ----------
-const vue = { onglet: 'guide', guide: null, edit: null, editG: null, relues: false };
+const vue = { onglet: 'guide', guide: null, edit: null, editG: null, relues: false, masquees: false };
 let invite = null; // Android : l'événement qui permet d'ouvrir la fenêtre d'installation
 
 const vues = {
@@ -298,6 +303,7 @@ const vues = {
     <p class="actions"><button class="btn btn--tinted btn--sm" data-a="favori" data-id="${esc(g.id)}" aria-pressed="${fav}">${fav ? '★ Retirer des favoris' : '☆ Ajouter aux favoris'}</button>
       <button class="btn btn--tinted btn--sm" data-a="relue" data-id="${esc(g.id)}" aria-pressed="${!!relue}">${relue ? '✓ Relue (annuler)' : "J'ai relu cette fiche"}</button>
       <button class="btn btn--tinted btn--sm" data-a="edit-guide" data-id="${esc(g.id)}">Modifier</button>
+      <button class="btn btn--tinted btn--sm" data-a="masquer" data-id="${esc(g.id)}" aria-pressed="${d.masques.includes(g.id)}">${d.masques.includes(g.id) ? 'Ne plus masquer' : 'Masquer'}</button>
       <button class="btn btn--tinted btn--sm" data-a="imprimer">Imprimer ou PDF</button>
       <button class="btn btn--tinted btn--sm" data-a="partager" data-id="${esc(g.id)}">Partager</button>
       ${perso ? `<button class="btn btn--plain btn--sm danger" data-a="suppr" data-t="guides" data-id="${esc(g.id)}">${fourni ? "Rétablir l'original" : 'Supprimer'}</button>` : ''}</p>
@@ -330,9 +336,19 @@ const vues = {
 
 };
 
+// Redessine la liste seule (la recherche en cours est gardée) et surveille le repère de fin de liste.
+function dessinerListe() {
+  if ($('#liste')) $('#liste').innerHTML = listes[vue.onglet]($('[data-q]').value);
+  if ($('#suite')) suite.observe($('#suite'));
+}
+// Quand le repère « Chargement… » approche de l'écran, on ajoute un paquet de lignes.
+const suite = new IntersectionObserver(e => { if (e.some(x => x.isIntersecting)) { limite += PAS; dessinerListe(); } }, { rootMargin: '600px' });
+
 function render() {
+  limite = PAS;
   $('#nav').innerHTML = Object.entries(ONGLETS).map(([k, [lib, icone]]) => `<button class="tab" data-a="onglet" data-id="${k}"${k === vue.onglet ? ' aria-current="page"' : ''}><svg viewBox="0 0 24 24" aria-hidden="true">${icone}</svg>${lib}</button>`).join('');
   $('#vue').innerHTML = vues[vue.editG ? 'guideForm' : vue.guide ? 'guideFiche' : vue.onglet]();
+  if ($('#suite')) suite.observe($('#suite'));
 }
 
 // ---------- Actions : un seul écouteur par type d'événement, pour toute la page ----------
@@ -356,6 +372,8 @@ document.addEventListener('click', e => {
   if (a === 'onglet') { vue.onglet = id; vue.guide = vue.edit = vue.editG = null; }
   else if (a === 'guide') { vue.onglet = 'guide'; vue.guide = id; vue.edit = null; d.recents = [id, ...d.recents.filter(x => x !== id)].slice(0, 5); }
   else if (a === 'filtre-relues') vue.relues = !vue.relues;
+  else if (a === 'voir-masquees') vue.masquees = !vue.masquees;
+  else if (a === 'masquer') { d.masques = d.masques.includes(id) ? d.masques.filter(x => x !== id) : [...d.masques, id]; if (!d.masques.length) vue.masquees = false; }
   else if (a === 'relue') { if (d.relues[id]) delete d.relues[id]; else d.relues[id] = aujourdhui(); }
   else if (a === 'imprimer') return print();
   else if (a === 'maj') return location.reload(); // le service worker va chercher la nouvelle version sur le réseau
@@ -381,9 +399,12 @@ document.addEventListener('click', e => {
   } else if (a === 'export') {
     return telecharger(new Blob([JSON.stringify(d, null, 1)], { type: 'application/json' }), `bloc-${aujourdhui()}.json`);
   }
-  sauver(); render();
+  sauver();
+  // Action lancée depuis une ligne glissée : on ne redessine que la liste, pour garder la recherche en cours.
+  if ($('#liste') && ['favori', 'relue', 'masquer'].includes(a)) return dessinerListe();
+  render();
   if (a === 'editer') $('form[data-type="fiches"]').scrollIntoView();
-  else if (!['suppr', 'decocher', 'favori', 'relue', 'filtre-relues'].includes(a)) scrollTo(0, 0);
+  else if (!['suppr', 'decocher', 'favori', 'relue', 'masquer', 'filtre-relues'].includes(a)) scrollTo(0, 0);
 });
 
 $('#vue').addEventListener('submit', e => {
@@ -403,39 +424,52 @@ $('#vue').addEventListener('submit', e => {
   sauver(); render();
 });
 
-// Glisser une ligne du guide vers la gauche ou la droite : ajoute ou retire le favori (le bouton de la fiche fait la même chose).
-let glisse = null;
+// Glisser une ligne du guide : vers la droite pour Favori, Relue et Modifier, vers la gauche pour Masquer.
+// Les mêmes actions existent en boutons dans la fiche, pour le clavier et les lecteurs d'écran.
+let glisse = null, ouvert = null, avaler = false; // ouvert = la ligne dont les actions sont affichées ; avaler = ignorer le clic qui suit le geste
+const fermer = () => { if (ouvert?.isConnected) { ouvert.firstChild.style.transform = ''; ouvert.querySelector('.gestes')?.remove(); } ouvert = null; };
+const boutonsGeste = (id, fin) => (fin
+  ? [['masquer', d.masques.includes(id) ? 'Afficher' : 'Masquer', '#636366']]
+  : [['favori', d.favoris.includes(id) ? 'Retirer des favoris' : '★ Favori', '#8a6a00'], ['relue', d.relues[id] ? 'Non relue' : '✓ Relue', '#18752f'], ['edit-guide', 'Modifier', '#0071ec']]
+).map(([a, lib, fond]) => `<button data-a="${a}" data-id="${esc(id)}" style="background:${fond}">${lib}</button>`).join('');
+addEventListener('click', e => { if (avaler) { avaler = false; e.stopPropagation(); e.preventDefault(); } }, true);
 $('#vue').addEventListener('pointerdown', e => {
+  avaler = false; // un geste sans clic à la suite ne doit pas faire ignorer le clic suivant
+  if (ouvert?.isConnected) { if (!e.target.closest('.gestes')) { fermer(); avaler = true; } return; } // toucher ailleurs referme
   const b = e.target.closest('#liste button[data-a=guide]');
-  if (b) glisse = { b, x: e.clientX, dx: 0 };
+  if (b) glisse = { b, x: e.clientX, dx: 0, fin: null };
 });
 $('#vue').addEventListener('pointermove', e => {
   if (!glisse) return;
-  glisse.dx = e.clientX - glisse.x;
-  if (Math.abs(glisse.dx) < 10) return; // en dessous, c'est un simple appui
-  glisse.b.setPointerCapture(e.pointerId);
-  glisse.b.parentNode.classList.add('glisse');
-  glisse.b.style.transform = `translateX(${glisse.dx}px)`;
+  const g = glisse, li = g.b.parentNode;
+  g.dx = e.clientX - g.x;
+  if (Math.abs(g.dx) < 10 && g.fin === null) return; // en dessous, c'est un simple appui
+  if (g.fin !== g.dx < 0) { // début du geste, ou changement de sens : on pose les boutons du bon côté
+    g.fin = g.dx < 0;
+    li.querySelector('.gestes')?.remove();
+    li.insertAdjacentHTML('beforeend', `<span class="gestes${g.fin ? ' gestes--fin' : ''}">${boutonsGeste(g.b.dataset.id, g.fin)}</span>`);
+    g.b.setPointerCapture(e.pointerId);
+    g.b.classList.add('tire');
+  }
+  g.b.style.transform = `translateX(${g.dx}px)`;
 });
 const finGlisse = e => {
   if (!glisse) return;
-  const { b, dx } = glisse, id = b.dataset.id;
+  const { b, dx, fin } = glisse, li = b.parentNode;
   glisse = null;
-  b.style.transform = ''; b.parentNode.classList.remove('glisse');
-  if (e.type !== 'pointerup' || Math.abs(dx) < 10) return;
-  const stop = c => c.stopPropagation(); // le relâcher ne doit pas ouvrir la fiche
-  addEventListener('click', stop, true);
-  setTimeout(() => removeEventListener('click', stop, true), 50);
-  if (Math.abs(dx) < 70) return; // geste trop court : annulé
-  d.favoris = d.favoris.includes(id) ? d.favoris.filter(x => x !== id) : [...d.favoris, id];
-  sauver();
-  $('#liste').innerHTML = listes.guide($('[data-q]').value);
+  if (fin === null) return; // simple appui : le clic ouvre la fiche
+  avaler = true; // le relâcher ne doit pas ouvrir la fiche
+  b.classList.remove('tire');
+  ouvert = li;
+  if (e.type !== 'pointerup' || Math.abs(dx) < 70) return fermer(); // geste trop court : annulé
+  const largeur = [...li.querySelectorAll('.gestes button')].reduce((t, x) => t + x.offsetWidth, 0);
+  b.style.transform = `translateX(${fin ? -largeur : largeur}px)`;
 };
-$('#vue').addEventListener('pointerup', finGlisse);
-$('#vue').addEventListener('pointercancel', finGlisse);
+addEventListener('pointerup', finGlisse);
+addEventListener('pointercancel', finGlisse);
 
 // Recherche : on ne redessine que la liste, pour garder le curseur dans le champ.
-$('#vue').addEventListener('input', e => { if ('q' in e.target.dataset) $('#liste').innerHTML = listes[vue.onglet](e.target.value); });
+$('#vue').addEventListener('input', e => { if ('q' in e.target.dataset) { limite = PAS; dessinerListe(); } });
 
 // Import d'une sauvegarde.
 $('#vue').addEventListener('change', async e => {
