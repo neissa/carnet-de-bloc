@@ -160,7 +160,7 @@ dialog img{width:100%;border-radius:14px;background:#fff}
 <script>
 // ---------- Données : un seul objet, enregistré dans le navigateur (localStorage) ----------
 // Numéro de version : à changer à chaque publication. La page compare ce numéro à celui du site pour proposer la mise à jour.
-const VERSION = '1.9.0', VERSION_DATE = '2026-12-24';
+const VERSION = '1.10.0', VERSION_DATE = '2026-12-24';
 const CLE = 'bloc-v1';
 const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 8);
 // Remet une fiche du guide dans la forme attendue ; sert pour tout ce qui vient d'un fichier importé, dont on ne sait rien.
@@ -182,6 +182,7 @@ function migrer() {
   d.recents = [].concat(d.recents ?? []).map(String); // ids des dernières fiches ouvertes, la plus récente d'abord
   d.chariot = [].concat(d.chariot ?? []).map(String); // ids des interventions du jour ; un id répété = l'intervention plusieurs fois
   d.masques = [].concat(d.masques ?? []).map(String); // ids des fiches masquées dans le guide
+  d.notes = Object.fromEntries(Object.entries(objet(d.notes)).map(([k, v]) => [k, String(v)])); // { id de la fiche: note personnelle }
   d.relues = objet(d.relues); // { id de la fiche: date de relecture }
   // cases cochées des listes de préparation : { id de la fiche: ['p0', 'm3', …] }
   d.coches = Object.fromEntries(Object.entries(objet(d.coches)).map(([k, v]) => [k, [].concat(v).map(String)]));
@@ -386,6 +387,8 @@ const vues = {
       <button class="btn btn--tinted btn--sm" data-a="imprimer">Imprimer ou PDF</button>
       <button class="btn btn--tinted btn--sm" data-a="partager" data-id="${esc(g.id)}">Partager</button>
       ${perso ? `<button class="btn btn--plain btn--sm danger" data-a="suppr" data-t="guides" data-id="${esc(g.id)}">${fourni ? "Rétablir l'original" : 'Supprimer'}</button>` : ''}</p>
+    <label class="champ" style="margin-top:12px">Ma note sur cette intervention (enregistrée à mesure, sur cet appareil)
+      <textarea class="field" data-note="${esc(g.id)}" rows="2" placeholder="Une remarque, une astuce, un piège à éviter…">${esc(d.notes[g.id])}</textarea></label>
     ${mes.length ? section('Variantes par chirurgien', mes.map(f => ficheHtml(f, mes.length === 1)).join('')) : ''}
     ${todo?.prep.length ? `<h2 class="list-section-header">À préparer : préparatifs</h2><div class="list" role="group" aria-label="Préparatifs">${todo.prep.map((x, n) => coche(g.id, 'p' + n, esc(x))).join('')}</div>` : ''}
     ${todo?.mat.length ? `<h2 class="list-section-header">À préparer : matériel (quantités indicatives)</h2><div class="list" role="group" aria-label="Matériel">${todo.mat.map(([m, q], n) => coche(g.id, 'm' + n, `${apercus(m)}<span style="flex:1">${esc(m)}</span><span class="t-secondary">${esc(q)}</span>`)).join('')}</div>` : ''}
@@ -552,7 +555,11 @@ addEventListener('pointerup', finGlisse);
 addEventListener('pointercancel', finGlisse);
 
 // Recherche : on ne redessine que la liste, pour garder le curseur dans le champ.
-$('#vue').addEventListener('input', e => { if ('q' in e.target.dataset) { limite = PAS; dessinerListe(); } });
+$('#vue').addEventListener('input', e => {
+  const n = e.target.dataset.note;
+  if (n !== undefined) { if (e.target.value.trim()) d.notes[n] = e.target.value; else delete d.notes[n]; return sauver(); }
+  if ('q' in e.target.dataset) { limite = PAS; dessinerListe(); }
+});
 
 // Import d'une sauvegarde.
 $('#vue').addEventListener('change', async e => {
