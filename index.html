@@ -135,8 +135,7 @@ dialog img{width:100%;border-radius:14px;background:#fff}
 <div class="app">
   <nav id="nav" aria-label="Sections"></nav>
   <main class="screen">
-    <div id="maj" class="card" role="status" hidden><p><strong>Une nouvelle version est disponible</strong> <span id="maj-v"></span></p>
-      <p><button class="btn btn--prominent btn--sm" data-a="maj">Mettre à jour</button></p></div>
+    <div id="maj" class="card" role="status" hidden></div>
     <div id="vue"></div>
     <p class="t-footnote t-secondary" style="margin-top:32px">Outil d'apprentissage. Le guide est un contenu général rédigé par une IA et non validé : les protocoles de l'établissement et les consignes du chirurgien priment. Données fictives uniquement, aucun vrai patient.</p>
   </main>
@@ -154,7 +153,7 @@ dialog img{width:100%;border-radius:14px;background:#fff}
 <script>
 // ---------- Données : un seul objet, enregistré dans le navigateur (localStorage) ----------
 // Numéro de version : à changer à chaque publication. La page compare ce numéro à celui du site pour proposer la mise à jour.
-const VERSION = '1.6.2', VERSION_DATE = '2026-12-24';
+const VERSION = '1.7.0', VERSION_DATE = '2026-12-24';
 const CLE = 'bloc-v1';
 const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 8);
 // Remet une fiche du guide dans la forme attendue ; sert pour tout ce qui vient d'un fichier importé, dont on ne sait rien.
@@ -390,7 +389,8 @@ document.addEventListener('click', e => {
   else if (a === 'masquer') { d.masques = d.masques.includes(id) ? d.masques.filter(x => x !== id) : [...d.masques, id]; if (!d.masques.length) vue.masquees = false; }
   else if (a === 'relue') { if (d.relues[id]) delete d.relues[id]; else d.relues[id] = aujourdhui(); }
   else if (a === 'imprimer') return print();
-  else if (a === 'maj') return location.reload(); // le service worker va chercher la nouvelle version sur le réseau
+  else if (a === 'maj') return mettreAJour(b);
+  else if (a === 'maj-ok') return void ($('#maj').hidden = true);
   else if (a === 'verifier') return verifierMaj(true);
   else if (a === 'installer') return invite?.prompt();
   else if (a === 'partager') {
@@ -515,18 +515,43 @@ $('#vue').addEventListener('change', async e => {
 
 render();
 
-// Mise à jour : on relit la page du site sans passer par le cache et on compare son numéro de version au nôtre.
+// ---------- Mise à jour ----------
+// Le bandeau en haut de page sert à annoncer une version disponible, puis à confirmer qu'elle est installée.
+const bandeau = html => { $('#maj').innerHTML = html; $('#maj').hidden = false; };
+// On relit la page du site sans passer par le cache et on compare son numéro de version au nôtre.
 async function verifierMaj(manuel) {
   const etat = t => { if (manuel && $('#maj-etat')) $('#maj-etat').textContent = t; };
   etat('Recherche…');
   try {
     if (!navigator.onLine) throw 0; // hors ligne, le service worker rendrait la page en cache : la comparaison ne voudrait rien dire
     const v = (await (await fetch('./', { cache: 'no-store' })).text()).match(/VERSION = '([^']+)'/)?.[1];
-    if (v && v !== VERSION) { $('#maj-v').textContent = `(${v}).`; $('#maj').hidden = false; etat(`Version ${v} disponible.`); }
-    else etat('Vous avez la dernière version.');
+    if (v && v !== VERSION) {
+      etat(`Version ${v} disponible.`);
+      bandeau(`<p><strong>La version ${esc(v)} est disponible.</strong> Vous utilisez la ${VERSION}. Vos fiches et vos coches sont conservées.</p>
+        <p><button class="btn btn--prominent btn--sm" data-a="maj">Mettre à jour</button> <button class="btn btn--plain btn--sm" data-a="maj-ok">Plus tard</button></p>`);
+    } else etat('Vous avez la dernière version.');
   } catch { etat('Impossible de vérifier : pas de réseau.'); }
 }
-document.addEventListener('visibilitychange', () => { if (!document.hidden) verifierMaj(); }); // au retour dans l'application
+// Télécharge d'abord tous les fichiers de la nouvelle version (le service worker les range dans le cache), puis recharge :
+// ainsi la page et les fiches sont toujours de la même version, même si le réseau tombe juste après.
+async function mettreAJour(bouton) {
+  bouton.disabled = true; bouton.textContent = 'Téléchargement…';
+  try {
+    const rep = await Promise.all(['./', 'guide.js', 'fiches.js', 'manifest.webmanifest'].map(u => fetch(u, { cache: 'no-store' })));
+    if (!navigator.onLine || rep.some(x => !x.ok)) throw 0;
+    await (await navigator.serviceWorker?.getRegistration())?.update(); // nouvelles illustrations : c'est le service worker qui les télécharge
+    location.reload();
+  } catch { bouton.disabled = false; bouton.textContent = 'Réessayer'; bouton.insertAdjacentText('afterend', ' Échec : vérifiez le réseau.'); }
+}
+// Au démarrage : si le numéro a changé depuis la dernière ouverture, on le dit.
+const CLE_VERSION = 'bloc-version', avant = localStorage.getItem(CLE_VERSION);
+if (avant && avant !== VERSION) bandeau(`<p><strong>Mise à jour installée.</strong> Version ${VERSION} du ${dateFr(VERSION_DATE)} (vous aviez la ${esc(avant)}).</p>
+  <p><button class="btn btn--tinted btn--sm" data-a="maj-ok">OK</button></p>`);
+localStorage.setItem(CLE_VERSION, VERSION);
+// Recherche automatique : peu après l'ouverture, au retour dans l'application, puis toutes les heures si elle reste ouverte.
+setTimeout(verifierMaj, 5000);
+setInterval(verifierMaj, 3600e3);
+document.addEventListener('visibilitychange', () => { if (!document.hidden) verifierMaj(); });
 // Android (Chrome) prévient quand l'application peut être installée ; on garde l'événement pour le bouton « Installer ».
 addEventListener('beforeinstallprompt', e => { e.preventDefault(); invite = e; if ($('#installer')) $('#installer').hidden = false; });
 addEventListener('appinstalled', () => { invite = null; if ($('#installer')) $('#installer').hidden = true; });
