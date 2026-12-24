@@ -1,0 +1,778 @@
+[
+  {
+    "id": "pylorotomie",
+    "titre": "Pylorotomie extramuqueuse",
+    "spe": "Chirurgie pédiatrique",
+    "mots": "sténose hypertrophique pylore SHP nourrisson olive pylorique Fredet Ramstedt vomissements",
+    "indication": "Sténose hypertrophique du pylore du nourrisson, confirmée à l'échographie, après correction des troubles hydroélectrolytiques.",
+    "principe": "Inciser la séreuse et la couche musculaire épaissie du pylore sur toute sa longueur, sans ouvrir la muqueuse, pour lever l'obstacle. Voie ombilicale ou cœlioscopie selon l'équipe.",
+    "installation": [
+      "Décubitus dorsal, nourrisson en bout ou en travers de table selon l'équipe, petit billot sous la base du thorax si demandé.",
+      "Matelas chauffant, salle réchauffée, membres et tête couverts.",
+      "Sonde gastrique en place et aspirée avant l'induction.",
+      "Plaque de bistouri de taille nourrisson, collée sur une zone sèche et charnue."
+    ],
+    "temps": [
+      { "t": "Incision péri-ombilicale ou sus-ombilicale", "i": "bistouri lame fine, pince à disséquer fine, ciseaux fins, bistouri électrique à faible puissance, petits écarteurs", "v": "Vérifier l'identité de l'enfant avec le bracelet et le dossier. Antisepsie tiédie, sans flaque sous l'enfant." },
+      { "t": "Extériorisation de l'olive pylorique", "i": "pince atraumatique, compresses humides tièdes", "v": "Manipulation douce de l'estomac." },
+      { "t": "Incision séromusculaire longitudinale en zone avasculaire", "i": "bistouri lame fine", "v": "" },
+      { "t": "Écartement des berges musculaires jusqu'à la hernie de la muqueuse", "i": "pince dissociatrice à pylore ou pince fine mousse", "v": "" },
+      { "t": "Contrôle de l'étanchéité muqueuse", "i": "seringue d'air pour la sonde gastrique côté anesthésie, sérum tiède", "v": "Coordination avec l'anesthésiste pour l'insufflation d'air par la sonde. Prévoir un fil fin résorbable en cas de brèche." },
+      { "t": "Réintégration et fermeture pariétale", "i": "fils résorbables fins, porte-aiguille fin, pansement", "v": "Compte des compresses et des aiguilles avant fermeture." }
+    ]
+  },
+  {
+    "id": "invagination-intestinale-aigue",
+    "titre": "Réduction chirurgicale d'une invagination intestinale aiguë",
+    "spe": "Chirurgie pédiatrique",
+    "mots": "IIA invagination iléo-cæcale boudin désinvagination nourrisson occlusion",
+    "indication": "Invagination intestinale aiguë après échec ou contre-indication de la réduction par lavement, ou en cas de signes de souffrance digestive.",
+    "principe": "Réduire manuellement le boudin d'invagination, vérifier la vitalité de l'intestin et réséquer le segment s'il est nécrosé ou irréductible.",
+    "installation": [
+      "Décubitus dorsal, bras en croix ou le long du corps selon la taille de l'enfant.",
+      "Matelas chauffant et réchauffement des solutés, enfant souvent déshydraté.",
+      "Sonde gastrique en aspiration.",
+      "Prévoir la boîte de résection digestive pédiatrique en salle."
+    ],
+    "temps": [
+      { "t": "Incision transversale de la fosse iliaque droite ou abord cœlioscopique", "i": "bistouri, bistouri électrique, écarteurs adaptés à la taille, ou colonne de cœlioscopie et trocarts pédiatriques", "v": "Identité de l'enfant et autorisation d'opérer vérifiées. Plaque adaptée au poids." },
+      { "t": "Extériorisation du boudin d'invagination", "i": "compresses humides tièdes, pinces atraumatiques", "v": "" },
+      { "t": "Réduction par expression douce de la tête du boudin", "i": "compresses humides, sérum tiède", "v": "Aucune traction sur l'intestin invaginé." },
+      { "t": "Contrôle de la vitalité et recherche d'une cause locale", "i": "sérum chaud, compresses", "v": "Temps d'attente possible sous compresses chaudes." },
+      { "t": "Résection-anastomose si nécrose ou irréductibilité", "i": "clamps digestifs atraumatiques pédiatriques, ciseaux, fils résorbables fins, champs de bordure", "v": "Temps septique : séparer les instruments souillés. Pièce pour anatomopathologie." },
+      { "t": "Appendicectomie selon l'équipe", "i": "pinces, ligature résorbable, bistouri", "v": "Pièce à identifier et à envoyer en anatomopathologie." },
+      { "t": "Fermeture pariétale", "i": "fils résorbables, pansement", "v": "Compte des compresses et des instruments avant fermeture." }
+    ]
+  },
+  {
+    "id": "appendicectomie-enfant",
+    "titre": "Appendicectomie cœlioscopique de l'enfant",
+    "spe": "Chirurgie pédiatrique",
+    "mots": "appendicite aiguë péritonite appendiculaire abcès cœlioscopie laparoscopie enfant",
+    "indication": "Appendicite aiguë de l'enfant, simple ou compliquée de péritonite.",
+    "principe": "Retirer l'appendice par cœlioscopie après contrôle de son méso et ligature de sa base, puis laver la cavité péritonéale si besoin.",
+    "installation": [
+      "Décubitus dorsal, bras gauche le long du corps, opérateur à gauche de l'enfant, écran à droite.",
+      "Vessie vide : miction avant le bloc ou sondage évacuateur selon le protocole.",
+      "Enfant bien calé pour supporter le Trendelenburg et le roulis gauche.",
+      "Matelas chauffant, plaque de bistouri adaptée au poids."
+    ],
+    "temps": [
+      { "t": "Introduction du premier trocart à l'ombilic par voie ouverte", "i": "bistouri, écarteurs fins, trocart ombilical, optique, câble de lumière, tuyau d'insufflation", "v": "Pression et débit d'insufflation réglés selon l'âge et le poids, sur prescription du chirurgien." },
+      { "t": "Trocarts opérateurs et exploration", "i": "deux trocarts de petit diamètre, pinces fenêtrées atraumatiques", "v": "" },
+      { "t": "Prélèvement bactériologique d'un épanchement purulent", "i": "aspiration, seringue ou flacon de prélèvement", "v": "Étiquetage immédiat du prélèvement." },
+      { "t": "Coagulation et section du mésoappendice", "i": "pince bipolaire, ciseaux coagulants", "v": "" },
+      { "t": "Ligature de la base et section de l'appendice", "i": "nœuds préformés résorbables, ciseaux", "v": "" },
+      { "t": "Extraction protégée de la pièce", "i": "sac d'extraction ou extraction dans le trocart", "v": "Pièce pour anatomopathologie." },
+      { "t": "Lavage, aspiration et contrôle de l'hémostase", "i": "canule de lavage-aspiration, sérum tiède", "v": "Sérum réchauffé pour limiter l'hypothermie." },
+      { "t": "Exsufflation et fermeture des orifices", "i": "fils résorbables, colle ou bandelettes adhésives, pansements", "v": "Compte des compresses et des aiguilles." }
+    ]
+  },
+  {
+    "id": "diverticule-de-meckel",
+    "titre": "Résection d'un diverticule de Meckel",
+    "spe": "Chirurgie pédiatrique",
+    "mots": "Meckel diverticule iléal hémorragie digestive occlusion résection iléale",
+    "indication": "Diverticule de Meckel compliqué : hémorragie digestive, occlusion, invagination ou diverticulite.",
+    "principe": "Retirer le diverticule avec le segment d'iléon qui le porte, puis rétablir la continuité par une anastomose. Abord cœlioscopique avec extériorisation par l'ombilic, ou laparotomie.",
+    "installation": [
+      "Décubitus dorsal, bras selon la taille de l'enfant.",
+      "Matelas chauffant et plaque de bistouri adaptée.",
+      "Colonne de cœlioscopie et boîte de résection digestive pédiatrique prêtes."
+    ],
+    "temps": [
+      { "t": "Abord ombilical et exploration cœlioscopique", "i": "trocart ombilical, optique, pinces atraumatiques, un ou deux trocarts fins", "v": "Identité de l'enfant vérifiée." },
+      { "t": "Déroulement de l'iléon et repérage du diverticule", "i": "deux pinces fenêtrées atraumatiques", "v": "" },
+      { "t": "Extériorisation de l'anse par l'ombilic élargi", "i": "bistouri, écarteurs fins, compresses humides, champs de bordure", "v": "" },
+      { "t": "Résection segmentaire de l'iléon portant le diverticule", "i": "clamps digestifs atraumatiques, ciseaux, bistouri électrique, ligatures fines", "v": "Temps septique. Pièce pour anatomopathologie." },
+      { "t": "Anastomose iléo-iléale termino-terminale", "i": "fils résorbables fins, porte-aiguille fin, pince à disséquer atraumatique", "v": "" },
+      { "t": "Réintégration et fermeture", "i": "fils résorbables, pansement", "v": "Changement de gants et d'instruments après le temps septique selon le protocole. Comptes." }
+    ]
+  },
+  {
+    "id": "orchidopexie",
+    "titre": "Abaissement testiculaire (orchidopexie)",
+    "spe": "Chirurgie pédiatrique",
+    "mots": "ectopie testiculaire cryptorchidie testicule non descendu orchidopexie abaissement dartos",
+    "indication": "Testicule non descendu palpable persistant après les premiers mois de vie, à l'âge fixé par le chirurgien.",
+    "principe": "Libérer le testicule et son cordon par voie inguinale, fermer le canal péritonéo-vaginal, puis fixer le testicule dans une loge créée dans le scrotum.",
+    "installation": [
+      "Décubitus dorsal, jambes légèrement écartées.",
+      "Champ opératoire incluant la région inguinale et tout le scrotum.",
+      "Matelas chauffant, plaque de bistouri adaptée au poids.",
+      "Anesthésie locorégionale associée réalisée avant l'incision selon le protocole."
+    ],
+    "temps": [
+      { "t": "Incision inguinale dans le pli abdominal inférieur", "i": "bistouri lame fine, pince à disséquer fine, ciseaux fins, bistouri électrique, petits écarteurs", "v": "Vérifier le côté à opérer avec le dossier, le marquage et l'équipe. Si les deux côtés sont prévus, le confirmer à voix haute." },
+      { "t": "Ouverture de l'aponévrose du grand oblique", "i": "bistouri, ciseaux fins, pinces fines", "v": "" },
+      { "t": "Libération du testicule et section du gubernaculum", "i": "ciseaux fins, pince bipolaire, lacs fin", "v": "" },
+      { "t": "Dissection du cordon et ligature du canal péritonéo-vaginal", "i": "pinces fines sans griffes, ciseaux fins, fil résorbable fin", "v": "Dissection minutieuse : instruments fins en parfait état." },
+      { "t": "Création de la loge scrotale sous-cutanée", "i": "bistouri, ciseaux mousses, pince courbe", "v": "" },
+      { "t": "Abaissement et fixation du testicule dans la loge", "i": "pince longue fine, fil résorbable fin", "v": "Le cordon ne doit pas être vrillé lors du passage." },
+      { "t": "Fermeture inguinale et scrotale", "i": "fils résorbables fins, colle ou bandelettes, pansements", "v": "Compte des compresses et des aiguilles." }
+    ]
+  },
+  {
+    "id": "torsion-cordon-spermatique",
+    "titre": "Exploration scrotale pour torsion du cordon spermatique",
+    "spe": "Chirurgie pédiatrique",
+    "mots": "torsion testicule bourse aiguë scrototomie détorsion orchidopexie orchidectomie urgence",
+    "indication": "Suspicion de torsion du cordon spermatique devant une bourse aiguë douloureuse : urgence chirurgicale.",
+    "principe": "Ouvrir la bourse, détordre le cordon, juger de la vitalité du testicule, puis le fixer ou le retirer s'il est nécrosé. Fixation du testicule opposé selon l'équipe.",
+    "installation": [
+      "Décubitus dorsal, jambes légèrement écartées.",
+      "Champ incluant les deux bourses et les deux régions inguinales.",
+      "Installation rapide : chaque minute compte pour le testicule.",
+      "Plaque de bistouri adaptée, matelas chauffant chez le petit."
+    ],
+    "temps": [
+      { "t": "Incision scrotale", "i": "bistouri, pince à disséquer, ciseaux, bistouri électrique", "v": "Vérifier le côté, l'identité et l'autorisation d'opérer signée, y compris pour une éventuelle orchidectomie." },
+      { "t": "Ouverture de la vaginale et extériorisation du testicule", "i": "ciseaux, écarteurs fins", "v": "" },
+      { "t": "Détorsion du cordon", "i": "compresses, sérum chaud", "v": "Noter l'heure de la détorsion si le chirurgien la demande." },
+      { "t": "Évaluation de la vitalité sous compresses chaudes", "i": "sérum chaud, compresses, bistouri pour incision de l'albuginée selon l'équipe", "v": "" },
+      { "t": "Fixation du testicule viable, ou orchidectomie si nécrose", "i": "fils fins de fixation selon l'équipe, pinces et ligatures pour le cordon", "v": "Pièce pour anatomopathologie en cas d'orchidectomie." },
+      { "t": "Fixation du testicule controlatéral selon l'équipe", "i": "bistouri, ciseaux, fils de fixation", "v": "" },
+      { "t": "Fermeture scrotale", "i": "fils résorbables, pansement, suspensoir ou slip serré", "v": "Compte des compresses et des aiguilles." }
+    ]
+  },
+  {
+    "id": "posthectomie",
+    "titre": "Posthectomie (circoncision)",
+    "spe": "Chirurgie pédiatrique",
+    "mots": "circoncision phimosis prépuce posthectomie plastie préputiale lichen",
+    "indication": "Phimosis serré persistant après échec du traitement local, phimosis cicatriciel ou infections répétées du prépuce.",
+    "principe": "Retirer le prépuce et suturer la peau du fourreau à la muqueuse sous le gland. Une plastie conservant le prépuce est possible selon l'indication.",
+    "installation": [
+      "Décubitus dorsal, jambes légèrement écartées.",
+      "Bloc pénien réalisé avant l'incision selon le protocole.",
+      "Pince bipolaire disponible : le chirurgien l'utilise de préférence au monopolaire sur la verge.",
+      "Matelas chauffant chez le petit enfant."
+    ],
+    "temps": [
+      { "t": "Libération des adhérences et décalottage", "i": "stylet mousse, pinces fines, compresses, antiseptique adapté aux muqueuses", "v": "Identité de l'enfant et autorisation d'opérer vérifiées." },
+      { "t": "Repérage et incision cutanée circonférentielle", "i": "crayon dermographique, bistouri lame fine", "v": "" },
+      { "t": "Incision de la muqueuse à distance du sillon du gland", "i": "bistouri ou ciseaux fins", "v": "" },
+      { "t": "Résection du manchon préputial", "i": "ciseaux fins, pinces fines", "v": "Pièce en anatomopathologie si le chirurgien le demande, notamment en cas de lésion cicatricielle." },
+      { "t": "Hémostase", "i": "pince bipolaire fine", "v": "Si le monopolaire est utilisé, plaque adaptée et puissance minimale." },
+      { "t": "Suture cutanéo-muqueuse", "i": "fil résorbable fin, porte-aiguille fin", "v": "" },
+      { "t": "Pansement", "i": "pansement gras ou pommade selon le protocole", "v": "Compte des compresses et des aiguilles." }
+    ]
+  },
+  {
+    "id": "hypospadias",
+    "titre": "Cure d'hypospadias (urétroplastie)",
+    "spe": "Chirurgie pédiatrique",
+    "mots": "hypospade urétroplastie Duplay plaque urétrale méat coudure verge glanuloplastie",
+    "indication": "Hypospadias : méat urétral situé sur la face ventrale de la verge, avec ou sans coudure, opéré dans la petite enfance.",
+    "principe": "Reconstruire le segment d'urètre manquant en tubulisant la plaque urétrale sur une sonde, corriger la coudure, puis refermer le gland et la peau. La technique dépend de la position du méat.",
+    "installation": [
+      "Décubitus dorsal, jambes légèrement écartées.",
+      "Loupes grossissantes pour le chirurgien, instruments fins de microchirurgie.",
+      "Pince bipolaire fine ; garrot à la base de la verge selon l'équipe.",
+      "Matelas chauffant : intervention longue chez un petit enfant."
+    ],
+    "temps": [
+      { "t": "Fil tracteur sur le gland et calibrage de l'urètre", "i": "fil monobrin fin, porte-aiguille fin, sondes urétrales de petits calibres", "v": "Identité vérifiée. Préparer plusieurs calibres de sonde." },
+      { "t": "Incision et déshabillage de la verge", "i": "crayon dermographique, bistouri lame fine, ciseaux fins, crochets fins", "v": "" },
+      { "t": "Test d'érection artificielle et correction de la coudure", "i": "aiguille fine, seringue de sérum physiologique, lacs ou garrot", "v": "Noter l'heure de pose et de lâcher du garrot." },
+      { "t": "Tubulisation de la plaque urétrale sur la sonde", "i": "sonde tutrice, fils résorbables très fins, micro porte-aiguille, pince à disséquer très fine", "v": "Aiguilles très petites : comptage rigoureux." },
+      { "t": "Lambeau de recouvrement de l'urétroplastie", "i": "ciseaux fins, fils résorbables fins", "v": "" },
+      { "t": "Reconstruction du gland et du méat", "i": "fils résorbables fins", "v": "" },
+      { "t": "Couverture cutanée", "i": "fils résorbables fins, ciseaux", "v": "" },
+      { "t": "Fixation de la sonde et pansement", "i": "fil de fixation, pansement de verge selon le protocole, système de recueil des urines", "v": "Ne pas mobiliser la sonde lors du transfert. Compte final." }
+    ]
+  },
+  {
+    "id": "injection-endoscopique-anti-reflux",
+    "titre": "Traitement endoscopique du reflux vésico-urétéral",
+    "spe": "Chirurgie pédiatrique",
+    "mots": "RVU reflux vésico-urétéral injection sous-méatique endoscopie cystoscopie agent de comblement",
+    "indication": "Reflux vésico-urétéral avec infections urinaires fébriles répétées, selon la décision du chirurgien.",
+    "principe": "Injecter par cystoscopie un produit de comblement sous le méat urétéral pour le surélever et empêcher la remontée des urines.",
+    "installation": [
+      "Position de la taille adaptée à l'enfant, fesses au bord de la table.",
+      "Jambières rembourrées à la taille de l'enfant, sans compression du creux poplité ni du col du péroné.",
+      "Colonne d'endoscopie, cystoscope pédiatrique à canal opérateur, irrigation au sérum tiède.",
+      "Matelas chauffant."
+    ],
+    "temps": [
+      { "t": "Vérifications et montage du matériel", "i": "cystoscope pédiatrique, optique, câble de lumière, caméra, tubulure d'irrigation", "v": "Vérifier le résultat de l'examen des urines et le ou les côtés à traiter." },
+      { "t": "Cystoscopie exploratrice", "i": "gel lubrifiant, sérum d'irrigation tiède", "v": "Introduction douce : urètre fragile chez le garçon." },
+      { "t": "Repérage des méats urétéraux", "i": "cystoscope", "v": "" },
+      { "t": "Injection sous-muqueuse sous le méat", "i": "aiguille d'injection endoscopique, seringue de produit de comblement", "v": "Purger l'aiguille. Tracer le produit injecté et son numéro de lot." },
+      { "t": "Contrôle de l'aspect du méat et geste controlatéral si prévu", "i": "cystoscope", "v": "" },
+      { "t": "Vidange de la vessie et retrait de l'endoscope", "i": "compresses", "v": "Vérifier l'intégrité du matériel avant le traitement des endoscopes." }
+    ]
+  },
+  {
+    "id": "reimplantation-ureterale",
+    "titre": "Réimplantation urétéro-vésicale",
+    "spe": "Chirurgie pédiatrique",
+    "mots": "reflux vésico-urétéral RVU Cohen réimplantation uretère méga-uretère antireflux",
+    "indication": "Reflux vésico-urétéral sévère ou échec du traitement endoscopique, méga-uretère obstructif.",
+    "principe": "Faire cheminer l'uretère dans un tunnel sous la muqueuse de la vessie pour créer un système anti-reflux. La technique croisée par voie intravésicale est la plus classique.",
+    "installation": [
+      "Décubitus dorsal, petit billot sous le bassin selon l'équipe.",
+      "Sondage vésical stérile sur table, sonde accessible pendant l'intervention.",
+      "Matelas chauffant, plaque de bistouri adaptée.",
+      "Écarteur autostatique vésical pédiatrique avec petites valves."
+    ],
+    "temps": [
+      { "t": "Incision sus-pubienne transversale et abord de la vessie", "i": "bistouri, bistouri électrique, écarteurs, ciseaux", "v": "Vérifier le ou les côtés à réimplanter." },
+      { "t": "Ouverture de la vessie et exposition du trigone", "i": "fils tracteurs, écarteur vésical à valves, compresses, aspiration fine", "v": "Compresses intravésicales à compter une à une." },
+      { "t": "Cathétérisme et dissection de l'uretère intravésical", "i": "sonde urétérale fine, fil tracteur sur le méat, ciseaux fins, pince bipolaire", "v": "" },
+      { "t": "Création du tunnel sous-muqueux", "i": "ciseaux fins courbes, pince fine", "v": "" },
+      { "t": "Passage de l'uretère et suture du nouveau méat", "i": "fils résorbables fins, porte-aiguille fin", "v": "" },
+      { "t": "Fermeture de la muqueuse et drainage urétéral selon l'équipe", "i": "fils résorbables fins, sonde urétérale", "v": "" },
+      { "t": "Fermeture de la vessie et drainage vésical", "i": "fils résorbables, sonde vésicale, drain selon l'équipe", "v": "Compte des compresses avant fermeture de la vessie." },
+      { "t": "Fermeture pariétale", "i": "fils résorbables, pansement", "v": "Fixer et étiqueter chaque sonde. Compte final." }
+    ]
+  },
+  {
+    "id": "pyeloplastie",
+    "titre": "Pyéloplastie pour syndrome de jonction pyélo-urétérale",
+    "spe": "Chirurgie pédiatrique",
+    "mots": "syndrome de jonction pyélo-urétérale JPU hydronéphrose Anderson-Hynes pyéloplastie vaisseau polaire",
+    "indication": "Obstacle de la jonction pyélo-urétérale avec dilatation qui s'aggrave, retentissement sur la fonction du rein ou symptômes.",
+    "principe": "Retirer la jonction rétrécie et suturer l'uretère au bassinet de façon large. Voie ouverte par lombotomie chez le petit, cœlioscopie ou assistance robotisée chez le plus grand selon l'équipe.",
+    "installation": [
+      "Décubitus latéral ou trois quarts sur le côté sain, billot sous le flanc pour la voie ouverte.",
+      "Protection des appuis : tête dans l'axe, épaule, hanche, genoux et malléoles ; coussin entre les jambes.",
+      "Enfant sanglé, appuis vérifiés avant le champage.",
+      "Matelas chauffant, loupes grossissantes et instruments fins."
+    ],
+    "temps": [
+      { "t": "Incision et abord rétropéritonéal du rein", "i": "bistouri, bistouri électrique, écarteurs adaptés, écarteur autostatique pédiatrique", "v": "Vérifier le côté à opérer avec le dossier et l'imagerie." },
+      { "t": "Dissection du bassinet et de la jonction", "i": "ciseaux fins, pinces fines, lacs, pince bipolaire", "v": "" },
+      { "t": "Mise en place de fils repères", "i": "fils fins, pinces repères fines", "v": "" },
+      { "t": "Résection de la jonction et refente de l'uretère", "i": "bistouri lame fine, ciseaux fins droits", "v": "Pièce pour anatomopathologie selon l'équipe." },
+      { "t": "Anastomose pyélo-urétérale", "i": "fils résorbables très fins, micro porte-aiguille, pince à disséquer fine", "v": "Aiguilles très petites : comptage rigoureux." },
+      { "t": "Drainage de l'anastomose selon l'équipe", "i": "sonde urétérale interne ou drain externe, guide", "v": "Tracer le dispositif posé et son numéro de lot." },
+      { "t": "Fermeture plan par plan", "i": "fils résorbables, drain selon l'équipe, pansement", "v": "Compte des compresses et des aiguilles." }
+    ]
+  },
+  {
+    "id": "valves-uretre-posterieur",
+    "titre": "Résection endoscopique de valves de l'urètre postérieur",
+    "spe": "Chirurgie pédiatrique",
+    "mots": "VUP valves urètre postérieur nouveau-né garçon obstacle sous-vésical cystoscopie",
+    "indication": "Valves de l'urètre postérieur du garçon, dépistées avant la naissance ou révélées par une dysurie ou une infection.",
+    "principe": "Sectionner par voie endoscopique les replis de muqueuse qui font obstacle à l'écoulement des urines.",
+    "installation": [
+      "Décubitus dorsal, fesses au bord de la table, jambes fléchies et maintenues sur des appuis rembourrés.",
+      "Nouveau-né : salle réchauffée, matelas chauffant, sérum d'irrigation tiède.",
+      "Endoscope néonatal de très petit calibre et colonne vidéo vérifiés avant l'entrée en salle."
+    ],
+    "temps": [
+      { "t": "Montage du matériel et calibrage du méat", "i": "cystoscope ou résecteur néonatal, optique, caméra, irrigation, bougies fines, gel lubrifiant", "v": "Identité de l'enfant vérifiée. Si un courant électrique est utilisé, plaque de taille nouveau-né." },
+      { "t": "Urétrocystoscopie", "i": "sérum d'irrigation tiède", "v": "Surveiller les volumes d'irrigation entrés et sortis." },
+      { "t": "Repérage des valves", "i": "endoscope", "v": "" },
+      { "t": "Section des valves", "i": "lame froide, crochet ou électrode fine selon l'opérateur", "v": "" },
+      { "t": "Contrôle du jet à la pression sus-pubienne", "i": "compresses", "v": "" },
+      { "t": "Mise en place d'une sonde vésicale selon l'équipe", "i": "sonde de petit calibre, fixation, système de recueil", "v": "Vérifier l'intégrité des électrodes et des optiques en fin d'intervention." }
+    ]
+  },
+  {
+    "id": "hydrocele-enfant",
+    "titre": "Cure d'hydrocèle communicante ou de kyste du cordon",
+    "spe": "Chirurgie pédiatrique",
+    "mots": "hydrocèle communicante kyste du cordon canal péritonéo-vaginal CPV bourse",
+    "indication": "Hydrocèle ou kyste du cordon persistant après les premières années de vie, ou associé à une hernie.",
+    "principe": "Fermer par voie inguinale le canal péritonéo-vaginal resté perméable et vider la poche liquidienne.",
+    "installation": [
+      "Décubitus dorsal, jambes légèrement écartées.",
+      "Champ incluant la région inguinale et la bourse.",
+      "Matelas chauffant, plaque de bistouri adaptée.",
+      "Anesthésie locorégionale associée selon le protocole."
+    ],
+    "temps": [
+      { "t": "Incision inguinale dans le pli abdominal inférieur", "i": "bistouri lame fine, pince à disséquer fine, ciseaux fins, petits écarteurs", "v": "Vérifier le côté à opérer avec le dossier, le marquage et l'équipe." },
+      { "t": "Ouverture de l'aponévrose et repérage du cordon", "i": "bistouri, ciseaux fins, lacs fin", "v": "" },
+      { "t": "Séparation du canal péritonéo-vaginal des éléments du cordon", "i": "pinces fines sans griffes, ciseaux fins", "v": "" },
+      { "t": "Ligature haute et section du canal", "i": "fil résorbable fin, ciseaux", "v": "" },
+      { "t": "Évacuation de l'hydrocèle ou résection du kyste", "i": "ciseaux, pince bipolaire, aspiration", "v": "" },
+      { "t": "Fermeture", "i": "fils résorbables fins, colle ou bandelettes, pansement", "v": "Vérifier le testicule en place dans la bourse. Compte des compresses et des aiguilles." }
+    ]
+  },
+  {
+    "id": "hernie-ombilicale-enfant",
+    "titre": "Cure de hernie ombilicale de l'enfant",
+    "spe": "Chirurgie pédiatrique",
+    "mots": "hernie ombilicale ombilic anneau ombilical omphaloplastie enfant",
+    "indication": "Hernie ombilicale persistante après les premières années de vie, ou hernie volumineuse ou compliquée.",
+    "principe": "Disséquer le sac herniaire, le réintégrer ou le réséquer, fermer l'anneau ombilical par suture directe, puis refixer la peau de l'ombilic.",
+    "installation": [
+      "Décubitus dorsal.",
+      "Matelas chauffant chez le petit, plaque de bistouri adaptée.",
+      "Boîte de petite chirurgie pédiatrique."
+    ],
+    "temps": [
+      { "t": "Incision arciforme sous-ombilicale", "i": "bistouri lame fine, pince à disséquer, ciseaux fins, petits écarteurs", "v": "Identité de l'enfant vérifiée." },
+      { "t": "Dissection circulaire du sac", "i": "ciseaux, pince courbe, bistouri électrique", "v": "" },
+      { "t": "Séparation du sac de la peau ombilicale", "i": "ciseaux fins, bistouri", "v": "" },
+      { "t": "Résection ou réintégration du sac", "i": "ciseaux, pinces", "v": "" },
+      { "t": "Fermeture de l'anneau aponévrotique", "i": "fils résorbables, porte-aiguille", "v": "" },
+      { "t": "Fixation de l'ombilic et fermeture cutanée", "i": "fils résorbables fins, pansement légèrement compressif", "v": "Compte des compresses et des aiguilles." }
+    ]
+  },
+  {
+    "id": "atresie-oesophage",
+    "titre": "Cure d'atrésie de l'œsophage",
+    "spe": "Chirurgie pédiatrique",
+    "mots": "atrésie œsophage fistule trachéo-œsophagienne nouveau-né thoracotomie anastomose œsophagienne",
+    "indication": "Atrésie de l'œsophage du nouveau-né, le plus souvent avec fistule entre la trachée et le segment inférieur, opérée dans les premiers jours de vie.",
+    "principe": "Fermer la fistule trachéo-œsophagienne et rétablir la continuité de l'œsophage par une anastomose entre les deux culs-de-sac. Thoracotomie droite classique, ou thoracoscopie selon l'équipe.",
+    "installation": [
+      "Décubitus latéral gauche, petit billot sous le thorax, bras droit relevé sans traction.",
+      "Appuis protégés par des gels ou des cotons adaptés au nouveau-né.",
+      "Table chauffante, salle réchauffée, solutés et antiseptique tiédis.",
+      "Sonde d'aspiration dans le cul-de-sac supérieur, gérée par l'anesthésiste."
+    ],
+    "temps": [
+      { "t": "Thoracotomie postéro-latérale droite", "i": "bistouri lame fine, bistouri électrique à faible puissance, petits écarteurs, écarteur thoracique néonatal", "v": "Identité du nouveau-né vérifiée par le bracelet. Plaque de taille nouveau-né." },
+      { "t": "Abord extrapleural du médiastin postérieur", "i": "tampons montés fins, compresses humides, écarteurs malléables", "v": "" },
+      { "t": "Contrôle de la veine azygos selon l'équipe", "i": "dissecteur fin, ligatures fines, ciseaux", "v": "" },
+      { "t": "Repérage, section et fermeture de la fistule trachéo-œsophagienne", "i": "lacs fin, fils fins, ciseaux fins, sérum tiède", "v": "Épreuve d'étanchéité à l'eau en coordination avec l'anesthésiste." },
+      { "t": "Dissection du cul-de-sac supérieur", "i": "fil tracteur, ciseaux fins, pinces fines", "v": "L'anesthésiste pousse la sonde pour aider au repérage." },
+      { "t": "Anastomose œso-œsophagienne sur sonde", "i": "fils résorbables très fins, micro porte-aiguille, sonde transanastomotique", "v": "Aiguilles très petites : comptage rigoureux." },
+      { "t": "Drainage selon l'équipe et fermeture", "i": "drain fin, fils résorbables, pansement", "v": "Fixation soigneuse de la sonde transanastomotique. Compte final." }
+    ]
+  },
+  {
+    "id": "hernie-diaphragmatique-congenitale",
+    "titre": "Cure de hernie diaphragmatique congénitale",
+    "spe": "Chirurgie pédiatrique",
+    "mots": "hernie de coupole diaphragmatique HDC Bochdalek nouveau-né diaphragme prothèse",
+    "indication": "Hernie congénitale de la coupole diaphragmatique, opérée après stabilisation respiratoire et hémodynamique du nouveau-né.",
+    "principe": "Réintégrer dans l'abdomen les viscères montés dans le thorax, puis fermer le défaut du diaphragme par suture directe ou avec une prothèse.",
+    "installation": [
+      "Décubitus dorsal, petit billot sous la base du thorax selon l'équipe.",
+      "Nouveau-né fragile : mobilisation minimale, en coordination étroite avec l'équipe d'anesthésie-réanimation.",
+      "Table chauffante, salle réchauffée, solutés tiédis.",
+      "Prothèse de paroi disponible en salle."
+    ],
+    "temps": [
+      { "t": "Laparotomie sous-costale du côté de la hernie", "i": "bistouri lame fine, bistouri électrique à faible puissance, petits écarteurs", "v": "Vérifier le côté. Plaque de taille nouveau-né." },
+      { "t": "Réduction douce des viscères herniés", "i": "compresses humides tièdes, pinces atraumatiques", "v": "Compresses abdominales marquées et comptées." },
+      { "t": "Bilan du défaut et recherche d'un sac", "i": "écarteurs malléables, pinces fines", "v": "" },
+      { "t": "Libération des berges du diaphragme", "i": "ciseaux fins, pince bipolaire, fils repères", "v": "" },
+      { "t": "Fermeture par suture directe ou prothèse", "i": "fils non résorbables, porte-aiguille, prothèse découpée à la demande", "v": "Tracer la prothèse et son numéro de lot." },
+      { "t": "Vérification des viscères et de leur position", "i": "compresses humides", "v": "" },
+      { "t": "Fermeture pariétale sans tension", "i": "fils résorbables, pansement", "v": "Le chirurgien et l'anesthésiste surveillent la pression à la fermeture. Compte final." }
+    ]
+  },
+  {
+    "id": "laparoschisis",
+    "titre": "Fermeture d'un laparoschisis",
+    "spe": "Chirurgie pédiatrique",
+    "mots": "laparoschisis gastroschisis paroi abdominale nouveau-né silo réintégration anses",
+    "indication": "Laparoschisis : anses digestives extériorisées à la naissance par un défaut de paroi à droite de l'ombilic, pris en charge dès les premières heures de vie.",
+    "principe": "Réintégrer les anses dans l'abdomen et fermer la paroi en un temps si la pression le permet. Sinon, les anses sont placées dans un silo et réintégrées progressivement.",
+    "installation": [
+      "Décubitus dorsal sur table chauffante, salle réchauffée.",
+      "Anses protégées dans un sac stérile jusqu'au champage, soutenues pour ne pas plier le mésentère.",
+      "Sonde gastrique en aspiration.",
+      "Silo stérile disponible en salle."
+    ],
+    "temps": [
+      { "t": "Retrait du sac protecteur et antisepsie tiède", "i": "antiseptique adapté au nouveau-né, sérum tiède, champs", "v": "Identité vérifiée. Pertes de chaleur et de liquide importantes : limiter l'exposition des anses." },
+      { "t": "Inspection des anses et recherche d'une atrésie", "i": "compresses humides tièdes, pinces atraumatiques", "v": "" },
+      { "t": "Agrandissement de l'orifice si nécessaire", "i": "bistouri, ciseaux, bistouri électrique à faible puissance", "v": "Plaque de taille nouveau-né." },
+      { "t": "Réintégration progressive des anses", "i": "compresses humides, sérum tiède", "v": "Tolérance respiratoire surveillée par l'anesthésiste ; pression mesurée selon le protocole." },
+      { "t": "Fermeture pariétale, ou mise en place d'un silo", "i": "fils résorbables, porte-aiguille, silo et fils de fixation", "v": "Tracer le silo s'il est posé." },
+      { "t": "Reconstruction de l'ombilic et pansement", "i": "fils fins, pansement", "v": "Compte des compresses et des aiguilles." }
+    ]
+  },
+  {
+    "id": "omphalocele",
+    "titre": "Cure d'omphalocèle",
+    "spe": "Chirurgie pédiatrique",
+    "mots": "omphalocèle exomphalos paroi abdominale nouveau-né membrane cordon",
+    "indication": "Omphalocèle de petite ou moyenne taille du nouveau-né. Les formes géantes relèvent d'une prise en charge progressive décidée par l'équipe.",
+    "principe": "Retirer la membrane qui recouvre les viscères, les réintégrer dans l'abdomen, puis fermer l'aponévrose et la peau sans pression excessive.",
+    "installation": [
+      "Décubitus dorsal sur table chauffante, salle réchauffée.",
+      "Membrane protégée par un pansement stérile humide tiède jusqu'au champage.",
+      "Sonde gastrique en aspiration."
+    ],
+    "temps": [
+      { "t": "Antisepsie tiède et champage", "i": "antiseptique adapté au nouveau-né, champs", "v": "Identité vérifiée. Ne pas rompre la membrane lors de la préparation." },
+      { "t": "Incision à la jonction entre la peau et la membrane", "i": "bistouri lame fine, ciseaux fins, pinces fines", "v": "Plaque de taille nouveau-né." },
+      { "t": "Ligature des vaisseaux ombilicaux et résection de la membrane", "i": "ligatures fines, ciseaux, pince bipolaire", "v": "" },
+      { "t": "Exploration et réintégration des viscères", "i": "compresses humides tièdes", "v": "Tolérance surveillée par l'anesthésiste." },
+      { "t": "Fermeture de l'aponévrose", "i": "fils résorbables, porte-aiguille", "v": "" },
+      { "t": "Fermeture cutanée avec plastie de l'ombilic", "i": "fils fins, pansement", "v": "Compte des compresses et des aiguilles." }
+    ]
+  },
+  {
+    "id": "atresie-duodenale",
+    "titre": "Cure d'atrésie duodénale",
+    "spe": "Chirurgie pédiatrique",
+    "mots": "atrésie duodénale sténose duodénale pancréas annulaire duodéno-duodénostomie nouveau-né occlusion haute",
+    "indication": "Obstacle duodénal congénital du nouveau-né : atrésie, diaphragme ou pancréas annulaire.",
+    "principe": "Court-circuiter l'obstacle en suturant le duodénum dilaté d'amont au duodénum fin d'aval. Laparotomie ou cœlioscopie selon l'équipe.",
+    "installation": [
+      "Décubitus dorsal, petit billot sous la base du thorax selon l'équipe.",
+      "Table chauffante, salle réchauffée, solutés tiédis.",
+      "Sonde gastrique en aspiration."
+    ],
+    "temps": [
+      { "t": "Laparotomie transversale sus-ombilicale droite", "i": "bistouri lame fine, bistouri électrique à faible puissance, petits écarteurs", "v": "Identité vérifiée. Plaque de taille nouveau-né." },
+      { "t": "Exposition du duodénum et bilan de l'obstacle", "i": "écarteurs malléables, compresses humides, pinces atraumatiques", "v": "" },
+      { "t": "Incisions du duodénum d'amont et d'aval", "i": "bistouri lame fine, ciseaux fins, fils repères", "v": "Temps septique : champs de bordure." },
+      { "t": "Vérification de la perméabilité de l'intestin d'aval", "i": "sonde fine, seringue de sérum tiède", "v": "" },
+      { "t": "Anastomose duodéno-duodénale", "i": "fils résorbables très fins, micro porte-aiguille", "v": "Aiguilles très petites : comptage rigoureux." },
+      { "t": "Mise en place d'une sonde transanastomotique selon l'équipe", "i": "sonde d'alimentation fine", "v": "Repérer et étiqueter chaque sonde." },
+      { "t": "Fermeture pariétale", "i": "fils résorbables, pansement", "v": "Compte final." }
+    ]
+  },
+  {
+    "id": "atresie-grele",
+    "titre": "Cure d'atrésie du grêle",
+    "spe": "Chirurgie pédiatrique",
+    "mots": "atrésie jéjunale iléale grêle nouveau-né occlusion néonatale résection anastomose",
+    "indication": "Interruption congénitale de la lumière du jéjunum ou de l'iléon, révélée par une occlusion néonatale.",
+    "principe": "Réséquer le cul-de-sac dilaté d'amont et rétablir la continuité par une anastomose avec l'intestin d'aval. Une stomie temporaire est possible selon l'état local.",
+    "installation": [
+      "Décubitus dorsal.",
+      "Table chauffante, salle réchauffée, solutés tiédis.",
+      "Sonde gastrique en aspiration."
+    ],
+    "temps": [
+      { "t": "Laparotomie transversale sus-ombilicale", "i": "bistouri lame fine, bistouri électrique à faible puissance, petits écarteurs", "v": "Identité vérifiée. Plaque de taille nouveau-né." },
+      { "t": "Extériorisation et bilan de tout le grêle", "i": "compresses humides tièdes, pinces atraumatiques", "v": "Limiter le temps d'exposition des anses." },
+      { "t": "Vérification de la perméabilité de l'intestin d'aval", "i": "sonde fine, seringue de sérum tiède", "v": "" },
+      { "t": "Résection du segment dilaté", "i": "clamps digestifs néonataux, ciseaux, ligatures fines, pince bipolaire", "v": "Temps septique. Pièce pour anatomopathologie." },
+      { "t": "Anastomose, ou stomie selon l'état local", "i": "fils résorbables très fins, micro porte-aiguille", "v": "Si la longueur du grêle restant est mesurée, noter la valeur annoncée." },
+      { "t": "Fermeture de la brèche du mésentère", "i": "fils résorbables fins", "v": "" },
+      { "t": "Fermeture pariétale", "i": "fils résorbables, pansement, poche de recueil néonatale si stomie", "v": "Compte final." }
+    ]
+  },
+  {
+    "id": "malrotation-procedure-de-ladd",
+    "titre": "Cure de malrotation intestinale (procédure de Ladd)",
+    "spe": "Chirurgie pédiatrique",
+    "mots": "malrotation volvulus du grêle mésentère commun Ladd vomissements bilieux nouveau-né urgence",
+    "indication": "Volvulus du grêle sur malrotation, urgence absolue du nouveau-né et du nourrisson, ou malrotation découverte avant complication.",
+    "principe": "Détordre le grêle, sectionner les brides qui barrent le duodénum, élargir la racine du mésentère, puis replacer le grêle à droite et le côlon à gauche.",
+    "installation": [
+      "Décubitus dorsal.",
+      "Installation sans délai : la vitalité de tout le grêle est en jeu.",
+      "Table chauffante, salle réchauffée, sérum chaud disponible en quantité.",
+      "Sonde gastrique en aspiration, boîte de résection digestive prête."
+    ],
+    "temps": [
+      { "t": "Laparotomie transversale sus-ombilicale", "i": "bistouri, bistouri électrique à faible puissance, écarteurs adaptés", "v": "Identité vérifiée. Plaque adaptée au poids." },
+      { "t": "Éviscération et détorsion du grêle", "i": "compresses humides, sérum chaud", "v": "" },
+      { "t": "Évaluation de la vitalité intestinale", "i": "sérum chaud, compresses", "v": "Temps d'attente sous compresses chaudes ; prévoir du sérum en réserve." },
+      { "t": "Section des brides péritonéales pré-duodénales", "i": "ciseaux fins, pince bipolaire, pinces fines", "v": "" },
+      { "t": "Élargissement de la racine du mésentère", "i": "ciseaux fins, pince bipolaire", "v": "" },
+      { "t": "Appendicectomie", "i": "pinces, ligature résorbable, bistouri", "v": "Pièce pour anatomopathologie." },
+      { "t": "Réintégration des anses en position de mésentère commun", "i": "compresses humides", "v": "" },
+      { "t": "Fermeture pariétale", "i": "fils résorbables, pansement", "v": "Compte des compresses et des instruments." }
+    ]
+  },
+  {
+    "id": "enterocolite-ulcero-necrosante",
+    "titre": "Laparotomie pour entérocolite ulcéro-nécrosante",
+    "spe": "Chirurgie pédiatrique",
+    "mots": "ECUN entérocolite nécrosante prématuré perforation pneumopéritoine stomie iléostomie",
+    "indication": "Entérocolite ulcéro-nécrosante du prématuré compliquée de perforation ou résistant au traitement médical.",
+    "principe": "Explorer tout l'intestin, réséquer les segments nécrosés en préservant le maximum de longueur, et le plus souvent dériver par une stomie.",
+    "installation": [
+      "Décubitus dorsal, mobilisation minimale d'un prématuré instable.",
+      "Intervention parfois réalisée en réanimation néonatale : matériel regroupé et vérifié avant le départ.",
+      "Lutte maximale contre l'hypothermie : table radiante ou chauffante, solutés tiédis, tête couverte.",
+      "Matériel d'appareillage de stomie néonatale disponible."
+    ],
+    "temps": [
+      { "t": "Laparotomie transversale", "i": "bistouri lame fine, bistouri électrique à faible puissance, petits écarteurs", "v": "Identité vérifiée. Plaque de taille prématuré, peau très fragile : pas d'adhésif inutile." },
+      { "t": "Prélèvements bactériologiques et aspiration de l'épanchement", "i": "seringue, flacons de prélèvement, aspiration fine", "v": "Étiquetage immédiat des prélèvements." },
+      { "t": "Exploration complète de l'intestin", "i": "compresses humides tièdes, tampons montés", "v": "Intestin très fragile : compresses humides uniquement." },
+      { "t": "Résection des segments nécrosés", "i": "ciseaux, pince bipolaire, ligatures fines, clamps néonataux", "v": "Pièces identifiées séparément pour anatomopathologie." },
+      { "t": "Confection de la stomie, ou anastomose selon l'état local", "i": "fils résorbables très fins, micro porte-aiguille", "v": "" },
+      { "t": "Lavage au sérum tiède", "i": "sérum tiède, aspiration", "v": "" },
+      { "t": "Fermeture pariétale et appareillage", "i": "fils résorbables, pansement, poche néonatale", "v": "Compte des compresses rigoureux, y compris hors du bloc." }
+    ]
+  },
+  {
+    "id": "malformation-anorectale",
+    "titre": "Anorectoplastie sagittale postérieure",
+    "spe": "Chirurgie pédiatrique",
+    "mots": "malformation anorectale MAR imperforation anale fistule recto-urétrale Peña abaissement rectal colostomie",
+    "indication": "Malformation anorectale, opérée d'emblée dans les formes basses ou après colostomie néonatale dans les formes hautes.",
+    "principe": "Par une incision médiane postérieure, repérer le rectum, le séparer d'une éventuelle fistule urinaire ou génitale, puis l'abaisser au centre du sphincter pour créer un anus.",
+    "installation": [
+      "Décubitus ventral, bassin surélevé par un billot, jambes pendantes ou fléchies.",
+      "Protection du visage, du thorax, des genoux et des pieds ; abdomen libre.",
+      "Sonde vésicale posée avant le retournement.",
+      "Stimulateur électrique musculaire stérile ; matelas chauffant."
+    ],
+    "temps": [
+      { "t": "Repérage du sphincter par stimulation électrique", "i": "stimulateur musculaire, crayon dermographique", "v": "Identité vérifiée. Tester le stimulateur avant l'incision." },
+      { "t": "Incision sagittale médiane postérieure", "i": "bistouri, bistouri électrique à pointe fine, écarteurs autostatiques fins", "v": "Retournement en équipe, sonde d'intubation tenue par l'anesthésiste." },
+      { "t": "Ouverture strictement médiane du complexe musculaire", "i": "bistouri électrique à pointe fine, stimulateur", "v": "" },
+      { "t": "Repérage et ouverture du cul-de-sac rectal", "i": "fils tracteurs fins, bistouri, ciseaux fins", "v": "" },
+      { "t": "Séparation et fermeture de la fistule", "i": "ciseaux fins, fils résorbables fins, pinces fines", "v": "Nombreux fils tracteurs : les compter." },
+      { "t": "Mobilisation du rectum", "i": "ciseaux, pince bipolaire", "v": "" },
+      { "t": "Reconstruction musculaire autour du rectum", "i": "fils résorbables, stimulateur", "v": "" },
+      { "t": "Anoplastie et fermeture cutanée", "i": "fils résorbables fins, pansement", "v": "Compte des compresses et des aiguilles." }
+    ]
+  },
+  {
+    "id": "maladie-de-hirschsprung",
+    "titre": "Abaissement colo-anal pour maladie de Hirschsprung",
+    "spe": "Chirurgie pédiatrique",
+    "mots": "Hirschsprung aganglionose mégacôlon congénital abaissement transanal endorectal Soave Swenson Duhamel",
+    "indication": "Maladie de Hirschsprung confirmée par biopsie rectale, opérée chez le nourrisson après préparation par lavements.",
+    "principe": "Retirer le segment de côlon dépourvu de cellules nerveuses et abaisser le côlon sain jusqu'à l'anus. La voie transanale, parfois aidée de la cœlioscopie, est la plus répandue.",
+    "installation": [
+      "Nourrisson en bout de table, jambes relevées et maintenues en flexion, ou décubitus ventral selon l'équipe.",
+      "Appuis des jambes rembourrés, sans traction sur les hanches.",
+      "Sonde vésicale stérile ; matelas chauffant.",
+      "Écarteur anal circulaire à crochets élastiques ; examen extemporané organisé avec le laboratoire."
+    ],
+    "temps": [
+      { "t": "Exposition du canal anal", "i": "écarteur circulaire à crochets, fils tracteurs", "v": "Identité vérifiée. Prévenir le laboratoire d'anatomopathologie du début de l'intervention." },
+      { "t": "Incision circonférentielle de la muqueuse au-dessus de la ligne pectinée", "i": "bistouri électrique à pointe fine, fils tracteurs fins", "v": "Plaque adaptée au poids." },
+      { "t": "Dissection sous-muqueuse ascendante", "i": "ciseaux fins, pince bipolaire, tampons montés", "v": "" },
+      { "t": "Passage en pleine épaisseur et mobilisation du côlon", "i": "pince bipolaire, ligatures fines, ciseaux", "v": "" },
+      { "t": "Biopsies pour examen extemporané", "i": "bistouri, ciseaux, pots à sec ou selon le protocole", "v": "Numéroter chaque biopsie avec son niveau et transmettre le résultat au chirurgien." },
+      { "t": "Section du côlon en zone saine", "i": "ciseaux, bistouri électrique", "v": "Pièce orientée pour anatomopathologie." },
+      { "t": "Anastomose colo-anale", "i": "fils résorbables fins, porte-aiguille fin", "v": "" },
+      { "t": "Retrait de l'écarteur et pansement", "i": "compresses, pansement", "v": "Compte des compresses, des aiguilles et des crochets." }
+    ]
+  },
+  {
+    "id": "fundoplicature-nissen-enfant",
+    "titre": "Fundoplicature anti-reflux cœlioscopique de l'enfant",
+    "spe": "Chirurgie pédiatrique",
+    "mots": "RGO reflux gastro-œsophagien Nissen Toupet fundoplicature valve anti-reflux polyhandicap",
+    "indication": "Reflux gastro-œsophagien sévère résistant au traitement médical, notamment chez l'enfant polyhandicapé.",
+    "principe": "Enrouler la grosse tubérosité de l'estomac autour du bas œsophage pour créer une valve anti-reflux, après rapprochement des piliers du diaphragme. Une gastrostomie est souvent associée.",
+    "installation": [
+      "Décubitus dorsal, enfant en bout de table, jambes écartées ou repliées selon la taille ; proclive.",
+      "Enfant sanglé et calé ; appuis rembourrés, surtout en cas de rétractions ou de déformations.",
+      "Colonne de cœlioscopie à la tête de l'enfant, trocarts et instruments de petit diamètre.",
+      "Matelas chauffant, plaque de bistouri adaptée."
+    ],
+    "temps": [
+      { "t": "Trocart ombilical par voie ouverte et pneumopéritoine", "i": "bistouri, écarteurs fins, trocart, optique, tuyau d'insufflation", "v": "Pression et débit d'insufflation réglés selon l'âge, sur prescription du chirurgien." },
+      { "t": "Trocarts opérateurs et écartement du foie", "i": "trocarts fins, écarteur à foie, pinces atraumatiques", "v": "" },
+      { "t": "Dissection du hiatus et de l'œsophage abdominal", "i": "crochet coagulateur, pince bipolaire ou dispositif de thermofusion, lacs", "v": "" },
+      { "t": "Rapprochement des piliers du diaphragme", "i": "fils non résorbables, porte-aiguille de cœlioscopie", "v": "Compter les aiguilles introduites et ressorties." },
+      { "t": "Passage de la grosse tubérosité derrière l'œsophage", "i": "pinces atraumatiques", "v": "" },
+      { "t": "Suture de la valve", "i": "fils non résorbables, porte-aiguille de cœlioscopie", "v": "Sonde de calibrage passée par l'anesthésiste si le chirurgien la demande." },
+      { "t": "Gastrostomie associée selon l'indication", "i": "sonde ou bouton de gastrostomie, fils", "v": "Tracer le dispositif posé." },
+      { "t": "Exsufflation et fermeture des orifices", "i": "fils résorbables, pansements", "v": "Compte final." }
+    ]
+  },
+  {
+    "id": "gastrostomie-enfant",
+    "titre": "Gastrostomie chirurgicale de l'enfant",
+    "spe": "Chirurgie pédiatrique",
+    "mots": "gastrostomie bouton sonde alimentation entérale Stamm troubles de déglutition",
+    "indication": "Besoin d'une nutrition entérale prolongée, lorsque la pose par voie endoscopique n'est pas retenue.",
+    "principe": "Fixer la paroi antérieure de l'estomac à la paroi abdominale et y placer une sonde ou un bouton d'alimentation. Par courte laparotomie ou sous cœlioscopie selon l'équipe.",
+    "installation": [
+      "Décubitus dorsal, petit billot sous la base du thorax selon l'équipe.",
+      "Appuis rembourrés chez l'enfant dénutri ou polyhandicapé.",
+      "Matelas chauffant, plaque de bistouri adaptée.",
+      "Sondes et boutons de plusieurs tailles disponibles."
+    ],
+    "temps": [
+      { "t": "Repérage du site et incision", "i": "crayon dermographique, bistouri, bistouri électrique, petits écarteurs", "v": "Identité vérifiée. Site choisi à distance du rebord costal." },
+      { "t": "Repérage et extériorisation de la paroi gastrique antérieure", "i": "pinces atraumatiques, fils tracteurs", "v": "" },
+      { "t": "Confection des bourses sur l'estomac", "i": "fils résorbables, porte-aiguille", "v": "" },
+      { "t": "Ouverture de l'estomac et mise en place de la sonde", "i": "bistouri électrique, sonde à ballonnet ou bouton, seringue d'eau stérile", "v": "Tester le ballonnet avant la pose. Tracer le dispositif et sa taille." },
+      { "t": "Fixation de l'estomac à la paroi", "i": "fils résorbables", "v": "" },
+      { "t": "Fermeture et fixation de la sonde", "i": "fils résorbables, pansement", "v": "Vérifier que la sonde est perméable. Compte final." }
+    ]
+  },
+  {
+    "id": "kyste-tractus-thyreoglosse",
+    "titre": "Exérèse d'un kyste du tractus thyréoglosse",
+    "spe": "Chirurgie pédiatrique",
+    "mots": "kyste thyréoglosse fistule médiane du cou Sistrunk os hyoïde",
+    "indication": "Kyste ou fistule médiane du cou développé sur un reliquat du tractus thyréoglosse, opéré à distance d'un épisode infectieux.",
+    "principe": "Retirer le kyste avec son trajet, en emportant la partie médiane de l'os hyoïde, pour limiter le risque de récidive.",
+    "installation": [
+      "Décubitus dorsal, tête en extension sur un billot sous les épaules, têtière ou rond de tête.",
+      "Extension contrôlée avec l'anesthésiste ; yeux protégés.",
+      "Champ dégageant le cou du menton au sternum.",
+      "Matelas chauffant chez le petit, plaque adaptée."
+    ],
+    "temps": [
+      { "t": "Incision cervicale transversale en regard du kyste", "i": "crayon dermographique, bistouri lame fine, crochets fins, bistouri électrique", "v": "Identité vérifiée." },
+      { "t": "Dissection du kyste", "i": "ciseaux fins, pince bipolaire, pinces fines", "v": "Éviter l'ouverture du kyste ; écouvillon disponible." },
+      { "t": "Libération du corps de l'os hyoïde", "i": "bistouri électrique, rugine fine", "v": "" },
+      { "t": "Section de l'os hyoïde de part et d'autre du trajet", "i": "pince coupante ou ciseaux forts", "v": "" },
+      { "t": "Dissection et ligature du trajet vers la base de la langue", "i": "ciseaux fins, fil résorbable", "v": "L'anesthésiste peut repousser la base de la langue au doigt à la demande." },
+      { "t": "Hémostase et drainage selon l'équipe", "i": "pince bipolaire, drain fin", "v": "Pièce pour anatomopathologie." },
+      { "t": "Fermeture plan par plan", "i": "fils résorbables fins, pansement", "v": "Compte des compresses et des aiguilles." }
+    ]
+  },
+  {
+    "id": "nephrectomie-nephroblastome",
+    "titre": "Néphrectomie élargie pour néphroblastome",
+    "spe": "Chirurgie pédiatrique",
+    "mots": "néphroblastome tumeur de Wilms néphrectomie totale élargie tumeur rénale enfant oncologie",
+    "indication": "Tumeur rénale maligne de l'enfant, opérée le plus souvent après chimiothérapie selon le protocole d'oncologie pédiatrique.",
+    "principe": "Retirer en bloc le rein tumoral avec sa graisse et l'uretère, sans rompre la tumeur, et prélever des ganglions.",
+    "installation": [
+      "Décubitus dorsal, billot sous la base du thorax du côté opéré selon l'équipe.",
+      "Voies veineuses et monitorage en place avant le champage ; produits sanguins disponibles selon le protocole.",
+      "Matelas chauffant, plaque de bistouri adaptée.",
+      "Écarteur autostatique à valves pédiatriques."
+    ],
+    "temps": [
+      { "t": "Laparotomie transversale sus-ombilicale", "i": "bistouri, bistouri électrique, écarteur autostatique, compresses abdominales", "v": "Vérifier le côté avec le dossier et l'imagerie. Identité vérifiée." },
+      { "t": "Exploration de l'abdomen et du rein opposé selon le protocole", "i": "valves, compresses humides", "v": "" },
+      { "t": "Décollement du côlon et abord du pédicule rénal", "i": "ciseaux, pince bipolaire, dissecteur, lacs", "v": "" },
+      { "t": "Ligature première de l'artère puis de la veine rénale", "i": "dissecteur, ligatures, clips, clamps vasculaires pédiatriques en réserve", "v": "Matériel vasculaire prêt en cas de saignement." },
+      { "t": "Section basse de l'uretère", "i": "ligatures, ciseaux", "v": "" },
+      { "t": "Libération en bloc du rein tumoral", "i": "ciseaux, pince bipolaire ou thermofusion, ligatures", "v": "Manipulation douce : la capsule de la tumeur ne doit pas être rompue." },
+      { "t": "Prélèvements ganglionnaires", "i": "ciseaux, clips, pots identifiés", "v": "Chaque prélèvement dans un pot séparé, étiqueté avec son siège." },
+      { "t": "Hémostase et fermeture pariétale", "i": "fils résorbables, drain selon l'équipe, pansement", "v": "Pièce adressée selon le circuit prévu par le protocole d'oncologie. Compte final." }
+    ]
+  },
+  {
+    "id": "embrochage-fracture-supracondylienne",
+    "titre": "Réduction et embrochage d'une fracture supracondylienne du coude",
+    "spe": "Chirurgie pédiatrique",
+    "mots": "fracture supracondylienne palette humérale coude enfant broches Kirschner embrochage percutané traumatologie",
+    "indication": "Fracture supracondylienne déplacée de l'humérus chez l'enfant.",
+    "principe": "Réduire la fracture par manœuvres externes sous contrôle radioscopique, puis la stabiliser par des broches posées à travers la peau. Abord chirurgical si la réduction est impossible.",
+    "installation": [
+      "Décubitus dorsal, membre sur une tablette radiotransparente ou sur l'amplificateur protégé ; décubitus ventral selon l'équipe.",
+      "Amplificateur de brillance housse stérile ; tabliers et protège-thyroïde pour l'équipe, protection plombée de l'enfant.",
+      "Moteur, broches de plusieurs diamètres, pince coupante.",
+      "Matériel de plâtre prêt en salle."
+    ],
+    "temps": [
+      { "t": "Réduction par manœuvres externes", "i": "amplificateur de brillance", "v": "Vérifier le côté. Le chirurgien contrôle le pouls radial et la coloration de la main avant et après." },
+      { "t": "Contrôle radioscopique de face et de profil", "i": "amplificateur de brillance", "v": "Limiter le temps de scopie et relever la dose délivrée." },
+      { "t": "Mise en place des broches à travers la peau", "i": "moteur, broches, mandrin, bistouri lame fine si courte incision", "v": "Compter les broches ouvertes et posées." },
+      { "t": "Contrôle de la stabilité et de la réduction", "i": "amplificateur de brillance", "v": "" },
+      { "t": "Recourbement et section des broches", "i": "pince à courber, pince coupante", "v": "Récupérer chaque fragment de broche coupé." },
+      { "t": "Pansement et immobilisation plâtrée", "i": "compresses, jersey, coton, bandes plâtrées ou résine", "v": "Main laissée visible pour la surveillance. Tracer les implants." }
+    ]
+  },
+  {
+    "id": "ecmes",
+    "titre": "Embrochage centromédullaire élastique stable (ECMES)",
+    "spe": "Chirurgie pédiatrique",
+    "mots": "ECMES embrochage élastique clous fracture fémur deux os avant-bras tibia diaphyse enfant",
+    "indication": "Fracture diaphysaire de l'enfant relevant d'une ostéosynthèse : fémur, deux os de l'avant-bras, tibia.",
+    "principe": "Introduire à distance du cartilage de croissance des broches élastiques cintrées dans le canal médullaire, pour stabiliser la fracture à foyer fermé.",
+    "installation": [
+      "Décubitus dorsal ; table orthopédique pour le fémur selon l'équipe, tablette radiotransparente pour l'avant-bras.",
+      "Sur table orthopédique : périnée et pieds protégés, traction adaptée à l'enfant.",
+      "Amplificateur de brillance housse, radioprotection de l'équipe et de l'enfant.",
+      "Ancillaire complet avec broches élastiques de tous diamètres."
+    ],
+    "temps": [
+      { "t": "Réduction de la fracture sous scopie", "i": "amplificateur de brillance", "v": "Vérifier le côté et le segment. Identité vérifiée." },
+      { "t": "Courte incision en zone métaphysaire", "i": "bistouri, ciseaux, petits écarteurs", "v": "Garrot selon l'équipe : noter les heures." },
+      { "t": "Ouverture de la corticale", "i": "pointe carrée ou mèche avec protecteur", "v": "" },
+      { "t": "Cintrage et introduction de la première broche", "i": "broche élastique du diamètre choisi par le chirurgien, poignée, marteau", "v": "Présenter le bon diamètre et le faire confirmer." },
+      { "t": "Franchissement du foyer de fracture", "i": "poignée, marteau, amplificateur", "v": "Limiter le temps de scopie." },
+      { "t": "Mise en place de la seconde broche", "i": "seconde broche, pointe carrée, poignée", "v": "" },
+      { "t": "Impaction et section des broches", "i": "impacteur, pince coupante", "v": "Récupérer les fragments coupés. Tracer les implants." },
+      { "t": "Fermeture et pansement", "i": "fils résorbables, pansement, immobilisation selon l'équipe", "v": "Compte final." }
+    ]
+  },
+  {
+    "id": "epiphysiolyse-femorale-superieure",
+    "titre": "Vissage d'une épiphysiolyse fémorale supérieure",
+    "spe": "Chirurgie pédiatrique",
+    "mots": "épiphysiolyse fémorale supérieure EFS hanche adolescent vissage in situ vis canulée boiterie",
+    "indication": "Glissement de la tête fémorale sur le col chez le grand enfant ou l'adolescent.",
+    "principe": "Fixer la tête fémorale dans sa position par une vis qui traverse le cartilage de croissance, sans manœuvre de réduction forcée.",
+    "installation": [
+      "Décubitus dorsal sur table orthopédique ou table radiotransparente, selon l'équipe.",
+      "Installation douce du membre atteint, sans traction ni rotation forcée.",
+      "Amplificateur de brillance permettant la face et le profil de hanche, vérifié avant le champage.",
+      "Protection du périnée et des appuis ; adolescent souvent en surpoids."
+    ],
+    "temps": [
+      { "t": "Repérage radioscopique du point d'entrée", "i": "amplificateur de brillance, broche de repérage, crayon dermographique", "v": "Vérifier le côté. Radioprotection de l'équipe et de l'enfant." },
+      { "t": "Courte incision latérale de cuisse", "i": "bistouri, ciseaux, écarteurs", "v": "Plaque de bistouri adaptée." },
+      { "t": "Mise en place de la broche-guide jusque dans la tête fémorale", "i": "moteur, broche-guide, guide-broche", "v": "Contrôles de face et de profil." },
+      { "t": "Mesure de la longueur et forage", "i": "mesureur, mèche canulée", "v": "Annoncer la longueur mesurée ; la broche ne doit pas avancer pendant le forage." },
+      { "t": "Vissage sur la broche-guide", "i": "vis canulée, tournevis canulé", "v": "Vérifier la longueur de la vis avant ouverture. Tracer l'implant." },
+      { "t": "Contrôle radioscopique final et retrait de la broche", "i": "amplificateur de brillance", "v": "Vérifier que la broche-guide est retirée entière." },
+      { "t": "Fermeture", "i": "fils résorbables, pansement", "v": "Compte final." }
+    ]
+  },
+  {
+    "id": "tenotomie-achille-pied-bot",
+    "titre": "Ténotomie percutanée du tendon d'Achille pour pied bot",
+    "spe": "Chirurgie pédiatrique",
+    "mots": "pied bot varus équin PBVE Ponseti ténotomie Achille tendon calcanéen plâtre nourrisson",
+    "indication": "Équin résiduel d'un pied bot varus équin en fin de traitement par plâtres successifs chez le nourrisson.",
+    "principe": "Sectionner le tendon d'Achille par une ponction cutanée pour corriger l'équin, puis maintenir la correction dans un plâtre.",
+    "installation": [
+      "Décubitus dorsal, un aide tient la jambe et le pied en flexion dorsale.",
+      "Geste sous anesthésie locale ou générale courte selon le protocole.",
+      "Matelas chauffant, nourrisson couvert.",
+      "Matériel de plâtre prêt en salle."
+    ],
+    "temps": [
+      { "t": "Antisepsie et champage du pied et de la jambe", "i": "antiseptique adapté au nourrisson, champs", "v": "Vérifier le côté, ou les deux côtés si le geste est bilatéral. Identité vérifiée." },
+      { "t": "Repérage du tendon mis en tension", "i": "", "v": "" },
+      { "t": "Section percutanée du tendon", "i": "lame fine de bistouri", "v": "" },
+      { "t": "Contrôle de la correction en flexion dorsale", "i": "compresses", "v": "" },
+      { "t": "Compression et pansement", "i": "compresses, bandelette adhésive", "v": "" },
+      { "t": "Plâtre cruro-pédieux en position de correction", "i": "jersey, coton, bandes plâtrées", "v": "Orteils laissés visibles pour la surveillance." }
+    ]
+  },
+  {
+    "id": "epiphysiodese",
+    "titre": "Épiphysiodèse",
+    "spe": "Chirurgie pédiatrique",
+    "mots": "épiphysiodèse inégalité de longueur genu valgum genu varum croissance guidée plaque en huit vis transphysaire",
+    "indication": "Inégalité de longueur des membres inférieurs ou déviation d'axe du genou chez l'enfant en croissance.",
+    "principe": "Freiner la croissance d'un cartilage de croissance, en totalité ou d'un seul côté, par une petite plaque à deux vis ou par des vis. Le blocage par plaque est réversible à l'ablation du matériel.",
+    "installation": [
+      "Décubitus dorsal, coussin sous le genou.",
+      "Garrot pneumatique à la racine de la cuisse, de taille adaptée, sur protection.",
+      "Amplificateur de brillance housse, radioprotection.",
+      "Ancillaire de plaques de croissance guidée ou de vis canulées."
+    ],
+    "temps": [
+      { "t": "Repérage radioscopique du cartilage de croissance", "i": "amplificateur de brillance, aiguille ou broche de repérage, crayon dermographique", "v": "Vérifier le côté, l'os et le versant concernés : interne ou externe, fémur ou tibia." },
+      { "t": "Incision en regard du cartilage", "i": "bistouri, ciseaux, écarteurs", "v": "Noter l'heure de gonflage du garrot." },
+      { "t": "Exposition sans ouvrir le périoste", "i": "ciseaux, écarteurs fins", "v": "" },
+      { "t": "Positionnement de la plaque à cheval sur le cartilage", "i": "plaque, broches-guides, moteur", "v": "" },
+      { "t": "Forage et mise en place des deux vis", "i": "mèche canulée, vis, tournevis", "v": "Vérifier la longueur des vis. Tracer les implants." },
+      { "t": "Contrôle radioscopique de face et de profil", "i": "amplificateur de brillance", "v": "Retrait des broches-guides vérifié." },
+      { "t": "Fermeture et pansement", "i": "fils résorbables, pansement", "v": "Noter l'heure de dégonflage du garrot. Compte final." }
+    ]
+  },
+  {
+    "id": "scoliose-arthrodese-posterieure",
+    "titre": "Arthrodèse vertébrale postérieure pour scoliose",
+    "spe": "Chirurgie pédiatrique",
+    "mots": "scoliose idiopathique adolescent arthrodèse vertébrale postérieure instrumentation vis pédiculaires tiges rachis",
+    "indication": "Scoliose évolutive de l'enfant ou de l'adolescent dont l'angulation dépasse le seuil chirurgical retenu par l'équipe.",
+    "principe": "Corriger la déformation par des implants vertébraux reliés à deux tiges, puis obtenir la fusion des vertèbres par une greffe osseuse.",
+    "installation": [
+      "Décubitus ventral sur cadre ou coussins thoraciques et iliaques, abdomen libre.",
+      "Tête sur têtière adaptée : yeux libres de tout appui, sonde d'intubation contrôlée après le retournement.",
+      "Bras en avant sans étirement des plexus, coudes, genoux et pieds protégés ; seins et organes génitaux libres.",
+      "Surveillance neurologique peropératoire installée par l'équipe dédiée ; récupérateur de sang selon le protocole.",
+      "Couverture chauffante ; amplificateur de brillance ou navigation selon l'équipe."
+    ],
+    "temps": [
+      { "t": "Incision médiane postérieure", "i": "bistouri, bistouri électrique, écarteurs autostatiques, aspiration", "v": "Identité vérifiée. Retournement en équipe coordonné par l'anesthésiste." },
+      { "t": "Dégagement des arcs postérieurs", "i": "rugines, bistouri électrique, compresses, écarteurs profonds", "v": "Compresses nombreuses : comptage au fur et à mesure." },
+      { "t": "Repérage des niveaux", "i": "amplificateur de brillance, repère métallique", "v": "Radioprotection de l'équipe." },
+      { "t": "Mise en place des implants vertébraux", "i": "pointe carrée, sonde pédiculaire, palpateur, tarauds, vis ou crochets, tournevis", "v": "Tenir à jour le relevé des implants posés par niveau." },
+      { "t": "Cintrage et mise en place des tiges", "i": "tiges, cintreuse, pinces porte-tige, bouchons de verrouillage", "v": "" },
+      { "t": "Manœuvres de correction et verrouillage", "i": "instruments de dérotation, de distraction et de compression, clé dynamométrique", "v": "Silence et attention lors des alertes de la surveillance neurologique." },
+      { "t": "Avivement et greffe osseuse", "i": "gouges, curettes, pince-gouge, cupule pour l'os", "v": "Conserver l'os prélevé dans une cupule identifiée. Tracer tout substitut osseux." },
+      { "t": "Fermeture plan par plan", "i": "fils résorbables, drain selon l'équipe, pansement", "v": "Compte final des compresses et des instruments. Contrôle cutané des appuis au retournement." }
+    ]
+  }
+]

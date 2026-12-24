@@ -1,0 +1,528 @@
+[
+  {
+    "id": "cataracte-phacoemulsification",
+    "titre": "Chirurgie de la cataracte par phacoémulsification",
+    "spe": "Ophtalmologie",
+    "mots": "cataracte cristallin implant phaco phacoémulsification LIO ICP capsulorhexis viscoélastique",
+    "indication": "Opacification du cristallin entraînant une baisse de vision gênante pour le patient.",
+    "principe": "Le cristallin opacifié est fragmenté par ultrasons et aspiré à travers une micro-incision cornéenne. Un implant souple est ensuite placé dans le sac capsulaire.",
+    "installation": [
+      "Décubitus dorsal, tête calée dans une têtière, plan de l'iris horizontal ; patient le plus souvent éveillé sous anesthésie topique ou locorégionale.",
+      "Protéger la nuque, les coudes et les talons ; coussin sous les genoux pour le confort, car le patient ne doit pas bouger.",
+      "Microscope opératoire réglé et centré, pédales du microscope et du phacoémulsificateur placées selon les habitudes de l'opérateur.",
+      "Phacoémulsificateur testé et amorcé, poche d'irrigation à la bonne hauteur ou pression réglée selon la machine.",
+      "Pupille dilatée selon le protocole ; arceau ou apport d'air sous le champ pour que le patient respire librement."
+    ],
+    "temps": [
+      { "t": "Vérifications et désinfection", "i": "antiseptique ophtalmique, compresses, cupule, champ ophtalmique à poche de recueil, blépharostat", "v": "Vérifier l'identité, le côté à opérer et la dilatation. Respecter le temps de contact de l'antiseptique et isoler les cils sous le champ adhésif." },
+      { "t": "Incisions cornéennes", "i": "couteau calibré pour l'incision principale, couteau de paracentèse, pince à fixation", "v": "Lames très fragiles et tranchantes : les présenter protégées et les récupérer de façon sécurisée." },
+      { "t": "Injection de viscoélastique et capsulorhexis", "i": "produit viscoélastique avec canule, cystitome ou pince à capsulorhexis, colorant capsulaire selon le cas", "v": "Annoncer à voix haute chaque produit présenté pour injection dans l'œil. Vérifier que la canule est bien verrouillée sur la seringue." },
+      { "t": "Hydrodissection", "i": "seringue de solution saline équilibrée, canule d'hydrodissection", "v": "Purger la seringue : aucune bulle d'air." },
+      { "t": "Phacoémulsification du noyau", "i": "pièce à main de phacoémulsification avec pointe et manchon, micromanipulateur ou crochet", "v": "Surveiller le niveau de la poche d'irrigation et les alarmes de la machine. Prévenir le patient de ne pas bouger ni parler sans prévenir." },
+      { "t": "Irrigation-aspiration des masses corticales", "i": "pièce à main d'irrigation-aspiration coaxiale ou bimanuelle", "v": "En cas de rupture capsulaire annoncée, préparer sans délai le vitréotome antérieur et un implant adapté." },
+      { "t": "Mise en place de l'implant", "i": "viscoélastique, implant intraoculaire, injecteur et cartouche, crochet de positionnement", "v": "Lire à voix haute le modèle, la puissance et la date de péremption de l'implant ; faire confirmer par le chirurgien avant ouverture. Coller l'étiquette de traçabilité." },
+      { "t": "Lavage du viscoélastique et étanchéité", "i": "pièce à main d'irrigation-aspiration, seringue de solution saline équilibrée avec canule, antibiotique intracamérulaire selon le protocole", "v": "Vérifier le produit, la dilution et l'étiquetage de la seringue d'antibiotique avant de la donner. Fil de suture cornéenne monofilament très fin disponible si l'incision n'est pas étanche." },
+      { "t": "Fin d'intervention", "i": "collyre ou pommade selon le protocole, coque de protection, adhésif", "v": "Retirer le champ doucement. Compte du matériel piquant et tranchant, traçabilité de l'implant et des dispositifs." }
+    ]
+  },
+  {
+    "id": "trabeculectomie",
+    "titre": "Trabéculectomie",
+    "spe": "Ophtalmologie",
+    "mots": "glaucome chirurgie filtrante bulle de filtration volet scléral iridectomie antimitotique pression intraoculaire PIO",
+    "indication": "Glaucome dont la pression intraoculaire n'est pas contrôlée par les collyres ou le laser, avec aggravation de l'atteinte du nerf optique.",
+    "principe": "Création d'une fistule protégée par un volet scléral, qui laisse l'humeur aqueuse s'écouler sous la conjonctive pour former une bulle de filtration.",
+    "installation": [
+      "Décubitus dorsal, tête calée dans une têtière ; anesthésie locorégionale ou générale selon le cas.",
+      "Protéger la nuque, les coudes et les talons ; coussin sous les genoux.",
+      "Microscope opératoire centré, pédale placée selon les habitudes de l'opérateur.",
+      "Cautérisation bipolaire fine vérifiée ; si un antimitotique est prévu, circuit des cytotoxiques prêt (gants, conteneur dédié)."
+    ],
+    "temps": [
+      { "t": "Vérifications, désinfection et champ", "i": "antiseptique ophtalmique, champ ophtalmique, blépharostat", "v": "Vérifier l'identité et le côté à opérer." },
+      { "t": "Exposition du globe", "i": "fil de traction cornéen ou du muscle droit supérieur, porte-aiguille fin, pince à fixation", "v": "" },
+      { "t": "Ouverture de la conjonctive et hémostase", "i": "ciseaux à conjonctive, pince à conjonctive sans griffe, pince bipolaire fine, éponges triangulaires", "v": "La conjonctive doit rester intacte : pas de pince à griffes dessus." },
+      { "t": "Application d'un antimitotique selon le protocole", "i": "éponges imbibées préparées sur une table séparée, pince dédiée, solution saline équilibrée de rinçage en grand volume", "v": "Produit cytotoxique : compter les éponges posées et retirées, annoncer le temps de pose, rincer abondamment, éliminer le matériel contaminé dans la filière dédiée." },
+      { "t": "Dissection du volet scléral", "i": "lame fine ou couteau angulé, couteau à dissection lamellaire, pince à griffes fines", "v": "" },
+      { "t": "Trabéculectomie et iridectomie périphérique", "i": "couteau de paracentèse, emporte-pièce ou lame et ciseaux fins, pince à iris, ciseaux à iridectomie", "v": "L'œil est ouvert : prévenir le patient éveillé de ne pas tousser ni bouger." },
+      { "t": "Suture du volet scléral", "i": "monofilament non résorbable très fin, porte-aiguille et pince à nouer de microchirurgie, seringue de solution saline équilibrée avec canule", "v": "Le chirurgien teste la filtration par injection en chambre antérieure : seringue purgée prête." },
+      { "t": "Fermeture conjonctivale étanche", "i": "fil fin résorbable ou monofilament selon l'équipe, porte-aiguille, pince à conjonctive", "v": "Vérification de l'étanchéité de la bulle ; compte des aiguilles et des éponges." },
+      { "t": "Fin d'intervention", "i": "collyre ou pommade selon le protocole, pansement oculaire, coque", "v": "" }
+    ]
+  },
+  {
+    "id": "sclerectomie-profonde-non-perforante",
+    "titre": "Sclérectomie profonde non perforante",
+    "spe": "Ophtalmologie",
+    "mots": "glaucome SPNP chirurgie filtrante non perforante membrane trabéculo-descemétique canal de Schlemm implant de drainage",
+    "indication": "Glaucome à angle ouvert insuffisamment contrôlé par le traitement médical ou le laser.",
+    "principe": "Sous un volet scléral superficiel, un second volet profond est retiré pour ne laisser qu'une fine membrane à travers laquelle l'humeur aqueuse filtre, sans ouvrir la chambre antérieure.",
+    "installation": [
+      "Décubitus dorsal, tête calée dans une têtière ; anesthésie locorégionale ou générale selon le cas.",
+      "Protéger la nuque, les coudes et les talons ; coussin sous les genoux.",
+      "Microscope opératoire centré, fort grossissement disponible pour la dissection profonde.",
+      "Cautérisation bipolaire fine vérifiée ; circuit des cytotoxiques prêt si un antimitotique est prévu."
+    ],
+    "temps": [
+      { "t": "Vérifications, désinfection et champ", "i": "antiseptique ophtalmique, champ ophtalmique, blépharostat", "v": "Vérifier l'identité et le côté à opérer." },
+      { "t": "Exposition et ouverture conjonctivale", "i": "fil de traction, ciseaux à conjonctive, pince à conjonctive sans griffe, pince bipolaire fine, éponges triangulaires", "v": "" },
+      { "t": "Application d'un antimitotique selon le protocole", "i": "éponges imbibées, pince dédiée, solution saline équilibrée de rinçage", "v": "Produit cytotoxique : compte des éponges, temps de pose annoncé, rinçage abondant, élimination dans la filière dédiée." },
+      { "t": "Dissection du volet scléral superficiel", "i": "lame fine, couteau à dissection lamellaire, pince à griffes fines", "v": "" },
+      { "t": "Dissection et exérèse du volet scléral profond", "i": "lame fine neuve, couteau à dissection lamellaire, ciseaux fins, éponges triangulaires", "v": "Temps très délicat : limiter les mouvements autour de la table et du microscope. En cas de perforation, le chirurgien peut convertir en trabéculectomie : matériel d'iridectomie disponible." },
+      { "t": "Pelage de la paroi interne du canal de Schlemm", "i": "pince fine à pelage", "v": "" },
+      { "t": "Mise en place d'un implant de drainage scléral selon l'équipe", "i": "implant, fil de fixation si besoin", "v": "Vérifier la référence et la péremption, traçabilité du dispositif implanté." },
+      { "t": "Fermeture du volet et de la conjonctive", "i": "monofilament non résorbable très fin, fil conjonctival, porte-aiguille et pince à nouer de microchirurgie", "v": "Compte des aiguilles et des éponges." },
+      { "t": "Fin d'intervention", "i": "collyre ou pommade selon le protocole, pansement oculaire, coque", "v": "" }
+    ]
+  },
+  {
+    "id": "implant-drainage-glaucome",
+    "titre": "Pose d'un implant de drainage pour glaucome (valve ou tube)",
+    "spe": "Ophtalmologie",
+    "mots": "glaucome réfractaire valve tube implant de drainage plateau patch scléral dispositif de drainage",
+    "indication": "Glaucome réfractaire, en particulier après échec d'une chirurgie filtrante ou lorsque la conjonctive est cicatricielle.",
+    "principe": "Un petit tube introduit dans l'œil conduit l'humeur aqueuse vers un plateau fixé sur la sclère, en arrière, sous la conjonctive.",
+    "installation": [
+      "Décubitus dorsal, tête calée dans une têtière ; anesthésie locorégionale ou générale.",
+      "Protéger la nuque, les coudes et les talons.",
+      "Microscope opératoire centré ; cautérisation bipolaire fine vérifiée.",
+      "Implant de drainage et tissu de recouvrement du tube (patch) disponibles en salle avant l'incision."
+    ],
+    "temps": [
+      { "t": "Vérifications, désinfection et champ", "i": "antiseptique ophtalmique, champ ophtalmique, blépharostat", "v": "Vérifier l'identité, le côté et la présence de l'implant prévu." },
+      { "t": "Exposition et ouverture conjonctivale dans le quadrant choisi", "i": "fil de traction, ciseaux à conjonctive, pince sans griffe, crochets à muscle, pince bipolaire fine", "v": "" },
+      { "t": "Préparation de l'implant", "i": "implant de drainage, seringue de solution saline équilibrée, canule fine", "v": "Vérifier la référence et la péremption. Selon le modèle, le dispositif doit être amorcé par une injection de solution saline avant la pose : suivre la notice." },
+      { "t": "Fixation du plateau à la sclère", "i": "fil non résorbable fin, porte-aiguille, pince à griffes fines, compas", "v": "Ne pas saisir le plateau ni le tube avec des instruments traumatisants." },
+      { "t": "Introduction du tube dans l'œil", "i": "ciseaux pour recouper le tube, aiguille pour le trajet scléral, viscoélastique, pince à tube ou pince sans griffe", "v": "Annoncer le viscoélastique avant de le donner." },
+      { "t": "Recouvrement du tube", "i": "patch de recouvrement (tissu de banque ou autre selon l'équipe), fil fin", "v": "S'il s'agit d'un tissu d'origine humaine : contrôle de l'étiquetage et traçabilité complète du greffon." },
+      { "t": "Fermeture conjonctivale", "i": "fil résorbable fin, porte-aiguille, pince à conjonctive", "v": "Compte des aiguilles." },
+      { "t": "Fin d'intervention", "i": "collyre ou pommade selon le protocole, pansement oculaire, coque", "v": "Traçabilité de l'implant dans le dossier et remise de la carte au patient selon la procédure." }
+    ]
+  },
+  {
+    "id": "cyclophotocoagulation-laser-diode",
+    "titre": "Cyclophotocoagulation transsclérale au laser diode",
+    "spe": "Ophtalmologie",
+    "mots": "glaucome réfractaire cycloaffaiblissement cyclodestruction laser diode corps ciliaire sonde transsclérale",
+    "indication": "Glaucome réfractaire aux autres traitements, ou œil douloureux à faible potentiel visuel.",
+    "principe": "Une sonde laser appliquée sur la sclère, en regard du corps ciliaire, détruit partiellement celui-ci pour diminuer la production d'humeur aqueuse.",
+    "installation": [
+      "Décubitus dorsal, tête calée ; anesthésie locorégionale ou générale, car le geste est douloureux.",
+      "Protéger la nuque, les coudes et les talons.",
+      "Laser diode en salle, sonde transsclérale connectée et testée, pédale côté opérateur.",
+      "Sécurité laser : lunettes de protection adaptées à la longueur d'onde pour toute l'équipe, signalisation à la porte, portes fermées."
+    ],
+    "temps": [
+      { "t": "Vérifications et mesures de sécurité laser", "i": "lunettes de protection, signalisation, laser en attente", "v": "Vérifier l'identité et le côté. Le laser reste en mode attente tant que l'opérateur ne demande pas l'activation." },
+      { "t": "Désinfection et exposition", "i": "antiseptique ophtalmique, blépharostat, compresses", "v": "" },
+      { "t": "Repérage du corps ciliaire", "i": "compas, source de transillumination selon l'équipe", "v": "" },
+      { "t": "Réglage des paramètres", "i": "console du laser", "v": "Les paramètres sont réglés sur prescription du chirurgien et relus à voix haute avant activation." },
+      { "t": "Application des impacts", "i": "sonde transsclérale, solution saline pour humidifier la surface oculaire", "v": "Noter le nombre d'impacts et les paramètres délivrés. Remettre le laser en attente dès la fin du tir." },
+      { "t": "Fin d'intervention", "i": "collyre ou pommade selon le protocole, pansement oculaire", "v": "Traçabilité des paramètres laser. Geste douloureux en postopératoire : transmettre à la salle de réveil." }
+    ]
+  },
+  {
+    "id": "vitrectomie-pars-plana",
+    "titre": "Vitrectomie par la pars plana",
+    "spe": "Ophtalmologie",
+    "mots": "vitrectomie postérieure trois voies trocarts décollement de rétine hémorragie intravitréenne endolaser gaz silicone tamponnement rétine vitré",
+    "indication": "Décollement de rétine, hémorragie intravitréenne, complications de la rétinopathie diabétique ou autre pathologie du vitré et de la rétine nécessitant un abord interne.",
+    "principe": "Le vitré est découpé et aspiré à travers trois micro-incisions sclérales. Selon le cas, la rétine est traitée au laser et l'œil est rempli par un produit de tamponnement.",
+    "installation": [
+      "Décubitus dorsal, tête calée dans une têtière ; anesthésie locorégionale ou générale. Intervention parfois longue.",
+      "Protéger la nuque, les coudes, le sacrum et les talons ; coussin sous les genoux.",
+      "Microscope opératoire avec système de visualisation du fond d'œil (grand champ) et inverseur d'image vérifiés.",
+      "Appareil de vitrectomie testé : ligne d'infusion purgée, vitréotome, lumière froide. Laser endoculaire et appareil de cryothérapie disponibles.",
+      "Gaz et huile de silicone disponibles en salle si un tamponnement est envisagé ; lunettes de protection laser pour l'équipe."
+    ],
+    "temps": [
+      { "t": "Vérifications, désinfection et champ", "i": "antiseptique ophtalmique, champ ophtalmique à poche, blépharostat", "v": "Vérifier l'identité et le côté à opérer." },
+      { "t": "Mise en place des trois trocarts", "i": "trocarts à valve du calibre choisi, compas ou marqueur scléral, pince à fixation, ligne d'infusion", "v": "Ligne d'infusion purgée sans bulle. Le chirurgien contrôle la position de la canule dans le vitré avant d'ouvrir l'infusion : ne pas l'ouvrir avant sa demande." },
+      { "t": "Vitrectomie centrale puis périphérique", "i": "vitréotome, fibre de lumière froide, système de visualisation grand champ, indentateur scléral", "v": "Surveiller le niveau de la poche d'infusion : une poche vide fait chuter la pression de l'œil. La salle est dans la pénombre : organiser la table en conséquence." },
+      { "t": "Gestes sur la rétine selon l'indication", "i": "pinces et ciseaux endoculaires, canule à extrusion, colorant, liquide lourd (perfluorocarbone) selon le cas", "v": "Annoncer à voix haute chaque produit injecté dans l'œil. Vérifier le calibre des instruments endoculaires, compatible avec les trocarts." },
+      { "t": "Rétinopexie", "i": "sonde d'endolaser, ou sonde de cryothérapie", "v": "Lunettes de protection laser pour l'équipe, filtre du microscope en place, laser en attente hors des tirs. Tester la sonde de cryothérapie avant de la donner." },
+      { "t": "Échange fluide-air et tamponnement", "i": "canule à extrusion, gaz préparé à la seringue avec filtre ou huile de silicone avec son système d'injection", "v": "La nature du gaz et sa dilution sont prescrites par le chirurgien : préparation contrôlée à deux et annoncée à voix haute. Prévenir l'anesthésiste avant l'injection de gaz (protoxyde d'azote contre-indiqué)." },
+      { "t": "Ablation des trocarts", "i": "pince à fixation, éponges triangulaires, fil résorbable fin si une sclérotomie fuit", "v": "" },
+      { "t": "Fin d'intervention", "i": "injection sous-conjonctivale selon le protocole, pommade, pansement oculaire, coque", "v": "En cas de gaz : bracelet ou carte d'information posé au patient selon la procédure et consigne de positionnement transmise. Traçabilité des produits de tamponnement." }
+    ]
+  },
+  {
+    "id": "decollement-retine-indentation-sclerale",
+    "titre": "Chirurgie du décollement de rétine par voie externe (indentation sclérale)",
+    "spe": "Ophtalmologie",
+    "mots": "décollement de rétine DR cryo-indentation cerclage rail éponge silicone cryoapplication ponction du liquide sous-rétinien chirurgie ab externo",
+    "indication": "Décollement de rétine par déchirure, en particulier chez le sujet jeune avec un vitré peu remanié.",
+    "principe": "La déchirure est cicatrisée par cryoapplication à travers la sclère, puis fermée par un matériel en silicone suturé sur la sclère qui la repousse vers la rétine.",
+    "installation": [
+      "Décubitus dorsal, tête calée dans une têtière ; anesthésie générale le plus souvent, ou locorégionale.",
+      "Protéger la nuque, les coudes, le sacrum et les talons.",
+      "Ophtalmoscope indirect casque avec loupe stérile, ou microscope avec système grand champ selon l'équipe.",
+      "Appareil de cryothérapie vérifié (bouteille de gaz, pression, sonde testée) ; matériel d'indentation en silicone de différentes tailles disponible."
+    ],
+    "temps": [
+      { "t": "Vérifications, désinfection et champ", "i": "antiseptique ophtalmique, champ ophtalmique, blépharostat", "v": "Vérifier l'identité et le côté à opérer." },
+      { "t": "Ouverture de la conjonctive au limbe", "i": "ciseaux à conjonctive, pince à conjonctive, pince bipolaire fine", "v": "" },
+      { "t": "Mise sur fils des muscles droits", "i": "crochets à muscle, fils de traction, pinces repères", "v": "La traction sur les muscles peut ralentir le cœur (réflexe oculo-cardiaque) : l'anesthésiste doit être prévenu de ce temps." },
+      { "t": "Repérage et cryoapplication de la déchirure", "i": "ophtalmoscope indirect et loupe stérile, sonde de cryothérapie, indentateur, marqueur scléral", "v": "Tester la sonde avant de la donner (formation du glaçon, puis dégel). Gérer l'éclairage de la salle à la demande." },
+      { "t": "Mise en place du matériel d'indentation", "i": "éponge ou rail en silicone, bande de cerclage et manchon selon le cas, fils non résorbables à aiguille spatulée, compas", "v": "Vérifier la référence du matériel implanté ; certaines équipes le trempent dans une solution antibiotique. Traçabilité du dispositif." },
+      { "t": "Ponction du liquide sous-rétinien ou injection de gaz selon le cas", "i": "aiguille fine ou lame, éponges triangulaires, seringue de gaz ou d'air avec filtre et aiguille fine", "v": "Gaz préparé sur prescription, contrôlé à deux ; prévenir l'anesthésiste avant l'injection." },
+      { "t": "Contrôle du fond d'œil et de la tension oculaire", "i": "ophtalmoscope indirect, loupe stérile, couteau de paracentèse si une ponction de chambre antérieure est nécessaire", "v": "" },
+      { "t": "Fermeture conjonctivale et pansement", "i": "fil résorbable fin, porte-aiguille, pommade, pansement oculaire", "v": "Compte des aiguilles et des fils de traction retirés." }
+    ]
+  },
+  {
+    "id": "membrane-epiretinienne-trou-maculaire",
+    "titre": "Chirurgie maculaire : pelage de membrane épirétinienne et trou maculaire",
+    "spe": "Ophtalmologie",
+    "mots": "macula MER membrane épimaculaire trou maculaire pelage limitante interne MLI colorant vitrectomie gaz",
+    "indication": "Membrane épirétinienne ou trou maculaire responsables d'une baisse de vision ou de déformations des images.",
+    "principe": "Après vitrectomie, la membrane et le plus souvent la limitante interne sont pelées à la pince à la surface de la macula. Pour un trou maculaire, l'œil est rempli de gaz en fin d'intervention.",
+    "installation": [
+      "Décubitus dorsal, tête calée dans une têtière ; anesthésie locorégionale le plus souvent, patient éveillé.",
+      "Protéger la nuque, les coudes et les talons ; coussin sous les genoux.",
+      "Microscope avec système grand champ et lentille maculaire à fort grossissement, inverseur d'image vérifié.",
+      "Appareil de vitrectomie testé, ligne d'infusion purgée ; colorant et gaz disponibles en salle."
+    ],
+    "temps": [
+      { "t": "Vérifications, désinfection et champ", "i": "antiseptique ophtalmique, champ ophtalmique à poche, blépharostat", "v": "Vérifier l'identité et le côté à opérer." },
+      { "t": "Mise en place des trois trocarts", "i": "trocarts à valve, compas ou marqueur, ligne d'infusion", "v": "Infusion ouverte uniquement à la demande du chirurgien, après contrôle de la canule." },
+      { "t": "Vitrectomie", "i": "vitréotome, fibre de lumière froide, système grand champ", "v": "Surveiller le niveau de la poche d'infusion." },
+      { "t": "Coloration de la membrane", "i": "colorant vital en seringue avec canule fine", "v": "Annoncer le produit à voix haute avant de le donner ; noter le produit utilisé." },
+      { "t": "Pelage de la membrane et de la limitante interne", "i": "lentille maculaire, micropince endoculaire, grattoir ou racloir selon l'équipe", "v": "Temps de très haute précision : aucun choc sur la table ni sur le microscope, silence, patient prévenu de ne pas bouger. Vérifier le bon fonctionnement de la pince avant de la donner." },
+      { "t": "Contrôle de la périphérie rétinienne", "i": "indentateur scléral, sonde d'endolaser ou de cryothérapie si une déhiscence est trouvée", "v": "Lunettes de protection laser pour l'équipe si le laser est utilisé." },
+      { "t": "Échange fluide-air et gaz selon l'indication", "i": "canule à extrusion, gaz préparé à la seringue avec filtre", "v": "Gaz et dilution prescrits par le chirurgien, préparation contrôlée à deux. Prévenir l'anesthésiste." },
+      { "t": "Ablation des trocarts et pansement", "i": "pince à fixation, éponges, fil résorbable fin si besoin, pommade, pansement, coque", "v": "En cas de gaz : information et identification du patient selon la procédure, consigne de positionnement transmise." }
+    ]
+  },
+  {
+    "id": "injection-intravitreenne",
+    "titre": "Injection intravitréenne",
+    "spe": "Ophtalmologie",
+    "mots": "IVT anti-VEGF corticoïde implant intravitréen DMLA œdème maculaire diabétique occlusion veineuse",
+    "indication": "Dégénérescence maculaire liée à l'âge exsudative, œdème maculaire diabétique ou après occlusion veineuse, et autres maladies rétiniennes traitées par un médicament intraoculaire.",
+    "principe": "Un médicament est injecté directement dans le vitré à travers la sclère, à distance mesurée du limbe, dans des conditions d'asepsie chirurgicale.",
+    "installation": [
+      "Patient allongé ou demi-assis, tête calée, dans une salle dédiée ou au bloc selon l'organisation.",
+      "Patient éveillé sous anesthésie topique : l'installer confortablement et lui expliquer qu'il ne doit pas bouger.",
+      "Opérateur en tenue avec masque, gants stériles ; table stérile préparée à l'avance.",
+      "Médicament conservé selon les recommandations du fabricant et sorti au dernier moment."
+    ],
+    "temps": [
+      { "t": "Vérifications", "i": "dossier, prescription, médicament", "v": "Vérifier l'identité, l'œil à injecter et le médicament prescrit : les séries de patients favorisent les erreurs de côté et de produit. Rechercher une allergie et une infection de l'œil ou des paupières." },
+      { "t": "Anesthésie topique et désinfection", "i": "collyre anesthésique, antiseptique ophtalmique, compresses stériles", "v": "Respecter le temps de contact de l'antiseptique sur la peau, les cils et la surface de l'œil." },
+      { "t": "Champ et exposition", "i": "champ stérile, blépharostat", "v": "Les cils ne doivent pas toucher le site d'injection." },
+      { "t": "Préparation du médicament", "i": "seringue préremplie ou flacon avec aiguille filtre, aiguille fine d'injection", "v": "Lire à voix haute le nom du produit et la péremption. Purger et ajuster le volume selon la prescription. Coller l'étiquette de traçabilité." },
+      { "t": "Repérage et injection", "i": "compas ou guide d'injection, seringue montée, coton-tige stérile", "v": "Demander le silence et prévenir le patient au moment de l'injection." },
+      { "t": "Contrôle et fin de geste", "i": "rinçage, collyre selon le protocole", "v": "Le médecin vérifie que le patient perçoit la lumière. Remettre les consignes : douleur, rougeur ou baisse de vision imposent de consulter en urgence." }
+    ]
+  },
+  {
+    "id": "keratoplastie-transfixiante",
+    "titre": "Kératoplastie transfixiante (greffe de cornée de pleine épaisseur)",
+    "spe": "Ophtalmologie",
+    "mots": "greffe de cornée KT kératoplastie perforante greffon trépan banque de tissus kératocône taie cornéenne",
+    "indication": "Opacité ou déformation de la cornée touchant toute son épaisseur : cicatrice, kératocône évolué, dystrophie, échec d'une greffe antérieure.",
+    "principe": "Un disque central de la cornée malade est découpé au trépan sur toute l'épaisseur et remplacé par un greffon de donneur, suturé par des fils très fins.",
+    "installation": [
+      "Décubitus dorsal, tête calée dans une têtière ; anesthésie générale le plus souvent, car l'œil reste ouvert pendant un temps.",
+      "Protéger la nuque, les coudes, le sacrum et les talons.",
+      "Microscope opératoire centré, pédale placée selon les habitudes de l'opérateur.",
+      "Greffon cornéen présent en salle et contrôlé avant l'induction : identité du receveur, documents de la banque de tissus, date limite d'utilisation, aspect du flacon.",
+      "Jeu de trépans de différents diamètres disponible."
+    ],
+    "temps": [
+      { "t": "Vérifications, désinfection et champ", "i": "antiseptique ophtalmique, champ ophtalmique, blépharostat", "v": "Vérifier l'identité, le côté et la concordance du greffon avec le receveur avant toute incision." },
+      { "t": "Stabilisation du globe et marquage", "i": "anneau de soutien scléral avec fils selon le cas, marqueur cornéen, compas", "v": "" },
+      { "t": "Préparation du greffon", "i": "bloc de découpe, trépan du diamètre demandé, spatule, cupule avec milieu de conservation", "v": "Faire confirmer le diamètre du trépan à voix haute. Greffon manipulé le moins possible, endothélium jamais touché, conservé dans son milieu et protégé sur la table. Un prélèvement du milieu peut être envoyé en bactériologie selon le protocole." },
+      { "t": "Trépanation de la cornée du receveur", "i": "trépan du diamètre choisi, couteau de paracentèse, viscoélastique, ciseaux à cornée droits et gauches, pince à griffes fines", "v": "Œil ouvert : aucun mouvement ni effort de toux du patient ; l'anesthésiste est prévenu. Le bouton cornéen retiré part en anatomopathologie." },
+      { "t": "Mise en place et suture du greffon", "i": "viscoélastique, monofilament non résorbable très fin, porte-aiguille et pinces à nouer de microchirurgie, pince à griffes fines", "v": "Aiguilles minuscules : les compter au fur et à mesure et les sécuriser sur un support adapté." },
+      { "t": "Reformation de la chambre antérieure et réglage des sutures", "i": "seringue de solution saline équilibrée avec canule, kératoscope ou anneau de contrôle de l'astigmatisme, éponges triangulaires", "v": "Vérification de l'étanchéité." },
+      { "t": "Fin d'intervention", "i": "injection sous-conjonctivale selon le protocole, pommade, pansement oculaire, coque", "v": "Traçabilité complète du greffon et retour des documents à la banque de tissus selon la procédure. Compte final des aiguilles." }
+    ]
+  },
+  {
+    "id": "keratoplastie-endotheliale",
+    "titre": "Kératoplastie endothéliale (greffe lamellaire postérieure)",
+    "spe": "Ophtalmologie",
+    "mots": "greffe endothéliale DMEK DSAEK greffe lamellaire postérieure dystrophie de Fuchs descemétorhexis bulle d'air greffon",
+    "indication": "Maladie de l'endothélium cornéen avec œdème de la cornée, comme la dystrophie de Fuchs ou la décompensation après chirurgie de la cataracte.",
+    "principe": "Seule la couche profonde malade de la cornée est retirée par une petite incision, puis remplacée par un fin greffon endothélial plaqué contre la cornée par une bulle d'air ou de gaz.",
+    "installation": [
+      "Décubitus dorsal strict, tête calée dans une têtière ; anesthésie locorégionale ou générale.",
+      "Protéger la nuque, les coudes et les talons ; coussin sous les genoux.",
+      "Microscope opératoire centré, pédale placée selon les habitudes de l'opérateur.",
+      "Greffon présent en salle et contrôlé avant l'installation : identité du receveur, documents de la banque de tissus, date limite d'utilisation, greffon prédécoupé ou non.",
+      "Air stérile ou gaz disponible avec filtre."
+    ],
+    "temps": [
+      { "t": "Vérifications, désinfection et champ", "i": "antiseptique ophtalmique, champ ophtalmique, blépharostat", "v": "Vérifier l'identité, le côté et la concordance du greffon avec le receveur." },
+      { "t": "Marquage et incisions", "i": "marqueur cornéen, couteau calibré, couteau de paracentèse, viscoélastique ou mainteneur de chambre antérieure", "v": "" },
+      { "t": "Ablation de l'endothélium malade (descemétorhexis)", "i": "crochet inversé, pince à pelage, canule d'irrigation-aspiration", "v": "Le viscoélastique doit être entièrement retiré : il gêne l'adhérence du greffon." },
+      { "t": "Iridotomie ou iridectomie périphérique selon l'équipe", "i": "vitréotome, ou pince et ciseaux à iris", "v": "" },
+      { "t": "Préparation du greffon", "i": "bloc de découpe, trépan du diamètre demandé, pinces sans griffe, colorant vital, cupule avec milieu de conservation", "v": "Greffon extrêmement fragile et presque invisible : table dégagée, aucun geste parasite, diamètre du trépan confirmé à voix haute. Ne jamais jeter un liquide ou une cupule sans l'accord du chirurgien." },
+      { "t": "Insertion et déploiement du greffon", "i": "injecteur ou cartouche adaptée, ou pince d'insertion selon la technique, canules fines, solution saline équilibrée", "v": "Vérifier l'orientation annoncée par le chirurgien ; limiter toute vibration de la table." },
+      { "t": "Injection de la bulle d'air ou de gaz", "i": "seringue d'air ou de gaz avec filtre, canule fine", "v": "Si un gaz est utilisé : dilution prescrite, contrôle à deux, anesthésiste prévenu." },
+      { "t": "Fin d'intervention", "i": "fil monofilament très fin si une suture est nécessaire, collyre, coque", "v": "Le patient reste allongé strictement sur le dos selon la consigne du chirurgien : la transmettre à la salle de réveil. Traçabilité complète du greffon." }
+    ]
+  },
+  {
+    "id": "greffe-membrane-amniotique",
+    "titre": "Greffe de membrane amniotique",
+    "spe": "Ophtalmologie",
+    "mots": "GMA membrane amniotique ulcère cornéen brûlure oculaire surface oculaire patch greffe de recouvrement",
+    "indication": "Ulcère de cornée qui ne cicatrise pas, brûlure oculaire, ou reconstruction de la surface de l'œil.",
+    "principe": "Une membrane amniotique issue d'une banque de tissus est posée sur la cornée ou la conjonctive, comme pansement biologique ou comme greffe, et fixée par des fils ou de la colle.",
+    "installation": [
+      "Décubitus dorsal, tête calée dans une têtière ; anesthésie topique ou locorégionale le plus souvent.",
+      "Protéger la nuque, les coudes et les talons.",
+      "Microscope opératoire centré.",
+      "Membrane amniotique présente en salle, conservée selon les consignes de la banque (congelée ou autre mode de conservation) et contrôlée avant l'installation."
+    ],
+    "temps": [
+      { "t": "Vérifications, désinfection et champ", "i": "antiseptique ophtalmique, champ ophtalmique, blépharostat", "v": "Vérifier l'identité, le côté et les documents du greffon." },
+      { "t": "Préparation du lit receveur", "i": "éponges triangulaires, lame ou spatule pour le débridement, pince fine, écouvillon si un prélèvement est demandé", "v": "" },
+      { "t": "Préparation de la membrane", "i": "cupule de solution saline équilibrée, pinces sans griffe, ciseaux fins", "v": "Décongélation ou rinçage selon les consignes de la banque. Repérer la face à appliquer avec le chirurgien : la membrane est posée sur un support qui indique son orientation." },
+      { "t": "Mise en place et fixation", "i": "monofilament très fin ou fil résorbable fin, porte-aiguille et pince à nouer de microchirurgie, colle biologique selon l'équipe", "v": "Membrane très fine qui colle aux instruments et aux gants : la garder humide et étalée." },
+      { "t": "Protection", "i": "lentille pansement ou points de rapprochement des paupières selon le cas", "v": "" },
+      { "t": "Fin d'intervention", "i": "collyre ou pommade selon le protocole, pansement oculaire, coque", "v": "Traçabilité complète du greffon et retour des documents à la banque. Compte des aiguilles." }
+    ]
+  },
+  {
+    "id": "pterygion-exerese-autogreffe-conjonctivale",
+    "titre": "Exérèse de ptérygion avec autogreffe conjonctivale",
+    "spe": "Ophtalmologie",
+    "mots": "ptérygion ptérygoïde conjonctive autogreffe greffe conjonctivale colle biologique surface oculaire",
+    "indication": "Ptérygion qui progresse vers le centre de la cornée, gêne la vision, crée un astigmatisme ou reste inflammatoire.",
+    "principe": "Le voile conjonctival qui envahit la cornée est retiré. La zone de sclère mise à nu est recouverte par un greffon de conjonctive prélevé sur le même œil, pour limiter la récidive.",
+    "installation": [
+      "Décubitus dorsal, tête calée dans une têtière ; anesthésie topique ou locorégionale, patient éveillé.",
+      "Protéger la nuque, les coudes et les talons.",
+      "Microscope opératoire centré.",
+      "Cautérisation bipolaire fine vérifiée ; colle biologique disponible si elle est utilisée par l'équipe."
+    ],
+    "temps": [
+      { "t": "Vérifications, désinfection et champ", "i": "antiseptique ophtalmique, champ ophtalmique, blépharostat", "v": "Vérifier l'identité et le côté à opérer." },
+      { "t": "Dissection de la tête du ptérygion sur la cornée", "i": "pince à griffes fines, lame arrondie ou couteau à dissection lamellaire, éponges triangulaires", "v": "" },
+      { "t": "Exérèse du corps du ptérygion", "i": "ciseaux à conjonctive, pince à conjonctive, crochet à muscle pour repérer le muscle droit, pince bipolaire fine", "v": "La pièce part en anatomopathologie selon la prescription." },
+      { "t": "Mesure et prélèvement du greffon conjonctival", "i": "compas, marqueur, ciseaux à conjonctive fins, pince sans griffe", "v": "Greffon très fin : ne pas le perdre ni le retourner. Le garder étalé, face repérée, sur un support humide." },
+      { "t": "Fixation du greffon", "i": "colle biologique ou fil résorbable très fin, porte-aiguille et pince à nouer de microchirurgie", "v": "La colle biologique est un médicament dérivé du sang : préparation selon la notice et traçabilité obligatoire." },
+      { "t": "Fin d'intervention", "i": "lentille pansement selon l'équipe, pommade, pansement oculaire", "v": "Compte des aiguilles." }
+    ]
+  },
+  {
+    "id": "chirurgie-strabisme",
+    "titre": "Chirurgie du strabisme",
+    "spe": "Ophtalmologie",
+    "mots": "strabisme muscles oculomoteurs recul résection plicature droit médial droit latéral oblique ésotropie exotropie enfant",
+    "indication": "Déviation des yeux persistante après le traitement médical et optique, chez l'enfant ou l'adulte.",
+    "principe": "L'action d'un ou plusieurs muscles oculomoteurs est affaiblie en reculant leur insertion sur la sclère, ou renforcée en les raccourcissant ou en les plissant.",
+    "installation": [
+      "Décubitus dorsal, tête calée dans une têtière ; anesthésie générale le plus souvent, surtout chez l'enfant.",
+      "Protéger les points d'appui ; chez l'enfant, prévention de l'hypothermie et matériel adapté à la taille.",
+      "Les deux yeux sont souvent laissés dans le champ, même si un seul est opéré, pour les tests peropératoires.",
+      "Microscope ou loupes selon l'équipe ; cautérisation bipolaire fine vérifiée."
+    ],
+    "temps": [
+      { "t": "Vérifications, désinfection et champ", "i": "antiseptique ophtalmique, champ ophtalmique, blépharostat", "v": "Vérifier l'identité, l'œil ou les yeux à opérer, et relire avec le chirurgien le plan opératoire : quels muscles, quel geste." },
+      { "t": "Test de duction passive selon l'équipe", "i": "pinces à fixation", "v": "" },
+      { "t": "Ouverture de la conjonctive", "i": "ciseaux à conjonctive, pince à conjonctive, pince bipolaire fine", "v": "" },
+      { "t": "Chargement du muscle sur crochet", "i": "crochets à strabisme de différentes tailles, écarteurs fins, bâtonnets ou éponges", "v": "La traction sur le muscle peut déclencher un ralentissement brutal du cœur (réflexe oculo-cardiaque) : annoncer ce temps à l'anesthésiste et être prêt à faire relâcher la traction." },
+      { "t": "Passage des fils et désinsertion du muscle", "i": "fil résorbable double aiguille spatulée, porte-aiguille fin, ciseaux à ténotomie, pince à muscle selon l'équipe", "v": "" },
+      { "t": "Dosage et réinsertion sclérale", "i": "compas, réglet, porte-aiguille fin, pince à griffes fines", "v": "Présenter le compas réglé à la valeur demandée et la faire confirmer à voix haute. Aiguilles spatulées fragiles, à compter." },
+      { "t": "Fermeture conjonctivale", "i": "fil résorbable fin, porte-aiguille, pince à conjonctive", "v": "" },
+      { "t": "Fin d'intervention", "i": "collyre ou pommade selon le protocole", "v": "Compte des aiguilles. Souvent pas de pansement occlusif, selon l'équipe." }
+    ]
+  },
+  {
+    "id": "ptosis-chirurgie-releveur",
+    "titre": "Chirurgie du ptosis par voie antérieure (releveur de la paupière supérieure)",
+    "spe": "Ophtalmologie",
+    "mots": "ptosis paupière supérieure releveur aponévrose résection plicature réinsertion paupière tombante oculoplastie",
+    "indication": "Chute de la paupière supérieure gênant le champ visuel ou l'axe visuel, chez l'adulte ou l'enfant.",
+    "principe": "Par une incision dans le pli de la paupière, le muscle releveur ou son aponévrose est raccourci ou refixé sur le tarse pour remonter le bord de la paupière.",
+    "installation": [
+      "Décubitus dorsal, tête calée, léger proclive selon l'équipe ; anesthésie locale chez l'adulte, pour pouvoir régler la hauteur patient éveillé, anesthésie générale chez l'enfant.",
+      "Protéger la nuque, les coudes et les talons.",
+      "Les deux yeux et le front restent dans le champ pour comparer les deux paupières.",
+      "Bistouri électrique et cautérisation bipolaire fine vérifiés ; loupes ou microscope selon l'opérateur."
+    ],
+    "temps": [
+      { "t": "Vérifications et dessin préopératoire", "i": "feutre dermographique, réglet, compas", "v": "Vérifier l'identité et le côté. Le dessin est réalisé avant l'infiltration, qui déforme les repères." },
+      { "t": "Désinfection, champ et infiltration locale", "i": "antiseptique compatible avec l'œil, champs laissant les deux yeux visibles, seringue d'anesthésique local, aiguille fine, coque ou lentille de protection cornéenne", "v": "Seringue étiquetée ; produit annoncé à voix haute. Pas d'antiseptique alcoolique près de l'œil." },
+      { "t": "Incision cutanée et abord du tarse", "i": "bistouri lame fine, pince fine à griffes, ciseaux fins, crochets ou écarteurs fins, pince bipolaire fine", "v": "Bistouri électrique à proximité de l'oxygène nasal chez un patient éveillé : risque de feu, à anticiper avec l'anesthésiste." },
+      { "t": "Dissection du releveur et de son aponévrose", "i": "ciseaux fins, pince fine, écarteurs fins, bâtonnets", "v": "" },
+      { "t": "Raccourcissement et fixation au tarse", "i": "fil fin résorbable ou non selon l'équipe, porte-aiguille fin, compas", "v": "" },
+      { "t": "Réglage peropératoire", "i": "compresses humides, protection cornéenne retirée", "v": "Le patient est assis ou redressé et ouvre les yeux à la demande : sécuriser les champs, les câbles et l'installation avant de le mobiliser." },
+      { "t": "Reconstruction du pli et fermeture cutanée", "i": "fil cutané fin, porte-aiguille fin, pince fine", "v": "" },
+      { "t": "Fin d'intervention", "i": "pommade ophtalmique, compresses, glace selon le protocole", "v": "Compte des aiguilles. La cornée doit rester protégée et lubrifiée : la paupière peut mal se fermer au début." }
+    ]
+  },
+  {
+    "id": "ectropion-entropion-paupiere-inferieure",
+    "titre": "Cure d'ectropion ou d'entropion de la paupière inférieure",
+    "spe": "Ophtalmologie",
+    "mots": "ectropion entropion paupière inférieure bandelette tarsale canthopexie latérale rétracteurs trichiasis oculoplastie",
+    "indication": "Paupière inférieure qui bascule vers l'extérieur (ectropion) ou vers l'intérieur avec frottement des cils sur la cornée (entropion), le plus souvent par relâchement lié à l'âge.",
+    "principe": "La paupière est retendue horizontalement en la refixant au rebord orbitaire latéral (bandelette tarsale). En cas d'entropion, les muscles rétracteurs sont en plus réinsérés sur le tarse.",
+    "installation": [
+      "Décubitus dorsal, tête calée, léger proclive selon l'équipe ; anesthésie locale le plus souvent, patient éveillé.",
+      "Protéger la nuque, les coudes et les talons.",
+      "Bistouri électrique et cautérisation bipolaire fine vérifiés ; loupes selon l'opérateur.",
+      "Protection cornéenne disponible."
+    ],
+    "temps": [
+      { "t": "Vérifications, dessin et infiltration", "i": "feutre dermographique, seringue d'anesthésique local, aiguille fine", "v": "Vérifier l'identité, le côté et la paupière concernée. Seringue étiquetée." },
+      { "t": "Désinfection et champ", "i": "antiseptique compatible avec l'œil, champs, coque ou lentille de protection cornéenne", "v": "Pas d'antiseptique alcoolique près de l'œil." },
+      { "t": "Canthotomie latérale et libération de la paupière", "i": "bistouri lame fine, ciseaux fins droits, pince fine à griffes, pince bipolaire fine", "v": "Risque de feu si oxygène nasal et bistouri électrique : coordination avec l'anesthésiste." },
+      { "t": "Préparation de la bandelette tarsale", "i": "ciseaux fins, bistouri, pince fine à griffes", "v": "" },
+      { "t": "Réinsertion des rétracteurs en cas d'entropion", "i": "fil résorbable fin, porte-aiguille fin, écarteurs fins", "v": "" },
+      { "t": "Fixation de la bandelette au rebord orbitaire latéral", "i": "fil non résorbable ou à résorption lente, aiguille courte et solide, porte-aiguille, écarteurs fins", "v": "Aiguille courte et très courbe : risque de piqûre, présentation sécurisée." },
+      { "t": "Fermeture", "i": "fil résorbable fin pour le canthus, fil cutané fin", "v": "Compte des aiguilles." },
+      { "t": "Fin d'intervention", "i": "pommade ophtalmique, pansement selon l'équipe", "v": "" }
+    ]
+  },
+  {
+    "id": "chalazion-incision-curetage",
+    "titre": "Incision et curetage d'un chalazion",
+    "spe": "Ophtalmologie",
+    "mots": "chalazion kyste paupière glande de Meibomius curetage pince à chalazion",
+    "indication": "Chalazion enkysté qui persiste malgré le traitement médical.",
+    "principe": "La paupière est retournée, le kyste est incisé par sa face interne conjonctivale, puis son contenu et sa coque sont retirés à la curette.",
+    "installation": [
+      "Décubitus dorsal ou position demi-assise, tête calée ; anesthésie locale chez l'adulte, anesthésie générale chez l'enfant.",
+      "Geste court, souvent réalisé en salle d'intervention externe ; bon éclairage, loupes selon l'opérateur.",
+      "Patient éveillé : l'infiltration de la paupière est douloureuse, le prévenir et l'accompagner."
+    ],
+    "temps": [
+      { "t": "Vérifications et repérage", "i": "dossier, feutre dermographique", "v": "Vérifier l'identité, le côté, la paupière (supérieure ou inférieure) et le nombre de lésions. L'infiltration fait disparaître le relief : repérage avant l'anesthésie." },
+      { "t": "Anesthésie locale et désinfection", "i": "collyre anesthésique, seringue d'anesthésique local, aiguille fine, antiseptique ophtalmique, champ", "v": "Seringue étiquetée." },
+      { "t": "Mise en place de la pince à chalazion et éversion de la paupière", "i": "pince à chalazion de taille adaptée", "v": "" },
+      { "t": "Incision conjonctivale verticale", "i": "bistouri lame pointue", "v": "" },
+      { "t": "Curetage", "i": "curettes à chalazion de différentes tailles, ciseaux fins, pince fine, compresses", "v": "Un prélèvement pour anatomopathologie est demandé en cas de récidive ou d'aspect inhabituel : pot prêt et étiqueté." },
+      { "t": "Hémostase et pansement", "i": "compresses, pommade ophtalmique, pansement compressif", "v": "Compression de quelques minutes après le retrait de la pince." }
+    ]
+  },
+  {
+    "id": "dacryocystorhinostomie-externe",
+    "titre": "Dacryocystorhinostomie par voie externe",
+    "spe": "Ophtalmologie",
+    "mots": "DCR voies lacrymales larmoiement sac lacrymal canal lacrymonasal dacryocystite intubation silicone ostéotomie",
+    "indication": "Obstruction du canal lacrymonasal chez l'adulte, responsable d'un larmoiement chronique ou d'infections répétées du sac lacrymal.",
+    "principe": "Par une courte incision près de l'angle interne de l'œil, une fenêtre osseuse est ouverte entre le sac lacrymal et la fosse nasale, et les deux muqueuses sont suturées pour créer une nouvelle voie d'écoulement des larmes.",
+    "installation": [
+      "Décubitus dorsal, léger proclive, tête calée ; anesthésie générale le plus souvent, ou locale avec sédation.",
+      "Protéger la nuque, les coudes, le sacrum et les talons ; protection de l'œil du côté opéré.",
+      "Méchage nasal vasoconstricteur réalisé avant l'incision selon le protocole : les mèches sont comptées.",
+      "Aspiration fine, lumière frontale ou loupes, cautérisation bipolaire ; tamponnement pharyngé selon l'équipe d'anesthésie."
+    ],
+    "temps": [
+      { "t": "Vérifications, méchage nasal et infiltration", "i": "spéculum nasal, pince coudée, mèches imbibées selon le protocole, seringue d'anesthésique local, feutre dermographique", "v": "Vérifier l'identité et le côté. Noter le nombre de mèches posées. Seringues étiquetées." },
+      { "t": "Désinfection et champ", "i": "antiseptique compatible avec l'œil, champs, protection cornéenne", "v": "" },
+      { "t": "Incision cutanée et abord du périoste", "i": "bistouri lame fine, écarteurs fins autostatiques ou fils de traction, ciseaux fins, pince bipolaire", "v": "Aspiration fine fonctionnelle en permanence : saignement gênant dans un champ étroit." },
+      { "t": "Décollement du sac lacrymal", "i": "rugine fine, décolleur, écarteurs", "v": "" },
+      { "t": "Ostéotomie", "i": "pinces emporte-pièce à os de différentes tailles, gouge et marteau ou fraise selon l'équipe, aspiration", "v": "Nettoyer les mors des emporte-pièce entre chaque prise. Retirer la mèche nasale à la demande du chirurgien." },
+      { "t": "Ouverture du sac et de la muqueuse nasale", "i": "sonde lacrymale, dilatateur de point lacrymal, lame fine, ciseaux fins", "v": "" },
+      { "t": "Suture des lambeaux muqueux et intubation selon l'équipe", "i": "fil résorbable fin à aiguille courte, porte-aiguille fin, sonde d'intubation en silicone, pince ou crochet de récupération nasale", "v": "Traçabilité de la sonde en silicone si elle est posée." },
+      { "t": "Fermeture", "i": "fil résorbable pour le plan profond, fil cutané fin", "v": "Compte des aiguilles, des compresses et des mèches nasales : toutes les mèches posées doivent être retrouvées. Retrait du tamponnement pharyngé vérifié avec l'anesthésiste." },
+      { "t": "Fin d'intervention", "i": "pommade, pansement, mèche nasale hémostatique selon l'équipe", "v": "Si une mèche est laissée en place, le noter et le transmettre." }
+    ]
+  },
+  {
+    "id": "sondage-intubation-voies-lacrymales",
+    "titre": "Sondage et intubation des voies lacrymales",
+    "spe": "Ophtalmologie",
+    "mots": "voies lacrymales sondage intubation sonde silicone monocanaliculaire bicanaliculonasale imperforation larmoiement nourrisson enfant",
+    "indication": "Larmoiement par obstruction des voies lacrymales, en particulier imperforation du canal lacrymonasal de l'enfant persistant malgré les massages.",
+    "principe": "Une sonde métallique fine est passée par le point lacrymal jusqu'à la fosse nasale pour lever l'obstacle. Une sonde en silicone peut être laissée en place quelques semaines pour maintenir le passage ouvert.",
+    "installation": [
+      "Décubitus dorsal, tête calée ; anesthésie générale courte chez l'enfant, avec protection des voies aériennes.",
+      "Chez l'enfant : prévention de l'hypothermie, matériel adapté à la taille, points d'appui protégés.",
+      "Bon éclairage, loupes ou microscope selon l'opérateur ; aspiration disponible.",
+      "Sondes d'intubation en silicone de différents modèles et tailles disponibles en salle."
+    ],
+    "temps": [
+      { "t": "Vérifications et désinfection", "i": "antiseptique ophtalmique, champ", "v": "Vérifier l'identité de l'enfant avec les parents et le dossier, et le ou les côtés à traiter." },
+      { "t": "Dilatation du point lacrymal", "i": "dilatateur de point lacrymal", "v": "" },
+      { "t": "Lavage des voies lacrymales", "i": "canule lacrymale, seringue de solution saline, colorant selon l'équipe", "v": "Le liquide peut passer dans la gorge : prévenir l'anesthésiste avant le lavage." },
+      { "t": "Sondage", "i": "sondes lacrymales de calibres croissants", "v": "Présenter les sondes dans l'ordre des calibres. Instruments très fins : vérifier leur intégrité avant et après." },
+      { "t": "Contrôle du passage dans la fosse nasale", "i": "seconde sonde métallique pour le contact, spéculum nasal, aspiration fine", "v": "" },
+      { "t": "Intubation selon l'indication", "i": "sonde en silicone mono ou bicanaliculaire, pince ou crochet de récupération nasale, ciseaux", "v": "Vérifier le modèle et la taille demandés, la péremption, puis tracer le dispositif." },
+      { "t": "Fin d'intervention", "i": "collyre selon le protocole, compresses", "v": "Pas de pansement le plus souvent. Transmettre la présence de la sonde en silicone : elle ne doit pas être arrachée par frottement." }
+    ]
+  },
+  {
+    "id": "enucleation",
+    "titre": "Énucléation",
+    "spe": "Ophtalmologie",
+    "mots": "énucléation ablation du globe oculaire implant orbitaire bille conformateur mélanome rétinoblastome œil douloureux non voyant",
+    "indication": "Tumeur maligne intraoculaire, œil non voyant et douloureux, ou traumatisme majeur sans réparation possible.",
+    "principe": "Le globe oculaire est retiré en entier après section des muscles oculomoteurs et du nerf optique. Un implant est placé dans l'orbite pour restaurer le volume, puis recouvert par les muscles, la capsule de Tenon et la conjonctive.",
+    "installation": [
+      "Décubitus dorsal, tête calée dans une têtière ; anesthésie générale.",
+      "Protéger la nuque, les coudes, le sacrum et les talons.",
+      "Cautérisation bipolaire vérifiée, aspiration disponible, loupes ou microscope selon l'opérateur.",
+      "Implants orbitaires de plusieurs diamètres et conformateurs de plusieurs tailles disponibles en salle.",
+      "Geste irréversible : la vérification du côté est renforcée, avec le dossier, le consentement et le marquage."
+    ],
+    "temps": [
+      { "t": "Vérifications renforcées, désinfection et champ", "i": "dossier, consentement, antiseptique ophtalmique, champ ophtalmique, blépharostat", "v": "Vérifier l'identité et le côté à voix haute en équipe, avec le dossier et le marquage ; le chirurgien confirme en examinant l'œil avant l'incision. Aucun doute n'est acceptable." },
+      { "t": "Ouverture conjonctivale circulaire au limbe", "i": "ciseaux à conjonctive, pince à conjonctive, ciseaux à dissection courbes mousses", "v": "" },
+      { "t": "Repérage et section des muscles droits et obliques", "i": "crochets à muscle, fils résorbables de repérage, pinces repères, ciseaux, pince bipolaire", "v": "Réflexe oculo-cardiaque possible à la traction : prévenir l'anesthésiste. Garder les fils de repère dans l'ordre." },
+      { "t": "Section du nerf optique", "i": "ciseaux à énucléation courbes ou anse, pince hémostatique courbe, pince à traction sur un moignon musculaire", "v": "Temps hémorragique et réflexogène : annoncer la section à l'anesthésiste." },
+      { "t": "Ablation du globe et hémostase", "i": "compresses ou mèche pour la compression, sérum, pince bipolaire, aspiration", "v": "Compression de plusieurs minutes. Le globe est adressé en anatomopathologie, orienté et conditionné selon la prescription ; en cas de tumeur, l'instrumentation au contact n'est pas réutilisée pour la suite si l'équipe l'applique." },
+      { "t": "Mise en place de l'implant orbitaire", "i": "calibreurs, implant orbitaire, introducteur selon le modèle, enveloppe de recouvrement selon l'équipe", "v": "Faire confirmer le diamètre à voix haute avant ouverture ; traçabilité de l'implant, et du tissu de recouvrement s'il est d'origine humaine." },
+      { "t": "Fixation des muscles et fermeture en plusieurs plans", "i": "fils résorbables, porte-aiguille, pince à griffes fines, pince à conjonctive", "v": "Compte des compresses, des mèches et des aiguilles avant la fermeture de la capsule de Tenon." },
+      { "t": "Conformateur et pansement compressif", "i": "conformateur de taille adaptée, pommade ophtalmique, compresses, bande ou adhésif pour pansement compressif", "v": "Le pansement compressif reste en place selon la prescription. Accompagnement du patient : intervention à fort retentissement psychologique." }
+    ]
+  },
+  {
+    "id": "evisceration-globe-oculaire",
+    "titre": "Éviscération du globe oculaire",
+    "spe": "Ophtalmologie",
+    "mots": "éviscération contenu du globe coque sclérale implant intrascléral bille conformateur endophtalmie œil douloureux non voyant",
+    "indication": "Œil non voyant et douloureux ou infection intraoculaire grave non contrôlée, en l'absence de tumeur intraoculaire.",
+    "principe": "Le contenu du globe est retiré en conservant la coque sclérale, les muscles et le nerf optique. Un implant est le plus souvent placé dans la coque sclérale, qui est refermée par-dessus.",
+    "installation": [
+      "Décubitus dorsal, tête calée dans une têtière ; anesthésie générale ou locorégionale avec sédation.",
+      "Protéger la nuque, les coudes, le sacrum et les talons.",
+      "Cautérisation bipolaire vérifiée, aspiration disponible.",
+      "Implants de plusieurs diamètres et conformateurs de plusieurs tailles disponibles en salle.",
+      "Geste irréversible : vérification du côté renforcée. En cas d'infection, organisation de la salle et du circuit en conséquence."
+    ],
+    "temps": [
+      { "t": "Vérifications renforcées, désinfection et champ", "i": "dossier, consentement, antiseptique ophtalmique, champ ophtalmique, blépharostat", "v": "Vérifier l'identité et le côté à voix haute en équipe, avec le dossier et le marquage ; le chirurgien confirme en examinant l'œil." },
+      { "t": "Ouverture conjonctivale au limbe", "i": "ciseaux à conjonctive, pince à conjonctive", "v": "" },
+      { "t": "Ouverture du globe et ablation de la cornée selon la technique", "i": "bistouri lame fine, ciseaux à cornée, pince à griffes", "v": "" },
+      { "t": "Éviscération du contenu", "i": "cuillère ou curette à éviscération, pince, aspiration", "v": "Le contenu part en anatomopathologie, et en bactériologie en cas d'infection : pots et écouvillons prêts et étiquetés." },
+      { "t": "Nettoyage de la coque sclérale et hémostase", "i": "bâtonnets ou compresses montées, pince bipolaire, sérum de lavage", "v": "Les résidus de tissu pigmenté doivent être retirés complètement : fournir des bâtonnets en quantité suffisante et les compter." },
+      { "t": "Mise en place de l'implant selon l'indication", "i": "calibreurs, implant, ciseaux pour les incisions sclérales de décharge", "v": "Diamètre confirmé à voix haute, traçabilité de l'implant. En cas d'infection, l'implant peut être différé." },
+      { "t": "Fermeture de la sclère, de la capsule de Tenon et de la conjonctive", "i": "fils résorbables, porte-aiguille, pince à griffes fines", "v": "Compte des compresses, des bâtonnets et des aiguilles." },
+      { "t": "Conformateur et pansement compressif", "i": "conformateur, pommade ophtalmique, compresses, pansement compressif", "v": "Accompagnement du patient : intervention à fort retentissement psychologique." }
+    ]
+  },
+  {
+    "id": "plaie-globe-oculaire",
+    "titre": "Suture d'une plaie du globe oculaire",
+    "spe": "Ophtalmologie",
+    "mots": "traumatisme oculaire plaie perforante plaie cornéenne plaie sclérale globe ouvert corps étranger intraoculaire CEIO urgence",
+    "indication": "Plaie de pleine épaisseur de la cornée ou de la sclère après un traumatisme, à opérer en urgence.",
+    "principe": "Après exploration du globe, les tissus intraoculaires sortis par la plaie sont remis en place ou retirés, puis la cornée et la sclère sont suturées de façon étanche pour restaurer le globe.",
+    "installation": [
+      "Décubitus dorsal, tête calée dans une têtière ; anesthésie générale. Aucune pression ne doit être exercée sur l'œil, à l'installation comme à l'induction.",
+      "Protéger les points d'appui ; patient parfois polytraumatisé, installation adaptée aux autres lésions.",
+      "Microscope opératoire centré ; cautérisation bipolaire fine.",
+      "Matériel de vitrectomie antérieure et de cataracte disponible en salle, car l'étendue des lésions n'est connue qu'à l'exploration."
+    ],
+    "temps": [
+      { "t": "Vérifications et désinfection douce", "i": "antiseptique ophtalmique, champ ophtalmique", "v": "Vérifier l'identité et le côté ; statut antitétanique et heure du dernier repas connus de l'équipe. Désinfecter sans appuyer sur le globe ; retirer la coque de protection au dernier moment." },
+      { "t": "Exposition", "i": "blépharostat peu traumatisant ou fils de traction palpébraux", "v": "Le blépharostat ne doit pas appuyer sur le globe ouvert." },
+      { "t": "Prélèvements et exploration de la plaie", "i": "écouvillons, éponges triangulaires, pince fine, seringue de solution saline équilibrée", "v": "Prélèvements bactériologiques selon le protocole. Un corps étranger retiré est conservé, étiqueté et tracé (intérêt médico-légal)." },
+      { "t": "Ouverture conjonctivale et exploration de la sclère", "i": "ciseaux à conjonctive, pince à conjonctive, crochets à muscle, pince bipolaire fine", "v": "Une plaie sclérale peut se prolonger en arrière, sous les muscles." },
+      { "t": "Traitement des tissus herniés", "i": "spatule à iris, viscoélastique, vitréotome antérieur ou ciseaux fins et éponges", "v": "Annoncer le viscoélastique avant de le donner. Ne jamais tirer sur du vitré avec une compresse." },
+      { "t": "Suture de la cornée", "i": "monofilament non résorbable très fin, porte-aiguille et pinces à nouer de microchirurgie, pince à griffes fines", "v": "Aiguilles minuscules à compter au fur et à mesure." },
+      { "t": "Suture de la sclère", "i": "fil fin à aiguille spatulée, résorbable ou non selon l'équipe, porte-aiguille, pince à griffes", "v": "" },
+      { "t": "Reformation de la chambre antérieure et fermeture conjonctivale", "i": "seringue de solution saline équilibrée ou d'air avec canule, fil résorbable fin, antibiotique selon le protocole", "v": "Vérification de l'étanchéité. Tout produit injecté dans l'œil est vérifié à voix haute." },
+      { "t": "Fin d'intervention", "i": "pommade, pansement non compressif, coque rigide", "v": "Coque rigide sans appui sur le globe. Compte final des aiguilles ; traçabilité des prélèvements et du corps étranger éventuel." }
+    ]
+  }
+]

@@ -1,0 +1,649 @@
+[
+  {
+    "id": "hysteroscopie-diagnostique",
+    "titre": "Hystéroscopie diagnostique",
+    "spe": "Gynécologie",
+    "mots": "HSC endoscopie utérus cavité utérine métrorragies biopsie endomètre infertilité bilan",
+    "indication": "Exploration de la cavité utérine devant des saignements anormaux, un bilan d'infertilité ou une image suspecte à l'échographie.",
+    "principe": "Un hystéroscope fin est introduit par le col pour visualiser le canal cervical, la cavité utérine et les orifices tubaires. Une biopsie de l'endomètre peut compléter le geste.",
+    "installation": [
+      "Position gynécologique, fesses au bord de la table, jambes sur jambières.",
+      "Protéger la face externe des genoux (nerf fibulaire) et éviter l'hyperflexion des hanches ; bras sur appuis-bras sans abduction excessive.",
+      "Colonne vidéo face à l'opérateur, poche de sérum physiologique sur potence ou pompe, poche de recueil sous les fesses."
+    ],
+    "temps": [
+      { "t": "Vérifications et installation", "i": "check-list, jambières, protections en gel", "v": "Vérifier l'absence de grossesse selon le protocole et la date des dernières règles." },
+      { "t": "Désinfection vulvo-vaginale et drapage", "i": "antiseptique gynécologique, cupule, pince à badigeon, champs avec poche de recueil", "v": "Rechercher une allergie à l'antiseptique." },
+      { "t": "Montage et test de l'hystéroscope", "i": "optique, chemise diagnostique, câble de lumière, caméra, tubulure d'irrigation", "v": "Purger la tubulure pour chasser les bulles d'air ; faire la balance des blancs." },
+      { "t": "Exposition du col", "i": "spéculum ou valves, pince de Pozzi, hystéromètre si besoin", "v": "Selon l'équipe, abord sans spéculum ni pince (vaginoscopie)." },
+      { "t": "Exploration de la cavité", "i": "hystéroscope, sérum physiologique", "v": "Surveiller la pression et le débit du liquide de distension." },
+      { "t": "Biopsie de l'endomètre", "i": "canule de biopsie ou petite curette, pot avec fixateur", "v": "Étiqueter le prélèvement et renseigner la demande d'anatomopathologie." },
+      { "t": "Retrait du matériel et contrôle", "i": "compresses", "v": "Vérifier l'absence de saignement au point de préhension du col ; compte des compresses ; prétraitement immédiat de l'optique." }
+    ]
+  },
+  {
+    "id": "hysteroscopie-operatoire",
+    "titre": "Hystéroscopie opératoire",
+    "spe": "Gynécologie",
+    "mots": "HSC résection polype fibrome sous-muqueux myome cloison synéchie résecteur endoscopie utérus glycocolle",
+    "indication": "Lésion de la cavité utérine à traiter : polype, fibrome sous-muqueux, cloison utérine ou synéchie.",
+    "principe": "Un résecteur introduit par le col, après dilatation, permet de réséquer ou sectionner la lésion sous contrôle de la vue, dans une cavité distendue par un liquide.",
+    "installation": [
+      "Position gynécologique, fesses au bord de la table, jambes sur jambières.",
+      "Protéger les points d'appui des jambes (nerf fibulaire, mollets) ; plaque de bistouri électrique si énergie monopolaire.",
+      "Colonne vidéo face à l'opérateur, générateur électrique, pompe d'irrigation, poche de recueil graduée pour mesurer les sorties."
+    ],
+    "temps": [
+      { "t": "Vérifications et installation", "i": "check-list, jambières, protections en gel", "v": "Vérifier l'absence de grossesse selon le protocole." },
+      { "t": "Désinfection, drapage et montage", "i": "champs avec poche de recueil, résecteur, optique, anse, tubulures d'irrigation et d'aspiration", "v": "Accorder le liquide à l'énergie : sérum physiologique en bipolaire, liquide sans électrolytes (glycocolle) en monopolaire." },
+      { "t": "Exposition et dilatation du col", "i": "spéculum ou valves, pince de Pozzi, hystéromètre, bougies de dilatation de calibre croissant", "v": "Présenter les bougies dans l'ordre ; risque de fausse route et de perforation à ce temps." },
+      { "t": "Exploration de la cavité", "i": "résecteur monté, liquide de distension", "v": "Noter l'heure de début d'irrigation." },
+      { "t": "Résection ou section de la lésion", "i": "anse de résection, électrode pointe ou couteau selon le geste, pédale", "v": "Tenir le bilan entrées-sorties du liquide et annoncer le déficit à l'équipe ; arrêt du geste au seuil fixé par le protocole." },
+      { "t": "Extraction des copeaux", "i": "curette mousse, pince, tamis ou filtre, pot avec fixateur", "v": "Recueillir tous les copeaux pour l'anatomopathologie." },
+      { "t": "Contrôle de l'hémostase", "i": "anse ou boule de coagulation", "v": "Selon l'équipe, sonde à ballonnet intra-utérine en cas de saignement : la tracer." },
+      { "t": "Retrait et bilan final", "i": "compresses", "v": "Transmettre le bilan liquidien définitif à l'anesthésie et le tracer ; compte des compresses." }
+    ]
+  },
+  {
+    "id": "endometrectomie-hysteroscopique",
+    "titre": "Endométrectomie (résection ou destruction de l'endomètre)",
+    "spe": "Gynécologie",
+    "mots": "endométrectomie ablation endomètre thermodestruction ménorragies hystéroscopie résecteur rollerball",
+    "indication": "Ménorragies fonctionnelles résistantes au traitement médical chez une patiente sans projet de grossesse.",
+    "principe": "L'endomètre est réséqué à l'anse sous hystéroscopie, ou détruit par un dispositif de deuxième génération (chaleur ou radiofréquence), pour réduire ou supprimer les règles.",
+    "installation": [
+      "Position gynécologique, fesses au bord de la table, jambes sur jambières.",
+      "Protéger les points d'appui des jambes ; plaque de bistouri si énergie monopolaire.",
+      "Colonne vidéo, générateur, pompe d'irrigation et poche de recueil graduée ; ou générateur dédié du dispositif de destruction."
+    ],
+    "temps": [
+      { "t": "Vérifications et installation", "i": "check-list, jambières, protections", "v": "Vérifier l'absence de grossesse selon le protocole." },
+      { "t": "Désinfection, drapage et montage", "i": "champs avec poche de recueil, résecteur, optique, tubulures", "v": "Accorder le liquide de distension au type d'énergie utilisé." },
+      { "t": "Dilatation du col et hystérométrie", "i": "spéculum, pince de Pozzi, hystéromètre, bougies", "v": "Noter la hauteur utérine : elle sert au réglage des dispositifs de destruction." },
+      { "t": "Hystéroscopie de contrôle", "i": "hystéroscope, liquide de distension", "v": "Vérifier l'intégrité de la cavité avant toute destruction thermique." },
+      { "t": "Résection ou destruction de l'endomètre", "i": "anse de résection et boule de coagulation, ou sonde à usage unique du dispositif", "v": "Bilan entrées-sorties en cas de résection ; tracer la référence et le lot du dispositif à usage unique." },
+      { "t": "Recueil des copeaux", "i": "curette, tamis, pot avec fixateur", "v": "Envoi en anatomopathologie des copeaux ou de la biopsie préalable." },
+      { "t": "Contrôle et retrait", "i": "compresses", "v": "Bilan liquidien final transmis et tracé ; compte des compresses." }
+    ]
+  },
+  {
+    "id": "aspiration-endo-uterine",
+    "titre": "Aspiration endo-utérine et curetage",
+    "spe": "Gynécologie",
+    "mots": "curetage aspiration IVG instrumentale fausse couche rétention grossesse arrêtée curetage biopsique canule",
+    "indication": "Évacuation du contenu utérin (interruption de grossesse, grossesse arrêtée, rétention) ou curetage biopsique devant des saignements.",
+    "principe": "Après dilatation du col, le contenu utérin est aspiré à la canule ou prélevé à la curette.",
+    "installation": [
+      "Position gynécologique, fesses au bord de la table, jambes sur jambières.",
+      "Protéger les points d'appui des jambes ; bras sur appuis-bras.",
+      "Aspiration dédiée avec bocal et filtre de recueil ; échographe disponible selon l'équipe."
+    ],
+    "temps": [
+      { "t": "Vérifications et installation", "i": "check-list, jambières", "v": "Vérifier le groupe sanguin et le rhésus au dossier ; respecter la confidentialité." },
+      { "t": "Désinfection et drapage", "i": "antiseptique gynécologique, champs", "v": "" },
+      { "t": "Exposition du col et hystérométrie", "i": "spéculum ou valves, pince de Pozzi, hystéromètre", "v": "" },
+      { "t": "Dilatation du col", "i": "bougies de dilatation de calibre croissant", "v": "Présenter les bougies dans l'ordre ; risque de perforation." },
+      { "t": "Aspiration", "i": "canule d'aspiration de calibre adapté, tuyau, aspiration réglée", "v": "Tester l'aspiration avant le geste ; surveiller le volume recueilli." },
+      { "t": "Vérification de la vacuité", "i": "curette mousse, échographe selon l'équipe", "v": "Surveiller les saignements ; utérotonique préparé par l'anesthésie selon le protocole." },
+      { "t": "Recueil du produit et retrait", "i": "filtre, pot avec fixateur, compresses", "v": "Envoi en anatomopathologie selon l'indication ; compte des compresses." }
+    ]
+  },
+  {
+    "id": "conisation",
+    "titre": "Conisation du col utérin",
+    "spe": "Gynécologie",
+    "mots": "conisation anse diathermique résection col dysplasie CIN lésion intraépithéliale HPV colposcopie",
+    "indication": "Lésion précancéreuse du col utérin confirmée par biopsie.",
+    "principe": "Un fragment de col en forme de cône, emportant la zone de jonction, est retiré le plus souvent à l'anse diathermique, pour analyse et traitement.",
+    "installation": [
+      "Position gynécologique, fesses au bord de la table, jambes sur jambières.",
+      "Protéger les points d'appui des jambes ; plaque de bistouri électrique bien collée.",
+      "Colposcope et bon éclairage, bistouri électrique, aspiration des fumées ; spéculum isolé si disponible."
+    ],
+    "temps": [
+      { "t": "Vérifications et installation", "i": "check-list, jambières, plaque de bistouri", "v": "" },
+      { "t": "Désinfection et exposition du col", "i": "spéculum avec aspiration de fumées, pince à badigeon", "v": "Éviter tout antiseptique alcoolique avant l'usage du bistouri électrique." },
+      { "t": "Repérage de la lésion", "i": "colposcope, acide acétique, lugol, cotons-tiges ou tampons montés", "v": "Vérifier l'absence d'allergie à l'iode avant le lugol." },
+      { "t": "Infiltration du col", "i": "seringue, aiguille longue, solution préparée selon le protocole", "v": "Étiqueter la seringue ; prévenir l'anesthésie si le produit est adrénaliné." },
+      { "t": "Résection du cône", "i": "anses diathermiques de plusieurs tailles, manche de bistouri, aspiration des fumées", "v": "Faire choisir la taille de l'anse ; aspirer les fumées chirurgicales." },
+      { "t": "Hémostase du cratère", "i": "électrode boule, produit hémostatique selon l'équipe", "v": "" },
+      { "t": "Conditionnement de la pièce", "i": "fil de repérage, pot avec fixateur", "v": "Pièce orientée par un fil selon la consigne du chirurgien ; étiquetage et demande d'anatomopathologie." },
+      { "t": "Contrôle final", "i": "compresses, mèche vaginale éventuelle", "v": "Compte des compresses ; tracer toute mèche vaginale laissée en place et l'heure de retrait prévue." }
+    ]
+  },
+  {
+    "id": "hysterectomie-voie-basse",
+    "titre": "Hystérectomie par voie vaginale",
+    "spe": "Gynécologie",
+    "mots": "hystérectomie vaginale voie basse HV utérus prolapsus fibrome annexectomie",
+    "indication": "Pathologie utérine bénigne ou prolapsus, lorsque l'utérus est accessible et extractible par le vagin.",
+    "principe": "L'utérus est libéré de bas en haut par le vagin, en liant successivement ses attaches et ses pédicules, puis extrait par la même voie.",
+    "installation": [
+      "Position gynécologique marquée, fesses débordant largement du bord de la table.",
+      "Protéger les nerfs fibulaires et éviter l'hyperflexion et l'abduction forcée des hanches ; bras sur appuis-bras.",
+      "Opérateur assis entre les jambes, deux aides de chaque côté ; éclairage frontal ou valve éclairante, tablette entre les jambes.",
+      "Sondage vésical selon le protocole."
+    ],
+    "temps": [
+      { "t": "Vérifications, installation et drapage", "i": "check-list, jambières, champs de voie basse", "v": "Vérifier l'absence de compression des jambes par les aides pendant l'intervention." },
+      { "t": "Exposition et incision péricervicale", "i": "valves vaginales, pinces de Museux ou de Pozzi, bistouri, infiltration selon l'équipe", "v": "Seringue d'infiltration étiquetée." },
+      { "t": "Ouverture des culs-de-sac", "i": "ciseaux, pince à disséquer, valves longues", "v": "Décollement de la vessie en avant, ouverture du Douglas en arrière : risque vésical et rectal." },
+      { "t": "Ligature des ligaments utéro-sacrés et cardinaux", "i": "pinces fortes type Jean-Louis Faure, ciseaux, fils résorbables sertis, pinces repères", "v": "Garder les fils repères rangés et identifiés." },
+      { "t": "Ligature des pédicules utérins puis annexiels", "i": "pinces fortes, fils résorbables, pince de thermofusion selon l'équipe", "v": "Temps hémorragique : aspiration fonctionnelle, compresses comptées." },
+      { "t": "Extraction de l'utérus", "i": "pinces de Museux, bistouri pour morcellement si gros utérus", "v": "Recueillir tous les fragments ; pièce pour anatomopathologie, annexes identifiées si retirées." },
+      { "t": "Péritonisation et fermeture vaginale", "i": "fils résorbables, porte-aiguille long", "v": "Premier compte des compresses, tampons et aiguilles avant la fermeture du vagin." },
+      { "t": "Contrôle final", "i": "mèche vaginale, sonde vésicale", "v": "Mèche vaginale tracée (nombre, heure de retrait prévue) ; vérifier la couleur des urines ; compte final." }
+    ]
+  },
+  {
+    "id": "hysterectomie-laparotomie",
+    "titre": "Hystérectomie abdominale par laparotomie",
+    "spe": "Gynécologie",
+    "mots": "hystérectomie abdominale totale subtotale laparotomie Pfannenstiel médiane fibrome gros utérus HT annexectomie bilatérale",
+    "indication": "Utérus volumineux, pathologie pelvienne complexe ou contre-indication aux voies vaginale et cœlioscopique.",
+    "principe": "Par une incision abdominale, l'utérus est libéré de haut en bas puis retiré, avec ou sans le col et les annexes selon l'indication.",
+    "installation": [
+      "Décubitus dorsal, bras sur appuis-bras à moins de 90 degrés, léger Trendelenburg selon l'équipe.",
+      "Protéger talons, sacrum et coudes ; plaque de bistouri électrique.",
+      "Sonde vésicale posée avant le drapage ; désinfection vaginale associée.",
+      "Table d'instruments de laparotomie, écarteur autostatique, aspiration."
+    ],
+    "temps": [
+      { "t": "Vérifications, sondage et drapage", "i": "check-list, sonde vésicale, antiseptique abdominal et vaginal, champs", "v": "Compte initial des compresses, champs abdominaux, aiguilles et instruments." },
+      { "t": "Laparotomie et exposition", "i": "bistouri, bistouri électrique, écarteurs de Farabeuf, écarteur autostatique, champs abdominaux", "v": "Champs abdominaux humidifiés, comptés et repérés." },
+      { "t": "Section des ligaments ronds et abord des annexes", "i": "pinces de Kocher ou de Jean-Louis Faure, ciseaux, fils résorbables, ligatures", "v": "Conservation ou ablation des annexes annoncée par le chirurgien : préparer les pots en conséquence." },
+      { "t": "Décollement vésico-utérin", "i": "pince à disséquer, ciseaux de dissection, tampon monté", "v": "Surveiller l'aspect des urines dans la poche." },
+      { "t": "Ligature des pédicules utérins et des paramètres", "i": "pinces fortes, fils résorbables sertis, pinces repères", "v": "Proximité de l'uretère ; temps hémorragique." },
+      { "t": "Ouverture du vagin et ablation de l'utérus", "i": "bistouri ou ciseaux, pinces pour les angles vaginaux, compresse vaginale", "v": "Temps septique : isoler les instruments ayant touché le vagin ; pièce pour anatomopathologie." },
+      { "t": "Fermeture de la tranche vaginale", "i": "fils résorbables, porte-aiguille long", "v": "Compte des compresses et champs avant la fermeture du péritoine." },
+      { "t": "Contrôle de l'hémostase et fermeture pariétale", "i": "sérum tiède, drain selon l'équipe, fils d'aponévrose et de peau, pansement", "v": "Compte final concordant annoncé au chirurgien ; fixation et traçabilité du drain." }
+    ]
+  },
+  {
+    "id": "hysterectomie-elargie",
+    "titre": "Colpohystérectomie élargie avec lymphadénectomie pelvienne",
+    "spe": "Gynécologie",
+    "mots": "hystérectomie élargie Wertheim colpohystérectomie cancer col utérus paramètres curage pelvien oncologie",
+    "indication": "Cancer du col utérin de stade précoce relevant d'un traitement chirurgical.",
+    "principe": "L'utérus est retiré avec les paramètres et une collerette vaginale, après dissection des uretères. Un prélèvement ganglionnaire pelvien est associé.",
+    "installation": [
+      "Décubitus dorsal jambes écartées ou position à double équipe selon l'équipe, bras protégés.",
+      "Protéger tous les points d'appui pour une intervention longue ; prévention de l'hypothermie et de la thrombose selon le protocole.",
+      "Sonde vésicale, désinfection abdominale et vaginale.",
+      "Boîte de laparotomie avec instruments longs, écarteur autostatique à valves, clips, dispositif de thermofusion selon l'équipe."
+    ],
+    "temps": [
+      { "t": "Vérifications, sondage et drapage", "i": "check-list, sonde vésicale, champs", "v": "Compte initial complet ; pots et étiquettes préparés pour de nombreux prélèvements." },
+      { "t": "Laparotomie et exploration", "i": "bistouri, écarteur autostatique, champs abdominaux", "v": "Prélèvements pour examen extemporané possibles : circuit et bons prêts." },
+      { "t": "Lymphadénectomie pelvienne ou ganglion sentinelle", "i": "pinces à disséquer longues, ciseaux, clips, lacs", "v": "Séparer et étiqueter les ganglions par côté et par site." },
+      { "t": "Dissection des uretères et des paramètres", "i": "dissecteur, lacs, clips, ligatures fines", "v": "Présenter les lacs humidifiés ; les compter." },
+      { "t": "Ligature des artères utérines à l'origine", "i": "dissecteur, ligatures, clips", "v": "Temps hémorragique." },
+      { "t": "Section vaginale et ablation de la pièce", "i": "clamps vaginaux coudés, bistouri, fils", "v": "Temps septique ; pièce orientée confiée en un seul bloc pour anatomopathologie." },
+      { "t": "Fermeture vaginale et contrôle", "i": "fils résorbables, sérum tiède, drains selon l'équipe", "v": "Compte avant fermeture du péritoine." },
+      { "t": "Fermeture pariétale", "i": "fils d'aponévrose et de peau, pansement", "v": "Compte final ; vérifier diurèse et aspect des urines." }
+    ]
+  },
+  {
+    "id": "myomectomie-laparotomie",
+    "titre": "Myomectomie par laparotomie",
+    "spe": "Gynécologie",
+    "mots": "myomectomie fibrome myome léiomyome polymyomectomie laparotomie conservation utérus fertilité",
+    "indication": "Fibromes utérins symptomatiques, volumineux ou multiples, chez une patiente souhaitant conserver son utérus.",
+    "principe": "Les fibromes sont énucléés à travers une incision du muscle utérin, qui est ensuite suturé en plusieurs plans.",
+    "installation": [
+      "Décubitus dorsal, bras sur appuis-bras à moins de 90 degrés.",
+      "Protéger talons, sacrum et coudes ; plaque de bistouri électrique.",
+      "Sonde vésicale ; récupérateur de sang et garrot utérin selon l'équipe.",
+      "Boîte de laparotomie gynécologique, écarteur autostatique, aspiration."
+    ],
+    "temps": [
+      { "t": "Vérifications, sondage et drapage", "i": "check-list, sonde vésicale, champs", "v": "Compte initial ; vérifier la disponibilité des produits sanguins selon le protocole." },
+      { "t": "Laparotomie et extériorisation de l'utérus", "i": "bistouri, écarteur autostatique, champs abdominaux humides", "v": "" },
+      { "t": "Prévention du saignement", "i": "garrot ou lacs à la base de l'utérus, ou infiltration selon l'équipe", "v": "Noter l'heure de pose du garrot ; étiqueter toute seringue et prévenir l'anesthésie." },
+      { "t": "Hystérotomie et énucléation", "i": "bistouri électrique, pince de Museux ou tire-bouchon à fibrome, ciseaux forts", "v": "Compter les fibromes retirés avec le chirurgien." },
+      { "t": "Suture du myomètre", "i": "fils résorbables de gros calibre, porte-aiguille, pinces à disséquer", "v": "Signaler une ouverture de la cavité utérine pour le compte rendu." },
+      { "t": "Retrait du garrot et hémostase", "i": "sérum tiède, bistouri bipolaire", "v": "Noter l'heure de levée ; évaluer les pertes sanguines." },
+      { "t": "Prévention des adhérences et fermeture", "i": "barrière anti-adhérences selon l'équipe, drain éventuel, fils de paroi", "v": "Tracer le dispositif anti-adhérences ; comptes avant et après fermeture." },
+      { "t": "Conditionnement des pièces", "i": "pots, fixateur", "v": "Tous les fibromes en anatomopathologie, nombre noté sur la demande." }
+    ]
+  },
+  {
+    "id": "myomectomie-coelioscopie",
+    "titre": "Myomectomie cœlioscopique",
+    "spe": "Gynécologie",
+    "mots": "myomectomie coelioscopie laparoscopie fibrome myome morcellation sac extraction",
+    "indication": "Fibromes interstitiels ou sous-séreux symptomatiques, en nombre et taille limités, avec souhait de conserver l'utérus.",
+    "principe": "Les fibromes sont énucléés sous cœlioscopie, le myomètre est suturé, puis les pièces sont extraites en sac.",
+    "installation": [
+      "Décubitus dorsal jambes écartées sur jambières basses, bras le long du corps, Trendelenburg.",
+      "Protéger nerfs fibulaires, mains et coudes ; matelas antidérapant ou épaulières rembourrées contre le glissement.",
+      "Sonde vésicale, manipulateur utérin ; colonne vidéo entre les jambes ou au pied.",
+      "Boîte de laparotomie disponible en salle."
+    ],
+    "temps": [
+      { "t": "Vérifications, sondage et drapage", "i": "check-list, sonde vésicale, champs de cœlioscopie", "v": "Vérifier la stabilité de la patiente avant de basculer la table." },
+      { "t": "Pose du manipulateur utérin", "i": "spéculum, pince de Pozzi, hystéromètre, manipulateur", "v": "Séparer le temps vaginal du temps abdominal (gants, instruments)." },
+      { "t": "Création du pneumopéritoine et pose des trocarts", "i": "bistouri, aiguille d'insufflation ou trocart en open, optique, trocarts opérateurs", "v": "Tester l'insufflateur et la réserve de gaz ; surveiller les pressions." },
+      { "t": "Prévention du saignement", "i": "aiguille de ponction laparoscopique, seringue, solution selon l'équipe", "v": "Seringue étiquetée ; prévenir l'anesthésie au moment de l'injection." },
+      { "t": "Hystérotomie et énucléation", "i": "crochet ou ciseaux monopolaires, pince bipolaire, pince à griffes ou tire-bouchon", "v": "Vérifier l'intégrité des gaines isolantes des instruments." },
+      { "t": "Suture du myomètre", "i": "porte-aiguilles de cœlioscopie, fils résorbables ou fils crantés, pousse-nœud", "v": "Compter chaque aiguille entrée et ressortie de l'abdomen." },
+      { "t": "Extraction des fibromes", "i": "sac d'extraction, morcellateur ou bistouri selon l'équipe", "v": "Morcellement en sac selon le protocole ; tracer le sac et recueillir tous les fragments." },
+      { "t": "Lavage, exsufflation et fermeture", "i": "canule de lavage-aspiration, sérum tiède, fils d'aponévrose et de peau", "v": "Retrait du manipulateur utérin ; compte final ; pièces en anatomopathologie." }
+    ]
+  },
+  {
+    "id": "coelioscopie-diagnostique-gyneco",
+    "titre": "Cœlioscopie diagnostique avec épreuve au bleu",
+    "spe": "Gynécologie",
+    "mots": "coelioscopie exploratrice laparoscopie infertilité douleurs pelviennes épreuve au bleu perméabilité tubaire",
+    "indication": "Bilan d'infertilité ou de douleurs pelviennes lorsque l'imagerie ne suffit pas.",
+    "principe": "Le pelvis est exploré sous cœlioscopie. Un colorant injecté par le col permet de vérifier la perméabilité des trompes.",
+    "installation": [
+      "Décubitus dorsal jambes écartées sur jambières basses, bras le long du corps, Trendelenburg.",
+      "Protéger nerfs fibulaires, mains et coudes ; dispositif contre le glissement.",
+      "Sonde vésicale ou sondage évacuateur selon l'équipe ; colonne vidéo entre les jambes ou au pied."
+    ],
+    "temps": [
+      { "t": "Vérifications, sondage et drapage", "i": "check-list, sonde vésicale, champs", "v": "Vérifier l'absence de grossesse selon le protocole." },
+      { "t": "Pose de la canule d'injection utérine", "i": "spéculum, pince de Pozzi, canule ou sonde à ballonnet, seringue de colorant", "v": "Vérifier l'absence d'allergie au colorant ; seringue étiquetée." },
+      { "t": "Création du pneumopéritoine et pose des trocarts", "i": "bistouri, aiguille d'insufflation ou open, optique, un ou deux trocarts opérateurs", "v": "Surveiller la pression d'insufflation." },
+      { "t": "Exploration du pelvis et de l'abdomen", "i": "pince atraumatique, palpateur", "v": "" },
+      { "t": "Épreuve au bleu", "i": "seringue de colorant dilué, canule utérine", "v": "Injection à la demande du chirurgien ; prévenir l'anesthésie (coloration possible des urines et de la peau)." },
+      { "t": "Gestes associés éventuels", "i": "ciseaux, pince bipolaire, pince à biopsie, pots", "v": "Étiqueter chaque biopsie avec son site." },
+      { "t": "Exsufflation et fermeture", "i": "fils d'aponévrose et de peau, pansements", "v": "Exsufflation complète ; retrait de la canule utérine ; compte final." }
+    ]
+  },
+  {
+    "id": "kystectomie-ovarienne-coelioscopie",
+    "titre": "Kystectomie ovarienne cœlioscopique",
+    "spe": "Gynécologie",
+    "mots": "kyste ovaire kystectomie coelioscopie laparoscopie dermoïde endométriome torsion annexe détorsion",
+    "indication": "Kyste ovarien organique persistant, symptomatique ou compliqué, d'allure bénigne.",
+    "principe": "Le kyste est séparé du tissu ovarien sain, qui est conservé, puis extrait dans un sac.",
+    "installation": [
+      "Décubitus dorsal jambes écartées sur jambières basses, bras le long du corps, Trendelenburg.",
+      "Protéger nerfs fibulaires, mains et coudes ; dispositif contre le glissement.",
+      "Sonde vésicale, manipulateur utérin selon l'équipe ; colonne vidéo entre les jambes ou au pied."
+    ],
+    "temps": [
+      { "t": "Vérifications, sondage et drapage", "i": "check-list, sonde vésicale, champs", "v": "Vérifier le côté du kyste au dossier et à l'imagerie." },
+      { "t": "Création du pneumopéritoine et pose des trocarts", "i": "bistouri, aiguille d'insufflation ou open, optique, trocarts opérateurs", "v": "" },
+      { "t": "Exploration et cytologie péritonéale", "i": "canule d'aspiration, seringue, pot stérile", "v": "Liquide péritonéal prélevé avant toute manipulation du kyste ; étiquetage." },
+      { "t": "Incision de l'ovaire et dissection du kyste", "i": "ciseaux, pinces à préhension fines, canule d'hydrodissection", "v": "En cas de rupture : aspiration immédiate et lavage abondant, à signaler pour le compte rendu." },
+      { "t": "Hémostase du lit ovarien", "i": "pince bipolaire fine", "v": "Coagulation économe pour préserver l'ovaire." },
+      { "t": "Extraction en sac", "i": "sac d'extraction, pince, bistouri pour agrandir l'orifice si besoin", "v": "Tracer le sac ; vérifier son intégrité après extraction." },
+      { "t": "Lavage, exsufflation et fermeture", "i": "sérum tiède, fils, pansements", "v": "Pièce en anatomopathologie avec côté noté ; compte final." }
+    ]
+  },
+  {
+    "id": "annexectomie-coelioscopie",
+    "titre": "Annexectomie cœlioscopique",
+    "spe": "Gynécologie",
+    "mots": "annexectomie ovariectomie salpingo-ovariectomie coelioscopie prophylactique BRCA ménopause masse annexielle",
+    "indication": "Masse annexielle chez la femme ménopausée, kyste suspect ou chirurgie de réduction du risque génétique.",
+    "principe": "L'ovaire et la trompe sont retirés en bloc après coagulation et section de leurs pédicules, puis extraits en sac sans être ouverts.",
+    "installation": [
+      "Décubitus dorsal jambes écartées sur jambières basses, bras le long du corps, Trendelenburg.",
+      "Protéger nerfs fibulaires, mains et coudes ; dispositif contre le glissement.",
+      "Sonde vésicale, manipulateur utérin selon l'équipe ; colonne vidéo entre les jambes ou au pied."
+    ],
+    "temps": [
+      { "t": "Vérifications, sondage et drapage", "i": "check-list, sonde vésicale, champs", "v": "Côté à opérer ou geste bilatéral vérifié à la check-list." },
+      { "t": "Création du pneumopéritoine et pose des trocarts", "i": "bistouri, aiguille d'insufflation ou open, optique, trocarts", "v": "" },
+      { "t": "Exploration et cytologie péritonéale", "i": "canule d'aspiration, seringue, pot stérile", "v": "Prélèvement fait en premier ; examen extemporané possible selon l'indication." },
+      { "t": "Repérage de l'uretère et section du ligament lombo-ovarien", "i": "pince atraumatique, pince bipolaire ou thermofusion, ciseaux", "v": "" },
+      { "t": "Section de la trompe et du ligament utéro-ovarien", "i": "pince bipolaire ou thermofusion, ciseaux", "v": "" },
+      { "t": "Extraction en sac", "i": "sac d'extraction", "v": "Pièce non ouverte dans l'abdomen ; sac tracé." },
+      { "t": "Contrôle, exsufflation et fermeture", "i": "sérum tiède, fils, pansements", "v": "Pots séparés droite et gauche, côté noté sur chaque étiquette ; compte final." }
+    ]
+  },
+  {
+    "id": "salpingectomie-geu-coelioscopie",
+    "titre": "Traitement cœlioscopique de la grossesse extra-utérine",
+    "spe": "Gynécologie",
+    "mots": "GEU grossesse extra-utérine ectopique salpingectomie salpingotomie hémopéritoine urgence coelioscopie trompe",
+    "indication": "Grossesse extra-utérine tubaire relevant d'un traitement chirurgical, parfois en urgence devant un hémopéritoine.",
+    "principe": "La trompe est retirée (salpingectomie) ou incisée pour aspirer la grossesse en conservant la trompe (salpingotomie), selon la situation.",
+    "installation": [
+      "Décubitus dorsal jambes écartées sur jambières basses, bras le long du corps ; Trendelenburg après accord de l'anesthésie.",
+      "Protéger les points d'appui ; dispositif contre le glissement.",
+      "Sonde vésicale ; aspiration de gros calibre et lavage prêts avant l'incision.",
+      "Boîte de laparotomie disponible immédiatement en cas d'instabilité."
+    ],
+    "temps": [
+      { "t": "Vérifications rapides et drapage", "i": "check-list adaptée à l'urgence, sonde vésicale, champs", "v": "Vérifier groupe, rhésus et disponibilité des produits sanguins." },
+      { "t": "Création du pneumopéritoine et pose des trocarts", "i": "bistouri, aiguille d'insufflation ou open, optique, trocarts", "v": "" },
+      { "t": "Aspiration de l'hémopéritoine", "i": "canule de lavage-aspiration de gros calibre, sérum tiède", "v": "Quantifier le sang aspiré en déduisant le liquide de lavage ; l'annoncer à l'anesthésie." },
+      { "t": "Repérage de la grossesse et de la trompe controlatérale", "i": "pinces atraumatiques", "v": "Côté de la grossesse noté pour la traçabilité." },
+      { "t": "Salpingectomie ou salpingotomie", "i": "pince bipolaire, ciseaux, pointe monopolaire fine pour la salpingotomie", "v": "" },
+      { "t": "Extraction en sac", "i": "sac d'extraction", "v": "Pièce en anatomopathologie avec côté précisé." },
+      { "t": "Lavage, contrôle et fermeture", "i": "sérum tiède, fils, pansements", "v": "Bilan des pertes sanguines ; compte final ; rappeler la prévention rhésus au dossier selon le protocole." }
+    ]
+  },
+  {
+    "id": "sterilisation-tubaire-coelioscopie",
+    "titre": "Stérilisation tubaire cœlioscopique",
+    "spe": "Gynécologie",
+    "mots": "ligature des trompes stérilisation contraception définitive clips anneaux salpingectomie bilatérale coelioscopie",
+    "indication": "Demande de contraception définitive, après le délai légal de réflexion.",
+    "principe": "Les deux trompes sont occluses par clips ou anneaux, coagulées et sectionnées, ou retirées (salpingectomie bilatérale) selon l'équipe.",
+    "installation": [
+      "Décubitus dorsal jambes écartées sur jambières basses, bras le long du corps, Trendelenburg.",
+      "Protéger les points d'appui ; dispositif contre le glissement.",
+      "Sonde vésicale ou sondage évacuateur, manipulateur utérin selon l'équipe ; colonne vidéo au pied."
+    ],
+    "temps": [
+      { "t": "Vérifications, sondage et drapage", "i": "check-list, sonde vésicale, champs", "v": "Vérifier au dossier le consentement écrit et le respect du délai de réflexion ; absence de grossesse." },
+      { "t": "Création du pneumopéritoine et pose des trocarts", "i": "bistouri, aiguille d'insufflation ou open, optique, un ou deux trocarts", "v": "" },
+      { "t": "Exploration et identification des trompes", "i": "pince atraumatique", "v": "Identification de chaque trompe jusqu'au pavillon avant tout geste." },
+      { "t": "Occlusion ou ablation de la trompe droite", "i": "applicateur de clips ou d'anneaux, ou pince bipolaire et ciseaux", "v": "Clips : vérifier le chargement de l'applicateur ; traçabilité des implants (référence, lot)." },
+      { "t": "Occlusion ou ablation de la trompe gauche", "i": "idem", "v": "Compter les clips posés." },
+      { "t": "Extraction des pièces si salpingectomie", "i": "sac d'extraction, deux pots", "v": "Pots droite et gauche séparés pour anatomopathologie." },
+      { "t": "Exsufflation et fermeture", "i": "fils, pansements", "v": "Compte final ; retrait du manipulateur utérin." }
+    ]
+  },
+  {
+    "id": "endometriose-coelioscopie",
+    "titre": "Chirurgie cœlioscopique de l'endométriose",
+    "spe": "Gynécologie",
+    "mots": "endométriose endométriome nodule adhésiolyse urétérolyse shaving rectum douleurs pelviennes coelioscopie",
+    "indication": "Endométriose douloureuse ou responsable d'infertilité, après échec ou insuffisance du traitement médical.",
+    "principe": "Les lésions d'endométriose sont retirées ou détruites et les adhérences libérées, en préservant les organes pelviens. Un geste digestif ou urinaire peut être associé en équipe pluridisciplinaire.",
+    "installation": [
+      "Décubitus dorsal jambes écartées sur jambières réglables, bras le long du corps, Trendelenburg marqué.",
+      "Intervention parfois longue : protections renforcées des points d'appui, dispositif contre le glissement, réchauffement.",
+      "Sonde vésicale, manipulateur utérin ; accès au vagin et au rectum conservé dans le drapage.",
+      "Colonne vidéo entre les jambes ; boîte de laparotomie disponible."
+    ],
+    "temps": [
+      { "t": "Vérifications, sondage et drapage", "i": "check-list, sonde vésicale, champs avec accès périnéal", "v": "Vérifier la préparation digestive et les sondes urétérales si elles sont prévues." },
+      { "t": "Pose du manipulateur et création du pneumopéritoine", "i": "manipulateur utérin, aiguille d'insufflation ou open, trocarts", "v": "Séparer temps vaginal et temps abdominal." },
+      { "t": "Exploration et bilan des lésions", "i": "optique, pinces atraumatiques, palpateur", "v": "" },
+      { "t": "Adhésiolyse et libération des ovaires", "i": "ciseaux, pince bipolaire, canule de lavage-aspiration", "v": "Suspension temporaire des ovaires à la paroi selon l'équipe : tracer les fils à retirer." },
+      { "t": "Urétérolyse et exérèse des lésions", "i": "ciseaux froids, pinces fines, bipolaire, énergie avancée selon l'équipe", "v": "Chaque pièce dans un pot identifié par son site." },
+      { "t": "Traitement des endométriomes", "i": "pinces à préhension, ciseaux, bipolaire ou énergie plasma selon l'équipe", "v": "" },
+      { "t": "Tests d'étanchéité", "i": "seringue à gros embout et sérum pour test à l'air rectal, colorant pour test vésical", "v": "Tests réalisés à la demande ; matériel souillé évacué du champ stérile." },
+      { "t": "Lavage, anti-adhérences et fermeture", "i": "sérum tiède, barrière anti-adhérences selon l'équipe, drain éventuel, fils", "v": "Tracer les dispositifs laissés en place ; compte final, compresses vaginales comprises." }
+    ]
+  },
+  {
+    "id": "promontofixation-coelioscopie",
+    "titre": "Promontofixation cœlioscopique",
+    "spe": "Gynécologie",
+    "mots": "promontofixation sacrocolpopexie prolapsus cystocèle hystéroptose prothèse coelioscopie robot",
+    "indication": "Prolapsus génital symptomatique, en particulier de l'étage antérieur et moyen, chez une patiente apte à la cœlioscopie.",
+    "principe": "Une ou deux prothèses synthétiques sont fixées sur le vagin et l'isthme utérin, puis amarrées au ligament prévertébral du promontoire pour suspendre les organes.",
+    "installation": [
+      "Décubitus dorsal jambes écartées sur jambières basses, bras le long du corps, Trendelenburg marqué et prolongé.",
+      "Protections renforcées ; dispositif contre le glissement ; surveiller les appuis des épaules.",
+      "Sonde vésicale, valve vaginale ou manipulateur pour présenter le vagin.",
+      "Colonne vidéo au pied ou entre les jambes ; boîte de laparotomie disponible."
+    ],
+    "temps": [
+      { "t": "Vérifications, sondage et drapage", "i": "check-list, sonde vésicale, champs avec accès vaginal", "v": "Vérifier la disponibilité des prothèses avant l'induction." },
+      { "t": "Création du pneumopéritoine et pose des trocarts", "i": "aiguille d'insufflation ou open, optique, trocarts", "v": "" },
+      { "t": "Exposition et abord du promontoire", "i": "fils ou dispositif de suspension du sigmoïde, ciseaux, bipolaire", "v": "Zone vasculaire à risque : aspiration et compresses de cœlioscopie prêtes et comptées." },
+      { "t": "Dissection vésico-vaginale et recto-vaginale", "i": "ciseaux, pinces, valve vaginale tenue par l'aide", "v": "Hystérectomie subtotale associée selon l'équipe." },
+      { "t": "Fixation des prothèses", "i": "prothèses, fils non résorbables ou résorbables selon l'équipe, porte-aiguilles", "v": "Ouvrir la prothèse au dernier moment, gants propres ; traçabilité (référence, lot) ; compter les aiguilles." },
+      { "t": "Amarrage au promontoire", "i": "fil non résorbable ou agrafes selon l'équipe", "v": "Réglage de la tension par le chirurgien, vagin en place." },
+      { "t": "Péritonisation", "i": "fil résorbable, porte-aiguilles", "v": "Prothèses entièrement recouvertes." },
+      { "t": "Exsufflation et fermeture", "i": "fils, pansements", "v": "Compte final ; mèche vaginale éventuelle tracée." }
+    ]
+  },
+  {
+    "id": "prolapsus-voie-basse",
+    "titre": "Cure de prolapsus par voie vaginale",
+    "spe": "Gynécologie",
+    "mots": "prolapsus cystocèle rectocèle colporraphie antérieure postérieure sacrospinofixation Richter périnéorraphie voie basse",
+    "indication": "Prolapsus génital symptomatique, lorsque la voie vaginale est préférée (âge, terrain, antécédents).",
+    "principe": "Les tissus de soutien du vagin sont retendus par des sutures (colporraphies), et le fond vaginal peut être fixé au ligament sacro-épineux. Une hystérectomie vaginale est parfois associée.",
+    "installation": [
+      "Position gynécologique marquée, fesses débordant du bord de la table.",
+      "Protéger les nerfs fibulaires, éviter l'hyperflexion et l'abduction forcée des hanches.",
+      "Opérateur assis entre les jambes, aides de chaque côté ; valve éclairante ou éclairage frontal.",
+      "Sonde vésicale posée en début ou en cours d'intervention selon l'équipe."
+    ],
+    "temps": [
+      { "t": "Vérifications, installation et drapage", "i": "check-list, jambières, champs de voie basse", "v": "" },
+      { "t": "Infiltration et colpotomie antérieure", "i": "seringue, valves, pinces d'Allis, bistouri", "v": "Seringue étiquetée ; prévenir l'anesthésie si solution adrénalinée." },
+      { "t": "Dissection vésico-vaginale et plicature du fascia", "i": "ciseaux, pince à disséquer, fils résorbables", "v": "Surveiller l'aspect des urines." },
+      { "t": "Suspension du fond vaginal au ligament sacro-épineux", "i": "valves longues et étroites, fils à résorption lente ou non résorbables, dispositif de passage de fil selon l'équipe", "v": "Fils repères identifiés ; côté de la fixation noté." },
+      { "t": "Colporraphie postérieure et périnéorraphie", "i": "pinces d'Allis, ciseaux, fils résorbables", "v": "Toucher rectal de contrôle possible : changement de gants." },
+      { "t": "Fermeture vaginale", "i": "fils résorbables", "v": "Compte des compresses et tampons avant fermeture ; excédent de muqueuse vaginale envoyé en anatomopathologie selon l'équipe." },
+      { "t": "Contrôle final", "i": "mèche vaginale, sonde vésicale", "v": "Mèche tracée avec heure de retrait prévue ; compte final." }
+    ]
+  },
+  {
+    "id": "bandelette-sous-uretrale",
+    "titre": "Bandelette sous-urétrale",
+    "spe": "Gynécologie",
+    "mots": "incontinence urinaire effort bandelette BSU TOT TVT transobturatrice rétropubienne cystoscopie",
+    "indication": "Incontinence urinaire d'effort gênante après échec de la rééducation.",
+    "principe": "Une bandelette synthétique est placée sans tension sous l'urètre moyen, par voie rétropubienne ou transobturatrice, pour le soutenir à l'effort.",
+    "installation": [
+      "Position gynécologique, cuisses fléchies selon la voie choisie.",
+      "Protéger les points d'appui des jambes ; éviter l'hyperflexion des hanches.",
+      "Colonne de cystoscopie disponible, indispensable pour la voie rétropubienne.",
+      "Sonde vésicale pour vider la vessie."
+    ],
+    "temps": [
+      { "t": "Vérifications, installation et drapage", "i": "check-list, jambières, champs de voie basse", "v": "Vérifier la disponibilité de la bandelette et de son ancillaire ; contrôle de la stérilité des urines au dossier selon le protocole." },
+      { "t": "Sondage et repérage", "i": "sonde vésicale, crayon dermographique", "v": "" },
+      { "t": "Infiltration et incision vaginale sous-urétrale", "i": "seringue, valve, pinces d'Allis, bistouri, ciseaux fins", "v": "Seringue étiquetée." },
+      { "t": "Passage des alênes", "i": "kit de bandelette avec ses aiguilles ou alênes", "v": "Ouvrir l'implant au dernier moment ; ne pas le manipuler inutilement." },
+      { "t": "Cystoscopie de contrôle", "i": "cystoscope, optique, sérum d'irrigation", "v": "Systématique en voie rétropubienne, selon l'équipe en voie transobturatrice ; recherche d'une plaie vésicale." },
+      { "t": "Réglage de la bandelette et retrait des gaines", "i": "ciseaux ou pince interposés entre urètre et bandelette", "v": "Bandelette posée sans tension." },
+      { "t": "Fermeture", "i": "fil résorbable vaginal, fils ou colle cutanés", "v": "Compte des compresses." },
+      { "t": "Traçabilité", "i": "étiquettes de l'implant, dossier", "v": "Référence et lot au dossier ; document d'information sur l'implant remis à la patiente selon la réglementation." }
+    ]
+  },
+  {
+    "id": "bartholin",
+    "titre": "Chirurgie de la glande de Bartholin",
+    "spe": "Gynécologie",
+    "mots": "bartholinite abcès kyste Bartholin marsupialisation incision drainage exérèse vulve",
+    "indication": "Abcès ou kyste de la glande de Bartholin, en urgence ou en cas de récidive.",
+    "principe": "L'abcès est incisé et drainé, souvent avec marsupialisation. L'exérèse complète de la glande est réservée aux formes récidivantes, à froid.",
+    "installation": [
+      "Position gynécologique, fesses au bord de la table.",
+      "Protéger les points d'appui des jambes.",
+      "Éclairage centré sur la vulve ; plaque de bistouri si exérèse."
+    ],
+    "temps": [
+      { "t": "Vérifications et installation", "i": "check-list, jambières", "v": "Vérifier le côté atteint." },
+      { "t": "Désinfection et drapage", "i": "antiseptique gynécologique, champs", "v": "Zone très douloureuse : gestes doux si la patiente n'est pas encore endormie." },
+      { "t": "Incision", "i": "bistouri, écarteurs fins", "v": "" },
+      { "t": "Prélèvement bactériologique et évacuation", "i": "écouvillon ou seringue, curette, sérum de lavage", "v": "Prélèvement étiqueté et acheminé rapidement au laboratoire." },
+      { "t": "Marsupialisation ou exérèse de la glande", "i": "fils résorbables fins, ciseaux, pince à disséquer, bipolaire", "v": "Exérèse : zone hémorragique ; pièce en anatomopathologie." },
+      { "t": "Drainage", "i": "mèche ou lame selon l'équipe", "v": "Tracer la mèche ou la lame et la date de retrait prévue." },
+      { "t": "Pansement et compte", "i": "compresses, protection", "v": "Compte des compresses." }
+    ]
+  },
+  {
+    "id": "vulvectomie",
+    "titre": "Vulvectomie",
+    "spe": "Gynécologie",
+    "mots": "vulvectomie partielle totale cancer vulve VIN ganglion sentinelle inguinal curage lambeau",
+    "indication": "Cancer de la vulve ou lésion précancéreuse étendue.",
+    "principe": "La lésion vulvaire est retirée avec des marges de sécurité. Un geste ganglionnaire inguinal est associé selon le stade.",
+    "installation": [
+      "Position gynécologique à jambes peu fléchies et écartées, donnant accès aux deux régions inguinales.",
+      "Protéger les points d'appui des jambes ; plaque de bistouri électrique.",
+      "Sonde vésicale ; sonde de détection isotopique si ganglion sentinelle."
+    ],
+    "temps": [
+      { "t": "Vérifications, sondage et drapage", "i": "check-list, sonde vésicale, champs", "v": "Vérifier le côté de la lésion et du geste ganglionnaire." },
+      { "t": "Ganglion sentinelle ou curage inguinal", "i": "sonde de détection, bistouri, écarteurs, clips, ligatures", "v": "Ganglions étiquetés par côté ; extemporané selon l'équipe." },
+      { "t": "Tracé de l'incision vulvaire", "i": "crayon dermographique, règle", "v": "" },
+      { "t": "Exérèse de la lésion", "i": "bistouri, bistouri électrique, pinces d'Allis, pinces hémostatiques", "v": "Zone hémorragique ; préserver la sonde vésicale." },
+      { "t": "Orientation de la pièce", "i": "fils de repérage, plaque de liège ou schéma", "v": "Pièce orientée selon la convention du chirurgien, notée sur la demande d'anatomopathologie." },
+      { "t": "Hémostase et drainage", "i": "bipolaire, drains aspiratifs inguinaux", "v": "Tracer les drains." },
+      { "t": "Fermeture ou lambeau de couverture", "i": "fils résorbables, instruments de plastie", "v": "Compte final des compresses." }
+    ]
+  },
+  {
+    "id": "lymphadenectomie-pelvienne-coelioscopie",
+    "titre": "Lymphadénectomie pelvienne et lombo-aortique cœlioscopique",
+    "spe": "Gynécologie",
+    "mots": "curage ganglionnaire pelvien lombo-aortique lymphadénectomie stadification cancer endomètre col ovaire ganglion sentinelle vert d'indocyanine",
+    "indication": "Stadification ganglionnaire d'un cancer gynécologique (col, endomètre, ovaire).",
+    "principe": "Les ganglions situés le long des vaisseaux iliaques, et parfois de l'aorte, sont prélevés sous cœlioscopie. Selon l'indication, le prélèvement se limite au ganglion sentinelle.",
+    "installation": [
+      "Décubitus dorsal jambes écartées, bras le long du corps, Trendelenburg ; position modifiée pour l'étage lombo-aortique selon l'équipe.",
+      "Protections renforcées des points d'appui ; dispositif contre le glissement.",
+      "Sonde vésicale ; colonne avec caméra de fluorescence si traceur fluorescent.",
+      "Boîte de laparotomie et instruments vasculaires disponibles immédiatement."
+    ],
+    "temps": [
+      { "t": "Vérifications, sondage et drapage", "i": "check-list, sonde vésicale, champs", "v": "Pots et étiquettes préparés par site ganglionnaire." },
+      { "t": "Injection du traceur si ganglion sentinelle", "i": "seringue, aiguille, spéculum pour injection cervicale", "v": "Vérifier l'absence d'allergie ; noter l'heure d'injection." },
+      { "t": "Création du pneumopéritoine et pose des trocarts", "i": "aiguille d'insufflation ou open, optique, trocarts", "v": "" },
+      { "t": "Exploration et cytologie péritonéale", "i": "canule, seringue, pot", "v": "" },
+      { "t": "Ouverture du péritoine et dissection des vaisseaux", "i": "ciseaux, bipolaire, pinces fines atraumatiques", "v": "Risque vasculaire : clips, compresses de cœlioscopie et aspiration prêts." },
+      { "t": "Prélèvement des ganglions", "i": "pince à ganglion, clips, sac d'extraction", "v": "Extraction protégée ; un pot par site et par côté." },
+      { "t": "Contrôle de l'hémostase et de la lymphostase", "i": "clips, bipolaire, sérum tiède", "v": "" },
+      { "t": "Exsufflation et fermeture", "i": "fils, pansements", "v": "Compte final ; vérifier la concordance pots et demandes." }
+    ]
+  },
+  {
+    "id": "cancer-ovaire-laparotomie",
+    "titre": "Chirurgie de cytoréduction du cancer de l'ovaire",
+    "spe": "Gynécologie",
+    "mots": "cancer ovaire cytoréduction debulking laparotomie médiane omentectomie carcinose péritonectomie stadification",
+    "indication": "Cancer de l'ovaire, d'emblée ou après chimiothérapie, lorsque l'exérèse complète paraît possible.",
+    "principe": "Par une grande laparotomie médiane, toute la maladie visible est retirée : utérus, annexes, grand épiploon, péritoine atteint, et parfois un segment digestif.",
+    "installation": [
+      "Décubitus dorsal jambes écartées sur jambières, donnant accès au périnée ; bras sur appuis-bras.",
+      "Intervention longue : protections renforcées, réchauffement, prévention de la thrombose selon le protocole.",
+      "Sonde vésicale ; bistouri électrique, aspiration double, dispositif de thermofusion.",
+      "Instruments de chirurgie digestive et agrafeuses disponibles."
+    ],
+    "temps": [
+      { "t": "Vérifications, sondage et drapage", "i": "check-list, sonde vésicale, champs larges du thorax au pubis", "v": "Compte initial complet ; produits sanguins disponibles selon le protocole." },
+      { "t": "Laparotomie médiane et exploration", "i": "bistouri, écarteur autostatique à valves, champs abdominaux", "v": "Ascite aspirée et quantifiée ; cytologie envoyée." },
+      { "t": "Évaluation de la résécabilité", "i": "pince à biopsie, pots", "v": "Examen extemporané possible." },
+      { "t": "Omentectomie", "i": "pinces, ligatures ou thermofusion, ciseaux", "v": "Pièce volumineuse : récipient adapté." },
+      { "t": "Hystérectomie avec annexectomie bilatérale", "i": "pinces fortes, fils sertis, thermofusion", "v": "Exérèse en bloc avec le péritoine pelvien selon l'extension." },
+      { "t": "Exérèses péritonéales, digestives et ganglionnaires", "i": "bistouri électrique, agrafeuses, clips, lacs", "v": "Tracer les agrafeuses et recharges ; étiqueter chaque pièce par site." },
+      { "t": "Lavage, drainage et éventuelle stomie", "i": "sérum tiède, drains, matériel de stomie", "v": "Compte des champs et compresses avant fermeture, répété en cas de relève d'équipe." },
+      { "t": "Fermeture pariétale", "i": "fils d'aponévrose, agrafes ou fils cutanés, pansements", "v": "Compte final ; bilan des pertes sanguines." }
+    ]
+  },
+  {
+    "id": "tumorectomie-sein",
+    "titre": "Tumorectomie du sein",
+    "spe": "Gynécologie",
+    "mots": "tumorectomie mastectomie partielle zonectomie chirurgie conservatrice cancer sein repérage harpon fibroadénome oncoplastie",
+    "indication": "Cancer du sein accessible à un traitement conservateur, ou lésion bénigne ou douteuse à retirer.",
+    "principe": "La tumeur est retirée avec une marge de tissu sain, en conservant le sein. Les lésions non palpables sont repérées avant l'intervention.",
+    "installation": [
+      "Décubitus dorsal, bras du côté opéré en abduction à moins de 90 degrés sur appui-bras, ou les deux bras selon l'équipe.",
+      "Protéger le coude et éviter l'étirement du plexus brachial ; plaque de bistouri électrique.",
+      "Position demi-assise possible en fin d'intervention pour juger la symétrie.",
+      "Clichés de repérage affichés en salle ; sonde de détection si ganglion sentinelle associé."
+    ],
+    "temps": [
+      { "t": "Vérifications et installation", "i": "check-list, appui-bras, protections", "v": "Côté à opérer vérifié avec la patiente, le dossier et l'imagerie ; repère en place (fil métallique ou autre) à ne pas mobiliser." },
+      { "t": "Désinfection et drapage", "i": "antiseptique, champs", "v": "Badigeonner sans tirer sur le fil de repérage." },
+      { "t": "Incision et décollement cutané", "i": "bistouri, crochets de Gillies ou écarteurs, bistouri électrique", "v": "" },
+      { "t": "Exérèse de la zone tumorale", "i": "pinces d'Allis, ciseaux ou bistouri électrique, écarteurs de Farabeuf", "v": "" },
+      { "t": "Orientation de la pièce", "i": "fils de repérage de longueurs différentes ou clips", "v": "Orientation selon la convention de l'équipe, notée sur la demande." },
+      { "t": "Radiographie de la pièce et examen des berges", "i": "boîte de transport, bon de radiologie, pot", "v": "Attendre la confirmation que la lésion et le repère sont dans la pièce ; recoupes étiquetées par berge." },
+      { "t": "Hémostase et clips du lit tumoral", "i": "bipolaire, clips métalliques", "v": "Clips destinés à guider la radiothérapie : les tracer." },
+      { "t": "Remodelage et fermeture", "i": "fils résorbables, surjet intradermique, pansement", "v": "Compte final ; drain rare, selon l'équipe." }
+    ]
+  },
+  {
+    "id": "mastectomie-totale",
+    "titre": "Mastectomie totale",
+    "spe": "Gynécologie",
+    "mots": "mastectomie totale mammectomie Patey cancer sein ablation sein curage axillaire",
+    "indication": "Cancer du sein ne permettant pas un traitement conservateur, ou choix de la patiente ; parfois à visée préventive.",
+    "principe": "Toute la glande mammaire est retirée avec la plaque aréolo-mamelonnaire, en conservant les muscles pectoraux. Un geste axillaire est associé selon le stade.",
+    "installation": [
+      "Décubitus dorsal, bras du côté opéré en abduction à moins de 90 degrés sur appui-bras.",
+      "Protéger coude et plexus brachial ; plaque de bistouri électrique.",
+      "Opérateur du côté opéré, aide en face ou à la tête ; sonde de détection si ganglion sentinelle."
+    ],
+    "temps": [
+      { "t": "Vérifications et installation", "i": "check-list, appui-bras, protections", "v": "Côté à opérer vérifié avec la patiente éveillée, le dossier et le marquage cutané." },
+      { "t": "Désinfection large et drapage", "i": "antiseptique, champs, jersey sur le bras si bras laissé mobile", "v": "Compte initial des compresses." },
+      { "t": "Incision cutanée en fuseau", "i": "crayon dermographique, bistouri", "v": "" },
+      { "t": "Décollement des lambeaux cutanés", "i": "crochets ou écarteurs, bistouri électrique", "v": "Aspiration des fumées chirurgicales." },
+      { "t": "Ablation de la glande", "i": "bistouri électrique, pinces hémostatiques, ligatures", "v": "Pièce orientée par un fil (pôle axillaire ou selon l'équipe)." },
+      { "t": "Geste axillaire associé", "i": "écarteurs, clips, pots séparés", "v": "Ganglions dans un pot distinct de la glande." },
+      { "t": "Hémostase et drainage", "i": "bipolaire, drain aspiratif, fil de fixation", "v": "Drain fixé, mis en aspiration et tracé." },
+      { "t": "Fermeture et pansement", "i": "fils résorbables, surjet intradermique, pansement", "v": "Compte final ; pièce en anatomopathologie avec côté noté." }
+    ]
+  },
+  {
+    "id": "ganglion-sentinelle-axillaire",
+    "titre": "Ganglion sentinelle axillaire",
+    "spe": "Gynécologie",
+    "mots": "ganglion sentinelle GS axillaire cancer sein isotope technétium bleu vert d'indocyanine sonde gamma extemporané",
+    "indication": "Cancer du sein sans atteinte ganglionnaire décelable à l'examen et à l'imagerie.",
+    "principe": "Le ou les premiers ganglions qui drainent le sein sont repérés grâce à un traceur, retirés puis analysés, pour éviter un curage complet s'ils sont sains.",
+    "installation": [
+      "Décubitus dorsal, bras du côté opéré en abduction à moins de 90 degrés.",
+      "Protéger coude et plexus brachial ; plaque de bistouri électrique.",
+      "Sonde de détection avec housse stérile, boîtier visible de l'opérateur ; caméra de fluorescence si traceur fluorescent."
+    ],
+    "temps": [
+      { "t": "Vérifications et installation", "i": "check-list, appui-bras", "v": "Côté vérifié ; s'assurer que l'injection isotopique a bien été faite en médecine nucléaire et que les clichés sont disponibles." },
+      { "t": "Injection du colorant ou du traceur fluorescent", "i": "seringue, aiguille fine, colorant selon l'équipe", "v": "Vérifier l'absence d'allergie ; prévenir l'anesthésie (réaction allergique possible au bleu) ; noter l'heure d'injection." },
+      { "t": "Désinfection, drapage et repérage à la sonde", "i": "champs, housse stérile, sonde de détection", "v": "Tester la sonde avant l'incision." },
+      { "t": "Incision axillaire et recherche du ganglion", "i": "bistouri, écarteurs de Farabeuf, pince à disséquer, ciseaux", "v": "" },
+      { "t": "Prélèvement du ou des ganglions", "i": "clips ou ligatures fines, pots numérotés", "v": "Noter pour chaque ganglion le caractère chaud et/ou coloré ; numéroter les pots." },
+      { "t": "Contrôle de l'aisselle à la sonde", "i": "sonde de détection", "v": "Recherche d'une activité résiduelle." },
+      { "t": "Examen extemporané éventuel", "i": "bon d'extemporané, circuit d'acheminement", "v": "Selon le protocole ; résultat attendu avant de poursuivre." },
+      { "t": "Hémostase et fermeture", "i": "bipolaire, fils résorbables, pansement", "v": "Compte final ; pièces faiblement radioactives : respecter le circuit prévu par l'établissement." }
+    ]
+  },
+  {
+    "id": "curage-axillaire",
+    "titre": "Curage axillaire",
+    "spe": "Gynécologie",
+    "mots": "curage axillaire lymphadénectomie axillaire cancer sein ganglions aisselle Berg",
+    "indication": "Cancer du sein avec atteinte ganglionnaire axillaire prouvée ou ganglion sentinelle positif, selon les recommandations.",
+    "principe": "Les ganglions des premiers étages de l'aisselle sont retirés en bloc, en préservant la veine axillaire et les nerfs du grand dentelé et du grand dorsal.",
+    "installation": [
+      "Décubitus dorsal, bras du côté opéré en abduction à moins de 90 degrés, laissé mobile dans un jersey stérile selon l'équipe.",
+      "Protéger coude et plexus brachial ; ne pas forcer l'abduction lors des mobilisations.",
+      "Plaque de bistouri électrique ; opérateur du côté opéré."
+    ],
+    "temps": [
+      { "t": "Vérifications et installation", "i": "check-list, appui-bras, jersey stérile", "v": "Côté à opérer vérifié." },
+      { "t": "Désinfection et drapage", "i": "antiseptique, champs", "v": "" },
+      { "t": "Incision axillaire et ouverture de l'aponévrose", "i": "bistouri, écarteurs de Farabeuf, bistouri électrique", "v": "" },
+      { "t": "Repérage de la veine axillaire et des nerfs", "i": "pince à disséquer fine, ciseaux, tampon monté", "v": "Prévenir l'anesthésie : pas de curare si le chirurgien veut observer les réponses nerveuses." },
+      { "t": "Exérèse du tissu cellulo-ganglionnaire", "i": "clips, ligatures fines, bipolaire", "v": "Usage prudent de l'électricité près des nerfs." },
+      { "t": "Conditionnement de la pièce", "i": "fil de repérage du sommet, pot", "v": "Pièce orientée ; côté noté sur la demande." },
+      { "t": "Hémostase, lymphostase et drainage", "i": "clips, drain aspiratif, fil de fixation", "v": "Drain tracé et mis en aspiration." },
+      { "t": "Fermeture et pansement", "i": "fils résorbables, pansement", "v": "Compte final ; côté du curage signalé au dossier (pas de prise de tension ni de ponction de ce bras)." }
+    ]
+  },
+  {
+    "id": "reconstruction-mammaire-prothese",
+    "titre": "Reconstruction mammaire par prothèse ou expandeur",
+    "spe": "Gynécologie",
+    "mots": "reconstruction mammaire immédiate différée prothèse implant expandeur expansion mastectomie silicone",
+    "indication": "Reconstruction du sein après mastectomie, dans le même temps ou à distance.",
+    "principe": "Un implant définitif, ou un expandeur gonflé progressivement, est placé dans une loge créée sous ou devant le muscle pectoral pour redonner un volume au sein.",
+    "installation": [
+      "Décubitus dorsal, bras en abduction symétrique à moins de 90 degrés et bien fixés, table permettant la position demi-assise.",
+      "Protéger coudes, plexus brachiaux et sacrum ; plaque de bistouri électrique.",
+      "Drapage laissant voir les deux seins pour juger la symétrie.",
+      "Implants d'essai et plusieurs tailles d'implants définitifs disponibles en salle."
+    ],
+    "temps": [
+      { "t": "Vérifications et installation", "i": "check-list, appuis-bras, protections", "v": "Côté vérifié ; dessins préopératoires respectés ; implants commandés présents avant l'induction." },
+      { "t": "Désinfection et drapage", "i": "antiseptique, champs", "v": "Asepsie rigoureuse : limiter les passages en salle." },
+      { "t": "Incision et création de la loge", "i": "bistouri, bistouri électrique, écarteur éclairant, valves", "v": "" },
+      { "t": "Hémostase et lavage de la loge", "i": "bipolaire, solution de lavage selon le protocole", "v": "" },
+      { "t": "Essai des gabarits", "i": "implants d'essai stérilisables", "v": "Passage en position demi-assise : vérifier la fixation de la patiente et prévenir l'anesthésie." },
+      { "t": "Mise en place de l'implant définitif", "i": "implant ou expandeur, gants neufs, seringue et sérum pour l'expandeur", "v": "Vérifier à voix haute référence, taille et côté avant ouverture ; changement de gants ; manipuler le moins possible." },
+      { "t": "Drainage et fermeture en plusieurs plans", "i": "drain aspiratif, fils résorbables, pansement, contention selon l'équipe", "v": "Attention aux aiguilles près de l'implant ; compte final." },
+      { "t": "Traçabilité de l'implant", "i": "étiquettes, dossier, carte d'implant", "v": "Référence, lot et côté tracés ; carte d'implant remise à la patiente ; volume de remplissage de l'expandeur noté." }
+    ]
+  }
+]

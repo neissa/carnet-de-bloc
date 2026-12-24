@@ -1,0 +1,1036 @@
+[
+  {
+    "id": "ptg",
+    "titre": "Prothèse totale de genou",
+    "spe": "Orthopédie et traumatologie",
+    "mots": "PTG gonarthrose arthroplastie genou prothèse tricompartimentale ciment",
+    "indication": "Gonarthrose évoluée ou destruction articulaire du genou, invalidante malgré le traitement médical.",
+    "principe": "Remplacement des surfaces articulaires fémorale et tibiale (et parfois rotulienne) par des implants métalliques séparés par un insert en polyéthylène.",
+    "installation": [
+      "Décubitus dorsal, cale sous le pied et appui latéral de cuisse pour tenir le genou fléchi.",
+      "Garrot pneumatique à la racine de la cuisse selon l'équipe, protection cutanée sous le garrot.",
+      "Protéger le talon controlatéral, le sacrum et les membres supérieurs posés sur appuis-bras.",
+      "Ancillaire complet, moteur avec scie oscillante, ciment et lavage pulsé prêts en salle."
+    ],
+    "temps": [
+      { "t": "Incision médiane et arthrotomie para-patellaire", "i": "bistouri lame froide, bistouri électrique, écarteurs de Farabeuf, pinces à disséquer", "v": "Vérifier le côté avant l'installation et au temps mort. Noter l'heure de gonflage du garrot s'il est utilisé." },
+      { "t": "Exposition, luxation ou éversion de la rotule, résection des ostéophytes et des ménisques", "i": "écarteurs contre-coudés, pince gouge, ciseaux, bistouri électrique", "v": "" },
+      { "t": "Coupes fémorales", "i": "guide centromédullaire ou guides sur mesure, mèche, guides de coupe, scie oscillante, broches et clous de fixation", "v": "Suivre l'ordre de l'ancillaire. Compter les broches et clous de guides." },
+      { "t": "Coupe tibiale et préparation de la quille", "i": "guide de visée tibiale, scie oscillante, écarteurs, gabarit tibial, râpe ou poinçon de quille", "v": "Conserver les coupes osseuses si une greffe est prévue." },
+      { "t": "Essais, équilibrage ligamentaire, resurfaçage rotulien selon l'équipe", "i": "implants d'essai, inserts d'essai de différentes épaisseurs, espaceurs, ancillaire rotulien", "v": "Noter les tailles retenues et les faire confirmer à voix haute par le chirurgien." },
+      { "t": "Lavage pulsé et pose des implants définitifs, cimentés ou non", "i": "lavage pulsé, ciment et bol de mélange, impacteurs, marteau, curette à ciment", "v": "Vérifier taille, côté et péremption avant ouverture. Annoncer le ciment à l'anesthésie et noter l'heure. Changer de gants avant les implants selon le protocole." },
+      { "t": "Hémostase, fermeture plan par plan, pansement", "i": "bistouri électrique, drain de Redon selon l'équipe, fils résorbables, agrafes ou fil cutané", "v": "Noter l'heure de dégonflage du garrot. Compte final des compresses et instruments. Traçabilité des implants et du ciment." }
+    ]
+  },
+  {
+    "id": "prothese-unicompartimentale-genou",
+    "titre": "Prothèse unicompartimentale de genou",
+    "spe": "Orthopédie et traumatologie",
+    "mots": "PUC unicompartimentale genou arthrose fémoro-tibiale interne externe prothèse partielle",
+    "indication": "Arthrose limitée à un seul compartiment fémoro-tibial, avec ligaments croisés fonctionnels.",
+    "principe": "Remplacement du seul compartiment usé par un implant fémoral et un implant tibial, en conservant le reste de l'articulation.",
+    "installation": [
+      "Décubitus dorsal, genou fléchi sur cale et appui latéral, ou jambe pendante selon l'équipe.",
+      "Garrot pneumatique à la racine de la cuisse selon l'équipe.",
+      "Protection du talon controlatéral et des appuis des membres supérieurs.",
+      "Ancillaire spécifique du compartiment et du côté, scie oscillante et scie sagittale, ciment."
+    ],
+    "temps": [
+      { "t": "Incision courte et arthrotomie en regard du compartiment atteint", "i": "bistouri lame froide, bistouri électrique, écarteurs de Farabeuf", "v": "Vérifier côté et compartiment (médial ou latéral). Heure de gonflage du garrot." },
+      { "t": "Exploration de l'articulation, résection du ménisque et des ostéophytes", "i": "écarteurs contre-coudés, pince gouge, bistouri lame fine", "v": "Le chirurgien peut convertir en prothèse totale : savoir où se trouve l'ancillaire de PTG." },
+      { "t": "Coupe tibiale", "i": "guide de visée tibiale, scie oscillante, scie sagittale, broches", "v": "Compter les broches de fixation des guides." },
+      { "t": "Préparation fémorale", "i": "guide fémoral, mèches, fraises ou scie selon l'ancillaire", "v": "" },
+      { "t": "Essais et contrôle de la stabilité", "i": "implants d'essai, inserts d'essai, espaceurs", "v": "Noter les tailles retenues." },
+      { "t": "Lavage, cimentage et pose des implants définitifs", "i": "lavage pulsé, ciment, impacteurs, curette à ciment", "v": "Annoncer le ciment à l'anesthésie et noter l'heure. Vérifier taille et côté des implants avant ouverture." },
+      { "t": "Fermeture plan par plan et pansement", "i": "fils résorbables, agrafes ou fil cutané, pansement", "v": "Heure de dégonflage du garrot. Compte final. Traçabilité des implants." }
+    ]
+  },
+  {
+    "id": "pth-anterieure",
+    "titre": "Prothèse totale de hanche (voie antérieure)",
+    "spe": "Orthopédie et traumatologie",
+    "mots": "PTH voie antérieure Hueter mini-invasive coxarthrose arthroplastie hanche table orthopédique",
+    "indication": "Coxarthrose ou ostéonécrose de la tête fémorale invalidante.",
+    "principe": "Remplacement de la tête fémorale et du cotyle par une prothèse, en passant en avant de la hanche entre les muscles sans les sectionner.",
+    "installation": [
+      "Décubitus dorsal, sur table orthopédique ou table ordinaire selon l'équipe.",
+      "Sur table orthopédique : pieds bien calés dans les bottines, appui pubien rembourré, contrôle des tractions.",
+      "Protéger le périnée, les talons et les membres supérieurs.",
+      "Amplificateur de brillance disponible selon l'équipe, ancillaire à manches décalés."
+    ],
+    "temps": [
+      { "t": "Incision antérieure et passage entre les muscles", "i": "bistouri lame froide, bistouri électrique, écarteurs de Farabeuf, écarteurs contre-coudés", "v": "Vérifier le côté. Aucun garrot pour cette intervention." },
+      { "t": "Capsulotomie et section du col fémoral", "i": "bistouri électrique long, scie oscillante, ciseau à frapper, tire-bouchon extracteur de tête", "v": "Conserver la tête fémorale si une greffe ou un prélèvement est prévu, selon le protocole." },
+      { "t": "Préparation du cotyle", "i": "écarteurs à cotyle, fraises de taille croissante, porte-fraise décalé, cupule d'essai", "v": "Annoncer chaque taille de fraise." },
+      { "t": "Impaction de la cupule et mise en place de l'insert", "i": "porte-cupule, impacteur, marteau, vis de cotyle selon le cas, insert", "v": "Vérifier taille et couple de frottement avant ouverture des implants." },
+      { "t": "Exposition du fémur et préparation du fût", "i": "écarteurs à fémur, râpes de taille croissante, porte-râpe décalé", "v": "Manœuvres de la table orthopédique réalisées par un aide formé, sur ordre du chirurgien." },
+      { "t": "Essais, réduction et tests de stabilité", "i": "col et têtes d'essai, pousse-tête", "v": "Contrôle de longueur à l'amplificateur selon l'équipe : radioprotection de l'équipe." },
+      { "t": "Pose de la tige et de la tête définitives, réduction", "i": "tige définitive, impacteur, tête définitive, ciment si tige cimentée", "v": "Cône propre et sec avant la tête. Si ciment : prévenir l'anesthésie et noter l'heure." },
+      { "t": "Fermeture et pansement", "i": "fils résorbables, drain selon l'équipe, agrafes ou fil cutané", "v": "Compte final. Traçabilité de tous les implants." }
+    ]
+  },
+  {
+    "id": "prothese-intermediaire-hanche",
+    "titre": "Prothèse intermédiaire de hanche (hémiarthroplastie)",
+    "spe": "Orthopédie et traumatologie",
+    "mots": "PIH prothèse bipolaire hémiarthroplastie fracture col fémoral cervicale vraie sujet âgé",
+    "indication": "Fracture déplacée du col du fémur chez le sujet âgé.",
+    "principe": "Remplacement de la tête et du col du fémur par une tige fémorale portant une cupule mobile qui s'articule avec le cotyle naturel, laissé en place.",
+    "installation": [
+      "Décubitus latéral strict entre appuis pubien et sacré, ou décubitus dorsal selon la voie d'abord.",
+      "Patient fragile : mobilisation douce, protection de tous les points d'appui, billot axillaire en latéral.",
+      "Prévention de l'hypothermie, bras posés sur appuis sans étirement.",
+      "Ancillaire, scie oscillante, ciment et lavage pulsé en salle."
+    ],
+    "temps": [
+      { "t": "Incision et abord de la hanche", "i": "bistouri lame froide, bistouri électrique, écarteurs de Farabeuf, écarteur autostatique", "v": "Vérifier le côté : le membre fracturé est souvent raccourci et en rotation externe." },
+      { "t": "Capsulotomie, recoupe du col et extraction de la tête", "i": "scie oscillante, tire-bouchon, cuillère à tête, pince gouge", "v": "Garder la tête extraite sur la table pour la mesurer." },
+      { "t": "Mesure de la tête et choix de la cupule", "i": "calibreur de tête, cupules d'essai", "v": "Annoncer le diamètre mesuré et le faire confirmer." },
+      { "t": "Préparation du fût fémoral", "i": "ciseau d'ouverture, râpes de taille croissante, porte-râpe", "v": "" },
+      { "t": "Essais, réduction et contrôle de la stabilité", "i": "col d'essai, têtes et cupules d'essai, pousse-tête", "v": "" },
+      { "t": "Pose de la tige définitive, cimentée ou non, puis de la tête et de la cupule", "i": "obturateur diaphysaire, lavage pulsé, ciment, tige, tête, cupule mobile, impacteurs", "v": "Ciment chez un patient âgé : prévenir l'anesthésie avant l'injection et noter l'heure." },
+      { "t": "Réduction, fermeture plan par plan et pansement", "i": "fils résorbables, fil transosseux selon la voie, drain selon l'équipe, agrafes", "v": "Compte final. Traçabilité des implants et du ciment." }
+    ]
+  },
+  {
+    "id": "reprise-pth",
+    "titre": "Reprise de prothèse totale de hanche",
+    "spe": "Orthopédie et traumatologie",
+    "mots": "RPTH changement prothèse hanche descellement révision luxation récidivante usure",
+    "indication": "Descellement, usure, luxations répétées, fracture autour de la prothèse ou infection d'une prothèse de hanche.",
+    "principe": "Ablation de tout ou partie des implants en place, puis reconstruction avec de nouveaux implants, parfois associés à une greffe osseuse ou à des renforts.",
+    "installation": [
+      "Décubitus latéral ou dorsal selon la voie d'abord, appuis solides car l'intervention est longue.",
+      "Protection renforcée des points d'appui, réchauffement, sonde urinaire selon le protocole.",
+      "Récupérateur de sang selon l'équipe et hors infection.",
+      "Ancillaire d'extraction de la prothèse en place, implants de reprise, greffes osseuses, amplificateur disponible."
+    ],
+    "temps": [
+      { "t": "Reprise de l'ancienne cicatrice et abord", "i": "bistouri lame froide, bistouri électrique, écarteurs, écarteur autostatique", "v": "Vérifier le côté et la disponibilité de l'ancillaire correspondant aux implants en place." },
+      { "t": "Prélèvements bactériologiques multiples", "i": "pots stériles, pinces et lames changées entre chaque prélèvement selon le protocole", "v": "Identifier chaque pot (site, numéro). Antibioprophylaxie parfois différée après les prélèvements, selon le protocole." },
+      { "t": "Luxation et ablation des implants", "i": "extracteur de tige, ciseaux à frapper fins, extracteur de cupule, marteau à inertie, moteur à fraise", "v": "Conserver les implants explantés selon la procédure de l'établissement." },
+      { "t": "Ablation du ciment et nettoyage des surfaces osseuses", "i": "ciseaux à ciment, curettes longues, mèches, lavage pulsé", "v": "Risque de fracture du fémur : cerclages disponibles." },
+      { "t": "Reconstruction du cotyle", "i": "fraises, greffe osseuse, armature ou cupule de reprise, vis, ciment selon le cas", "v": "Traçabilité des greffons osseux (numéro de lot, banque de tissus)." },
+      { "t": "Reconstruction fémorale et essais", "i": "alésoirs, râpes de reprise, tiges d'essai, têtes d'essai, cerclages", "v": "Surveiller les pertes sanguines avec l'anesthésie." },
+      { "t": "Pose des implants définitifs et réduction", "i": "tige de reprise, tête, insert, impacteurs, ciment selon le cas", "v": "Si ciment : prévenir l'anesthésie et noter l'heure." },
+      { "t": "Fermeture sur drainage et pansement", "i": "drains de Redon, fils résorbables, agrafes", "v": "Compte final rigoureux, intervention longue avec nombreux instruments. Traçabilité complète." }
+    ]
+  },
+  {
+    "id": "vissage-col-femoral",
+    "titre": "Vissage du col du fémur",
+    "spe": "Orthopédie et traumatologie",
+    "mots": "vissage percutané col fémoral fracture cervicale Garden vis canulées triple vissage",
+    "indication": "Fracture du col du fémur peu ou non déplacée, ou fracture du sujet jeune après réduction.",
+    "principe": "Fixation de la fracture par deux ou trois vis canulées introduites à travers le col jusque dans la tête fémorale, sous contrôle radioscopique.",
+    "installation": [
+      "Décubitus dorsal sur table orthopédique, pied opéré dans la bottine, appui pubien rembourré.",
+      "Membre controlatéral écarté ou surélevé pour laisser passer l'amplificateur de brillance.",
+      "Protéger le périnée, le pied et le creux poplité controlatéral.",
+      "Amplificateur de brillance installé et testé de face et de profil avant le champage."
+    ],
+    "temps": [
+      { "t": "Contrôle de la réduction à l'amplificateur avant le champage", "i": "amplificateur de brillance, tabliers plombés", "v": "Vérifier le côté. Radioprotection : tabliers, cache-thyroïde, distance, dosimètres." },
+      { "t": "Courte incision latérale sous le grand trochanter", "i": "bistouri lame froide, écarteurs de Farabeuf, rugine", "v": "" },
+      { "t": "Mise en place des broches-guides dans le col", "i": "moteur, broches-guides filetées, guide parallèle", "v": "Compter les broches. Housse stérile sur l'amplificateur." },
+      { "t": "Mesure, forage et taraudage sur broche", "i": "mesureur, mèche canulée, taraud canulé", "v": "Surveiller que la broche ne migre pas pendant le forage." },
+      { "t": "Mise en place des vis canulées", "i": "vis canulées, rondelles selon le cas, tournevis canulé", "v": "Annoncer longueur et diamètre de chaque vis. Traçabilité des implants." },
+      { "t": "Ablation des broches, contrôle radioscopique final, fermeture", "i": "pince à broche, fil cutané ou agrafes, pansement", "v": "Vérifier que toutes les broches sont retirées et entières. Enregistrer les clichés et la dose délivrée." }
+    ]
+  },
+  {
+    "id": "clou-trochanterien",
+    "titre": "Enclouage trochantérien (clou céphalo-médullaire)",
+    "spe": "Orthopédie et traumatologie",
+    "mots": "clou gamma clou trochantérien céphalo-médullaire fracture pertrochantérienne per-trochantérienne massif trochantérien",
+    "indication": "Fracture du massif trochantérien (pertrochantérienne ou sous-trochantérienne).",
+    "principe": "Fixation par un clou court ou long introduit par le sommet du grand trochanter, traversé par une vis qui monte dans le col et la tête, avec verrouillage distal.",
+    "installation": [
+      "Décubitus dorsal sur table orthopédique, traction dans l'axe et réduction contrôlée à l'amplificateur.",
+      "Tronc incliné du côté opposé pour dégager le grand trochanter, appui pubien rembourré.",
+      "Membre controlatéral écarté, protection du périnée et des pieds.",
+      "Amplificateur de brillance de face et de profil testé avant le champage."
+    ],
+    "temps": [
+      { "t": "Réduction sur table et contrôle radioscopique", "i": "amplificateur de brillance, tabliers plombés", "v": "Vérifier le côté. Radioprotection de toute l'équipe." },
+      { "t": "Incision au-dessus du grand trochanter et point d'entrée", "i": "bistouri, écarteurs, broche-guide, pointe carrée ou alésoir d'entrée", "v": "" },
+      { "t": "Alésage proximal et introduction du clou", "i": "alésoir proximal, clou monté sur son viseur, marteau", "v": "Vérifier le côté, l'angle et la longueur du clou avant ouverture. Contrôler le montage du viseur." },
+      { "t": "Mise en place de la vis cervico-céphalique", "i": "canon de visée, broche-guide, mesureur, mèche étagée, vis cervicale, tournevis", "v": "Annoncer la longueur mesurée. Compter les broches." },
+      { "t": "Blocage de la vis cervicale et verrouillage distal", "i": "vis de blocage, mèche, mesureur, vis de verrouillage", "v": "" },
+      { "t": "Démontage du viseur, contrôle radioscopique final", "i": "bouchon de clou selon l'équipe, amplificateur", "v": "Enregistrer les clichés et la dose." },
+      { "t": "Fermeture des incisions et pansement", "i": "fils résorbables, agrafes ou fil cutané", "v": "Compte final. Traçabilité du clou et des vis. Vérifier l'état cutané du périnée et des pieds au retrait des tractions." }
+    ]
+  },
+  {
+    "id": "vis-plaque-hanche",
+    "titre": "Ostéosynthèse par vis-plaque dynamique de hanche",
+    "spe": "Orthopédie et traumatologie",
+    "mots": "vis-plaque DHS vis à compression fracture pertrochantérienne trochantérienne stable",
+    "indication": "Fracture pertrochantérienne stable, ou fracture basse du col selon l'équipe.",
+    "principe": "Une grosse vis placée dans le col et la tête coulisse dans le canon d'une plaque vissée sur la face latérale du fémur, ce qui met le foyer en compression.",
+    "installation": [
+      "Décubitus dorsal sur table orthopédique, traction et réduction sous amplificateur.",
+      "Appui pubien rembourré, membre controlatéral écarté.",
+      "Protection du périnée, des pieds et des membres supérieurs.",
+      "Amplificateur de brillance de face et de profil."
+    ],
+    "temps": [
+      { "t": "Réduction et contrôle radioscopique", "i": "amplificateur de brillance", "v": "Vérifier le côté. Radioprotection." },
+      { "t": "Incision latérale et exposition de la face externe du fémur", "i": "bistouri, bistouri électrique, écarteurs de Hohmann, rugine", "v": "" },
+      { "t": "Broche-guide dans le col à l'aide du viseur d'angle", "i": "viseur d'angle, moteur, broche-guide filetée", "v": "Compter les broches." },
+      { "t": "Mesure, forage étagé et taraudage", "i": "mesureur, mèche triple réglable, taraud", "v": "Régler la mèche à la longueur annoncée par le chirurgien." },
+      { "t": "Mise en place de la vis cervicale puis de la plaque", "i": "vis cervicale, plaque à canon, impacteur, marteau", "v": "Vérifier l'angle et le nombre de trous de la plaque avant ouverture." },
+      { "t": "Vissage de la plaque sur la diaphyse", "i": "mèche, mesureur, taraud, vis corticales, tournevis, davier", "v": "" },
+      { "t": "Contrôle final, fermeture sur drain selon l'équipe", "i": "drain de Redon, fils résorbables, agrafes", "v": "Compte final. Traçabilité des implants." }
+    ]
+  },
+  {
+    "id": "enclouage-femur",
+    "titre": "Enclouage centromédullaire du fémur",
+    "spe": "Orthopédie et traumatologie",
+    "mots": "ECM fémur clou verrouillé fracture diaphyse fémorale antérograde rétrograde alésage",
+    "indication": "Fracture de la diaphyse fémorale de l'adulte.",
+    "principe": "Stabilisation de la fracture par un clou placé dans le canal médullaire, verrouillé par des vis en haut et en bas pour contrôler la longueur et la rotation.",
+    "installation": [
+      "Décubitus dorsal ou latéral sur table orthopédique pour un clou antérograde ; table ordinaire genou fléchi pour un clou rétrograde.",
+      "Traction dans la bottine ou par broche transosseuse selon le cas, appui pubien rembourré.",
+      "Protéger le périnée, le nerf fibulaire du côté opposé et les membres supérieurs.",
+      "Amplificateur de brillance, alésoirs souples et clous de toutes longueurs disponibles."
+    ],
+    "temps": [
+      { "t": "Réduction à foyer fermé sous amplificateur", "i": "amplificateur de brillance, tabliers plombés", "v": "Vérifier le côté. Radioprotection. Patient souvent polytraumatisé : prudence lors du transfert." },
+      { "t": "Incision et point d'entrée", "i": "bistouri, pointe carrée ou broche et alésoir d'entrée, protecteur des parties molles", "v": "" },
+      { "t": "Passage du guide d'alésage à travers le foyer", "i": "guide à olive, poignée de guide, instrument de réduction", "v": "" },
+      { "t": "Alésage progressif", "i": "alésoirs souples de diamètre croissant, moteur", "v": "Annoncer chaque diamètre. Prévenir l'anesthésie au début de l'alésage. Vérifier l'intégrité des têtes d'alésoir." },
+      { "t": "Mesure et introduction du clou", "i": "réglette de mesure, guide lisse, clou monté sur viseur, marteau", "v": "Vérifier diamètre, longueur et côté du clou avant ouverture." },
+      { "t": "Verrouillage distal à main levée puis proximal sur viseur", "i": "mèches, mesureur, vis de verrouillage, tournevis", "v": "Temps le plus irradiant : limiter le temps de scopie, mains hors du faisceau." },
+      { "t": "Contrôle de la rotation et de la longueur, fermeture", "i": "bouchon de clou, fils, agrafes", "v": "Compte final, guides compris. Traçabilité. Enregistrer la dose." }
+    ]
+  },
+  {
+    "id": "enclouage-tibia",
+    "titre": "Enclouage centromédullaire du tibia",
+    "spe": "Orthopédie et traumatologie",
+    "mots": "ECM tibia clou verrouillé fracture jambe diaphyse tibiale",
+    "indication": "Fracture de la diaphyse du tibia de l'adulte, fermée ou ouverte à faible risque.",
+    "principe": "Stabilisation par un clou introduit par l'extrémité supérieure du tibia et verrouillé par des vis aux deux extrémités.",
+    "installation": [
+      "Décubitus dorsal, genou fléchi sur barre ou support à genou, ou table orthopédique selon l'équipe.",
+      "Garrot en place mais non gonflé pendant l'alésage, selon l'équipe.",
+      "Protéger le creux poplité (appui de la barre), le talon et le nerf fibulaire.",
+      "Amplificateur de brillance placé du côté opposé au chirurgien."
+    ],
+    "temps": [
+      { "t": "Incision en regard du tendon rotulien et point d'entrée", "i": "bistouri, écarteurs, pointe carrée ou broche et alésoir d'entrée", "v": "Vérifier le côté. Signaler tout état cutané anormal (phlyctènes, ouverture)." },
+      { "t": "Passage du guide à olive à travers le foyer", "i": "guide à olive, poignée, amplificateur", "v": "Radioprotection." },
+      { "t": "Alésage progressif", "i": "alésoirs souples, moteur, protecteur de tendon", "v": "Annoncer les diamètres. Vérifier que le garrot n'est pas gonflé pendant l'alésage, selon le protocole." },
+      { "t": "Mesure et introduction du clou", "i": "réglette, clou monté sur viseur, marteau", "v": "Vérifier diamètre et longueur avant ouverture." },
+      { "t": "Verrouillage distal et proximal", "i": "mèches, mesureur, vis de verrouillage, tournevis", "v": "Mains hors du faisceau, scopie pulsée." },
+      { "t": "Contrôle radioscopique final, fermeture", "i": "bouchon de clou, fils, agrafes, pansement", "v": "Compte final. Traçabilité. Surveillance des loges musculaires de la jambe signalée en transmission." }
+    ]
+  },
+  {
+    "id": "plaque-femur-distal",
+    "titre": "Ostéosynthèse du fémur distal par plaque",
+    "spe": "Orthopédie et traumatologie",
+    "mots": "fracture fémur distal supracondylienne sus et intercondylienne plaque verrouillée latérale périprothétique",
+    "indication": "Fracture de l'extrémité inférieure du fémur, y compris au-dessus d'une prothèse de genou.",
+    "principe": "Réduction de la surface articulaire puis fixation par une plaque anatomique à vis verrouillées posée sur la face latérale du fémur.",
+    "installation": [
+      "Décubitus dorsal sur table radiotransparente, coussin sous la fesse et billot sous le genou.",
+      "Garrot stérile ou non selon la hauteur du foyer et l'équipe.",
+      "Protéger le talon et le membre controlatéral.",
+      "Amplificateur de brillance, davier de réduction, broches et boîte de plaques verrouillées."
+    ],
+    "temps": [
+      { "t": "Incision latérale et abord du foyer", "i": "bistouri, bistouri électrique, écarteurs de Hohmann, rugine", "v": "Vérifier le côté." },
+      { "t": "Réduction du bloc articulaire et fixation provisoire", "i": "daviers à pointes, broches de Kirschner, moteur", "v": "Compter les broches." },
+      { "t": "Vissage des condyles", "i": "mèche, mesureur, vis de traction", "v": "" },
+      { "t": "Glissement de la plaque le long de la diaphyse", "i": "plaque anatomique latérale, viseur externe selon le modèle, broches de positionnement", "v": "Vérifier côté et longueur de la plaque avant ouverture." },
+      { "t": "Vissage de la plaque", "i": "canons de visée verrouillés, mèches, mesureur, vis verrouillées et corticales, tournevis dynamométrique", "v": "Ne pas confondre vis verrouillées et vis standard : annoncer type et longueur." },
+      { "t": "Contrôle radioscopique face et profil", "i": "amplificateur de brillance", "v": "Radioprotection. Enregistrer les clichés." },
+      { "t": "Fermeture sur drain selon l'équipe", "i": "drain de Redon, fils, agrafes", "v": "Compte final. Traçabilité des implants." }
+    ]
+  },
+  {
+    "id": "plaque-plateau-tibial",
+    "titre": "Ostéosynthèse d'une fracture du plateau tibial",
+    "spe": "Orthopédie et traumatologie",
+    "mots": "plateau tibial fracture séparation enfoncement plaque vis relèvement greffe substitut osseux",
+    "indication": "Fracture déplacée du plateau tibial avec enfoncement ou séparation de la surface articulaire.",
+    "principe": "Relèvement de la surface articulaire enfoncée, comblement du vide osseux par greffe ou substitut, puis fixation par vis ou plaque de soutien.",
+    "installation": [
+      "Décubitus dorsal sur table radiotransparente, genou fléchi sur billot.",
+      "Garrot pneumatique à la racine de la cuisse.",
+      "Crête iliaque du même côté dans le champ si une greffe autologue est prévue.",
+      "Amplificateur de brillance ; colonne d'arthroscopie si contrôle arthroscopique, selon l'équipe."
+    ],
+    "temps": [
+      { "t": "Incision antéro-latérale ou médiale selon la fracture", "i": "bistouri, bistouri électrique, écarteurs, rugine", "v": "Vérifier le côté. Heure de gonflage du garrot." },
+      { "t": "Exposition du foyer et contrôle de la surface articulaire", "i": "écarteurs de Hohmann, fil tracteur sur le ménisque, spatule", "v": "" },
+      { "t": "Relèvement de l'enfoncement", "i": "chasse-greffon, spatule, marteau, broches de maintien", "v": "Compter les broches." },
+      { "t": "Comblement du défect", "i": "greffon iliaque ou substitut osseux, chasse-greffon", "v": "Traçabilité du substitut ou du greffon. Si prélèvement iliaque : second site à compter et à fermer." },
+      { "t": "Fixation par plaque de soutien et vis", "i": "plaque anatomique, daviers, mèches, mesureur, vis, tournevis", "v": "Vérifier côté et taille de la plaque." },
+      { "t": "Contrôle radioscopique et test de stabilité", "i": "amplificateur de brillance", "v": "Radioprotection." },
+      { "t": "Fermeture sur drain, pansement, attelle selon l'équipe", "i": "drain de Redon, fils, agrafes, attelle", "v": "Heure de dégonflage du garrot. Compte final. Traçabilité." }
+    ]
+  },
+  {
+    "id": "osteosynthese-rotule",
+    "titre": "Ostéosynthèse de la rotule par haubanage",
+    "spe": "Orthopédie et traumatologie",
+    "mots": "fracture rotule patella haubanage cerclage broches fil métallique appareil extenseur",
+    "indication": "Fracture transversale déplacée de la rotule avec rupture de l'appareil extenseur.",
+    "principe": "Réduction des fragments, puis fixation par deux broches parallèles autour desquelles un fil métallique est passé en huit pour mettre le foyer en compression à la flexion.",
+    "installation": [
+      "Décubitus dorsal, coussin sous le genou.",
+      "Garrot pneumatique à la racine de la cuisse.",
+      "Protection du talon et du membre controlatéral.",
+      "Amplificateur de brillance disponible, moteur, broches et fil métallique."
+    ],
+    "temps": [
+      { "t": "Incision antérieure médiane", "i": "bistouri, écarteurs de Farabeuf, pinces à disséquer", "v": "Vérifier le côté. Heure de gonflage du garrot." },
+      { "t": "Lavage de l'articulation et nettoyage du foyer", "i": "sérum, curette, aspiration", "v": "" },
+      { "t": "Réduction et maintien", "i": "daviers à pointes, davier de rotule", "v": "" },
+      { "t": "Mise en place de deux broches longitudinales parallèles", "i": "moteur, broches de Kirschner", "v": "Compter les broches." },
+      { "t": "Passage et serrage du fil métallique en huit", "i": "fil d'acier, passe-fil, pince à torsader, pince coupante", "v": "Récupérer et compter les chutes de fil et de broches." },
+      { "t": "Recourbement des broches, suture des ailerons rotuliens", "i": "pince à recourber, pince coupante, fils résorbables", "v": "Contrôle radioscopique selon l'équipe." },
+      { "t": "Fermeture, pansement, attelle", "i": "fils, agrafes, attelle d'extension", "v": "Heure de dégonflage du garrot. Compte final. Traçabilité." }
+    ]
+  },
+  {
+    "id": "osteosynthese-cheville",
+    "titre": "Ostéosynthèse d'une fracture de cheville (malléoles)",
+    "spe": "Orthopédie et traumatologie",
+    "mots": "fracture bimalléolaire malléole externe interne fibula plaque tiers de tube vis syndesmose cheville",
+    "indication": "Fracture déplacée d'une ou des deux malléoles, avec ou sans luxation de la cheville.",
+    "principe": "Réduction et fixation de la malléole latérale par plaque vissée et de la malléole médiale par vis ou haubanage, pour rétablir la mortaise de la cheville.",
+    "installation": [
+      "Décubitus dorsal, coussin sous la fesse du côté opéré pour dégager la malléole latérale.",
+      "Garrot pneumatique à la cuisse.",
+      "Pied en bout de table, talon controlatéral protégé.",
+      "Amplificateur de brillance, moteur, boîte petits fragments."
+    ],
+    "temps": [
+      { "t": "Incision latérale et abord de la fibula", "i": "bistouri, écarteurs de Farabeuf, rugine fine", "v": "Vérifier le côté et l'état cutané. Heure de gonflage du garrot." },
+      { "t": "Réduction de la malléole latérale", "i": "daviers à pointes, curette, broche provisoire", "v": "" },
+      { "t": "Fixation par vis de traction et plaque de neutralisation", "i": "mèches, mesureur, taraud, vis, plaque tiers de tube ou anatomique, fer à cintrer", "v": "Annoncer les longueurs de vis." },
+      { "t": "Abord et fixation de la malléole médiale", "i": "broches, vis malléolaires ou canulées, fil d'acier selon le cas", "v": "Compter les broches." },
+      { "t": "Test de la syndesmose et vissage si nécessaire", "i": "crochet, davier, vis de syndesmose", "v": "Si vis de syndesmose : le noter, son ablation peut être programmée." },
+      { "t": "Contrôle radioscopique", "i": "amplificateur de brillance", "v": "Radioprotection." },
+      { "t": "Fermeture, pansement, immobilisation", "i": "fils, attelle ou botte selon l'équipe", "v": "Heure de dégonflage du garrot. Compte final. Traçabilité." }
+    ]
+  },
+  {
+    "id": "fixateur-externe",
+    "titre": "Pose d'un fixateur externe",
+    "spe": "Orthopédie et traumatologie",
+    "mots": "fixateur externe fracture ouverte fiches barres polytraumatisé damage control jambe pilon tibial",
+    "indication": "Fracture ouverte ou très instable, lésions cutanées sévères, ou stabilisation provisoire chez un polytraumatisé.",
+    "principe": "Des fiches vissées dans l'os à distance du foyer sont reliées entre elles par des barres et des étaux à l'extérieur du membre.",
+    "installation": [
+      "Décubitus dorsal sur table radiotransparente, membre entièrement dégagé.",
+      "Garrot en place non gonflé selon l'équipe.",
+      "Patient souvent polytraumatisé : installation prudente, maintien du rachis, réchauffement.",
+      "Amplificateur de brillance, boîte de fixateur complète, sérum en grande quantité pour le lavage."
+    ],
+    "temps": [
+      { "t": "Lavage et parage de la plaie en cas de fracture ouverte", "i": "sérum, lavage pulsé, bistouri, ciseaux, curette, pots de prélèvement", "v": "Vérifier le côté. Antibiothérapie et statut antitétanique vus avec l'anesthésie. Changer de gants et d'instruments après le parage selon le protocole." },
+      { "t": "Courte incision et mise en place des fiches proximales", "i": "bistouri, pince de Halstead, canon protecteur, mèche, fiches, poignée en T", "v": "Irriguer pendant le forage." },
+      { "t": "Mise en place des fiches distales", "i": "canon protecteur, mèche, fiches", "v": "Radioprotection lors des contrôles." },
+      { "t": "Montage des étaux et des barres", "i": "étaux, barres, clés", "v": "Vérifier que les barres prévues sont compatibles avec l'imagerie ultérieure, selon le matériel." },
+      { "t": "Réduction sous amplificateur et serrage définitif", "i": "amplificateur de brillance, clés", "v": "Vérifier le serrage de tous les étaux." },
+      { "t": "Fermeture ou couverture de la plaie, pansement des fiches", "i": "fils, pansement gras ou pansement à pression négative selon l'équipe, compresses fendues", "v": "Compte final. Traçabilité des fiches et du fixateur. Protéger les extrémités des fiches." }
+    ]
+  },
+  {
+    "id": "arthroscopie-genou-menisque",
+    "titre": "Arthroscopie du genou : méniscectomie ou suture méniscale",
+    "spe": "Orthopédie et traumatologie",
+    "mots": "arthroscopie genou ménisque méniscectomie suture méniscale anse de seau corps étranger",
+    "indication": "Lésion méniscale symptomatique, blocage du genou, corps étranger intra-articulaire.",
+    "principe": "Exploration du genou par une caméra introduite par de petites incisions, puis résection économe ou suture de la lésion méniscale.",
+    "installation": [
+      "Décubitus dorsal, cale au pied et appui latéral de cuisse, ou jambe pendante dans un étau.",
+      "Garrot pneumatique à la racine de la cuisse selon l'équipe.",
+      "Protéger le membre controlatéral et le nerf fibulaire.",
+      "Colonne d'arthroscopie face au chirurgien, poches d'irrigation en hauteur ou arthropompe."
+    ],
+    "temps": [
+      { "t": "Voie antéro-latérale et introduction de l'arthroscope", "i": "bistouri lame 11, chemise et mandrin mousse, optique 30 degrés, caméra, câble de lumière, tubulure d'irrigation", "v": "Vérifier le côté. Faire la balance des blancs et vérifier l'irrigation avant l'incision. Heure du garrot." },
+      { "t": "Voie antéro-médiale instrumentale", "i": "aiguille de repérage, bistouri lame 11, crochet palpeur", "v": "" },
+      { "t": "Exploration systématique des compartiments", "i": "crochet palpeur", "v": "Surveiller le niveau des poches d'irrigation." },
+      { "t": "Méniscectomie partielle ou suture méniscale", "i": "pinces basket, pince préhensive, couteau motorisé (shaver), implants ou fils de suture méniscale", "v": "Si suture : traçabilité des implants. Vérifier l'intégrité des mors des pinces après usage." },
+      { "t": "Lavage articulaire et retrait des instruments", "i": "canule, aspiration", "v": "Ne pas poser le câble de lumière allumé sur les champs : risque de brûlure." },
+      { "t": "Fermeture des orifices et pansement", "i": "fil cutané ou bandelettes adhésives, pansement compressif", "v": "Heure de dégonflage du garrot. Compte final." }
+    ]
+  },
+  {
+    "id": "ligamentoplastie-lca",
+    "titre": "Ligamentoplastie du ligament croisé antérieur",
+    "spe": "Orthopédie et traumatologie",
+    "mots": "LCA ligamentoplastie croisé antérieur DIDT ischio-jambiers tendon rotulien Kenneth-Jones arthroscopie",
+    "indication": "Rupture du ligament croisé antérieur avec instabilité du genou, surtout chez le sujet actif.",
+    "principe": "Remplacement du ligament rompu par un greffon tendineux prélevé sur le patient, passé dans des tunnels osseux tibial et fémoral sous arthroscopie puis fixé.",
+    "installation": [
+      "Décubitus dorsal, cale au pied et appui latéral pour maintenir le genou fléchi à angle droit.",
+      "Garrot pneumatique à la racine de la cuisse.",
+      "Protection du membre controlatéral.",
+      "Colonne d'arthroscopie, table de préparation du greffon, ancillaire de visée, moteur."
+    ],
+    "temps": [
+      { "t": "Prélèvement du greffon (ischio-jambiers ou tendon rotulien selon l'équipe)", "i": "bistouri, écarteurs, dissecteur, stripper à tendons, ou scie oscillante et ciseau pour les baguettes osseuses", "v": "Vérifier le côté. Heure de gonflage du garrot." },
+      { "t": "Préparation du greffon sur table", "i": "table de préparation, fils de traction solides, calibreur, compresse humide", "v": "Ne jamais laisser tomber le greffon : le garder en lieu sûr, humide, identifié. Annoncer le diamètre calibré." },
+      { "t": "Arthroscopie, bilan des ménisques, nettoyage de l'échancrure", "i": "optique 30 degrés, crochet palpeur, shaver, pinces basket, sonde de radiofréquence", "v": "" },
+      { "t": "Tunnel tibial", "i": "viseur tibial, broche-guide, mèches canulées", "v": "Compter les broches. Mèche au diamètre du greffon." },
+      { "t": "Tunnel fémoral", "i": "viseur fémoral, broche à chas, mèche canulée", "v": "" },
+      { "t": "Passage du greffon et fixation fémorale puis tibiale", "i": "fils relais, vis d'interférence ou bouton cortical, tournevis, agrafe selon l'équipe", "v": "Vérifier diamètre et longueur des implants de fixation. Traçabilité." },
+      { "t": "Contrôle arthroscopique, lavage, fermeture", "i": "crochet palpeur, drain selon l'équipe, fils, pansement, attelle", "v": "Heure de dégonflage du garrot. Compte final." }
+    ]
+  },
+  {
+    "id": "osteotomie-tibiale-valgisation",
+    "titre": "Ostéotomie tibiale de valgisation",
+    "spe": "Orthopédie et traumatologie",
+    "mots": "OTV ostéotomie tibiale valgisation ouverture interne genu varum gonarthrose fémoro-tibiale médiale",
+    "indication": "Arthrose débutante du compartiment médial du genou sur jambe arquée (genu varum), chez un patient encore jeune et actif.",
+    "principe": "Section du tibia sous le genou, puis ouverture d'un coin du côté médial pour reporter les charges vers le compartiment sain ; la correction est maintenue par une plaque.",
+    "installation": [
+      "Décubitus dorsal sur table radiotransparente.",
+      "Garrot pneumatique à la racine de la cuisse.",
+      "Hanche, genou et cheville visibles à l'amplificateur pour contrôler l'axe du membre.",
+      "Amplificateur de brillance, scie oscillante, ciseaux à frapper, cales, plaque d'ostéotomie."
+    ],
+    "temps": [
+      { "t": "Incision médiale sous l'interligne et exposition du tibia", "i": "bistouri, rugine, écarteurs de Hohmann", "v": "Vérifier le côté. Heure de gonflage du garrot." },
+      { "t": "Mise en place des broches-guides du trait", "i": "moteur, broches, amplificateur de brillance", "v": "Radioprotection. Compter les broches." },
+      { "t": "Ostéotomie", "i": "scie oscillante, ciseaux à frapper de largeur croissante, marteau", "v": "Irriguer la lame de scie. Un écarteur protège les éléments postérieurs." },
+      { "t": "Ouverture progressive et mesure de la correction", "i": "écarteur d'ostéotomie, cales d'essai, barre d'alignement ou câble du bistouri pour contrôler l'axe", "v": "" },
+      { "t": "Fixation par plaque et comblement selon l'équipe", "i": "plaque d'ostéotomie, mèches, mesureur, vis verrouillées, substitut osseux ou greffon", "v": "Traçabilité de la plaque, des vis et du substitut." },
+      { "t": "Contrôle radioscopique de l'axe", "i": "amplificateur de brillance", "v": "" },
+      { "t": "Fermeture sur drain et pansement", "i": "drain de Redon, fils, agrafes", "v": "Heure de dégonflage du garrot. Compte final." }
+    ]
+  },
+  {
+    "id": "prothese-totale-epaule",
+    "titre": "Prothèse totale d'épaule (anatomique ou inversée)",
+    "spe": "Orthopédie et traumatologie",
+    "mots": "PTE prothèse épaule inversée anatomique omarthrose rupture massive coiffe fracture humérus proximal",
+    "indication": "Arthrose de l'épaule, rupture massive et irréparable de la coiffe avec arthrose, ou fracture complexe de l'humérus proximal du sujet âgé.",
+    "principe": "Remplacement de la tête humérale et de la glène ; dans la prothèse inversée, la sphère est fixée sur la glène et la cupule sur l'humérus.",
+    "installation": [
+      "Position demi-assise (transat), tête maintenue dans une têtière, rachis cervical en position neutre.",
+      "Épaule opérée débordant de la table, bras libre ou sur appui articulé.",
+      "Protéger les yeux, le nerf ulnaire controlatéral, les talons ; genoux légèrement fléchis.",
+      "Pas de garrot. Ancillaire, scie oscillante, ciment disponible selon l'implant."
+    ],
+    "temps": [
+      { "t": "Incision delto-pectorale", "i": "bistouri, bistouri électrique, écarteurs de Farabeuf, écarteur autostatique", "v": "Vérifier le côté. Vérifier que la tête n'a pas bougé après l'installation." },
+      { "t": "Section ou désinsertion du sous-scapulaire, capsulotomie, luxation de la tête", "i": "fils repères, bistouri électrique, écarteurs contre-coudés", "v": "Repérer les fils d'attente du tendon." },
+      { "t": "Coupe de la tête humérale", "i": "guide de coupe, scie oscillante, protecteur de coupe", "v": "Conserver la tête : elle peut servir de greffon." },
+      { "t": "Préparation de l'humérus", "i": "alésoirs, râpes de taille croissante, tige d'essai", "v": "" },
+      { "t": "Exposition et préparation de la glène", "i": "écarteurs à glène, broche-guide, fraise de glène, mèches", "v": "Compter les broches." },
+      { "t": "Pose de l'implant glénoïdien", "i": "embase et vis, sphère (prothèse inversée) ou glène en polyéthylène cimentée (prothèse anatomique)", "v": "Si ciment : prévenir l'anesthésie et noter l'heure. Vérifier les tailles." },
+      { "t": "Essais, pose de la tige et de l'implant huméral définitifs, réduction", "i": "implants d'essai, tige définitive, insert ou tête, impacteurs", "v": "Traçabilité de chaque composant." },
+      { "t": "Réinsertion du sous-scapulaire, fermeture, immobilisation", "i": "fils non résorbables, drain selon l'équipe, fils, écharpe coude au corps", "v": "Compte final. Contrôler les points d'appui à la désinstallation." }
+    ]
+  },
+  {
+    "id": "arthroscopie-epaule-coiffe",
+    "titre": "Arthroscopie d'épaule : réparation de la coiffe des rotateurs et acromioplastie",
+    "spe": "Orthopédie et traumatologie",
+    "mots": "coiffe des rotateurs arthroscopie épaule acromioplastie supra-épineux ancres ténotomie ténodèse biceps",
+    "indication": "Rupture symptomatique d'un tendon de la coiffe des rotateurs, conflit sous-acromial résistant au traitement médical.",
+    "principe": "Sous arthroscopie, nettoyage de l'espace sous-acromial, régularisation de l'acromion et réinsertion du tendon sur l'humérus à l'aide d'ancres munies de fils.",
+    "installation": [
+      "Position demi-assise avec têtière, ou décubitus latéral avec traction du bras selon l'équipe.",
+      "Tête et rachis cervical maintenus en position neutre, yeux protégés.",
+      "Protéger le nerf fibulaire et les appuis ; ne pas tirer excessivement sur le bras.",
+      "Colonne d'arthroscopie, arthropompe, shaver, radiofréquence, canules."
+    ],
+    "temps": [
+      { "t": "Voie postérieure et exploration gléno-humérale", "i": "bistouri lame 11, chemise et mandrin mousse, optique 30 degrés, crochet palpeur", "v": "Vérifier le côté. Régler la pompe selon la demande du chirurgien." },
+      { "t": "Geste sur le long biceps selon le cas", "i": "ciseaux d'arthroscopie, sonde de radiofréquence, ancre de ténodèse", "v": "" },
+      { "t": "Bursectomie sous-acromiale", "i": "canules, shaver, sonde de radiofréquence", "v": "Le saignement gêne la vision : coordination avec l'anesthésie pour la pression artérielle." },
+      { "t": "Acromioplastie", "i": "fraise motorisée", "v": "" },
+      { "t": "Avivement du trochiter et pose des ancres", "i": "fraise, pointe carrée ou taraud, ancres", "v": "Vérifier type et diamètre des ancres avant ouverture. Traçabilité." },
+      { "t": "Passage des fils dans le tendon et nœuds", "i": "pince passe-fil, pince à fil, pousse-nœud, coupe-fil", "v": "Éviter l'emmêlement des fils : les présenter un par un." },
+      { "t": "Lavage, fermeture des orifices, immobilisation", "i": "fil cutané, pansements absorbants, écharpe ou coussin d'abduction", "v": "Compte final. Champs souvent trempés : vérifier que la peau du patient est sèche." }
+    ]
+  },
+  {
+    "id": "butee-coracoidienne",
+    "titre": "Butée coracoïdienne (stabilisation antérieure de l'épaule)",
+    "spe": "Orthopédie et traumatologie",
+    "mots": "Latarjet butée coracoïdienne luxation récidivante épaule instabilité antérieure",
+    "indication": "Luxations ou subluxations antérieures récidivantes de l'épaule.",
+    "principe": "Prélèvement de l'apophyse coracoïde avec le tendon qui s'y attache, puis vissage de ce bloc osseux sur le bord antérieur de la glène pour empêcher la tête de sortir.",
+    "installation": [
+      "Position demi-assise, coussin sous l'omoplate, tête maintenue dans la têtière.",
+      "Bras libre dans le champ pour être mobilisé.",
+      "Protection des yeux, des points d'appui et du rachis cervical.",
+      "Pas de garrot. Moteur, scie ou ostéotome, vis malléolaires ou canulées."
+    ],
+    "temps": [
+      { "t": "Incision delto-pectorale courte", "i": "bistouri, écarteurs de Farabeuf, écarteur autostatique", "v": "Vérifier le côté." },
+      { "t": "Exposition et section de la coracoïde", "i": "bistouri électrique, scie oscillante ou ciseau courbe, davier", "v": "" },
+      { "t": "Préparation de la butée", "i": "pince gouge, scie, mèche", "v": "Butée gardée en sécurité dans une compresse humide jusqu'à la fixation." },
+      { "t": "Passage à travers le sous-scapulaire et capsulotomie", "i": "ciseaux, écarteurs, écarteur à glène", "v": "" },
+      { "t": "Avivement du bord antérieur de la glène", "i": "curette, ciseau à frapper, fraise", "v": "" },
+      { "t": "Vissage de la butée", "i": "mèche, mesureur, vis, rondelles selon l'équipe, tournevis", "v": "Annoncer la longueur des vis. Traçabilité." },
+      { "t": "Fermeture et immobilisation coude au corps", "i": "fils résorbables, drain selon l'équipe, fil cutané, écharpe", "v": "Compte final." }
+    ]
+  },
+  {
+    "id": "plaque-humerus-proximal",
+    "titre": "Ostéosynthèse de l'humérus proximal par plaque",
+    "spe": "Orthopédie et traumatologie",
+    "mots": "fracture humérus proximal col chirurgical tête humérale plaque verrouillée épaule",
+    "indication": "Fracture déplacée de l'extrémité supérieure de l'humérus chez un patient à l'os de qualité suffisante.",
+    "principe": "Réduction des fragments (tête, tubérosités) et fixation par une plaque anatomique à vis verrouillées, les tubérosités étant amarrées par des fils.",
+    "installation": [
+      "Position demi-assise, épaule débordant de la table, tête maintenue.",
+      "Amplificateur de brillance placé de façon à obtenir face et profil sans déplacer le patient : le tester avant le champage.",
+      "Protection des yeux, des appuis et du rachis cervical.",
+      "Pas de garrot."
+    ],
+    "temps": [
+      { "t": "Incision delto-pectorale ou trans-deltoïdienne", "i": "bistouri, bistouri électrique, écarteurs", "v": "Vérifier le côté." },
+      { "t": "Repérage des tubérosités par des fils", "i": "fils non résorbables solides, aiguilles, pinces repères", "v": "" },
+      { "t": "Réduction de la tête et fixation provisoire", "i": "spatule, rugine, broches de Kirschner, moteur", "v": "Compter les broches. Radioprotection." },
+      { "t": "Positionnement de la plaque", "i": "plaque anatomique, broches de positionnement, canons", "v": "Vérifier côté et longueur de la plaque." },
+      { "t": "Vissage diaphysaire puis céphalique", "i": "mèches, mesureur, vis corticales et verrouillées, tournevis dynamométrique", "v": "Longueur des vis céphaliques contrôlée à l'amplificateur : elles ne doivent pas dépasser dans l'articulation." },
+      { "t": "Amarrage des tubérosités à la plaque", "i": "fils non résorbables", "v": "" },
+      { "t": "Contrôle final, fermeture, immobilisation", "i": "drain selon l'équipe, fils, écharpe", "v": "Compte final. Traçabilité." }
+    ]
+  },
+  {
+    "id": "enclouage-humerus",
+    "titre": "Enclouage centromédullaire de l'humérus",
+    "spe": "Orthopédie et traumatologie",
+    "mots": "clou huméral ECM humérus fracture diaphyse humérale verrouillé antérograde",
+    "indication": "Fracture de la diaphyse humérale ou certaines fractures du col chirurgical.",
+    "principe": "Stabilisation par un clou introduit le plus souvent par le sommet de l'humérus, verrouillé par des vis.",
+    "installation": [
+      "Position demi-assise, épaule dégagée en arrière pour permettre l'extension du bras.",
+      "Amplificateur de brillance testé avant le champage.",
+      "Tête maintenue, yeux et appuis protégés.",
+      "Pas de garrot."
+    ],
+    "temps": [
+      { "t": "Incision antéro-latérale de l'acromion et ouverture de la coiffe dans le sens des fibres", "i": "bistouri, écarteurs, fils repères", "v": "Vérifier le côté. État neurologique du nerf radial noté dans le dossier avant l'intervention." },
+      { "t": "Point d'entrée", "i": "broche-guide, alésoir d'entrée ou pointe carrée", "v": "Radioprotection." },
+      { "t": "Réduction et passage du guide, alésage selon le clou", "i": "guide, alésoirs souples selon l'équipe", "v": "" },
+      { "t": "Introduction du clou", "i": "clou monté sur viseur, marteau", "v": "Vérifier diamètre, longueur et côté." },
+      { "t": "Verrouillage proximal sur viseur et distal", "i": "canons, mèches, mesureur, vis de verrouillage", "v": "Verrouillage distal à main levée : courte incision et dissection douce pour protéger les nerfs." },
+      { "t": "Fermeture de la coiffe et des plans superficiels", "i": "fils non résorbables, fils résorbables, fil cutané", "v": "Compte final. Traçabilité. Enregistrer la dose." }
+    ]
+  },
+  {
+    "id": "osteosynthese-clavicule",
+    "titre": "Ostéosynthèse de la clavicule par plaque",
+    "spe": "Orthopédie et traumatologie",
+    "mots": "fracture clavicule plaque vissée tiers moyen pseudarthrose",
+    "indication": "Fracture très déplacée ou raccourcie de la clavicule, menace cutanée, ou absence de consolidation.",
+    "principe": "Réduction à ciel ouvert puis fixation par une plaque anatomique vissée sur la face supérieure ou antérieure de la clavicule.",
+    "installation": [
+      "Position demi-assise, coussin entre les omoplates, tête tournée du côté opposé.",
+      "Bras le long du corps, dans le champ selon l'équipe.",
+      "Sonde d'intubation fixée du côté opposé, yeux protégés.",
+      "Amplificateur disponible. Pas de garrot."
+    ],
+    "temps": [
+      { "t": "Incision en regard de la clavicule", "i": "bistouri, bistouri électrique, écarteurs de Farabeuf", "v": "Vérifier le côté." },
+      { "t": "Exposition du foyer en préservant les nerfs sus-claviculaires", "i": "ciseaux fins, rugine, petits écarteurs de Hohmann", "v": "" },
+      { "t": "Réduction", "i": "daviers à pointes, curette", "v": "" },
+      { "t": "Mise en place de la plaque", "i": "plaque anatomique, fer à cintrer selon le cas, daviers", "v": "Vérifier côté et taille." },
+      { "t": "Vissage", "i": "mèche avec butée ou canon protecteur, mesureur, vis, tournevis", "v": "Forage prudent : les vaisseaux sous-claviers et le dôme pleural sont juste dessous. Écarteur protecteur sous la clavicule." },
+      { "t": "Contrôle, fermeture en deux plans, écharpe", "i": "fils résorbables, surjet intradermique, écharpe", "v": "Compte final. Traçabilité." }
+    ]
+  },
+  {
+    "id": "osteosynthese-olecrane",
+    "titre": "Ostéosynthèse de l'olécrâne",
+    "spe": "Orthopédie et traumatologie",
+    "mots": "fracture olécrâne olécrane haubanage broches cerclage plaque coude",
+    "indication": "Fracture déplacée de l'olécrâne.",
+    "principe": "Réduction puis fixation par haubanage (deux broches et un fil métallique en huit) pour les fractures simples, ou par plaque pour les fractures comminutives.",
+    "installation": [
+      "Décubitus latéral, bras sur un appui, avant-bras pendant ; ou décubitus dorsal bras sur le thorax, selon l'équipe.",
+      "Garrot pneumatique à la racine du bras.",
+      "Billot axillaire en décubitus latéral, protection des appuis.",
+      "Amplificateur disponible, moteur, broches, fil d'acier."
+    ],
+    "temps": [
+      { "t": "Incision postérieure contournant la pointe du coude", "i": "bistouri, écarteurs, pinces à disséquer", "v": "Vérifier le côté. Heure de gonflage du garrot." },
+      { "t": "Nettoyage du foyer et réduction", "i": "curette, sérum, daviers à pointes", "v": "" },
+      { "t": "Mise en place de deux broches parallèles", "i": "moteur, broches de Kirschner", "v": "Compter les broches." },
+      { "t": "Tunnel transosseux distal et passage du fil en huit", "i": "mèche fine, fil d'acier, passe-fil", "v": "" },
+      { "t": "Serrage du hauban, recourbement et enfouissement des broches", "i": "pince à torsader, pince coupante, pince à recourber, chasse-broche", "v": "Récupérer les chutes de fil et de broches." },
+      { "t": "Contrôle de la mobilité et radioscopie, fermeture", "i": "amplificateur, fils, pansement, attelle selon l'équipe", "v": "Heure de dégonflage du garrot. Compte final. Traçabilité." }
+    ]
+  },
+  {
+    "id": "embrochage-supracondylien-enfant",
+    "titre": "Réduction et embrochage d'une fracture supracondylienne du coude de l'enfant",
+    "spe": "Orthopédie et traumatologie",
+    "mots": "fracture supracondylienne enfant coude palette humérale embrochage percutané broches pédiatrie",
+    "indication": "Fracture supracondylienne déplacée de l'humérus chez l'enfant.",
+    "principe": "Réduction par manœuvres externes sous amplificateur, puis maintien par des broches introduites à travers la peau, selon un montage choisi par l'équipe.",
+    "installation": [
+      "Décubitus dorsal, bras sur table à bras radiotransparente ou directement sur l'amplificateur protégé, selon l'équipe.",
+      "Enfant : prévention de l'hypothermie, matériel adapté à la taille.",
+      "Protection plombée de l'enfant en dehors de la zone opérée.",
+      "Amplificateur de brillance, moteur, broches de petit diamètre."
+    ],
+    "temps": [
+      { "t": "Réduction par manœuvres externes sous amplificateur", "i": "amplificateur de brillance", "v": "Vérifier le côté. Pouls radial et état neurologique notés avant l'intervention. Radioprotection de l'enfant et de l'équipe." },
+      { "t": "Champage du membre maintenu en position de réduction", "i": "champs, jersey stérile", "v": "Ne pas perdre la réduction pendant le badigeon." },
+      { "t": "Embrochage percutané", "i": "moteur, broches de Kirschner", "v": "Compter les broches. Si broche médiale : courte incision pour protéger le nerf ulnaire, selon l'équipe." },
+      { "t": "Contrôle radioscopique face et profil, test de stabilité", "i": "amplificateur", "v": "" },
+      { "t": "Recourbement et section des broches", "i": "pince à recourber, pince coupante", "v": "Broches laissées hors de la peau ou enfouies selon l'équipe : le noter." },
+      { "t": "Pansement et immobilisation plâtrée", "i": "compresses, jersey, coton, plâtre ou résine", "v": "Contrôle du pouls et de la coloration de la main en fin d'intervention. Traçabilité des broches." }
+    ]
+  },
+  {
+    "id": "embrochage-elastique-enfant",
+    "titre": "Embrochage centromédullaire élastique stable de l'enfant",
+    "spe": "Orthopédie et traumatologie",
+    "mots": "ECMES embrochage élastique stable enfant fracture avant-bras fémur clous élastiques titane pédiatrie",
+    "indication": "Fracture diaphysaire déplacée ou instable de l'enfant (fémur, deux os de l'avant-bras, tibia).",
+    "principe": "Deux broches élastiques précintrées sont montées dans le canal médullaire à distance des cartilages de croissance et stabilisent l'os par leurs appuis opposés.",
+    "installation": [
+      "Décubitus dorsal ; table orthopédique pédiatrique pour le fémur ou table à bras pour l'avant-bras, selon l'équipe.",
+      "Prévention de l'hypothermie, points d'appui protégés.",
+      "Protection plombée de l'enfant hors zone opérée.",
+      "Amplificateur de brillance, broches élastiques de plusieurs diamètres, poignée, pointe carrée."
+    ],
+    "temps": [
+      { "t": "Repérage radioscopique des cartilages de croissance et des points d'entrée", "i": "amplificateur de brillance", "v": "Vérifier le côté et l'os concerné. Radioprotection." },
+      { "t": "Courte incision et trépanation de la corticale", "i": "bistouri, pince de Halstead, pointe carrée", "v": "" },
+      { "t": "Cintrage et introduction de la première broche", "i": "broche élastique, poignée en T, marteau", "v": "Vérifier le diamètre choisi. Les deux broches ont le même diamètre." },
+      { "t": "Introduction de la seconde broche et franchissement du foyer", "i": "seconde broche, poignée, amplificateur", "v": "Réduction par manœuvres externes : limiter le temps de scopie." },
+      { "t": "Impaction finale, recoupe des broches", "i": "impacteur, pince coupante", "v": "Récupérer les chutes de broches." },
+      { "t": "Fermeture et pansement", "i": "fil résorbable, pansement, immobilisation selon l'équipe", "v": "Traçabilité des broches. Leur ablation sera programmée." }
+    ]
+  },
+  {
+    "id": "osteosynthese-avant-bras",
+    "titre": "Ostéosynthèse des deux os de l'avant-bras par plaques",
+    "spe": "Orthopédie et traumatologie",
+    "mots": "fracture deux os avant-bras radius ulna cubitus diaphyse plaque vissée Monteggia Galeazzi",
+    "indication": "Fracture diaphysaire déplacée du radius et de l'ulna chez l'adulte.",
+    "principe": "Abord séparé de chaque os, réduction anatomique et fixation de chacun par une plaque vissée pour restaurer la prono-supination.",
+    "installation": [
+      "Décubitus dorsal, bras sur table à bras.",
+      "Garrot pneumatique à la racine du bras.",
+      "Épaule sans abduction excessive, protection du nerf ulnaire controlatéral.",
+      "Amplificateur disponible, boîte petits fragments."
+    ],
+    "temps": [
+      { "t": "Abord du premier os (souvent l'ulna, par voie postéro-médiale)", "i": "bistouri, écarteurs, rugine, petits écarteurs de Hohmann", "v": "Vérifier le côté. Heure de gonflage du garrot." },
+      { "t": "Réduction et pose de la plaque", "i": "daviers, plaque, mèches, mesureur, vis", "v": "" },
+      { "t": "Abord antérieur du radius", "i": "bistouri, ciseaux à disséquer, écarteurs, lacs selon le cas", "v": "" },
+      { "t": "Réduction et pose de la plaque radiale", "i": "daviers, plaque, fer à cintrer, mèches, mesureur, vis", "v": "Annoncer les longueurs de vis." },
+      { "t": "Contrôle radioscopique et test de la prono-supination", "i": "amplificateur", "v": "Radioprotection." },
+      { "t": "Fermeture cutanée sans fermer les aponévroses, pansement, attelle selon l'équipe", "i": "drains selon l'équipe, fils, attelle", "v": "Heure de dégonflage du garrot. Compte final sur deux sites. Traçabilité. Risque de syndrome des loges à transmettre." }
+    ]
+  },
+  {
+    "id": "plaque-radius-distal",
+    "titre": "Ostéosynthèse du radius distal par plaque antérieure",
+    "spe": "Orthopédie et traumatologie",
+    "mots": "fracture poignet radius distal Pouteau-Colles plaque antérieure palmaire verrouillée",
+    "indication": "Fracture déplacée ou instable de l'extrémité inférieure du radius.",
+    "principe": "Abord antérieur du poignet, réduction puis fixation par une plaque anatomique à vis verrouillées posée sur la face palmaire du radius.",
+    "installation": [
+      "Décubitus dorsal, bras sur table à bras, main en supination.",
+      "Garrot pneumatique à la racine du bras.",
+      "Souvent sous anesthésie locorégionale : patient éveillé, veiller au calme et au confort.",
+      "Amplificateur de brillance (mini-amplificateur selon l'équipe), moteur, boîte de plaques de radius."
+    ],
+    "temps": [
+      { "t": "Incision antérieure en regard du fléchisseur radial du carpe", "i": "bistouri, écarteurs de Farabeuf, ciseaux à disséquer", "v": "Vérifier le côté. Heure de gonflage du garrot." },
+      { "t": "Désinsertion du carré pronateur et exposition du foyer", "i": "rugine, bistouri, petits écarteurs de Hohmann", "v": "" },
+      { "t": "Réduction et brochage provisoire", "i": "spatule, broches de Kirschner, moteur", "v": "Compter les broches." },
+      { "t": "Positionnement de la plaque et première vis dans le trou ovale", "i": "plaque anatomique, mèche, mesureur, vis corticale", "v": "Vérifier côté et largeur de la plaque avant ouverture." },
+      { "t": "Vis épiphysaires verrouillées puis vis diaphysaires", "i": "canons verrouillés, mèche, mesureur, vis verrouillées, tournevis", "v": "Contrôle radioscopique : les vis ne doivent pas dépasser en arrière ni dans l'articulation. Radioprotection." },
+      { "t": "Ablation des broches, fermeture, pansement, attelle selon l'équipe", "i": "fils, pansement, attelle", "v": "Heure de dégonflage du garrot. Compte final. Traçabilité." }
+    ]
+  },
+  {
+    "id": "embrochage-radius-distal",
+    "titre": "Embrochage du radius distal",
+    "spe": "Orthopédie et traumatologie",
+    "mots": "brochage poignet radius distal Kapandji embrochage intra-focal Pouteau-Colles broches",
+    "indication": "Fracture du radius distal à déplacement postérieur, extra-articulaire, sur os de bonne qualité.",
+    "principe": "Réduction par manœuvres externes puis maintien par des broches, introduites dans le foyer de fracture ou à travers la styloïde radiale.",
+    "installation": [
+      "Décubitus dorsal, bras sur table à bras.",
+      "Garrot à la racine du bras selon l'équipe.",
+      "Protection du membre controlatéral et des appuis.",
+      "Amplificateur de brillance, moteur, broches."
+    ],
+    "temps": [
+      { "t": "Réduction par manœuvres externes sous amplificateur", "i": "amplificateur de brillance", "v": "Vérifier le côté. Radioprotection." },
+      { "t": "Courtes incisions et dissection jusqu'à l'os", "i": "bistouri lame 15, pince de Halstead", "v": "Dissection douce pour protéger tendons et branche sensitive du nerf radial." },
+      { "t": "Mise en place des broches", "i": "moteur, broches de Kirschner", "v": "Compter les broches." },
+      { "t": "Contrôle radioscopique face et profil", "i": "amplificateur", "v": "" },
+      { "t": "Recourbement et section des broches", "i": "pince à recourber, pince coupante", "v": "Récupérer les chutes. Broches enfouies ou non selon l'équipe." },
+      { "t": "Fermeture, pansement, immobilisation", "i": "fil cutané, compresses, attelle ou manchette", "v": "Heure de dégonflage du garrot s'il a été gonflé. Traçabilité." }
+    ]
+  },
+  {
+    "id": "vissage-scaphoide",
+    "titre": "Vissage du scaphoïde",
+    "spe": "Orthopédie et traumatologie",
+    "mots": "fracture scaphoïde carpien vissage percutané vis canulée compression pseudarthrose poignet",
+    "indication": "Fracture du scaphoïde carpien déplacée ou instable, ou choix d'une fixation pour éviter une longue immobilisation.",
+    "principe": "Fixation en compression par une vis canulée sans tête, enfouie dans l'os, posée sur une broche-guide sous contrôle radioscopique.",
+    "installation": [
+      "Décubitus dorsal, bras sur table à bras, poignet en extension sur un petit billot.",
+      "Garrot pneumatique à la racine du bras.",
+      "Protection des appuis.",
+      "Amplificateur de brillance (mini-amplificateur selon l'équipe), ancillaire de vis canulées de petit diamètre."
+    ],
+    "temps": [
+      { "t": "Repérage radioscopique et courte incision palmaire ou dorsale", "i": "amplificateur, bistouri lame 15, petits écarteurs", "v": "Vérifier le côté. Heure de gonflage du garrot. Radioprotection." },
+      { "t": "Mise en place de la broche-guide dans l'axe du scaphoïde", "i": "moteur, broche-guide fine, canon", "v": "Broche fine et fragile : prévoir plusieurs broches, les compter." },
+      { "t": "Mesure de la longueur", "i": "mesureur", "v": "Annoncer la longueur retenue." },
+      { "t": "Forage sur broche", "i": "mèche canulée", "v": "Vérifier que la broche ne se tord pas et ne ressort pas avec la mèche." },
+      { "t": "Mise en place de la vis", "i": "vis canulée à compression, tournevis canulé", "v": "Traçabilité de la vis." },
+      { "t": "Ablation de la broche, contrôle radioscopique, fermeture", "i": "fil cutané, pansement, attelle selon l'équipe", "v": "Vérifier l'intégrité de la broche retirée. Heure de dégonflage du garrot." }
+    ]
+  },
+  {
+    "id": "canal-carpien",
+    "titre": "Libération du nerf médian au canal carpien",
+    "spe": "Orthopédie et traumatologie",
+    "mots": "canal carpien nerf médian neurolyse rétinaculum fléchisseurs ligament annulaire endoscopique main",
+    "indication": "Syndrome du canal carpien confirmé, résistant au traitement médical ou avec signes de gravité.",
+    "principe": "Section du ligament qui ferme le canal carpien en avant pour décomprimer le nerf médian, à ciel ouvert ou sous endoscopie selon l'équipe.",
+    "installation": [
+      "Décubitus dorsal, bras sur table à bras, main en supination.",
+      "Garrot pneumatique au bras ou à l'avant-bras selon l'équipe.",
+      "Anesthésie locorégionale ou locale : patient éveillé, limiter le bruit et expliquer les gestes.",
+      "Boîte de chirurgie de la main ; colonne et ancillaire d'endoscopie si technique endoscopique."
+    ],
+    "temps": [
+      { "t": "Courte incision palmaire dans l'axe du quatrième doigt (ou incision au pli du poignet en endoscopie)", "i": "bistouri lame 15, crochets de Gillies ou petits écarteurs", "v": "Vérifier le côté. Heure de gonflage du garrot." },
+      { "t": "Dissection jusqu'au ligament", "i": "ciseaux fins, pince à disséquer fine, écarteurs", "v": "" },
+      { "t": "Section du ligament sur toute sa longueur", "i": "bistouri, ciseaux, sonde cannelée ; ou optique, canule et lame rétrograde en endoscopie", "v": "" },
+      { "t": "Contrôle du nerf médian et de la section complète", "i": "écarteurs, crochet palpeur", "v": "" },
+      { "t": "Hémostase, fermeture cutanée, pansement", "i": "pince bipolaire, fil cutané fin, pansement de main doigts libres", "v": "Heure de dégonflage du garrot. Compte des compresses et des lames." }
+    ]
+  },
+  {
+    "id": "doigt-a-ressaut",
+    "titre": "Libération d'un doigt à ressaut",
+    "spe": "Orthopédie et traumatologie",
+    "mots": "doigt à ressaut ressort poulie A1 ténosynovite sténosante fléchisseur main",
+    "indication": "Blocage ou ressaut douloureux d'un doigt, persistant malgré le traitement médical.",
+    "principe": "Ouverture de la première poulie du canal digital à la base du doigt pour que les tendons fléchisseurs coulissent à nouveau librement.",
+    "installation": [
+      "Décubitus dorsal, bras sur table à bras, main en supination maintenue à plat.",
+      "Garrot au bras ou à l'avant-bras selon l'équipe.",
+      "Anesthésie locale ou locorégionale : patient éveillé.",
+      "Boîte de chirurgie de la main."
+    ],
+    "temps": [
+      { "t": "Courte incision palmaire à la base du doigt", "i": "bistouri lame 15, petits écarteurs", "v": "Vérifier le côté et le doigt concerné. Heure de gonflage du garrot." },
+      { "t": "Dissection en écartant les pédicules vasculo-nerveux", "i": "ciseaux fins, pince fine, écarteurs", "v": "" },
+      { "t": "Section longitudinale de la poulie", "i": "bistouri lame 15 ou ciseaux fins", "v": "" },
+      { "t": "Contrôle du coulissement des tendons", "i": "crochet mousse", "v": "Le chirurgien peut demander au patient éveillé de plier le doigt." },
+      { "t": "Fermeture et pansement", "i": "fil cutané fin, pansement léger doigts libres", "v": "Heure de dégonflage du garrot. Compte final." }
+    ]
+  },
+  {
+    "id": "aponevrectomie-dupuytren",
+    "titre": "Aponévrectomie pour maladie de Dupuytren",
+    "spe": "Orthopédie et traumatologie",
+    "mots": "Dupuytren aponévrectomie fasciectomie rétraction aponévrose palmaire brides main",
+    "indication": "Rétraction des doigts en flexion par des brides de l'aponévrose palmaire, gênant l'usage de la main.",
+    "principe": "Excision des brides et nodules de l'aponévrose palmaire pour redonner l'extension des doigts, en disséquant et en préservant les nerfs et les artères digitaux.",
+    "installation": [
+      "Décubitus dorsal, bras sur table à bras, main en supination fixée sur une main de plomb ou un support.",
+      "Garrot pneumatique à la racine du bras.",
+      "Loupes grossissantes pour le chirurgien, bon éclairage.",
+      "Boîte de chirurgie de la main, pince bipolaire fine."
+    ],
+    "temps": [
+      { "t": "Tracé puis incisions en zigzag ou longitudinales avec plasties", "i": "crayon dermographique, bistouri lame 15", "v": "Vérifier le côté et les rayons concernés. Heure de gonflage du garrot." },
+      { "t": "Levée des lambeaux cutanés", "i": "crochets de Gillies, ciseaux fins, fils de traction", "v": "Lambeaux fragiles : ne pas les pincer." },
+      { "t": "Repérage des pédicules vasculo-nerveux", "i": "ciseaux à disséquer fins, pince fine, lacs fins selon l'équipe", "v": "" },
+      { "t": "Excision des brides", "i": "bistouri lame 15, ciseaux, pince bipolaire", "v": "Pièce adressée en anatomopathologie selon le protocole." },
+      { "t": "Lâcher du garrot et hémostase", "i": "pince bipolaire, compresses humides", "v": "Noter l'heure de dégonflage. Vérifier la recoloration des doigts." },
+      { "t": "Fermeture, parfois partielle, et pansement", "i": "fil cutané fin, drain fin selon l'équipe, pansement gras, attelle en extension selon l'équipe", "v": "Compte final. Zone parfois laissée ouverte volontairement : le noter." }
+    ]
+  },
+  {
+    "id": "trapezectomie",
+    "titre": "Trapézectomie pour rhizarthrose",
+    "spe": "Orthopédie et traumatologie",
+    "mots": "rhizarthrose trapézectomie arthrose base du pouce trapézo-métacarpienne ligamentoplastie interposition",
+    "indication": "Arthrose douloureuse de la base du pouce résistant au traitement médical. Une prothèse trapézo-métacarpienne est une alternative selon l'équipe.",
+    "principe": "Ablation de l'os trapèze, souvent complétée par une stabilisation du premier métacarpien ou une interposition à l'aide d'un tendon voisin, selon l'équipe.",
+    "installation": [
+      "Décubitus dorsal, bras sur table à bras.",
+      "Garrot pneumatique à la racine du bras.",
+      "Anesthésie locorégionale le plus souvent : patient éveillé.",
+      "Boîte de chirurgie de la main, petits ostéotomes, mini-amplificateur selon l'équipe."
+    ],
+    "temps": [
+      { "t": "Incision à la base du pouce", "i": "bistouri lame 15, petits écarteurs, crochets", "v": "Vérifier le côté. Heure de gonflage du garrot." },
+      { "t": "Dissection en protégeant l'artère radiale et les rameaux sensitifs du nerf radial", "i": "ciseaux fins, pince fine, lacs fins", "v": "" },
+      { "t": "Capsulotomie et ablation du trapèze, en un bloc ou par fragments", "i": "bistouri, petit ostéotome, pince gouge fine, rugine fine, tire-fond selon l'équipe", "v": "" },
+      { "t": "Geste de stabilisation ou d'interposition selon l'équipe", "i": "bistouri, passe-tendon, mèche fine, fils non résorbables", "v": "Si implant : vérifier taille et traçabilité." },
+      { "t": "Fermeture capsulaire et cutanée", "i": "fils résorbables fins, fil cutané", "v": "" },
+      { "t": "Pansement et attelle du pouce", "i": "pansement, attelle ou résine", "v": "Heure de dégonflage du garrot. Compte final." }
+    ]
+  },
+  {
+    "id": "neurolyse-nerf-ulnaire-coude",
+    "titre": "Libération du nerf ulnaire au coude",
+    "spe": "Orthopédie et traumatologie",
+    "mots": "nerf ulnaire cubital coude neurolyse transposition gouttière épitrochléo-olécrânienne syndrome canalaire",
+    "indication": "Compression du nerf ulnaire au coude avec fourmillements des deux derniers doigts ou perte de force.",
+    "principe": "Ouverture du tunnel où passe le nerf en arrière de l'épicondyle médial ; le nerf est parfois déplacé en avant selon l'équipe.",
+    "installation": [
+      "Décubitus dorsal, bras en abduction et rotation externe sur table à bras, coude fléchi sur un coussin.",
+      "Garrot pneumatique placé haut à la racine du bras.",
+      "Ne pas forcer la rotation externe de l'épaule.",
+      "Boîte de chirurgie de la main ou des nerfs, pince bipolaire."
+    ],
+    "temps": [
+      { "t": "Incision médiale en arrière de l'épicondyle", "i": "bistouri, écarteurs de Farabeuf", "v": "Vérifier le côté. Heure de gonflage du garrot." },
+      { "t": "Repérage du nerf au-dessus du coude et mise sur lacs", "i": "ciseaux à disséquer, pince fine, lacs en silicone", "v": "Pas de traction sur le lacs." },
+      { "t": "Ouverture du tunnel et libération vers le bas", "i": "ciseaux fins, bistouri, écarteurs", "v": "" },
+      { "t": "Test de stabilité du nerf en flexion ; transposition antérieure selon l'équipe", "i": "ciseaux, fils résorbables", "v": "" },
+      { "t": "Hémostase, fermeture, pansement", "i": "pince bipolaire, fils résorbables, fil cutané", "v": "Heure de dégonflage du garrot. Compte final, lacs compris." }
+    ]
+  },
+  {
+    "id": "reparation-tendons-flechisseurs",
+    "titre": "Exploration d'une plaie de la main et suture des tendons fléchisseurs",
+    "spe": "Orthopédie et traumatologie",
+    "mots": "plaie main tendon fléchisseur suture tendineuse nerf collatéral urgence main microchirurgie",
+    "indication": "Plaie de la main ou d'un doigt avec suspicion de lésion d'un tendon, d'un nerf ou d'une artère.",
+    "principe": "Agrandissement de la plaie, bilan complet des lésions, puis réparation des tendons par suture solide et, si besoin, des nerfs et artères sous grossissement optique.",
+    "installation": [
+      "Décubitus dorsal, bras sur table à bras, main fixée sur une main de plomb.",
+      "Garrot pneumatique à la racine du bras.",
+      "Loupes ou microscope opératoire selon les lésions.",
+      "Boîte de chirurgie de la main, instruments de microchirurgie disponibles."
+    ],
+    "temps": [
+      { "t": "Lavage, parage et agrandissement de la plaie", "i": "sérum, bistouri lame 15, ciseaux fins, crochets", "v": "Vérifier le côté et le doigt. Heure de gonflage du garrot. Statut antitétanique vérifié." },
+      { "t": "Bilan des lésions", "i": "pince fine, crochets, écarteurs", "v": "" },
+      { "t": "Récupération des extrémités tendineuses", "i": "pince fine, aiguille ou broche de blocage du tendon, tubulure ou passe-tendon selon le cas", "v": "Ne pas écraser le tendon avec les pinces." },
+      { "t": "Suture tendineuse : point axial et surjet périphérique", "i": "fil non résorbable pour le point axial, fil fin pour le surjet, porte-aiguille fin", "v": "Annoncer les fils demandés, les calibres varient selon l'équipe." },
+      { "t": "Réparation nerveuse ou artérielle sous grossissement si nécessaire", "i": "microscope ou loupes, instruments de microchirurgie, fils très fins, sérum hépariné selon le protocole", "v": "Aiguilles très fines : comptage attentif. Housse de microscope stérile." },
+      { "t": "Fermeture cutanée, pansement et attelle de protection", "i": "fil cutané fin, pansement gras, attelle dorsale selon le protocole", "v": "Heure de dégonflage du garrot. Position de l'attelle prescrite par le chirurgien. Compte final." }
+    ]
+  },
+  {
+    "id": "hallux-valgus",
+    "titre": "Cure d'hallux valgus",
+    "spe": "Orthopédie et traumatologie",
+    "mots": "hallux valgus oignon ostéotomie scarf chevron premier métatarsien percutané avant-pied",
+    "indication": "Déviation douloureuse du gros orteil gênant le chaussage, après échec des mesures simples.",
+    "principe": "Réaxation du premier rayon par ostéotomie du premier métatarsien, souvent associée à une ostéotomie de la première phalange et à une libération des parties molles ; technique à ciel ouvert ou percutanée selon l'équipe.",
+    "installation": [
+      "Décubitus dorsal, pieds en bout de table.",
+      "Garrot à la cheville, à la jambe ou à la cuisse selon l'équipe.",
+      "Protection du talon controlatéral.",
+      "Moteur avec scie fine ou fraises, vis ou agrafes de petit diamètre, mini-amplificateur selon la technique."
+    ],
+    "temps": [
+      { "t": "Incision médiale et capsulotomie", "i": "bistouri lame 15, petits écarteurs, crochets", "v": "Vérifier le côté. Heure de gonflage du garrot." },
+      { "t": "Libération latérale", "i": "bistouri, ciseaux fins", "v": "" },
+      { "t": "Résection de l'exostose", "i": "scie oscillante fine, pince gouge, râpe", "v": "Irriguer la lame." },
+      { "t": "Ostéotomie du premier métatarsien, translation et fixation", "i": "scie fine, daviers, broches-guides, mèche canulée, vis à compression", "v": "Compter les broches. Traçabilité des vis." },
+      { "t": "Ostéotomie de la première phalange selon le cas", "i": "scie fine, vis ou agrafe", "v": "" },
+      { "t": "Contrôle, retension capsulaire et fermeture", "i": "amplificateur selon l'équipe, fils résorbables, fil cutané", "v": "Radioprotection si scopie." },
+      { "t": "Pansement de maintien de la correction", "i": "compresses, bandes", "v": "Pansement fait par ou avec le chirurgien : il maintient la correction. Heure de dégonflage du garrot. Compte final." }
+    ]
+  },
+  {
+    "id": "orteil-en-griffe",
+    "titre": "Correction d'un orteil en griffe",
+    "spe": "Orthopédie et traumatologie",
+    "mots": "orteil en griffe en marteau arthroplastie arthrodèse interphalangienne proximale broche avant-pied",
+    "indication": "Déformation fixée d'un orteil avec cor douloureux et conflit avec la chaussure.",
+    "principe": "Résection ou fusion de l'articulation interphalangienne proximale pour redresser l'orteil, maintenue par une broche temporaire ou un implant selon l'équipe.",
+    "installation": [
+      "Décubitus dorsal, pieds en bout de table.",
+      "Garrot à la cheville ou à la jambe selon l'équipe.",
+      "Protection du talon controlatéral.",
+      "Petit moteur, broches, pince gouge fine."
+    ],
+    "temps": [
+      { "t": "Incision dorsale en regard de l'articulation", "i": "bistouri lame 15, petits écarteurs", "v": "Vérifier le côté et l'orteil concerné. Heure de gonflage du garrot." },
+      { "t": "Section du tendon extenseur et ouverture de l'articulation", "i": "bistouri, ciseaux fins", "v": "" },
+      { "t": "Résection de la tête de la première phalange", "i": "pince gouge fine ou scie fine", "v": "" },
+      { "t": "Avivement de la base de la deuxième phalange si arthrodèse", "i": "pince gouge, curette fine", "v": "" },
+      { "t": "Fixation par broche axiale ou implant", "i": "moteur, broche de Kirschner, ou implant intramédullaire", "v": "Compter les broches. Traçabilité de l'implant le cas échéant." },
+      { "t": "Suture du tendon, fermeture, pansement", "i": "fils résorbables fins, fil cutané, protège-broche", "v": "Vérifier la recoloration de l'orteil au dégonflage du garrot et noter l'heure." }
+    ]
+  },
+  {
+    "id": "arthrodese-cheville",
+    "titre": "Arthrodèse de la cheville",
+    "spe": "Orthopédie et traumatologie",
+    "mots": "arthrodèse tibio-talienne tibio-tarsienne cheville arthrose post-traumatique fusion",
+    "indication": "Arthrose douloureuse et évoluée de la cheville, souvent séquellaire d'une fracture.",
+    "principe": "Blocage définitif de l'articulation entre le tibia et le talus : ablation du cartilage, mise au contact des surfaces osseuses et fixation par vis ou plaque, à ciel ouvert ou sous arthroscopie selon l'équipe.",
+    "installation": [
+      "Décubitus dorsal, coussin sous la fesse du côté opéré, pied en bout de table.",
+      "Garrot pneumatique à la cuisse.",
+      "Genou visible dans le champ pour régler la rotation du pied.",
+      "Amplificateur de brillance, moteur, vis canulées de gros diamètre ou plaque."
+    ],
+    "temps": [
+      { "t": "Abord antérieur ou latéral de la cheville", "i": "bistouri, écarteurs, ciseaux à disséquer, lacs selon le cas", "v": "Vérifier le côté. Heure de gonflage du garrot." },
+      { "t": "Ouverture de l'articulation et mise en distraction", "i": "écarteur à crémaillère ou distracteur, rugine", "v": "" },
+      { "t": "Avivement des surfaces articulaires", "i": "ciseaux à frapper, curettes, fraise, scie selon l'équipe", "v": "" },
+      { "t": "Greffe osseuse si nécessaire", "i": "greffon autologue ou substitut, chasse-greffon", "v": "Traçabilité du substitut. Second site opératoire si prélèvement." },
+      { "t": "Positionnement du pied et fixation provisoire", "i": "broches-guides, amplificateur", "v": "Position du pied décidée par le chirurgien : ne pas mobiliser le membre ensuite. Radioprotection." },
+      { "t": "Fixation définitive", "i": "mèche canulée, mesureur, vis canulées ou plaque et vis", "v": "Compter les broches. Traçabilité." },
+      { "t": "Fermeture sur drain, pansement, botte", "i": "drain de Redon, fils, botte plâtrée ou en résine", "v": "Heure de dégonflage du garrot. Compte final." }
+    ]
+  },
+  {
+    "id": "suture-tendon-achille",
+    "titre": "Suture du tendon d'Achille",
+    "spe": "Orthopédie et traumatologie",
+    "mots": "rupture tendon Achille calcanéen suture ténorraphie percutanée triceps sural",
+    "indication": "Rupture récente du tendon d'Achille, surtout chez le sujet actif.",
+    "principe": "Rapprochement et suture des deux extrémités du tendon, à ciel ouvert ou par voie percutanée selon l'équipe.",
+    "installation": [
+      "Décubitus ventral, pieds dépassant du bout de table.",
+      "Billots sous le thorax et le bassin pour libérer l'abdomen ; protéger le visage, les yeux, les seins ou les organes génitaux, les genoux.",
+      "Bras en avant sur appuis, épaules sans étirement.",
+      "Garrot pneumatique à la cuisse, posé avant le retournement."
+    ],
+    "temps": [
+      { "t": "Incision postérieure paramédiane", "i": "bistouri, écarteurs fins", "v": "Vérifier le côté : le patient est retourné, les repères sont inversés. Heure de gonflage du garrot." },
+      { "t": "Ouverture de la gaine du tendon", "i": "ciseaux fins, pince à disséquer, fils repères", "v": "Peau fragile à cet endroit : écartement doux." },
+      { "t": "Nettoyage des extrémités tendineuses", "i": "pince, ciseaux, sérum", "v": "" },
+      { "t": "Suture du tendon pied en flexion plantaire", "i": "fil solide résorbable ou non selon l'équipe, porte-aiguille", "v": "Un aide maintient le pied en bonne position." },
+      { "t": "Fermeture soigneuse de la gaine puis de la peau", "i": "fil résorbable fin, fil cutané", "v": "" },
+      { "t": "Pansement et immobilisation pied en flexion plantaire", "i": "compresses, botte ou attelle", "v": "Heure de dégonflage du garrot. Compte final. Vérifier les points d'appui au retournement." }
+    ]
+  },
+  {
+    "id": "amputation-transtibiale",
+    "titre": "Amputation transtibiale (de jambe)",
+    "spe": "Orthopédie et traumatologie",
+    "mots": "amputation jambe transtibiale sous le genou ischémie gangrène pied diabétique moignon",
+    "indication": "Ischémie irréversible, infection grave ou traumatisme majeur du pied et de la jambe sans possibilité de conservation.",
+    "principe": "Section de la jambe sous le genou avec confection d'un lambeau musculo-cutané, le plus souvent postérieur, qui matelasse l'extrémité du tibia pour permettre l'appareillage.",
+    "installation": [
+      "Décubitus dorsal, membre surélevé sur un support stérile pour l'accès circonférentiel.",
+      "Garrot à la cuisse selon l'équipe ; souvent non gonflé chez le patient artéritique.",
+      "Pied et partie infectée isolés dans un sac ou un jersey étanche.",
+      "Scie oscillante ou scie fil, râpe, ligatures et fils sertis, pot ou sac pour la pièce."
+    ],
+    "temps": [
+      { "t": "Tracé des lambeaux et incision cutanée", "i": "crayon dermographique, bistouri lame froide", "v": "Vérifier le côté et le niveau prévu. Vérifier que le consentement est au dossier. Heure du garrot s'il est gonflé." },
+      { "t": "Section des muscles antérieurs et latéraux, ligature des vaisseaux", "i": "bistouri électrique, pinces de Kelly, ligatures, fils sertis", "v": "" },
+      { "t": "Section des nerfs sous légère traction", "i": "pince, lame neuve, ligature selon l'équipe", "v": "" },
+      { "t": "Section du tibia et de la fibula", "i": "rugine, scie oscillante ou scie fil, râpe", "v": "Irriguer pendant la coupe. La fibula est coupée plus haut que le tibia, le bord antérieur du tibia est émoussé." },
+      { "t": "Confection du lambeau postérieur et ablation de la pièce", "i": "couteau à amputation ou bistouri, plateau ou sac pour la pièce", "v": "Devenir de la pièce selon la procédure de l'établissement et le souhait du patient ; prélèvements bactériologiques ou anatomopathologiques selon la demande." },
+      { "t": "Hémostase après lâcher du garrot, lavage", "i": "bistouri électrique, ligatures, sérum", "v": "Noter l'heure de dégonflage." },
+      { "t": "Fermeture sans tension sur drain et pansement de moignon", "i": "drain de Redon, fils résorbables, fil cutané, pansement non compressif", "v": "Compte final. Changer de gants et d'instruments pour la fermeture en contexte septique, selon le protocole." }
+    ]
+  },
+  {
+    "id": "amputation-transfemorale",
+    "titre": "Amputation transfémorale (de cuisse)",
+    "spe": "Orthopédie et traumatologie",
+    "mots": "amputation cuisse transfémorale au-dessus du genou ischémie gangrène moignon",
+    "indication": "Ischémie ou infection étendue ne permettant pas de conserver le genou, ou échec d'une amputation de jambe.",
+    "principe": "Section de la cuisse avec deux lambeaux musculo-cutanés, antérieur et postérieur, suturés sur l'extrémité du fémur.",
+    "installation": [
+      "Décubitus dorsal, coussin sous la fesse, membre soulevé par un aide ou un support.",
+      "Garrot stérile selon l'équipe, souvent absent.",
+      "Jambe et pied isolés dans un jersey ou un sac étanche.",
+      "Scie, râpe, ligatures solides, sac pour la pièce."
+    ],
+    "temps": [
+      { "t": "Tracé et incision des lambeaux", "i": "crayon dermographique, bistouri", "v": "Vérifier le côté et le niveau. Consentement au dossier." },
+      { "t": "Abord et ligature du pédicule fémoral", "i": "dissecteur, pinces, ligatures solides, fils sertis", "v": "Les ligatures de l'artère sont doublées selon l'équipe." },
+      { "t": "Section des muscles", "i": "bistouri électrique, couteau à amputation, pinces d'hémostase", "v": "Surveiller les pertes sanguines avec l'anesthésie." },
+      { "t": "Section du nerf sciatique sous traction douce", "i": "pince, lame neuve, ligature du vaisseau qui l'accompagne", "v": "" },
+      { "t": "Section du fémur", "i": "rugine, scie, râpe", "v": "Irriguer pendant la coupe." },
+      { "t": "Ablation de la pièce, hémostase et lavage", "i": "sac pour la pièce, bistouri électrique, sérum", "v": "Pièce lourde : prévoir un aide. Devenir de la pièce selon la procédure de l'établissement." },
+      { "t": "Suture des muscles sur le fémur, fermeture sur drain", "i": "mèche fine pour points transosseux selon l'équipe, fils résorbables, drain de Redon, fil cutané", "v": "Compte final." }
+    ]
+  },
+  {
+    "id": "amputation-orteil-transmetatarsienne",
+    "titre": "Amputation d'orteil ou amputation transmétatarsienne",
+    "spe": "Orthopédie et traumatologie",
+    "mots": "amputation orteil rayon transmétatarsienne avant-pied pied diabétique ostéite nécrose",
+    "indication": "Nécrose ou infection osseuse d'un ou plusieurs orteils, le plus souvent chez un patient diabétique ou artéritique.",
+    "principe": "Ablation de l'orteil atteint, parfois avec la tête ou la totalité du métatarsien, ou section de tous les métatarsiens avec un lambeau plantaire de couverture.",
+    "installation": [
+      "Décubitus dorsal, pied en bout de table.",
+      "Garrot souvent non utilisé chez le patient artéritique, selon l'équipe.",
+      "Protection du talon controlatéral, peau fragile.",
+      "Pince gouge, pince de Liston, scie fine, pots de prélèvement."
+    ],
+    "temps": [
+      { "t": "Incision en raquette ou tracé du lambeau plantaire", "i": "bistouri", "v": "Vérifier le côté et l'orteil concerné." },
+      { "t": "Désarticulation ou section osseuse", "i": "bistouri, pince de Liston, scie fine, rugine", "v": "" },
+      { "t": "Prélèvements osseux bactériologiques", "i": "pince gouge propre, pots stériles", "v": "Prélèvement fait en os sain avec un instrument propre, selon le protocole. Identifier les pots." },
+      { "t": "Excision des tissus nécrosés et des tendons", "i": "ciseaux, pince, curette", "v": "" },
+      { "t": "Lavage abondant et hémostase", "i": "sérum, pince bipolaire ou bistouri électrique", "v": "" },
+      { "t": "Fermeture lâche ou plaie laissée ouverte, pansement", "i": "fil cutané, pansement gras, mèche selon l'équipe", "v": "Noter si la plaie est laissée ouverte. Compte final. Circuit septique selon le protocole." }
+    ]
+  },
+  {
+    "id": "ablation-materiel-osteosynthese",
+    "titre": "Ablation de matériel d'ostéosynthèse",
+    "spe": "Orthopédie et traumatologie",
+    "mots": "AMO ablation matériel ostéosynthèse plaque vis clou broches retrait",
+    "indication": "Matériel gênant, douloureux ou infecté après consolidation, ou retrait systématique chez l'enfant et pour certains montages.",
+    "principe": "Reprise de l'ancienne cicatrice et retrait des implants, avec un tournevis adapté à leur empreinte ou un ancillaire d'extraction.",
+    "installation": [
+      "Installation identique à celle de la pose, selon le site.",
+      "Garrot à la racine du membre lorsque le site le permet.",
+      "Amplificateur de brillance disponible pour localiser le matériel ou vérifier son retrait complet.",
+      "Tournevis de l'empreinte exacte, boîte universelle d'extraction (vis cassées, empreintes abîmées), extracteur de clou si besoin."
+    ],
+    "temps": [
+      { "t": "Reprise de la cicatrice", "i": "bistouri, bistouri électrique, écarteurs", "v": "Vérifier le côté. Avant l'incision, vérifier avec le compte rendu de pose ou les radiographies le type de matériel et l'empreinte des vis. Heure du garrot." },
+      { "t": "Dégagement du matériel", "i": "rugine, ciseau à frapper fin, curette pour nettoyer les empreintes", "v": "" },
+      { "t": "Dévissage et retrait des vis", "i": "tournevis adapté, pince à vis", "v": "Compter les vis retirées et comparer au nombre attendu sur la radiographie." },
+      { "t": "Ablation de la plaque, du clou ou des broches", "i": "ciseau, rugine, extracteur de clou et marteau à inertie, pince à broche", "v": "En cas de vis cassée ou d'empreinte foirée : boîte d'extraction, trépans, tarauds inversés." },
+      { "t": "Contrôle radioscopique si doute", "i": "amplificateur", "v": "Radioprotection." },
+      { "t": "Prélèvements si suspicion d'infection, lavage, fermeture", "i": "pots de prélèvement, sérum, drain selon l'équipe, fils", "v": "Matériel remis au patient ou éliminé selon la procédure de l'établissement. Heure de dégonflage du garrot. Compte final." }
+    ]
+  },
+  {
+    "id": "lavage-articulaire-arthrite-septique",
+    "titre": "Lavage articulaire pour arthrite septique",
+    "spe": "Orthopédie et traumatologie",
+    "mots": "arthrite septique lavage articulaire synovectomie arthrotomie arthroscopie infection genou urgence",
+    "indication": "Infection bactérienne d'une articulation, urgence chirurgicale.",
+    "principe": "Évacuation du pus, prélèvements bactériologiques, lavage abondant et ablation de la membrane synoviale infectée, par arthroscopie ou par arthrotomie selon l'articulation et l'équipe.",
+    "installation": [
+      "Installation selon l'articulation ; pour le genou, décubitus dorsal avec cale et appui latéral.",
+      "Garrot selon l'équipe, sans vidange du membre par bande élastique en contexte septique.",
+      "Circuit septique selon le protocole de l'établissement.",
+      "Colonne d'arthroscopie ou boîte d'arthrotomie, sérum en grande quantité, pots de prélèvement."
+    ],
+    "temps": [
+      { "t": "Ponction ou abord de l'articulation et prélèvements", "i": "seringue, aiguille, bistouri lame 11, pots et flacons stériles", "v": "Vérifier le côté. Prélèvements réalisés avant l'antibiothérapie si le chirurgien le demande : coordination avec l'anesthésie. Identifier et acheminer rapidement les prélèvements." },
+      { "t": "Exploration de l'articulation", "i": "optique et crochet palpeur, ou écarteurs", "v": "" },
+      { "t": "Synovectomie et ablation des dépôts de fibrine", "i": "shaver, pince préhensive, curette, pince gouge", "v": "Fragments de synoviale adressés en bactériologie et en anatomopathologie selon la demande." },
+      { "t": "Lavage abondant", "i": "sérum, canule de gros calibre ou lavage pulsé", "v": "Prévoir assez de poches et surveiller l'aspiration." },
+      { "t": "Drainage selon l'équipe et fermeture", "i": "drain de Redon, fils cutanés", "v": "" },
+      { "t": "Pansement et immobilisation selon l'équipe", "i": "pansement absorbant, attelle", "v": "Heure de dégonflage du garrot. Compte final. Bionettoyage de la salle selon le protocole." }
+    ]
+  }
+]

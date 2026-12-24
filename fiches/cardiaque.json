@@ -1,0 +1,526 @@
+[
+  {
+    "id": "pontage-coronarien-coeur-battant",
+    "titre": "Pontage coronarien à cœur battant (sans CEC)",
+    "spe": "Chirurgie cardiaque",
+    "mots": "PAC OPCAB off-pump cœur battant sans CEC revascularisation coronaire mammaire saphène stabilisateur shunt",
+    "indication": "Lésions coronaires à revasculariser chez un patient pour lequel l'équipe préfère éviter la CEC (aorte très calcifiée, terrain fragile) ou par choix d'école.",
+    "principe": "Les greffons sont anastomosés sur les coronaires pendant que le cœur bat, la zone de suture étant immobilisée par un stabilisateur. Il n'y a ni clampage aortique complet ni cardioplégie.",
+    "installation": [
+      "Décubitus dorsal, bras le long du corps, membres inférieurs préparés pour le prélèvement veineux si prévu.",
+      "Protection de l'occiput, des coudes, du sacrum et des talons ; plaques de défibrillation externes collées avant le champage.",
+      "Réchauffement actif du patient (matelas, couverture à air pulsé, solutés tièdes) : la CEC n'est pas là pour le réchauffer.",
+      "CEC en attente selon le protocole : perfusionniste présent, circuit et canules disponibles en salle pour une conversion en urgence."
+    ],
+    "temps": [
+      { "t": "Sternotomie médiane", "i": "bistouri froid, bistouri électrique, scie sternale, cire à os, écarteur sternal", "v": "Vérifier la scie et sa batterie avant l'incision." },
+      { "t": "Prélèvement de l'artère mammaire interne", "i": "écarteur à mammaire, pince fine, ciseaux fins, clips, bistouri électrique à basse puissance, compresse imbibée de solution vasodilatatrice selon le protocole", "v": "Greffon fragile : ne jamais le pincer ni le laisser sécher." },
+      { "t": "Prélèvement des autres greffons (veine saphène ou artère radiale)", "i": "écarteurs autostatiques, ciseaux de dissection, clips, ligatures, seringue et canule de test du greffon, cupule de sérum hépariné", "v": "Deux sites opératoires simultanés : tenir un comptage séparé pour chaque site." },
+      { "t": "Ouverture du péricarde, héparinisation, exposition du cœur", "i": "fils de traction péricardiques, compresses profondes, positionneur apical à succion, stabilisateur de paroi", "v": "La mobilisation du cœur peut faire chuter la tension : annoncer chaque manœuvre à l'anesthésie." },
+      { "t": "Anastomoses distales sur les coronaires", "i": "lacs siliconés, bistouri à coronaire, ciseaux de Potts, shunts intracoronaires de plusieurs tailles, fil monofilament 7/0 ou 8/0, porte-aiguille fin, souffleur à gaz humidifié", "v": "Compter les shunts et les lacs : chaque shunt posé doit être retiré et annoncé." },
+      { "t": "Anastomoses proximales sur l'aorte", "i": "clamp aortique latéral ou dispositif d'anastomose sans clampage, punch aortique, fil monofilament 6/0", "v": "Noter l'heure du clampage latéral et du déclampage." },
+      { "t": "Contrôle des pontages, neutralisation de l'héparine, hémostase", "i": "sonde de débitmétrie stérile, compresses, clips, fils d'hémostase", "v": "" },
+      { "t": "Drainage et fermeture", "i": "drains thoraciques et bocal, électrodes épicardiques, fils d'acier, porte-fils d'acier, coupe-fils, fils de paroi", "v": "Comptage complet avant le rapprochement sternal : aiguilles fines, shunts, lacs, bulldogs, compresses." }
+    ]
+  },
+  {
+    "id": "remplacement-valvulaire-aortique",
+    "titre": "Remplacement valvulaire aortique",
+    "spe": "Chirurgie cardiaque",
+    "mots": "RVA rétrécissement aortique insuffisance aortique prothèse valve bioprothèse mécanique CEC mini-sternotomie",
+    "indication": "Rétrécissement aortique serré symptomatique ou insuffisance aortique sévère, parfois endocardite.",
+    "principe": "Sous CEC et cœur arrêté, la valve aortique malade est retirée puis remplacée par une prothèse biologique ou mécanique suturée sur l'anneau.",
+    "installation": [
+      "Décubitus dorsal, bras le long du corps, billot sous les épaules selon l'équipe.",
+      "Protection de l'occiput, des coudes, du sacrum et des talons ; plaque de bistouri posée à distance des reliefs osseux.",
+      "Machine de CEC du côté convenu avec le perfusionniste, lignes fixées au champ ; échographie transœsophagienne en place.",
+      "Prothèses de toutes les tailles disponibles en salle, non ouvertes avant la mesure."
+    ],
+    "temps": [
+      { "t": "Sternotomie médiane (ou mini-sternotomie selon l'équipe)", "i": "bistouri, scie sternale, cire à os, écarteur sternal, bistouri électrique", "v": "" },
+      { "t": "Ouverture du péricarde et canulation", "i": "fils de traction, bourses monofilament avec tirettes, canule aortique, canule veineuse atrio-cave, canule de cardioplégie, canule de décharge gauche, clamps à tubulure", "v": "Annoncer la taille des canules au perfusionniste ; vérifier l'absence d'air dans la ligne artérielle au raccordement." },
+      { "t": "Départ en CEC, clampage aortique, cardioplégie", "i": "clamp aortique, ligne de cardioplégie, canules de cardioplégie ostiale si insuffisance aortique", "v": "Noter l'heure de clampage et l'annoncer à voix haute." },
+      { "t": "Aortotomie, exérèse de la valve et décalcification", "i": "bistouri lame 11, ciseaux longs, fils de suspension, pince à disséquer longue, rongeur à calcaire, aspiration, sérum de rinçage", "v": "Récupérer tous les fragments calcaires ; valve envoyée en anatomopathologie ou en bactériologie selon la prescription." },
+      { "t": "Mesure de l'anneau et choix de la prothèse", "i": "jeu de calibreurs correspondant au modèle de prothèse", "v": "Faire répéter la taille et le modèle, les lire sur la boîte avec l'infirmier circulant avant l'ouverture ; rincer une bioprothèse selon la notice." },
+      { "t": "Pose des points et descente de la prothèse", "i": "fils tressés 2/0 avec ou sans attelles selon l'équipe, guide-fils, porte-aiguilles longs, porte-prothèse, ciseaux à fils", "v": "Garder les fils dans l'ordre ; compter les aiguilles au fur et à mesure, elles sont nombreuses." },
+      { "t": "Fermeture de l'aortotomie, purge et déclampage", "i": "fil monofilament 4/0, aiguille de purge aortique", "v": "Noter l'heure de déclampage ; palettes de défibrillation internes prêtes." },
+      { "t": "Sevrage de la CEC, décanulation, hémostase", "i": "fils de renfort des bourses, compresses, palettes internes, électrodes épicardiques", "v": "Contrôle de la prothèse par échographie avant la décanulation." },
+      { "t": "Drainage et fermeture", "i": "drains, fils d'acier, porte-fils d'acier, coupe-fils, fils de paroi", "v": "Comptage complet avant le sternum ; étiquettes de traçabilité de la prothèse collées dans le dossier." }
+    ]
+  },
+  {
+    "id": "remplacement-valvulaire-mitral",
+    "titre": "Remplacement valvulaire mitral",
+    "spe": "Chirurgie cardiaque",
+    "mots": "RVM valve mitrale rétrécissement mitral insuffisance mitrale prothèse bioprothèse mécanique atriotomie gauche CEC",
+    "indication": "Valvulopathie mitrale sévère non réparable : rétrécissement rhumatismal, valve très calcifiée, endocardite destructrice.",
+    "principe": "Sous CEC, l'oreillette gauche est ouverte, la valve mitrale est réséquée en conservant si possible une partie de l'appareil sous-valvulaire, puis une prothèse est suturée sur l'anneau.",
+    "installation": [
+      "Décubitus dorsal, bras le long du corps.",
+      "Protection de l'occiput, des coudes, du sacrum et des talons.",
+      "CEC avec double canulation veineuse ; échographie transœsophagienne en place.",
+      "Écarteur atrial et son système de fixation vérifiés ; prothèses mitrales de toutes les tailles disponibles."
+    ],
+    "temps": [
+      { "t": "Sternotomie médiane et ouverture du péricarde", "i": "scie sternale, cire, écarteur sternal, fils de traction", "v": "" },
+      { "t": "Canulation aortique et bicave", "i": "bourses avec tirettes, canule aortique, deux canules veineuses, lacs caves, canule de cardioplégie", "v": "Compter les lacs et les tirettes." },
+      { "t": "CEC, clampage aortique, cardioplégie", "i": "clamp aortique, ligne de cardioplégie", "v": "Noter l'heure de clampage." },
+      { "t": "Ouverture de l'oreillette gauche et exposition de la valve", "i": "bistouri, ciseaux longs, écarteur atrial autostatique, aspiration de décharge", "v": "La voie d'abord (atriotomie gauche directe ou voie transseptale) dépend de l'équipe." },
+      { "t": "Résection valvulaire et mesure de l'anneau", "i": "ciseaux longs, pince longue, bistouri lame 11, calibreurs du modèle choisi", "v": "Taille et modèle répétés et vérifiés sur la boîte avant l'ouverture ; pièce pour examen selon la prescription." },
+      { "t": "Pose des points et descente de la prothèse", "i": "fils tressés 2/0 avec attelles, guide-fils, porte-prothèse, porte-aiguilles longs", "v": "Pour une valve mécanique, le chirurgien vérifie la liberté des ailettes : ne rien laisser tomber dans le ventricule." },
+      { "t": "Fermeture de l'oreillette, purge, déclampage", "i": "fil monofilament 3/0 ou 4/0, aiguille de purge", "v": "Noter l'heure de déclampage ; la purge de l'air se fait en lien avec l'anesthésie et le perfusionniste." },
+      { "t": "Sevrage de la CEC, décanulation, hémostase", "i": "palettes internes, électrodes épicardiques, compresses, fils d'hémostase", "v": "" },
+      { "t": "Drainage et fermeture", "i": "drains, fils d'acier, fils de paroi", "v": "Comptage complet avant le sternum ; traçabilité de la prothèse." }
+    ]
+  },
+  {
+    "id": "plastie-mitrale",
+    "titre": "Plastie mitrale",
+    "spe": "Chirurgie cardiaque",
+    "mots": "réparation mitrale valvuloplastie annuloplastie anneau prolapsus insuffisance mitrale néocordages résection CEC",
+    "indication": "Insuffisance mitrale sévère dont la valve est réparable, le plus souvent par prolapsus dégénératif.",
+    "principe": "La valve du patient est conservée et réparée (résection d'un segment, cordages artificiels) puis l'anneau est renforcé par un anneau prothétique.",
+    "installation": [
+      "Décubitus dorsal, bras le long du corps.",
+      "Protection des points d'appui ; plaque de bistouri à distance des reliefs osseux.",
+      "CEC avec canulation bicave ; échographie transœsophagienne indispensable pour le contrôle du résultat.",
+      "Anneaux de toutes les tailles et prothèses mitrales disponibles en salle en cas d'échec de la réparation."
+    ],
+    "temps": [
+      { "t": "Sternotomie, canulation aortique et bicave", "i": "scie sternale, écarteur, bourses avec tirettes, canules, lacs caves", "v": "" },
+      { "t": "CEC, clampage, cardioplégie", "i": "clamp aortique, canule et ligne de cardioplégie", "v": "Noter l'heure de clampage." },
+      { "t": "Ouverture de l'oreillette gauche et analyse de la valve", "i": "écarteur atrial, crochets à valve, seringue à poire et sérum froid pour le test à l'eau", "v": "" },
+      { "t": "Réparation des feuillets", "i": "ciseaux fins, bistouri lame 11 ou 15, fil monofilament 5/0, fil de PTFE pour néocordages, pince fine longue", "v": "Fils très fins et aiguilles nombreuses : comptage en continu." },
+      { "t": "Annuloplastie", "i": "fils tressés 2/0, guide-fils, calibreurs d'anneau, anneau prothétique et son porte-anneau", "v": "Taille de l'anneau répétée et vérifiée avant l'ouverture ; traçabilité de l'implant." },
+      { "t": "Test d'étanchéité, fermeture de l'oreillette, purge", "i": "seringue à poire, sérum, fil monofilament 3/0 ou 4/0, aiguille de purge", "v": "" },
+      { "t": "Déclampage, sevrage de la CEC et contrôle échographique", "i": "palettes internes, électrodes épicardiques", "v": "Noter l'heure de déclampage ; ne rien défaire tant que le résultat échographique n'est pas validé, un nouveau clampage reste possible." },
+      { "t": "Décanulation, hémostase, drainage et fermeture", "i": "drains, fils d'acier, fils de paroi", "v": "Comptage complet avant le sternum." }
+    ]
+  },
+  {
+    "id": "plastie-tricuspide",
+    "titre": "Plastie tricuspide",
+    "spe": "Chirurgie cardiaque",
+    "mots": "annuloplastie tricuspide insuffisance tricuspide anneau bande De Vega valve tricuspide oreillette droite",
+    "indication": "Insuffisance tricuspide significative ou anneau dilaté, traités le plus souvent dans le même temps qu'une chirurgie valvulaire gauche.",
+    "principe": "L'anneau tricuspide dilaté est réduit par un anneau ou une bande prothétique, ou par une suture selon l'équipe, pour rendre la valve étanche.",
+    "installation": [
+      "Décubitus dorsal, bras le long du corps.",
+      "Protection des points d'appui.",
+      "CEC avec canulation bicave et lacs caves pour ouvrir l'oreillette droite à sec.",
+      "Anneaux tricuspides de toutes les tailles disponibles ; électrodes épicardiques et boîtier de stimulation externe prêts."
+    ],
+    "temps": [
+      { "t": "Sternotomie et canulation bicave", "i": "scie sternale, écarteur, canules veineuses, lacs caves, tirettes", "v": "" },
+      { "t": "CEC et geste valvulaire gauche associé si prévu", "i": "clamp aortique, cardioplégie, matériel du geste associé", "v": "Le geste tricuspide se fait cœur arrêté ou cœur battant sous CEC selon l'équipe : noter les heures de clampage et de déclampage." },
+      { "t": "Serrage des lacs caves et ouverture de l'oreillette droite", "i": "bistouri, ciseaux, fils de suspension, écarteurs, aspiration", "v": "" },
+      { "t": "Analyse de la valve et mesure", "i": "crochets à valve, calibreurs d'anneau tricuspide", "v": "Taille annoncée, répétée et vérifiée sur la boîte." },
+      { "t": "Annuloplastie", "i": "fils tressés 2/0, guide-fils, anneau ou bande prothétique, porte-anneau", "v": "Risque de trouble de conduction : électrodes épicardiques systématiquement prêtes." },
+      { "t": "Test à l'eau et fermeture de l'oreillette droite", "i": "seringue à poire, sérum, fil monofilament 4/0 ou 5/0", "v": "Retrait des lacs caves annoncé et compté." },
+      { "t": "Sevrage de la CEC, décanulation, hémostase", "i": "palettes internes, électrodes épicardiques, compresses", "v": "" },
+      { "t": "Drainage et fermeture", "i": "drains, fils d'acier, fils de paroi", "v": "Comptage complet ; traçabilité de l'anneau." }
+    ]
+  },
+  {
+    "id": "intervention-de-bentall",
+    "titre": "Intervention de Bentall (remplacement de la racine aortique)",
+    "spe": "Chirurgie cardiaque",
+    "mots": "Bentall tube valvé racine aortique anévrisme aorte ascendante réimplantation coronaires Marfan",
+    "indication": "Anévrisme de la racine aortique associé à une valve aortique à remplacer.",
+    "principe": "La valve aortique, la racine et l'aorte ascendante sont remplacées par un tube prothétique portant une valve, sur lequel les deux artères coronaires sont réimplantées.",
+    "installation": [
+      "Décubitus dorsal, bras le long du corps ; champ large incluant les plis inguinaux pour une canulation fémorale éventuelle.",
+      "Protection des points d'appui.",
+      "CEC ; récupérateur de sang selon le protocole ; échographie transœsophagienne.",
+      "Tubes valvés et prothèses vasculaires de plusieurs tailles disponibles ; thermocautère stérile."
+    ],
+    "temps": [
+      { "t": "Sternotomie et canulation", "i": "scie sternale, écarteur, bourses, canule artérielle (aorte distale ou autre site selon l'équipe), canule veineuse, décharge gauche", "v": "Aorte anévrismale fragile : gestes doux, CEC prête à partir." },
+      { "t": "CEC, clampage aortique, cardioplégie", "i": "clamp aortique, canules de cardioplégie ostiale", "v": "Noter l'heure de clampage." },
+      { "t": "Résection de l'aorte ascendante et de la valve, préparation des boutons coronaires", "i": "ciseaux longs, bistouri, fils de repère, pince fine longue, rongeur", "v": "Pièces envoyées en anatomopathologie selon la prescription." },
+      { "t": "Mesure et implantation du tube valvé sur l'anneau", "i": "calibreurs, tube valvé, fils tressés 2/0 avec attelles, guide-fils", "v": "Taille et modèle répétés et vérifiés avant l'ouverture ; préparation du tube selon la notice." },
+      { "t": "Réimplantation des coronaires sur le tube", "i": "thermocautère, fil monofilament 5/0 ou 6/0, porte-aiguille fin", "v": "Temps délicat : aiguilles fines à compter une à une." },
+      { "t": "Anastomose distale du tube sur l'aorte", "i": "ciseaux à prothèse, fil monofilament 4/0, bandelettes de feutre selon l'équipe, colle chirurgicale selon l'équipe", "v": "" },
+      { "t": "Purge, déclampage, sevrage de la CEC", "i": "aiguille de purge, palettes internes, électrodes épicardiques", "v": "Noter l'heure de déclampage." },
+      { "t": "Hémostase", "i": "compresses, fils monofilament avec attelles, agents hémostatiques locaux selon le protocole", "v": "Hémostase souvent longue : anticiper les produits sanguins avec l'anesthésie." },
+      { "t": "Drainage et fermeture", "i": "drains, fils d'acier, fils de paroi", "v": "Comptage complet ; traçabilité du tube valvé et de tout implant." }
+    ]
+  },
+  {
+    "id": "remplacement-aorte-ascendante",
+    "titre": "Remplacement de l'aorte ascendante par tube sus-coronaire",
+    "spe": "Chirurgie cardiaque",
+    "mots": "anévrisme aorte ascendante tube sus-coronaire prothèse vasculaire dilatation aortique CEC",
+    "indication": "Anévrisme de l'aorte ascendante avec une racine et des sinus de Valsalva conservables.",
+    "principe": "Le segment dilaté est réséqué au-dessus des coronaires et remplacé par un tube prothétique. Un geste sur la valve aortique peut être associé.",
+    "installation": [
+      "Décubitus dorsal, bras le long du corps ; plis inguinaux dans le champ selon l'équipe.",
+      "Protection des points d'appui.",
+      "CEC ; récupérateur de sang selon le protocole.",
+      "Prothèses vasculaires tubulaires de plusieurs diamètres disponibles."
+    ],
+    "temps": [
+      { "t": "Sternotomie et canulation", "i": "scie sternale, écarteur, bourses, canule artérielle, canule veineuse, décharge gauche", "v": "Le site de canulation artérielle dépend de l'extension de l'anévrisme." },
+      { "t": "CEC, clampage, cardioplégie", "i": "clamp aortique, canule de cardioplégie", "v": "Noter l'heure de clampage." },
+      { "t": "Section et résection de l'aorte dilatée", "i": "ciseaux longs, bistouri, pince longue", "v": "Pièce en anatomopathologie selon la prescription." },
+      { "t": "Mesure et anastomose proximale", "i": "calibreurs de prothèse vasculaire, tube prothétique, fil monofilament 4/0, bandelettes de feutre selon l'équipe", "v": "Diamètre du tube annoncé et vérifié avant l'ouverture." },
+      { "t": "Anastomose distale", "i": "ciseaux à prothèse, fil monofilament 4/0, colle chirurgicale selon l'équipe", "v": "" },
+      { "t": "Purge, déclampage, sevrage de la CEC", "i": "aiguille de purge, palettes internes, électrodes épicardiques", "v": "Noter l'heure de déclampage." },
+      { "t": "Hémostase, drainage et fermeture", "i": "compresses, fils avec attelles, drains, fils d'acier", "v": "Comptage complet ; traçabilité de la prothèse vasculaire." }
+    ]
+  },
+  {
+    "id": "dissection-aortique-type-a",
+    "titre": "Dissection aortique aiguë de type A",
+    "spe": "Chirurgie cardiaque",
+    "mots": "dissection aorte ascendante type A Stanford urgence arrêt circulatoire hypothermie perfusion cérébrale tube",
+    "indication": "Dissection aiguë touchant l'aorte ascendante : urgence vitale immédiate.",
+    "principe": "L'aorte ascendante contenant la porte d'entrée est remplacée par un tube prothétique, les parois disséquées sont recollées et la valve aortique est conservée ou remplacée selon son état.",
+    "installation": [
+      "Décubitus dorsal ; champ très large : thorax, creux sous-claviculaires, les deux plis inguinaux.",
+      "Protection des points d'appui malgré l'urgence ; plaques de défibrillation externes.",
+      "CEC avec possibilité d'hypothermie et de perfusion cérébrale ; récupérateur de sang ; surveillance des températures.",
+      "Matériel de Bentall et prothèses vasculaires de toutes tailles en salle ; produits sanguins anticipés avec l'anesthésie."
+    ],
+    "temps": [
+      { "t": "Abord et canulation artérielle périphérique ou centrale selon l'équipe", "i": "boîte vasculaire, lacs, clamps vasculaires, canule artérielle ou prothèse de canulation, fil monofilament 5/0", "v": "Patient instable : tout doit être prêt avant l'induction, équipe habillée." },
+      { "t": "Sternotomie, canulation veineuse, départ en CEC et refroidissement", "i": "scie sternale, écarteur, canule veineuse, décharge gauche", "v": "Risque de rupture à l'ouverture du péricarde." },
+      { "t": "Clampage et cardioplégie, ou arrêt circulatoire d'emblée selon l'équipe", "i": "clamp aortique, canules de cardioplégie ostiale", "v": "Noter l'heure de clampage." },
+      { "t": "Arrêt circulatoire, perfusion cérébrale sélective, inspection de la crosse", "i": "canules de perfusion cérébrale à ballonnet, aspiration", "v": "Noter l'heure de début et de fin de l'arrêt circulatoire et de la perfusion cérébrale." },
+      { "t": "Anastomose distale à ciel ouvert", "i": "tube prothétique, bandelettes de feutre, colle chirurgicale selon l'équipe, fil monofilament 4/0", "v": "Taille du tube annoncée et vérifiée." },
+      { "t": "Reprise de la CEC par le tube et réchauffement", "i": "clamp à prothèse, canule ou branche latérale du tube", "v": "Purge soigneuse coordonnée avec le perfusionniste." },
+      { "t": "Geste proximal : resuspension de la valve ou remplacement de la racine", "i": "fil monofilament 4/0 avec attelles, feutre, matériel de Bentall si besoin", "v": "" },
+      { "t": "Déclampage, sevrage de la CEC, hémostase prolongée", "i": "palettes internes, électrodes épicardiques, compresses, agents hémostatiques selon le protocole", "v": "Noter l'heure de déclampage ; saignement souvent important." },
+      { "t": "Drainage et fermeture, parfois différée", "i": "drains, fils d'acier, pansement de thorax ouvert si fermeture différée", "v": "Comptage complet ; si des compresses sont laissées volontairement, le tracer précisément." }
+    ]
+  },
+  {
+    "id": "remplacement-crosse-aortique",
+    "titre": "Remplacement de la crosse aortique",
+    "spe": "Chirurgie cardiaque",
+    "mots": "crosse aortique arche anévrisme troncs supra-aortiques trompe d'éléphant arrêt circulatoire perfusion cérébrale hypothermie",
+    "indication": "Anévrisme ou dissection intéressant la crosse aortique.",
+    "principe": "La crosse est remplacée par une prothèse, souvent à plusieurs branches, sur laquelle les troncs supra-aortiques sont réimplantés. Le geste impose un arrêt circulatoire avec protection cérébrale.",
+    "installation": [
+      "Décubitus dorsal ; champ incluant creux sous-claviculaires et plis inguinaux.",
+      "Protection des points d'appui ; intervention longue, vérifier têtière et talons.",
+      "CEC avec hypothermie et perfusion cérébrale sélective ; surveillance cérébrale selon le protocole ; récupérateur de sang.",
+      "Prothèses de crosse de plusieurs tailles ; salle hybride si une prothèse avec endoprothèse est prévue."
+    ],
+    "temps": [
+      { "t": "Canulation artérielle et sternotomie", "i": "boîte vasculaire, canule artérielle, scie sternale, écarteur", "v": "" },
+      { "t": "Dissection de la crosse et des troncs supra-aortiques", "i": "lacs, dissecteurs, ciseaux longs, clips", "v": "Lacs nombreux : les compter." },
+      { "t": "CEC, refroidissement, clampage et cardioplégie", "i": "canule veineuse, décharge, clamp aortique, cardioplégie", "v": "Noter l'heure de clampage." },
+      { "t": "Arrêt circulatoire et perfusion cérébrale sélective", "i": "canules de perfusion cérébrale à ballonnet, clamps vasculaires fins", "v": "Noter les heures de début et de fin de l'arrêt circulatoire." },
+      { "t": "Anastomose distale, avec trompe d'éléphant selon l'équipe", "i": "prothèse de crosse, fil monofilament 3/0 ou 4/0, feutre", "v": "Référence et taille vérifiées avant l'ouverture ; radioprotection si déploiement sous scopie." },
+      { "t": "Reperfusion du bas du corps et réimplantation des troncs supra-aortiques", "i": "fil monofilament 5/0, clamps vasculaires, ciseaux à prothèse", "v": "" },
+      { "t": "Anastomose proximale, purge, déclampage, réchauffement", "i": "fil monofilament 4/0, aiguille de purge, palettes internes", "v": "Noter l'heure de déclampage." },
+      { "t": "Sevrage de la CEC et hémostase", "i": "électrodes épicardiques, compresses, agents hémostatiques selon le protocole", "v": "" },
+      { "t": "Drainage et fermeture", "i": "drains, fils d'acier, fils de paroi", "v": "Comptage complet ; traçabilité de la prothèse." }
+    ]
+  },
+  {
+    "id": "tavi",
+    "titre": "Implantation de valve aortique par voie percutanée (TAVI)",
+    "spe": "Chirurgie cardiaque",
+    "mots": "TAVI TAVR valve aortique percutanée transcathéter voie fémorale salle hybride rétrécissement aortique bioprothèse",
+    "indication": "Rétrécissement aortique serré symptomatique chez un patient âgé ou à risque opératoire élevé, sur décision de l'équipe médico-chirurgicale.",
+    "principe": "Une bioprothèse sertie sur un cathéter est montée par l'artère fémorale jusqu'à la valve aortique et déployée à l'intérieur de la valve malade, sans sternotomie ni CEC.",
+    "installation": [
+      "Décubitus dorsal sur table radiotransparente, bras selon le protocole de la salle.",
+      "Protection des points d'appui ; plaques de défibrillation externes ; anesthésie locale avec sédation ou anesthésie générale selon le protocole.",
+      "Salle hybride : arceau, écrans, injecteur de contraste, table de préparation de la valve séparée.",
+      "Radioprotection de toute l'équipe : tabliers, protège-thyroïde, dosimètres, paravents.",
+      "Matériel de conversion chirurgicale et CEC disponibles selon le protocole de l'établissement."
+    ],
+    "temps": [
+      { "t": "Abords vasculaires", "i": "échographe avec housse stérile, aiguilles de ponction, introducteurs, guides, système de fermeture percutanée posé d'emblée selon l'équipe", "v": "Champ large incluant les deux plis inguinaux et le thorax." },
+      { "t": "Mise en place de la stimulation temporaire et de la sonde de repérage", "i": "sonde d'entraînement temporaire ou stimulation sur le guide selon l'équipe, boîtier de stimulation externe, sonde queue de cochon", "v": "Tester la stimulation avant le déploiement." },
+      { "t": "Préparation de la valve sur table", "i": "cupules de sérum de rinçage, système de sertissage, cathéter porteur", "v": "Taille et modèle répétés et vérifiés avant l'ouverture ; préparation strictement selon la notice, sens de montage contrôlé à deux." },
+      { "t": "Franchissement de la valve et mise en place du guide rigide", "i": "guide droit, sondes diagnostiques, guide rigide préformé", "v": "Ne jamais lâcher le guide : le maintenir pendant tous les échanges." },
+      { "t": "Introduction de la gaine et prédilatation au ballon selon l'équipe", "i": "gaine d'introduction de gros calibre, ballon de valvuloplastie, seringue de gonflage, produit de contraste dilué", "v": "" },
+      { "t": "Positionnement et déploiement de la valve", "i": "cathéter porteur, injecteur de contraste", "v": "Stimulation rapide coordonnée entre opérateur et anesthésie ; silence en salle." },
+      { "t": "Contrôles", "i": "sonde queue de cochon, contraste, échographie", "v": "Surveiller le rythme : un bloc de conduction peut imposer de garder la sonde de stimulation." },
+      { "t": "Retrait du matériel et fermeture des abords", "i": "système de fermeture percutanée, compresses, pansement compressif, boîte vasculaire en réserve", "v": "Traçabilité de la valve ; relever la dose de rayons délivrée ; contrôle des pouls distaux." }
+    ]
+  },
+  {
+    "id": "chirurgie-mitrale-mini-invasive",
+    "titre": "Chirurgie mitrale mini-invasive vidéo-assistée",
+    "spe": "Chirurgie cardiaque",
+    "mots": "mini-thoracotomie droite vidéo-assistée mitrale mini-invasif canulation fémorale port-access plastie mitrale endoscopique",
+    "indication": "Valvulopathie mitrale à réparer ou à remplacer chez un patient dont l'anatomie permet d'éviter la sternotomie.",
+    "principe": "Le geste mitral est réalisé par une courte thoracotomie droite sous contrôle vidéo, avec une CEC installée par les vaisseaux fémoraux et des instruments longs.",
+    "installation": [
+      "Décubitus dorsal avec billot sous l'hémithorax droit, bras droit dégagé selon l'équipe.",
+      "Protection des points d'appui ; plaques de défibrillation externes obligatoires car les palettes internes ne passent pas.",
+      "Colonne de vidéo, insufflation de CO2 dans le champ, échographie transœsophagienne pour guider les canules.",
+      "Boîte de sternotomie et scie disponibles en salle pour une conversion."
+    ],
+    "temps": [
+      { "t": "Abord fémoral et canulation artérielle et veineuse", "i": "boîte vasculaire ou kit de ponction, guides, dilatateurs, canules fémorales longues, fil monofilament 5/0", "v": "Position de la canule veineuse contrôlée par échographie." },
+      { "t": "Mini-thoracotomie droite et mise en place des trocarts", "i": "bistouri, écarteur de parties molles, petit écarteur costal, trocart d'optique, optique, ligne de CO2", "v": "Ventilation sélective : prévenir l'anesthésie avant l'ouverture de la plèvre." },
+      { "t": "CEC, ouverture du péricarde, clampage et cardioplégie", "i": "instruments longs, fils de traction péricardiques, clamp aortique transthoracique, longue aiguille de cardioplégie", "v": "Noter l'heure de clampage." },
+      { "t": "Ouverture de l'oreillette gauche et exposition", "i": "bistouri long, ciseaux longs, écarteur atrial à tige transthoracique, aspiration de décharge", "v": "" },
+      { "t": "Geste mitral : plastie ou remplacement", "i": "crochets à valve, fils tressés 2/0, fil de PTFE, calibreurs, anneau ou prothèse, pousse-nœud, porte-aiguilles longs", "v": "Champ étroit et profond : une aiguille perdue est très difficile à retrouver, comptage strict." },
+      { "t": "Fermeture de l'oreillette, purge, déclampage", "i": "fil monofilament 3/0 ou 4/0, aiguille de purge", "v": "Noter l'heure de déclampage." },
+      { "t": "Sevrage de la CEC et contrôle échographique", "i": "électrode épicardique posée avant le déclampage selon l'équipe", "v": "" },
+      { "t": "Décanulation, drainage et fermeture des deux sites", "i": "fil monofilament 5/0, drain thoracique, fils de rapprochement costal, fils de paroi", "v": "Comptage complet pour le thorax et pour l'abord fémoral ; traçabilité de l'implant." }
+    ]
+  },
+  {
+    "id": "fermeture-communication-interauriculaire",
+    "titre": "Fermeture chirurgicale d'une communication interauriculaire",
+    "spe": "Chirurgie cardiaque",
+    "mots": "CIA communication interauriculaire foramen ovale patch péricarde septum auriculaire cardiopathie congénitale adulte",
+    "indication": "Communication interauriculaire significative ne pouvant pas être fermée par voie percutanée.",
+    "principe": "Sous CEC, l'oreillette droite est ouverte et le défaut du septum est fermé par suture directe ou par un patch.",
+    "installation": [
+      "Décubitus dorsal, bras le long du corps (ou installation pour mini-thoracotomie droite selon l'équipe).",
+      "Protection des points d'appui.",
+      "CEC avec canulation bicave ; échographie transœsophagienne."
+    ],
+    "temps": [
+      { "t": "Sternotomie et ouverture du péricarde", "i": "scie sternale, écarteur, fils de traction, cupule de sérum pour conserver un fragment de péricarde", "v": "Si un patch de péricarde est prélevé, le garder humide et le signaler à toute l'équipe." },
+      { "t": "Canulation aortique et bicave, lacs caves", "i": "bourses, canules, lacs, tirettes", "v": "" },
+      { "t": "CEC, clampage et cardioplégie", "i": "clamp aortique, cardioplégie", "v": "Noter l'heure de clampage." },
+      { "t": "Ouverture de l'oreillette droite et exploration du septum", "i": "bistouri, ciseaux, fils de suspension, écarteurs, aspiration", "v": "" },
+      { "t": "Fermeture du défaut par suture directe ou patch", "i": "patch de péricarde ou patch synthétique, fil monofilament 4/0 ou 5/0", "v": "Purge des cavités gauches avant de serrer le dernier point, en lien avec l'anesthésie ; tracer le patch synthétique." },
+      { "t": "Fermeture de l'oreillette droite, purge, déclampage", "i": "fil monofilament 4/0 ou 5/0, aiguille de purge", "v": "Noter l'heure de déclampage." },
+      { "t": "Sevrage de la CEC, décanulation, hémostase, drainage et fermeture", "i": "électrodes épicardiques, drains, fils d'acier, fils de paroi", "v": "Comptage complet avant le sternum." }
+    ]
+  },
+  {
+    "id": "exerese-myxome-oreillette",
+    "titre": "Exérèse d'un myxome de l'oreillette",
+    "spe": "Chirurgie cardiaque",
+    "mots": "myxome tumeur cardiaque oreillette gauche septum exérèse embolie tumeur bénigne",
+    "indication": "Tumeur intracardiaque, le plus souvent un myxome de l'oreillette gauche, opérée rapidement à cause du risque d'embolie et d'obstruction.",
+    "principe": "Sous CEC, la tumeur est retirée en un seul bloc avec sa base d'implantation, et le septum est réparé si nécessaire.",
+    "installation": [
+      "Décubitus dorsal, bras le long du corps.",
+      "Protection des points d'appui.",
+      "CEC avec canulation bicave ; échographie transœsophagienne.",
+      "Pot et bon d'anatomopathologie prêts."
+    ],
+    "temps": [
+      { "t": "Sternotomie et canulation aortique et bicave", "i": "scie sternale, écarteur, bourses, canules, lacs caves", "v": "Tumeur friable : le cœur est manipulé le moins possible avant le clampage." },
+      { "t": "CEC, clampage et cardioplégie", "i": "clamp aortique, cardioplégie", "v": "Noter l'heure de clampage." },
+      { "t": "Ouverture des oreillettes", "i": "bistouri, ciseaux longs, fils de suspension, écarteur atrial", "v": "" },
+      { "t": "Exérèse en bloc de la tumeur avec sa base", "i": "ciseaux, bistouri lame 15, pince atraumatique, cuillère ou cupule de recueil", "v": "Recueillir la pièce entière sans la fragmenter ; envoi en anatomopathologie." },
+      { "t": "Lavage abondant des cavités et recherche de fragments", "i": "sérum, seringue à poire, aspiration", "v": "" },
+      { "t": "Réparation du septum", "i": "patch de péricarde ou synthétique selon le besoin, fil monofilament 4/0", "v": "Tracer le patch si synthétique." },
+      { "t": "Fermeture des oreillettes, purge, déclampage", "i": "fil monofilament 3/0 ou 4/0, aiguille de purge", "v": "Noter l'heure de déclampage." },
+      { "t": "Sevrage de la CEC, hémostase, drainage et fermeture", "i": "électrodes épicardiques, drains, fils d'acier", "v": "Comptage complet avant le sternum." }
+    ]
+  },
+  {
+    "id": "ablation-chirurgicale-fibrillation-atriale",
+    "titre": "Ablation chirurgicale de la fibrillation atriale et exclusion de l'auricule gauche",
+    "spe": "Chirurgie cardiaque",
+    "mots": "FA fibrillation atriale auriculaire Maze Cox radiofréquence cryoablation auricule gauche clip exclusion isolement veines pulmonaires",
+    "indication": "Fibrillation atriale chez un patient opéré d'une autre chirurgie cardiaque, le plus souvent mitrale.",
+    "principe": "Des lignes de lésion sont tracées sur les oreillettes par radiofréquence ou par le froid pour bloquer les circuits de l'arythmie, et l'auricule gauche est fermé pour limiter le risque de caillot.",
+    "installation": [
+      "Installation de l'intervention principale : décubitus dorsal, bras le long du corps.",
+      "Protection des points d'appui.",
+      "Générateur d'ablation en salle, testé avant l'incision, câbles et pédale installés ; bouteille de gaz vérifiée pour la cryoablation.",
+      "Dispositifs d'exclusion de l'auricule de plusieurs tailles disponibles."
+    ],
+    "temps": [
+      { "t": "Sternotomie et canulation bicave", "i": "scie sternale, écarteur, canules, lacs caves", "v": "" },
+      { "t": "Isolement des veines pulmonaires", "i": "dissecteur, lacs, pince d'ablation bipolaire ou sonde de cryoablation, câble stérile", "v": "Brancher le câble sur le générateur et vérifier le bon fonctionnement avant de tendre la pince ; cette étape se fait à cœur battant ou arrêté selon l'équipe." },
+      { "t": "CEC, clampage et cardioplégie", "i": "clamp aortique, cardioplégie", "v": "Noter l'heure de clampage." },
+      { "t": "Lignes d'ablation à l'intérieur des oreillettes", "i": "écarteur atrial, pince ou stylet d'ablation, compresse humide pour nettoyer les mors", "v": "Nettoyer les mors entre deux applications ; avec le froid, ne décoller la sonde qu'après réchauffement." },
+      { "t": "Exclusion de l'auricule gauche", "i": "calibreur, clip d'auricule ou fil monofilament 4/0 pour suture selon l'équipe", "v": "Taille du clip annoncée et vérifiée ; traçabilité de l'implant." },
+      { "t": "Geste valvulaire associé, fermeture des oreillettes, déclampage", "i": "matériel du geste associé, fil monofilament 3/0 ou 4/0", "v": "Noter l'heure de déclampage." },
+      { "t": "Sevrage de la CEC, électrodes, drainage et fermeture", "i": "électrodes épicardiques atriales et ventriculaires, drains, fils d'acier", "v": "Troubles du rythme et de la conduction fréquents : boîtier de stimulation externe prêt ; comptage complet." }
+    ]
+  },
+  {
+    "id": "pericardectomie",
+    "titre": "Péricardectomie",
+    "spe": "Chirurgie cardiaque",
+    "mots": "péricardite constrictive décortication péricarde calcifié péricardectomie constriction",
+    "indication": "Péricardite chronique constrictive : le péricarde épaissi ou calcifié empêche le cœur de se remplir.",
+    "principe": "Le péricarde rigide est décollé du cœur et réséqué largement, en respectant les nerfs phréniques, pour libérer les ventricules.",
+    "installation": [
+      "Décubitus dorsal, bras le long du corps.",
+      "Protection des points d'appui ; plaques de défibrillation externes.",
+      "Intervention le plus souvent sans CEC, mais CEC en attente et perfusionniste disponible selon le protocole.",
+      "Récupérateur de sang selon le protocole."
+    ],
+    "temps": [
+      { "t": "Sternotomie médiane", "i": "scie sternale, cire, écarteur sternal", "v": "" },
+      { "t": "Recherche du plan de clivage entre péricarde et cœur", "i": "bistouri lame 15, ciseaux fins, pinces fines, tampons montés", "v": "Risque de plaie du cœur ou d'une coronaire : fils monofilament avec attelles prêts sur porte-aiguille." },
+      { "t": "Décortication des ventricules", "i": "ciseaux, spatule, bistouri électrique à basse puissance, rongeur ou pince gouge pour les plaques calcaires", "v": "L'ordre de libération des cavités est décidé par le chirurgien ; surveiller l'hémodynamique avec l'anesthésie." },
+      { "t": "Résection du péricarde jusqu'aux nerfs phréniques", "i": "ciseaux, clips, pinces à préhension", "v": "Pièce envoyée en anatomopathologie et en bactériologie selon la prescription." },
+      { "t": "Hémostase", "i": "compresses, fils fins, agents hémostatiques selon le protocole", "v": "Saignement en nappe fréquent." },
+      { "t": "Drainage et fermeture", "i": "drains médiastinaux et pleuraux, électrodes épicardiques selon l'équipe, fils d'acier, fils de paroi", "v": "Comptage complet avant le sternum." }
+    ]
+  },
+  {
+    "id": "drainage-pericardique-chirurgical",
+    "titre": "Drainage péricardique chirurgical",
+    "spe": "Chirurgie cardiaque",
+    "mots": "épanchement péricardique tamponnade drainage fenêtre péricardique voie sous-xiphoïdienne biopsie péricarde",
+    "indication": "Épanchement péricardique abondant ou mal toléré, tamponnade, ou besoin d'un diagnostic par biopsie.",
+    "principe": "Le péricarde est ouvert par une courte incision sous le sternum, le liquide est évacué et prélevé, puis un drain est laissé en place.",
+    "installation": [
+      "Décubitus dorsal, buste légèrement surélevé si le patient ne tolère pas la position à plat.",
+      "Protection des points d'appui ; plaques de défibrillation externes.",
+      "En cas de tamponnade : champ posé et chirurgien habillé avant l'induction, selon le protocole.",
+      "Boîte de sternotomie et scie disponibles en salle."
+    ],
+    "temps": [
+      { "t": "Incision sous-xiphoïdienne", "i": "bistouri, bistouri électrique, écarteurs de Farabeuf, écarteur autostatique", "v": "" },
+      { "t": "Dissection jusqu'au péricarde, résection de la xiphoïde selon l'équipe", "i": "ciseaux, pince gouge, tampon monté, valve étroite", "v": "" },
+      { "t": "Ouverture du péricarde et évacuation du liquide", "i": "pinces de préhension, bistouri lame 11, ciseaux, aspiration avec bocal gradué, seringues et flacons de prélèvement", "v": "Évacuation progressive, quantité notée ; prélèvements étiquetés pour la bactériologie, la cytologie et la biochimie selon la prescription." },
+      { "t": "Biopsie du péricarde et exploration", "i": "ciseaux, pince, pot d'anatomopathologie", "v": "" },
+      { "t": "Mise en place du drain", "i": "drain péricardique, fil de fixation, système de recueil", "v": "Drain fixé solidement et raccordé avant le retrait des champs." },
+      { "t": "Fermeture", "i": "fils de paroi, fil cutané, pansement", "v": "Comptage des compresses et des aiguilles." }
+    ]
+  },
+  {
+    "id": "reprise-pour-saignement-tamponnade",
+    "titre": "Reprise chirurgicale pour saignement ou tamponnade",
+    "spe": "Chirurgie cardiaque",
+    "mots": "reprise hémostase saignement postopératoire tamponnade réouverture sternotomie décaillotage urgence",
+    "indication": "Saignement important par les drains ou tamponnade dans les heures qui suivent une chirurgie cardiaque.",
+    "principe": "La sternotomie est rouverte en urgence, les caillots sont évacués, l'origine du saignement est recherchée et traitée, puis le thorax est refermé.",
+    "installation": [
+      "Décubitus dorsal ; le geste peut avoir lieu au bloc ou en réanimation selon l'urgence.",
+      "Transfert prudent : drains, électrodes épicardiques, perfusions et assistance éventuelle à sécuriser.",
+      "Plaques de défibrillation externes ; palettes internes stériles sur la table.",
+      "Récupérateur de sang selon le protocole ; perfusionniste prévenu."
+    ],
+    "temps": [
+      { "t": "Ablation des fils cutanés et des fils d'acier", "i": "bistouri, ciseaux, pince coupante à fils d'acier, porte-fils d'acier ou pince forte", "v": "Compter les fils d'acier retirés et vérifier qu'ils sont entiers." },
+      { "t": "Mise en place de l'écarteur et décaillotage", "i": "écarteur sternal, aspiration de gros calibre, sérum chaud, cupule, compresses", "v": "L'évacuation des caillots peut modifier brutalement la tension : prévenir l'anesthésie." },
+      { "t": "Exploration systématique", "i": "pinces longues, tampons montés, valves", "v": "Sites habituels : sutures de canulation, anastomoses, lit de l'artère mammaire, sternum, orifices des fils d'acier." },
+      { "t": "Hémostase", "i": "fils monofilament avec attelles, clips, bistouri électrique, cire à os, agents hémostatiques selon le protocole", "v": "Aiguilles fines prêtes sur porte-aiguille." },
+      { "t": "Lavage et vérification des drains", "i": "sérum chaud, nouveaux drains si les anciens sont obstrués", "v": "" },
+      { "t": "Fermeture du sternum et de la paroi", "i": "fils d'acier, porte-fils d'acier, coupe-fils, fils de paroi", "v": "Comptage complet même en urgence ; tenir compte des compresses éventuellement laissées lors de la première intervention." }
+    ]
+  },
+  {
+    "id": "ecmo-veino-arterielle-peripherique",
+    "titre": "Pose d'une ECMO veino-artérielle périphérique",
+    "spe": "Chirurgie cardiaque",
+    "mots": "ECMO ECLS assistance circulatoire choc cardiogénique canulation fémorale reperfusion membre oxygénateur",
+    "indication": "Choc cardiogénique réfractaire ou impossibilité de sevrer la CEC, pour suppléer temporairement le cœur et parfois les poumons.",
+    "principe": "Une canule draine le sang veineux par la veine fémorale vers une pompe et un oxygénateur, puis le sang est réinjecté dans l'artère fémorale. Une petite canule protège la vascularisation de la jambe.",
+    "installation": [
+      "Décubitus dorsal ; les deux plis inguinaux préparés largement.",
+      "Geste réalisé au bloc, en réanimation ou en salle de cathétérisme selon l'urgence.",
+      "Console et circuit préparés et purgés par le perfusionniste ; échographe disponible.",
+      "Protection des points d'appui et prévention de l'hypothermie malgré l'urgence."
+    ],
+    "temps": [
+      { "t": "Abord chirurgical du triangle de Scarpa ou ponction percutanée selon l'équipe", "i": "boîte vasculaire, écarteur autostatique, lacs, aiguille de ponction, guides", "v": "" },
+      { "t": "Contrôle des vaisseaux et bourses", "i": "lacs, fil monofilament 5/0, tirettes", "v": "Héparine administrée par l'anesthésie selon le protocole avant la canulation." },
+      { "t": "Canulation veineuse", "i": "guide long, dilatateurs, canule veineuse longue", "v": "Taille de canule annoncée ; position contrôlée par échographie ou radioscopie." },
+      { "t": "Canulation artérielle", "i": "guide, dilatateurs, canule artérielle", "v": "" },
+      { "t": "Raccordement au circuit et démarrage", "i": "clamps à tubulure, ciseaux stériles à tubulure, sérum pour raccord sous eau, colliers de serrage", "v": "Raccords sans air, clamps retirés sur ordre, en coordination avec le perfusionniste." },
+      { "t": "Canule de reperfusion du membre inférieur", "i": "introducteur ou petite canule, raccord, fil de fixation", "v": "Vérifier la coloration et la chaleur du pied en fin de geste." },
+      { "t": "Fermeture et fixation des canules", "i": "fils de paroi, fils de fixation solides, pansements", "v": "Canules fixées en plusieurs points ; comptage ; traçabilité des canules et du circuit." }
+    ]
+  },
+  {
+    "id": "assistance-ventriculaire-gauche",
+    "titre": "Implantation d'une assistance ventriculaire gauche de longue durée",
+    "spe": "Chirurgie cardiaque",
+    "mots": "LVAD assistance ventriculaire gauche cœur artificiel pompe insuffisance cardiaque terminale câble percutané apex",
+    "indication": "Insuffisance cardiaque terminale, en attente de greffe ou comme traitement définitif.",
+    "principe": "Une pompe implantée à la pointe du ventricule gauche aspire le sang et le renvoie dans l'aorte ascendante par un tube. Elle est alimentée par un câble qui sort à travers la peau.",
+    "installation": [
+      "Décubitus dorsal ; champ incluant l'abdomen pour la sortie du câble et les plis inguinaux.",
+      "Protection des points d'appui ; plaques de défibrillation externes.",
+      "CEC ; échographie transœsophagienne indispensable.",
+      "Console, contrôleur et batteries du dispositif vérifiés avant l'incision avec le référent technique."
+    ],
+    "temps": [
+      { "t": "Sternotomie et ouverture du péricarde", "i": "scie sternale, écarteur, fils de traction", "v": "" },
+      { "t": "Préparation de la pompe sur une table séparée", "i": "cupules, sérum, câbles stériles de test", "v": "Préparation selon la notice ; numéros de série relevés pour la traçabilité." },
+      { "t": "Canulation et départ en CEC", "i": "bourses, canules, clamps à tubulure", "v": "Le geste se fait souvent sans clampage aortique : confirmer avec le chirurgien." },
+      { "t": "Fixation de l'anneau à la pointe du ventricule gauche", "i": "fils tressés ou monofilament avec attelles, anneau de fixation", "v": "Compter les attelles." },
+      { "t": "Carottage de l'apex et insertion de la pompe", "i": "couteau circulaire du dispositif, aspiration, tournevis ou clé du dispositif", "v": "Le fragment de myocarde part en anatomopathologie ; le chirurgien vérifie l'absence de caillot dans le ventricule." },
+      { "t": "Tunnellisation du câble d'alimentation", "i": "tunnelisateur, bistouri, fil de fixation cutané", "v": "Ne jamais plier, pincer ni clamper le câble." },
+      { "t": "Anastomose du tube d'éjection sur l'aorte ascendante", "i": "clamp aortique latéral, punch aortique, fil monofilament 4/0 ou 5/0", "v": "" },
+      { "t": "Purge, démarrage de la pompe et sevrage de la CEC", "i": "aiguille de purge, clamp à prothèse", "v": "Démarrage coordonné entre chirurgien, perfusionniste, anesthésie et référent technique." },
+      { "t": "Hémostase, drainage et fermeture", "i": "drains, fils d'acier, fils de paroi, pansement du point de sortie du câble", "v": "Comptage complet ; traçabilité de tous les composants." }
+    ]
+  },
+  {
+    "id": "transplantation-cardiaque",
+    "titre": "Transplantation cardiaque",
+    "spe": "Chirurgie cardiaque",
+    "mots": "greffe cardiaque transplantation cœur greffon ischémie cardiectomie insuffisance cardiaque terminale",
+    "indication": "Insuffisance cardiaque terminale sans autre traitement possible, chez un patient inscrit sur liste d'attente.",
+    "principe": "Le cœur malade est retiré sous CEC et remplacé par le cœur d'un donneur, raccordé aux oreillettes ou aux veines caves et aux gros vaisseaux du receveur.",
+    "installation": [
+      "Décubitus dorsal ; plis inguinaux dans le champ.",
+      "Protection des points d'appui ; plaques de défibrillation externes.",
+      "Asepsie renforcée : patient qui recevra un traitement immunosuppresseur.",
+      "Table séparée avec cuvette de sérum glacé stérile pour préparer le greffon.",
+      "Horaires coordonnés avec l'équipe de prélèvement pour limiter la durée d'ischémie."
+    ],
+    "temps": [
+      { "t": "Sternotomie, souvent sur un thorax déjà opéré", "i": "scie sternale ou scie oscillante en cas de reprise, écarteur, ciseaux de dissection", "v": "L'incision est déclenchée en fonction de l'heure d'arrivée annoncée du greffon." },
+      { "t": "Canulation aortique haute et bicave, départ en CEC", "i": "bourses, canules, lacs caves", "v": "" },
+      { "t": "Clampage et cardiectomie du receveur", "i": "clamp aortique, ciseaux longs, bistouri", "v": "Noter l'heure de clampage ; si un stimulateur ou une assistance sont retirés, le tracer." },
+      { "t": "Arrivée et préparation du greffon sur table", "i": "cuvette de sérum glacé, ciseaux fins, fil monofilament 4/0 et 5/0", "v": "Vérification des documents du greffon et de la compatibilité selon la procédure, avant tout geste ; noter l'heure de sortie de la glace." },
+      { "t": "Anastomose de l'oreillette gauche", "i": "fil monofilament 3/0 long, porte-aiguilles longs", "v": "Greffon gardé au froid pendant les sutures selon l'équipe." },
+      { "t": "Anastomoses des veines caves, de l'artère pulmonaire et de l'aorte", "i": "fil monofilament 4/0 et 5/0", "v": "L'ordre des sutures varie selon l'équipe." },
+      { "t": "Purge, déclampage et reperfusion", "i": "aiguille de purge, palettes internes", "v": "Noter l'heure de déclampage : elle marque la fin de l'ischémie du greffon." },
+      { "t": "Sevrage progressif de la CEC et hémostase", "i": "électrodes épicardiques atriales et ventriculaires, boîtier de stimulation externe, compresses", "v": "Phase d'assistance longue ; une assistance circulatoire peut être nécessaire." },
+      { "t": "Drainage et fermeture", "i": "drains, fils d'acier, fils de paroi", "v": "Comptage complet ; cœur natif envoyé en anatomopathologie." }
+    ]
+  },
+  {
+    "id": "implantation-stimulateur-cardiaque",
+    "titre": "Implantation d'un stimulateur cardiaque",
+    "spe": "Chirurgie cardiaque",
+    "mots": "pacemaker stimulateur PM pile bloc auriculo-ventriculaire sonde veine céphalique loge prépectorale changement de boîtier",
+    "indication": "Trouble de la conduction ou bradycardie symptomatique, par exemple un bloc auriculo-ventriculaire.",
+    "principe": "Une ou deux sondes sont montées par une veine jusqu'aux cavités droites du cœur puis reliées à un boîtier placé sous la peau, sous la clavicule.",
+    "installation": [
+      "Décubitus dorsal sur table radiotransparente, bras le long du corps, tête tournée du côté opposé.",
+      "Anesthésie locale avec ou sans sédation le plus souvent : patient éveillé, rassuré et protégé du froid.",
+      "Arceau de radioscopie et radioprotection de l'équipe : tabliers, protège-thyroïde, dosimètres.",
+      "Programmateur du fabricant du boîtier en salle ; plaques de défibrillation externes ; côté d'implantation vérifié à la check-list."
+    ],
+    "temps": [
+      { "t": "Anesthésie locale et incision sous-claviculaire", "i": "seringue, aiguilles, anesthésique local, bistouri, bistouri électrique, écarteur autostatique", "v": "" },
+      { "t": "Abord veineux : dénudation de la veine céphalique ou ponction", "i": "ciseaux fins, dissecteur, ligatures, lève-veine, aiguille de ponction, guide, introducteur pelable", "v": "" },
+      { "t": "Montée et positionnement des sondes sous radioscopie", "i": "sondes, mandrins droits et préformés, tournevis de fixation de la sonde à vis", "v": "Référence de chaque sonde vérifiée avant l'ouverture ; limiter le temps de scopie." },
+      { "t": "Mesures électriques", "i": "câbles stériles de mesure reliés à l'analyseur", "v": "Passer les câbles sans faute d'asepsie ; noter les valeurs si le protocole le prévoit." },
+      { "t": "Fixation des sondes", "i": "manchons de fixation, fil non résorbable", "v": "" },
+      { "t": "Confection de la loge et connexion du boîtier", "i": "ciseaux, tampons, boîtier, tournevis dynamométrique fourni", "v": "Modèle du boîtier vérifié avant l'ouverture ; bistouri électrique utilisé avec précaution près du boîtier." },
+      { "t": "Hémostase et fermeture", "i": "fils résorbables, fil cutané, pansement", "v": "Comptage ; traçabilité du boîtier et des sondes, carte de porteur ; relever la dose de rayons." }
+    ]
+  },
+  {
+    "id": "implantation-defibrillateur-automatique",
+    "titre": "Implantation d'un défibrillateur automatique implantable",
+    "spe": "Chirurgie cardiaque",
+    "mots": "DAI défibrillateur implantable mort subite tachycardie ventriculaire resynchronisation sonde de défibrillation",
+    "indication": "Prévention de la mort subite chez un patient ayant fait ou risquant de faire un trouble du rythme ventriculaire grave.",
+    "principe": "Une sonde capable de détecter et de délivrer un choc est placée dans le ventricule droit et reliée à un boîtier sous-cutané. D'autres sondes peuvent être ajoutées selon l'indication.",
+    "installation": [
+      "Décubitus dorsal sur table radiotransparente, bras le long du corps.",
+      "Plaques de défibrillation externes collées et reliées à un défibrillateur vérifié avant l'incision.",
+      "Arceau de radioscopie et radioprotection de l'équipe.",
+      "Programmateur du fabricant en salle ; anesthésie locale avec sédation ou anesthésie générale selon le protocole."
+    ],
+    "temps": [
+      { "t": "Anesthésie locale et incision sous-claviculaire, le plus souvent à gauche", "i": "anesthésique local, bistouri, bistouri électrique, écarteur autostatique", "v": "" },
+      { "t": "Abord veineux", "i": "ciseaux fins, ligatures, lève-veine ou aiguille de ponction, guide, introducteur pelable", "v": "" },
+      { "t": "Mise en place de la sonde de défibrillation et des autres sondes", "i": "sondes, mandrins, tournevis de fixation, gaines de guidage pour une sonde gauche si resynchronisation", "v": "Références vérifiées avant l'ouverture ; produit de contraste prêt si une sonde gauche est prévue." },
+      { "t": "Mesures électriques", "i": "câbles stériles de mesure", "v": "" },
+      { "t": "Fixation des sondes et confection de la loge", "i": "manchons, fil non résorbable, ciseaux, tampons", "v": "Boîtier plus volumineux qu'un stimulateur : loge plus large, hémostase soignée." },
+      { "t": "Connexion du boîtier et test selon le protocole", "i": "boîtier, tournevis dynamométrique fourni", "v": "Si un test de choc est décidé, il se fait sous sédation, défibrillateur externe prêt et personne au contact du patient." },
+      { "t": "Fermeture", "i": "fils résorbables, fil cutané, pansement", "v": "Comptage ; traçabilité du boîtier et des sondes ; vérifier avec l'opérateur que les thérapies sont activées en fin d'intervention ; relever la dose de rayons." }
+    ]
+  }
+]

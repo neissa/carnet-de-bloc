@@ -1,0 +1,741 @@
+[
+  {
+    "id": "hematome-sous-dural-chronique",
+    "titre": "Évacuation d'un hématome sous-dural chronique",
+    "spe": "Neurochirurgie et rachis",
+    "mots": "HSDC HSD chronique trou de trépan trépanation drainage sous-dural",
+    "indication": "Hématome sous-dural chronique symptomatique (céphalées, déficit, confusion) ou avec effet de masse à l'imagerie.",
+    "principe": "Évacuer la collection liquidienne par un ou deux trous de trépan, laver la cavité et laisser un drain en déclive.",
+    "installation": [
+      "Décubitus dorsal, tête sur têtière en fer à cheval ou rond de tête, tournée du côté opposé à l'hématome, billot sous l'épaule si besoin.",
+      "Protection des yeux, des talons, des coudes et du sacrum ; patient souvent âgé et fragile.",
+      "Anesthésie locale avec sédation ou anesthésie générale selon l'équipe ; imagerie affichée en salle.",
+      "Moteur de trépanation ou trépan manuel, coagulation bipolaire, sérum tiède pour le lavage."
+    ],
+    "temps": [
+      { "t": "Incision cutanée et exposition de l'os", "i": "bistouri, rugine, écarteur autostatique, coagulation bipolaire, compresses", "v": "Vérifier le côté avec l'imagerie et le dossier avant l'incision." },
+      { "t": "Trou de trépan", "i": "trépan manuel ou moteur avec fraise à débrayage automatique, curette, cire à os, seringue d'irrigation", "v": "Irriguer pendant le fraisage ; vérifier le montage de la fraise avant de la donner." },
+      { "t": "Ouverture de la dure-mère et de la membrane externe", "i": "bistouri lame fine, crochet à dure-mère, coagulation bipolaire", "v": "Prévenir l'anesthésiste au moment de l'évacuation." },
+      { "t": "Évacuation et lavage de la cavité", "i": "seringue, sonde souple, sérum physiologique tiède, aspiration douce", "v": "Sérum tiède uniquement ; lavage jusqu'à retour d'un liquide clair." },
+      { "t": "Mise en place du drain", "i": "drain souple, passe-drain, fil de fixation, poche de recueil", "v": "Drainage en déclive, sans aspiration, selon le protocole." },
+      { "t": "Fermeture", "i": "fil résorbable pour le plan sous-cutané, fil ou agrafes à peau, pansement", "v": "Compte des compresses ; drain fixé et repéré avant le transfert." }
+    ]
+  },
+  {
+    "id": "hematome-sous-dural-aigu",
+    "titre": "Évacuation d'un hématome sous-dural aigu par craniotomie",
+    "spe": "Neurochirurgie et rachis",
+    "mots": "HSDA HSD aigu volet crânien craniotomie urgence traumatisme crânien",
+    "indication": "Hématome sous-dural aigu traumatique avec effet de masse ou dégradation neurologique, en urgence.",
+    "principe": "Réaliser un large volet crânien, ouvrir la dure-mère, évacuer les caillots et faire l'hémostase des veines et du cortex.",
+    "installation": [
+      "Décubitus dorsal, tête tournée du côté opposé, sur têtière à pointes ou en fer à cheval selon l'urgence et l'équipe.",
+      "Billot sous l'épaule homolatérale ; rachis cervical respecté tant qu'il n'est pas contrôlé chez le traumatisé.",
+      "Occlusion et protection des yeux, protection des points d'appui.",
+      "Craniotome, coagulation bipolaire, double aspiration, hémostatiques résorbables, sang disponible."
+    ],
+    "temps": [
+      { "t": "Incision en lambeau et décollement du scalp", "i": "bistouri, clips ou pinces à scalp, rugine, écarteurs, coagulation bipolaire", "v": "Vérifier le côté ; compter les clips à scalp." },
+      { "t": "Trous de trépan et découpe du volet", "i": "moteur avec perforateur et craniotome, décolle dure-mère, cire à os, irrigation", "v": "Conserver le volet osseux stérilement, dans un champ humide identifié." },
+      { "t": "Suspension et ouverture de la dure-mère", "i": "fils de suspension, bistouri lame fine, ciseaux à dure-mère, pince fine", "v": "Prévenir l'anesthésiste : risque de variation hémodynamique à l'ouverture." },
+      { "t": "Évacuation des caillots", "i": "aspiration, seringue de sérum tiède, spatules, cotonoïdes", "v": "Compter les cotonoïdes dès leur mise en service." },
+      { "t": "Hémostase", "i": "coagulation bipolaire, hémostatiques résorbables, cotonoïdes", "v": "Suivre les pertes sanguines avec l'équipe d'anesthésie." },
+      { "t": "Fermeture de la dure-mère", "i": "fil fin, substitut dural ou péricrâne, porte-aiguille fin", "v": "Tracer le substitut dural s'il est utilisé." },
+      { "t": "Repose du volet et fermeture", "i": "plaques et vis crâniennes ou fils, drain, fil résorbable, agrafes", "v": "Si le cerveau est tendu, le volet peut ne pas être reposé : appliquer le protocole de conservation. Compte final des cotonoïdes, compresses et clips." }
+    ]
+  },
+  {
+    "id": "hematome-extradural",
+    "titre": "Évacuation d'un hématome extradural",
+    "spe": "Neurochirurgie et rachis",
+    "mots": "HED extra-dural épidural artère méningée moyenne volet urgence traumatisme",
+    "indication": "Hématome extradural traumatique compressif, urgence neurochirurgicale.",
+    "principe": "Réaliser un volet centré sur l'hématome, évacuer les caillots, coaguler le vaisseau qui saigne et suspendre la dure-mère.",
+    "installation": [
+      "Décubitus dorsal, tête tournée du côté opposé sur têtière, billot sous l'épaule.",
+      "Installation rapide : matériel de craniotomie prêt avant l'arrivée du patient si possible.",
+      "Protection des yeux et des points d'appui ; rachis cervical respecté chez le traumatisé.",
+      "Craniotome, bipolaire, cire à os, fils de suspension, sang disponible."
+    ],
+    "temps": [
+      { "t": "Incision et exposition de l'os", "i": "bistouri, clips à scalp, rugine, écarteur autostatique", "v": "Vérifier le côté malgré l'urgence ; trait de fracture souvent visible." },
+      { "t": "Trou de trépan et volet", "i": "moteur avec perforateur et craniotome, décolle dure-mère, cire à os", "v": "Le premier trou permet parfois une décompression immédiate." },
+      { "t": "Évacuation de l'hématome", "i": "aspiration, curette, spatule, sérum tiède", "v": "Deux aspirations fonctionnelles." },
+      { "t": "Hémostase", "i": "coagulation bipolaire, cire à os, hémostatiques résorbables", "v": "Saignement artériel méningé ou osseux possible : anticiper les besoins." },
+      { "t": "Suspension de la dure-mère", "i": "fils de suspension, porte-aiguille, mèche fine pour les trous osseux", "v": "" },
+      { "t": "Repose du volet", "i": "plaques et vis crâniennes ou fils, tournevis", "v": "Traçabilité du matériel de fixation." },
+      { "t": "Drainage et fermeture", "i": "drain, fil résorbable, agrafes ou fil à peau, pansement", "v": "Compte des compresses, cotonoïdes et clips à scalp." }
+    ]
+  },
+  {
+    "id": "evacuation-hematome-intracerebral",
+    "titre": "Évacuation d'un hématome intracérébral",
+    "spe": "Neurochirurgie et rachis",
+    "mots": "HIC hématome intraparenchymateux hémorragie cérébrale craniotomie corticotomie",
+    "indication": "Hématome intraparenchymateux accessible avec effet de masse et aggravation neurologique, selon la décision de l'équipe.",
+    "principe": "Aborder l'hématome par un volet et une courte incision du cortex, aspirer les caillots et assurer l'hémostase de la cavité.",
+    "installation": [
+      "Position selon la localisation, le plus souvent décubitus dorsal tête tournée, têtière à pointes.",
+      "Protection des yeux et des points d'appui.",
+      "Microscope ou loupes, neuronavigation selon l'équipe.",
+      "Craniotome, bipolaire, double aspiration, hémostatiques résorbables."
+    ],
+    "temps": [
+      { "t": "Incision et volet crânien", "i": "bistouri, clips à scalp, rugine, moteur avec perforateur et craniotome", "v": "Vérifier le côté ; pointes de la têtière contrôlées avec le chirurgien." },
+      { "t": "Ouverture de la dure-mère", "i": "bistouri lame fine, ciseaux à dure-mère, fils de suspension", "v": "" },
+      { "t": "Corticotomie et abord de l'hématome", "i": "bipolaire, microciseaux, spatules, écarteur cérébral, cotonoïdes", "v": "Compter les cotonoïdes." },
+      { "t": "Évacuation des caillots", "i": "aspiration réglable, sérum tiède, pince à tumeur", "v": "Envoyer un prélèvement en anatomopathologie si le chirurgien le demande." },
+      { "t": "Hémostase de la cavité", "i": "bipolaire, hémostatiques résorbables, cotonoïdes", "v": "Contrôle tensionnel coordonné avec l'anesthésie." },
+      { "t": "Fermeture durale, repose du volet et fermeture", "i": "fil fin, plaques et vis crâniennes, drain selon l'équipe, agrafes", "v": "Compte final des cotonoïdes avant la fermeture de la dure-mère." }
+    ]
+  },
+  {
+    "id": "craniectomie-decompressive",
+    "titre": "Craniectomie décompressive",
+    "spe": "Neurochirurgie et rachis",
+    "mots": "hémicraniectomie volet décompressif HTIC hypertension intracrânienne AVC malin traumatisme crânien grave",
+    "indication": "Hypertension intracrânienne réfractaire au traitement médical (traumatisme crânien grave, infarctus cérébral étendu).",
+    "principe": "Retirer un large volet fronto-temporo-pariétal et agrandir la dure-mère pour laisser le cerveau se détendre ; le volet n'est pas reposé.",
+    "installation": [
+      "Décubitus dorsal, tête tournée du côté opposé, billot sous l'épaule, têtière à pointes ou en fer à cheval selon l'équipe.",
+      "Protection des yeux et des points d'appui ; tête légèrement surélevée.",
+      "Craniotome, substitut dural, sang disponible.",
+      "Prévoir le conditionnement du volet selon le protocole de l'établissement."
+    ],
+    "temps": [
+      { "t": "Grande incision en lambeau", "i": "bistouri, clips à scalp, rugine, écarteurs, bipolaire", "v": "Vérifier le côté ; pertes sanguines du scalp à surveiller." },
+      { "t": "Trous de trépan et large volet", "i": "moteur avec perforateur et craniotome, décolle dure-mère, cire à os", "v": "" },
+      { "t": "Complément de résection osseuse temporale", "i": "pince gouge, pince emporte-pièce, fraise, cire à os", "v": "" },
+      { "t": "Ouverture large de la dure-mère", "i": "bistouri lame fine, ciseaux à dure-mère, pince fine", "v": "Prévenir l'anesthésiste à l'ouverture." },
+      { "t": "Plastie durale d'agrandissement", "i": "substitut dural ou péricrâne, fil fin", "v": "Traçabilité du substitut dural." },
+      { "t": "Conditionnement du volet osseux", "i": "double emballage stérile, étiquettes patient", "v": "Conservation selon le protocole (congélation ou loge sous-cutanée abdominale) ; identification et traçabilité rigoureuses." },
+      { "t": "Drainage et fermeture cutanée", "i": "drain, fil résorbable, agrafes, pansement", "v": "Signaler l'absence de volet sur le pansement et dans les transmissions." }
+    ]
+  },
+  {
+    "id": "cranioplastie",
+    "titre": "Cranioplastie",
+    "spe": "Neurochirurgie et rachis",
+    "mots": "repose de volet reconstruction crânienne implant sur mesure plastie crânienne",
+    "indication": "Défect osseux crânien après craniectomie, à distance de l'épisode aigu.",
+    "principe": "Combler la perte osseuse avec le volet autologue conservé ou un implant synthétique, fixé aux berges osseuses.",
+    "installation": [
+      "Décubitus dorsal, tête tournée, têtière en fer à cheval ou à pointes selon l'équipe.",
+      "Protection des yeux et des points d'appui.",
+      "Implant ou volet autologue vérifié avant l'induction : identité du patient, côté, intégrité de l'emballage.",
+      "Matériel de fixation crânienne, moteur avec fraise pour ajuster les berges."
+    ],
+    "temps": [
+      { "t": "Reprise de l'incision", "i": "bistouri, clips à scalp, bipolaire, écarteurs", "v": "Pas d'appui sur la zone sans os pendant l'installation et le badigeon." },
+      { "t": "Décollement du lambeau cutané", "i": "ciseaux de dissection, rugine fine, bipolaire", "v": "Dissection prudente au contact de la dure-mère ; cotonoïdes comptés." },
+      { "t": "Exposition des berges osseuses", "i": "rugine, curette, fraise", "v": "" },
+      { "t": "Présentation et ajustement de l'implant", "i": "implant ou volet autologue, fraise, cupule de sérum", "v": "Vérifier la concordance implant-patient ; manipuler l'implant le moins possible, gants changés selon le protocole." },
+      { "t": "Suspension durale et fixation", "i": "fils de suspension, plaques et vis crâniennes, tournevis", "v": "Traçabilité de l'implant et du matériel de fixation." },
+      { "t": "Drainage et fermeture", "i": "drain, fil résorbable, agrafes ou fil à peau", "v": "Risque infectieux élevé : asepsie stricte et limitation des passages en salle." }
+    ]
+  },
+  {
+    "id": "craniotomie-tumeur-sus-tentorielle",
+    "titre": "Craniotomie pour exérèse d'une tumeur cérébrale sus-tentorielle",
+    "spe": "Neurochirurgie et rachis",
+    "mots": "gliome glioblastome métastase cérébrale tumeur intra-axiale volet neuronavigation exérèse",
+    "indication": "Tumeur cérébrale hémisphérique (gliome, métastase) accessible à une exérèse.",
+    "principe": "Ouvrir un volet centré sur la lésion, repérée par neuronavigation, et retirer la tumeur sous microscope en préservant le cerveau sain.",
+    "installation": [
+      "Position selon la localisation (décubitus dorsal, latéral ou ventral), tête fixée par une têtière à pointes.",
+      "Occlusion et protection des yeux, protection des appuis ; pas de compression du cou.",
+      "Neuronavigation recalée avant le drapage, microscope housse stérile, aspirateur ultrasonique.",
+      "Bipolaire, cotonoïdes de plusieurs tailles, circuit d'anatomopathologie prévenu pour l'examen extemporané."
+    ],
+    "temps": [
+      { "t": "Repérage, incision et lambeau cutané", "i": "pointeur de neuronavigation, bistouri, clips à scalp, rugine, bipolaire", "v": "Vérifier le côté ; ne pas déplacer la référence de navigation après le recalage." },
+      { "t": "Volet crânien", "i": "moteur avec perforateur et craniotome, décolle dure-mère, cire à os, irrigation", "v": "Conserver le volet dans un champ humide identifié." },
+      { "t": "Suspension et ouverture de la dure-mère", "i": "fils de suspension, bistouri lame fine, ciseaux à dure-mère", "v": "Installer le microscope ; compter les cotonoïdes." },
+      { "t": "Corticotomie et abord de la tumeur", "i": "bipolaire, microciseaux, spatules, écarteur cérébral autostatique, cotonoïdes", "v": "" },
+      { "t": "Exérèse tumorale", "i": "aspirateur ultrasonique, pince à tumeur, dissecteurs, bipolaire, aspiration réglable", "v": "Prélèvements identifiés un par un : extemporané à l'état frais, autres selon le protocole." },
+      { "t": "Hémostase de la cavité", "i": "bipolaire, hémostatiques résorbables, sérum tiède", "v": "Compte des cotonoïdes avant la fermeture de la dure-mère." },
+      { "t": "Fermeture étanche de la dure-mère", "i": "fil fin, substitut dural si besoin, colle biologique selon l'équipe", "v": "Traçabilité des substituts et colles." },
+      { "t": "Repose du volet et fermeture", "i": "plaques et vis crâniennes, drain selon l'équipe, fil résorbable, agrafes", "v": "Compte final ; retrait de la têtière avec le chirurgien, contrôle des points de pointes." }
+    ]
+  },
+  {
+    "id": "exerese-meningiome",
+    "titre": "Exérèse d'un méningiome de la convexité",
+    "spe": "Neurochirurgie et rachis",
+    "mots": "méningiome tumeur extra-axiale convexité parasagittal dure-mère plastie durale",
+    "indication": "Méningiome symptomatique ou évolutif, accessible à la chirurgie.",
+    "principe": "Retirer la tumeur avec sa zone d'insertion sur la dure-mère, après l'avoir dévascularisée, puis reconstruire la dure-mère.",
+    "installation": [
+      "Position selon la localisation, tête fixée par une têtière à pointes, zone tumorale au point le plus haut.",
+      "Protection des yeux et des points d'appui.",
+      "Neuronavigation, microscope, aspirateur ultrasonique.",
+      "Substitut dural disponible ; sang disponible pour les tumeurs volumineuses ou proches d'un sinus veineux."
+    ],
+    "temps": [
+      { "t": "Incision et lambeau cutané", "i": "bistouri, clips à scalp, rugine, bipolaire", "v": "Vérifier le côté ; préserver le péricrâne s'il doit servir de plastie." },
+      { "t": "Volet crânien", "i": "moteur avec perforateur et craniotome, décolle dure-mère, cire à os", "v": "Saignement osseux et dural possible : aspiration et cire prêtes." },
+      { "t": "Coagulation de la dure-mère d'insertion et ouverture", "i": "bipolaire, bistouri lame fine, ciseaux à dure-mère, fils de suspension", "v": "Près d'un sinus veineux : risque hémorragique et d'embolie gazeuse, prévenir l'anesthésiste." },
+      { "t": "Évidement de la tumeur", "i": "aspirateur ultrasonique, pince à tumeur, anse coupante selon l'équipe, bipolaire", "v": "Pièce pour anatomopathologie ; cotonoïdes comptés." },
+      { "t": "Dissection de la capsule", "i": "microdissecteurs, microciseaux, bipolaire fine, cotonoïdes", "v": "" },
+      { "t": "Résection de la dure-mère envahie et hémostase", "i": "ciseaux à dure-mère, bipolaire, hémostatiques résorbables", "v": "" },
+      { "t": "Plastie durale", "i": "péricrâne ou substitut dural, fil fin, colle selon l'équipe", "v": "Traçabilité du substitut." },
+      { "t": "Repose du volet et fermeture", "i": "plaques et vis crâniennes, drain, fil résorbable, agrafes", "v": "Volet envahi parfois remplacé par un implant. Compte final." }
+    ]
+  },
+  {
+    "id": "chirurgie-fosse-posterieure",
+    "titre": "Exérèse d'une tumeur de la fosse postérieure",
+    "spe": "Neurochirurgie et rachis",
+    "mots": "fosse cérébrale postérieure cervelet craniectomie sous-occipitale médulloblastome métastase cérébelleuse hémangioblastome",
+    "indication": "Tumeur du cervelet ou du quatrième ventricule, souvent avec hydrocéphalie associée.",
+    "principe": "Ouvrir la fosse postérieure par voie sous-occipitale, ouvrir la dure-mère et retirer la lésion sous microscope.",
+    "installation": [
+      "Décubitus ventral, latéral ou position assise selon l'équipe, tête fléchie fixée par une têtière à pointes.",
+      "Vérifier l'espace menton-sternum ; protection des yeux, du thorax, des crêtes iliaques, des genoux et des nerfs des membres.",
+      "En position assise : risque d'embolie gazeuse, surveillance spécifique par l'anesthésie.",
+      "Microscope, aspirateur ultrasonique, neuronavigation selon l'équipe ; matériel de dérivation ventriculaire externe disponible."
+    ],
+    "temps": [
+      { "t": "Incision médiane ou paramédiane et désinsertion musculaire", "i": "bistouri, bistouri électrique, rugines, écarteurs autostatiques", "v": "Contrôler les appuis du visage une dernière fois avant le drapage." },
+      { "t": "Craniotomie ou craniectomie sous-occipitale", "i": "moteur avec perforateur, craniotome ou fraise, pince gouge, pince emporte-pièce, cire à os", "v": "Proximité des sinus veineux : irriguer, signaler toute brèche veineuse à l'anesthésiste." },
+      { "t": "Ouverture de la dure-mère", "i": "bistouri lame fine, ciseaux à dure-mère, fils de suspension, clips ou bipolaire pour le sinus occipital", "v": "Compter les cotonoïdes." },
+      { "t": "Abord et exérèse de la lésion", "i": "microscope, écarteur cérébral, microdissecteurs, aspirateur ultrasonique, bipolaire, pince à tumeur", "v": "Prélèvements identifiés pour l'anatomopathologie." },
+      { "t": "Hémostase", "i": "bipolaire, hémostatiques résorbables, sérum tiède", "v": "" },
+      { "t": "Fermeture étanche de la dure-mère", "i": "fil fin, substitut dural, colle selon l'équipe", "v": "Étanchéité essentielle : risque de fuite de liquide cérébrospinal." },
+      { "t": "Reconstruction osseuse et fermeture plan par plan", "i": "plaques et vis ou implant selon l'équipe, fil résorbable, fil à peau", "v": "Compte final ; retournement en bloc coordonné avec l'anesthésie." }
+    ]
+  },
+  {
+    "id": "biopsie-cerebrale-stereotaxique",
+    "titre": "Biopsie cérébrale stéréotaxique",
+    "spe": "Neurochirurgie et rachis",
+    "mots": "biopsie stéréotaxie cadre robot neuronavigation trocart lésion profonde lymphome",
+    "indication": "Lésion cérébrale profonde ou non résécable dont il faut obtenir le diagnostic histologique.",
+    "principe": "Guider un trocart à biopsie vers la cible, selon une trajectoire calculée sur l'imagerie, par un petit orifice crânien.",
+    "installation": [
+      "Décubitus dorsal ou demi-assis, tête fixée par le cadre de stéréotaxie ou une têtière à pointes.",
+      "Guidage par cadre, robot ou neuronavigation selon l'équipement.",
+      "Anesthésie locale ou générale selon l'équipe ; protection des yeux et des appuis.",
+      "Anatomopathologie prévenue ; pots et milieux préparés selon le protocole."
+    ],
+    "temps": [
+      { "t": "Planification et vérification des coordonnées", "i": "station de planification, cadre ou bras de guidage, pointeur", "v": "Double contrôle des coordonnées et du côté avec le chirurgien." },
+      { "t": "Incision ponctiforme", "i": "bistouri, petit écarteur autostatique", "v": "" },
+      { "t": "Perforation osseuse", "i": "mèche fine sur moteur avec butée, guide de perçage", "v": "Vérifier la butée de la mèche." },
+      { "t": "Ouverture de la dure-mère", "i": "coagulation monopolaire fine ou pointe, bistouri lame fine", "v": "" },
+      { "t": "Descente du trocart et prélèvements", "i": "trocart à biopsie à fenêtre latérale, seringue, compresse non tissée, aiguille pour recueillir les fragments", "v": "Numéroter les fragments dans l'ordre ; ne pas les écraser ni les laisser sécher." },
+      { "t": "Retrait du trocart et contrôle de l'hémostase", "i": "sérum, compresse", "v": "Attendre le résultat extemporané avant de défaire le montage, selon l'équipe." },
+      { "t": "Fermeture", "i": "fil à peau ou agrafes, pansement", "v": "Étiquetage et acheminement des prélèvements vérifiés avant la sortie de salle." }
+    ]
+  },
+  {
+    "id": "adenome-hypophysaire-voie-transsphenoidale",
+    "titre": "Exérèse d'un adénome hypophysaire par voie endoscopique transsphénoïdale",
+    "spe": "Neurochirurgie et rachis",
+    "mots": "hypophyse adénome voie endonasale transsphénoïdale endoscopie selle turcique",
+    "indication": "Adénome hypophysaire sécrétant ou responsable de troubles visuels ou d'un syndrome tumoral.",
+    "principe": "Atteindre la selle turcique par les fosses nasales et le sinus sphénoïdal sous endoscope, puis retirer l'adénome à la curette.",
+    "installation": [
+      "Décubitus dorsal, buste légèrement relevé, tête sur têtière en fer à cheval ou à pointes, tournée vers l'opérateur.",
+      "Protection des yeux ; champ nasal, et champ abdominal ou de cuisse pour un prélèvement de graisse ou de fascia.",
+      "Colonne d'endoscopie face à l'opérateur, optiques droite et angulée, neuronavigation selon l'équipe.",
+      "Moteur à fraise longue, instruments longs et fins, cotonoïdes à fil."
+    ],
+    "temps": [
+      { "t": "Préparation des fosses nasales", "i": "optique, mèches ou cotonoïdes imbibés de vasoconstricteur selon la prescription, pince coudée", "v": "Compter les mèches et cotonoïdes introduits dans le nez." },
+      { "t": "Abord du sinus sphénoïdal", "i": "décolleur, pince emporte-pièce, fraise longue, aspiration coagulante", "v": "Nettoyer l'optique à la demande ; balance des blancs faite avant le début." },
+      { "t": "Ouverture du plancher sellaire", "i": "fraise diamantée, pince emporte-pièce fine, micro-décolleur", "v": "" },
+      { "t": "Ouverture de la dure-mère", "i": "bistouri à lame rétractable ou coudée, microciseaux", "v": "Proximité des artères carotides : aspiration efficace et hémostatiques prêts." },
+      { "t": "Exérèse de l'adénome", "i": "curettes annulaires de plusieurs angles, aspirations fines, pince à tumeur", "v": "Recueillir tous les fragments pour l'anatomopathologie." },
+      { "t": "Hémostase et contrôle de l'étanchéité", "i": "hémostatiques résorbables, optique angulée", "v": "Rechercher une fuite de liquide cérébrospinal avec le chirurgien." },
+      { "t": "Reconstruction du plancher sellaire", "i": "graisse ou fascia autologue, substitut dural, colle selon l'équipe", "v": "Deuxième site opératoire : instruments et gants dédiés selon le protocole." },
+      { "t": "Méchage nasal éventuel", "i": "mèches ou attelles nasales selon l'équipe", "v": "Compte final des mèches et cotonoïdes ; tracer les mèches laissées en place." }
+    ]
+  },
+  {
+    "id": "clippage-anevrisme-intracranien",
+    "titre": "Clippage d'un anévrisme intracrânien",
+    "spe": "Neurochirurgie et rachis",
+    "mots": "anévrisme cérébral clip abord ptérional hémorragie méningée HSA exclusion microchirurgicale",
+    "indication": "Anévrisme intracrânien rompu ou non rompu pour lequel le traitement chirurgical a été retenu plutôt que la voie endovasculaire.",
+    "principe": "Disséquer le collet de l'anévrisme sous microscope et l'exclure de la circulation par un clip, en préservant l'artère porteuse.",
+    "installation": [
+      "Décubitus dorsal, tête tournée et en légère extension, fixée par une têtière à pointes (abord ptérional le plus fréquent).",
+      "Protection des yeux et des points d'appui.",
+      "Microscope avec housse, double aspiration, boîte de clips complète avec porte-clips vérifiés.",
+      "Sang disponible ; Doppler ou angiographie par fluorescence selon l'équipe."
+    ],
+    "temps": [
+      { "t": "Incision arciforme et lambeau", "i": "bistouri, clips à scalp, rugine, crochets ou écarteurs, bipolaire", "v": "Vérifier le côté ; boîte de clips ouverte et contrôlée avant l'incision." },
+      { "t": "Volet ptérional et fraisage de l'arête sphénoïdale", "i": "moteur avec perforateur, craniotome et fraise, pince gouge, cire à os", "v": "" },
+      { "t": "Ouverture de la dure-mère", "i": "bistouri lame fine, ciseaux à dure-mère, fils de suspension", "v": "Installer le microscope ; compter les cotonoïdes." },
+      { "t": "Ouverture des citernes et dissection de la vallée sylvienne", "i": "microciseaux, microdissecteurs, bipolaire fine, aspirations fines, écarteur cérébral", "v": "Calme en salle ; anticiper chaque demande." },
+      { "t": "Dissection du collet", "i": "microdissecteurs, clips temporaires montés sur leur porte-clips", "v": "Noter l'heure de pose et de retrait des clips temporaires et l'annoncer." },
+      { "t": "Pose du clip définitif", "i": "clips définitifs de plusieurs formes, porte-clips adaptés", "v": "Présenter le clip demandé sans délai ; en cas de rupture, deux aspirations et clips temporaires immédiatement disponibles." },
+      { "t": "Contrôle de la perméabilité des artères", "i": "micro-Doppler, fluorescence au microscope selon l'équipe", "v": "Traçabilité des clips implantés ; un clip essayé n'est pas remis en boîte sans suivre les consignes du fabricant." },
+      { "t": "Fermeture durale, repose du volet et fermeture", "i": "fil fin, plaques et vis crâniennes, drain selon l'équipe, agrafes", "v": "Compte final des cotonoïdes et des clips temporaires." }
+    ]
+  },
+  {
+    "id": "derivation-ventriculaire-externe",
+    "titre": "Pose d'une dérivation ventriculaire externe",
+    "spe": "Neurochirurgie et rachis",
+    "mots": "DVE drain ventriculaire externe hydrocéphalie aiguë hémorragie ventriculaire LCS LCR",
+    "indication": "Hydrocéphalie aiguë, hémorragie intraventriculaire ou besoin de mesurer et de traiter une hypertension intracrânienne.",
+    "principe": "Placer un cathéter dans le ventricule latéral par un trou de trépan frontal et le relier à un système de recueil externe clos.",
+    "installation": [
+      "Décubitus dorsal, tête droite en position neutre, légèrement surélevée.",
+      "Côté selon la prescription du chirurgien, le plus souvent frontal droit.",
+      "Protection des yeux et des points d'appui.",
+      "Kit de drainage ventriculaire externe, trépan, système de recueil prêt à être purgé."
+    ],
+    "temps": [
+      { "t": "Repérage et incision frontale", "i": "crayon dermographique, bistouri, écarteur autostatique, rugine", "v": "Vérifier le côté." },
+      { "t": "Trou de trépan", "i": "trépan manuel ou moteur, curette, cire à os", "v": "" },
+      { "t": "Ouverture de la dure-mère et coagulation du cortex", "i": "bistouri lame fine, bipolaire", "v": "" },
+      { "t": "Ponction ventriculaire", "i": "cathéter ventriculaire avec mandrin, tubes de prélèvement", "v": "Prélèvements de liquide cérébrospinal étiquetés si demandés ; éviter une vidange trop rapide." },
+      { "t": "Tunnellisation sous-cutanée", "i": "tunnellisateur du kit, bistouri pour la contre-incision", "v": "Le cathéter ne doit plus reculer : le maintenir pendant la manœuvre." },
+      { "t": "Fixation et connexion au système de recueil", "i": "fil de fixation, raccord, système de recueil purgé", "v": "Montage clos et stérile ; niveau zéro et hauteur de la chambre réglés selon la prescription." },
+      { "t": "Fermeture et pansement", "i": "fil à peau ou agrafes, pansement occlusif", "v": "Clamper la dérivation pendant le transfert, selon le protocole ; traçabilité du dispositif." }
+    ]
+  },
+  {
+    "id": "derivation-ventriculo-peritoneale",
+    "titre": "Pose d'une dérivation ventriculo-péritonéale",
+    "spe": "Neurochirurgie et rachis",
+    "mots": "DVP valve shunt hydrocéphalie chronique hydrocéphalie à pression normale HPN dérivation interne",
+    "indication": "Hydrocéphalie chronique ou persistante nécessitant une dérivation interne définitive du liquide cérébrospinal.",
+    "principe": "Relier le ventricule latéral à la cavité péritonéale par un cathéter sous-cutané équipé d'une valve qui régule le débit.",
+    "installation": [
+      "Décubitus dorsal, tête tournée du côté opposé, billot sous l'épaule pour aligner tête, cou, thorax et abdomen.",
+      "Champ opératoire continu du crâne à l'abdomen ; protection des yeux et des appuis.",
+      "Valve et cathéters vérifiés avant ouverture (modèle, réglage), ouverts au dernier moment.",
+      "Trépan, tunnellisateur long ; cœlioscopie possible pour le temps abdominal selon l'équipe."
+    ],
+    "temps": [
+      { "t": "Incision crânienne et trou de trépan", "i": "bistouri, écarteur autostatique, rugine, trépan, cire à os", "v": "Vérifier le côté ; limiter les entrées et sorties en salle." },
+      { "t": "Incision abdominale et abord du péritoine", "i": "bistouri, écarteurs, pinces, ciseaux, ou trocarts de cœlioscopie", "v": "" },
+      { "t": "Tunnellisation sous-cutanée", "i": "tunnellisateur long, contre-incision intermédiaire si besoin", "v": "Prévenir l'anesthésiste : temps douloureux." },
+      { "t": "Préparation et mise en place de la valve", "i": "valve, cathéter distal, sérum, pinces protégées", "v": "Manipuler le matériel le moins possible, sans contact avec la peau ; respecter le sens du flux ; changement de gants selon le protocole." },
+      { "t": "Ponction ventriculaire et connexion", "i": "bistouri lame fine, bipolaire, cathéter ventriculaire avec mandrin, ligatures de fil non résorbable", "v": "Prélèvement de liquide cérébrospinal si demandé." },
+      { "t": "Contrôle de l'écoulement distal et introduction dans le péritoine", "i": "pinces, fil pour la bourse péritonéale", "v": "L'écoulement au bout du cathéter doit être constaté avant l'introduction." },
+      { "t": "Fermeture des incisions", "i": "fil résorbable, fil à peau ou agrafes, pansements", "v": "Traçabilité de la valve et des cathéters ; noter le réglage de la valve dans le dossier." }
+    ]
+  },
+  {
+    "id": "ventriculocisternostomie-endoscopique",
+    "titre": "Ventriculocisternostomie endoscopique",
+    "spe": "Neurochirurgie et rachis",
+    "mots": "VCS neuroendoscopie troisième ventricule hydrocéphalie obstructive sténose de l'aqueduc",
+    "indication": "Hydrocéphalie obstructive, par exemple par sténose de l'aqueduc ou tumeur de la fosse postérieure.",
+    "principe": "Perforer le plancher du troisième ventricule sous endoscope pour faire communiquer les ventricules avec les citernes de la base.",
+    "installation": [
+      "Décubitus dorsal, tête droite légèrement fléchie, sur têtière en fer à cheval ou à pointes.",
+      "Protection des yeux et des points d'appui.",
+      "Colonne d'endoscopie face à l'opérateur, neuroendoscope rigide avec canal opérateur.",
+      "Liquide d'irrigation tiède selon le protocole, avec une voie de sortie libre."
+    ],
+    "temps": [
+      { "t": "Incision frontale et trou de trépan", "i": "bistouri, écarteur autostatique, trépan, cire à os", "v": "Côté selon le chirurgien ; caméra, lumière et irrigation testées avant l'incision." },
+      { "t": "Ouverture de la dure-mère et ponction ventriculaire", "i": "bistouri lame fine, bipolaire, chemise de l'endoscope avec mandrin", "v": "" },
+      { "t": "Introduction de l'endoscope et navigation jusqu'au troisième ventricule", "i": "optique, câble de lumière, caméra, tubulure d'irrigation", "v": "Irrigation tiède à débit contrôlé, sortie du liquide jamais obstruée ; signaler toute bradycardie annoncée par l'anesthésie." },
+      { "t": "Perforation du plancher", "i": "pince ou palpateur endoscopique, coagulation endoscopique selon l'équipe", "v": "" },
+      { "t": "Dilatation de l'orifice", "i": "sonde à ballonnet, seringue", "v": "Tester le ballonnet avant de le donner." },
+      { "t": "Contrôle et retrait de l'endoscope", "i": "irrigation, matériel hémostatique résorbable pour le trajet", "v": "Matériel de dérivation externe disponible en cas de saignement." },
+      { "t": "Fermeture", "i": "fil résorbable, fil à peau ou agrafes", "v": "Prise en charge immédiate de l'optique en fin d'intervention : matériel fragile." }
+    ]
+  },
+  {
+    "id": "capteur-pression-intracranienne",
+    "titre": "Pose d'un capteur de pression intracrânienne",
+    "spe": "Neurochirurgie et rachis",
+    "mots": "PIC capteur intraparenchymateux monitorage HTIC traumatisme crânien grave",
+    "indication": "Surveillance de la pression intracrânienne chez un patient cérébrolésé grave, sédaté.",
+    "principe": "Introduire un capteur dans le parenchyme cérébral par un petit orifice frontal pour mesurer la pression en continu.",
+    "installation": [
+      "Décubitus dorsal, tête droite, légèrement surélevée.",
+      "Côté selon la prescription, le plus souvent frontal, du côté non dominant ou le plus lésé selon l'équipe.",
+      "Kit du capteur et moniteur compatibles, câble de liaison vérifié.",
+      "Protection des yeux et des appuis ; geste court, souvent réalisé en urgence."
+    ],
+    "temps": [
+      { "t": "Incision ponctiforme frontale", "i": "bistouri, petit écarteur", "v": "Vérifier le côté." },
+      { "t": "Perforation de l'os", "i": "mèche à main du kit avec butée réglée", "v": "Butée réglée selon l'épaisseur de l'os, avec le chirurgien." },
+      { "t": "Mise en place de la vis creuse ou tunnellisation", "i": "vis de fixation du kit ou aiguille de tunnellisation", "v": "Variante selon le dispositif." },
+      { "t": "Ouverture de la dure-mère", "i": "aiguille ou trocart du kit", "v": "" },
+      { "t": "Calibrage puis introduction du capteur", "i": "capteur, câble, moniteur", "v": "Mise à zéro avant l'introduction pour les capteurs qui l'exigent : suivre la notice ; noter la valeur de référence." },
+      { "t": "Fixation et pansement", "i": "fil de fixation, pansement", "v": "Fibre fragile : pas de coudure ni de traction pendant le transfert ; traçabilité du capteur." }
+    ]
+  },
+  {
+    "id": "decompression-malformation-chiari",
+    "titre": "Décompression ostéo-durale pour malformation de Chiari",
+    "spe": "Neurochirurgie et rachis",
+    "mots": "Chiari Arnold-Chiari charnière cervico-occipitale syringomyélie craniectomie sous-occipitale plastie durale",
+    "indication": "Malformation de Chiari de type I symptomatique, avec ou sans syringomyélie.",
+    "principe": "Agrandir la charnière cranio-cervicale par une craniectomie sous-occipitale, l'ablation de l'arc postérieur de C1 et une plastie d'agrandissement de la dure-mère.",
+    "installation": [
+      "Décubitus ventral, tête fléchie fixée par une têtière à pointes.",
+      "Coussins thoraciques et iliaques laissant l'abdomen libre ; protection des yeux, des seins ou organes génitaux, des genoux et des nerfs ulnaires.",
+      "Vérifier l'espace menton-sternum et l'absence d'appui sur le visage.",
+      "Moteur avec fraise, microscope ou loupes, substitut dural."
+    ],
+    "temps": [
+      { "t": "Incision médiane occipito-cervicale", "i": "bistouri, bistouri électrique, rugines, écarteurs autostatiques", "v": "" },
+      { "t": "Exposition de l'écaille occipitale et de l'arc de C1", "i": "rugines, bistouri électrique, bipolaire", "v": "Artères vertébrales proches de l'arc de C1." },
+      { "t": "Craniectomie sous-occipitale", "i": "moteur avec perforateur et fraise, pince gouge, pince emporte-pièce, cire à os", "v": "" },
+      { "t": "Résection de l'arc postérieur de C1", "i": "pince gouge, pince emporte-pièce, fraise", "v": "" },
+      { "t": "Ouverture de la dure-mère", "i": "bistouri lame fine, ciseaux à dure-mère, fils de suspension, clips ou bipolaire", "v": "Variante selon l'équipe : ouverture complète ou limitée au feuillet externe. Compter les cotonoïdes." },
+      { "t": "Plastie durale d'agrandissement", "i": "substitut dural ou aponévrose, fil fin, colle selon l'équipe", "v": "Étanchéité contrôlée ; traçabilité du substitut." },
+      { "t": "Fermeture musculaire et cutanée", "i": "fil résorbable fort, fil à peau", "v": "Fermeture soigneuse des plans : prévention de la fuite de liquide cérébrospinal. Compte final." }
+    ]
+  },
+  {
+    "id": "decompression-vasculaire-microchirurgicale",
+    "titre": "Décompression vasculaire microchirurgicale du nerf trijumeau",
+    "spe": "Neurochirurgie et rachis",
+    "mots": "névralgie du trijumeau névralgie faciale conflit vasculo-nerveux angle ponto-cérébelleux abord rétrosigmoïdien spasme hémifacial",
+    "indication": "Névralgie du trijumeau rebelle au traitement médical avec conflit vasculo-nerveux à l'imagerie.",
+    "principe": "Aborder l'angle ponto-cérébelleux par voie rétrosigmoïdienne et écarter durablement l'artère du nerf par l'interposition d'un petit matériau.",
+    "installation": [
+      "Décubitus latéral ou dorsal avec tête tournée, selon l'équipe, tête fixée par une têtière à pointes.",
+      "Protection du creux axillaire, des nerfs des membres et des yeux.",
+      "Microscope, instruments de microchirurgie longs, endoscope d'assistance selon l'équipe.",
+      "Monitorage neurophysiologique selon l'équipe : électrodes posées avant le drapage."
+    ],
+    "temps": [
+      { "t": "Incision rétro-auriculaire", "i": "bistouri, bistouri électrique, rugine, écarteur autostatique", "v": "Vérifier le côté de la douleur avec le dossier." },
+      { "t": "Petite craniotomie ou craniectomie rétrosigmoïdienne", "i": "moteur avec perforateur et fraise, pince emporte-pièce, cire à os", "v": "Cellules mastoïdiennes ouvertes à obturer à la cire ; sinus veineux proches." },
+      { "t": "Ouverture de la dure-mère", "i": "bistouri lame fine, microciseaux, fils de suspension", "v": "Compter les cotonoïdes." },
+      { "t": "Ouverture de la citerne et exposition du nerf", "i": "microscope, microciseaux, microdissecteurs, aspirations fines, cotonoïdes, écarteur cérébral selon l'équipe", "v": "" },
+      { "t": "Libération du conflit et interposition", "i": "microdissecteurs, fragments de matériau synthétique non résorbable, colle selon l'équipe", "v": "Préparer les fragments à la taille demandée ; traçabilité du matériau implanté." },
+      { "t": "Fermeture étanche de la dure-mère", "i": "fil fin, substitut dural ou fragment musculaire, colle", "v": "" },
+      { "t": "Reconstruction osseuse et fermeture", "i": "volet ou ciment ou plaque selon l'équipe, fil résorbable, fil à peau", "v": "Compte final des cotonoïdes." }
+    ]
+  },
+  {
+    "id": "stimulation-cerebrale-profonde",
+    "titre": "Implantation d'électrodes de stimulation cérébrale profonde",
+    "spe": "Neurochirurgie et rachis",
+    "mots": "SCP DBS Parkinson tremblement essentiel dystonie noyau sous-thalamique neurostimulateur stéréotaxie",
+    "indication": "Maladie de Parkinson évoluée, tremblement essentiel ou dystonie, après sélection pluridisciplinaire.",
+    "principe": "Implanter des électrodes dans une cible profonde par stéréotaxie, puis les relier à un neurostimulateur placé sous la peau du thorax.",
+    "installation": [
+      "Décubitus dorsal ou demi-assis, tête fixée par le cadre de stéréotaxie ou sur le support du robot.",
+      "Patient éveillé pour le temps de test ou sous anesthésie générale, selon l'équipe ; confort et points d'appui soignés car l'intervention est longue.",
+      "Imagerie peropératoire (amplificateur de brillance ou scanner de salle) : radioprotection de l'équipe.",
+      "Matériel implantable vérifié avant l'incision ; second temps thoracique sous anesthésie générale."
+    ],
+    "temps": [
+      { "t": "Réglage des coordonnées et incision", "i": "arc stéréotaxique ou bras robotisé, bistouri, écarteur autostatique", "v": "Double lecture des coordonnées et du côté à chaque trajectoire." },
+      { "t": "Trou de trépan et mise en place du système de fixation", "i": "trépan, curette, anneau ou capuchon de fixation de l'électrode", "v": "" },
+      { "t": "Ouverture de la dure-mère", "i": "bistouri lame fine, bipolaire, colle ou hémostatique pour limiter la fuite de liquide", "v": "" },
+      { "t": "Descente des guides et enregistrement ou test", "i": "tubes guides, micro-électrodes et micro-descendeur selon l'équipe, stimulateur de test", "v": "Silence en salle pendant les enregistrements ; patient éveillé : attention aux paroles." },
+      { "t": "Mise en place de l'électrode définitive", "i": "électrode, mandrin, système de verrouillage", "v": "Ne jamais pincer l'électrode avec un instrument métallique non protégé." },
+      { "t": "Contrôle radiologique et enfouissement de l'électrode", "i": "amplificateur de brillance, capuchon de protection, fil résorbable", "v": "Tabliers plombés et dosimètres portés." },
+      { "t": "Tunnellisation des extensions", "i": "tunnellisateur, extensions, clé dynamométrique du kit", "v": "" },
+      { "t": "Loge sous-claviculaire, connexion du boîtier et fermeture", "i": "bistouri, ciseaux, écarteurs, neurostimulateur, fil non résorbable pour la fixation, fil à peau", "v": "Test des impédances avant la fermeture ; traçabilité de chaque composant ; bistouri monopolaire à éviter une fois le système connecté, selon la notice." }
+    ]
+  },
+  {
+    "id": "stimulation-medullaire",
+    "titre": "Implantation d'une stimulation médullaire",
+    "spe": "Neurochirurgie et rachis",
+    "mots": "neurostimulation médullaire stimulation cordonale postérieure SME électrode épidurale douleur neuropathique chronique",
+    "indication": "Douleur neuropathique chronique rebelle, par exemple radiculalgie persistante après chirurgie du rachis.",
+    "principe": "Placer une électrode dans l'espace épidural postérieur et la relier à un générateur sous-cutané.",
+    "installation": [
+      "Décubitus ventral sur coussins, abdomen libre, sur table radiotransparente.",
+      "Protection du visage, des yeux, des genoux, des pieds et des nerfs ulnaires.",
+      "Amplificateur de brillance de face et de profil : radioprotection.",
+      "Anesthésie locale avec sédation ou générale selon la technique ; électrode percutanée ou chirurgicale selon l'équipe."
+    ],
+    "temps": [
+      { "t": "Repérage radioscopique du niveau", "i": "amplificateur de brillance, repère métallique, crayon dermographique", "v": "Niveau d'entrée et niveau cible vérifiés avec le chirurgien." },
+      { "t": "Abord de l'espace épidural", "i": "aiguille épidurale et seringue pour la voie percutanée, ou bistouri, écarteurs, pince emporte-pièce pour une courte laminotomie", "v": "" },
+      { "t": "Montée de l'électrode sous contrôle scopique", "i": "électrode, mandrin, amplificateur de brillance", "v": "Tabliers plombés ; limiter le temps de scopie." },
+      { "t": "Test peropératoire", "i": "câble de test stérile, stimulateur externe", "v": "Selon l'équipe : patient réveillé pour décrire les sensations ressenties." },
+      { "t": "Ancrage de l'électrode", "i": "ancre du kit, fil non résorbable", "v": "Ne pas déplacer l'électrode pendant l'ancrage." },
+      { "t": "Loge du générateur et tunnellisation", "i": "bistouri, ciseaux, tunnellisateur, extension éventuelle, clé du kit", "v": "Site de la loge (fesse, flanc, abdomen) repéré avant le drapage." },
+      { "t": "Connexion, contrôle et fermeture", "i": "générateur, fil résorbable, fil à peau", "v": "Contrôle des impédances ; traçabilité de l'électrode et du générateur." }
+    ]
+  },
+  {
+    "id": "pompe-intrathecale",
+    "titre": "Implantation d'une pompe intrathécale",
+    "spe": "Neurochirurgie et rachis",
+    "mots": "pompe à baclofène spasticité analgésie intrathécale cathéter intrathécal pompe implantable",
+    "indication": "Spasticité sévère ou douleur chronique rebelle, après un test intrathécal positif.",
+    "principe": "Placer un cathéter dans l'espace intrathécal lombaire et le relier à une pompe programmable logée sous la peau de l'abdomen.",
+    "installation": [
+      "Décubitus latéral, côté de la loge abdominale vers le haut, rachis fléchi.",
+      "Billot axillaire, protection des appuis ; installation délicate chez le patient spastique.",
+      "Amplificateur de brillance : radioprotection.",
+      "Pompe et médicament préparés selon la prescription et le protocole de l'établissement."
+    ],
+    "temps": [
+      { "t": "Incision lombaire et ponction intrathécale", "i": "bistouri, écarteur autostatique, aiguille de ponction du kit", "v": "Reflux de liquide cérébrospinal attendu." },
+      { "t": "Montée du cathéter", "i": "cathéter intrathécal, mandrin, amplificateur de brillance", "v": "Ne jamais retirer le cathéter à travers l'aiguille : risque de section." },
+      { "t": "Ancrage du cathéter", "i": "ancre du kit, fil non résorbable", "v": "" },
+      { "t": "Loge abdominale", "i": "bistouri, ciseaux, écarteurs, bipolaire", "v": "Site repéré avant le drapage, à distance de la ceinture et des côtes." },
+      { "t": "Préparation et remplissage de la pompe", "i": "pompe, kit de remplissage, médicament prescrit, programmateur", "v": "Double contrôle du médicament et de la concentration ; suivre la notice pour la préparation." },
+      { "t": "Tunnellisation et connexion", "i": "tunnellisateur, raccord du cathéter", "v": "" },
+      { "t": "Fixation de la pompe et fermeture", "i": "fil non résorbable pour la fixation, fil résorbable, fil à peau", "v": "Traçabilité de la pompe et du cathéter ; longueur de cathéter implantée notée pour la programmation." }
+    ]
+  },
+  {
+    "id": "arthrodese-cervicale-anterieure",
+    "titre": "Discectomie cervicale antérieure avec arthrodèse",
+    "spe": "Neurochirurgie et rachis",
+    "mots": "ACDF hernie discale cervicale névralgie cervico-brachiale NCB cage intersomatique plaque cervicale prothèse discale myélopathie",
+    "indication": "Hernie discale ou discarthrose cervicale responsable d'une névralgie cervico-brachiale rebelle ou d'une compression de la moelle.",
+    "principe": "Retirer le disque par voie antérieure, libérer la moelle et les racines, puis combler l'espace par une cage, avec ou sans plaque. Une prothèse discale remplace la cage selon l'indication.",
+    "installation": [
+      "Décubitus dorsal, billot sous les épaules, tête en légère extension sur un rond.",
+      "Épaules abaissées par des bandes adhésives pour dégager les niveaux bas à la scopie, sans traction excessive.",
+      "Protection des yeux, des coudes et des talons.",
+      "Amplificateur de brillance de profil, microscope, moteur avec fraise ; ancillaire et implants vérifiés."
+    ],
+    "temps": [
+      { "t": "Incision antérolatérale et abord pré-vertébral", "i": "bistouri, ciseaux de dissection, écarteurs à main, bipolaire, tampons montés", "v": "Côté de l'abord selon l'équipe." },
+      { "t": "Repérage radioscopique du niveau", "i": "aiguille ou repère métallique, amplificateur de brillance", "v": "Niveau confirmé à voix haute ; tabliers plombés." },
+      { "t": "Mise en place des écarteurs et du distracteur", "i": "écarteur autostatique cervical à valves, broches et distracteur intersomatique", "v": "Selon le protocole : pression du ballonnet de la sonde d'intubation contrôlée par l'anesthésie après la pose des valves." },
+      { "t": "Discectomie", "i": "bistouri lame fine, pinces à disque, curettes", "v": "" },
+      { "t": "Libération de la moelle et des racines sous microscope", "i": "fraise, pinces emporte-pièce fines, crochet, microdissecteur, cotonoïdes", "v": "Compter les cotonoïdes ; irrigation pendant le fraisage." },
+      { "t": "Mise en place de la cage", "i": "râpes, cages d'essai, cage définitive, substitut osseux ou os autologue, impacteur", "v": "Annoncer la taille avant l'ouverture de l'implant." },
+      { "t": "Plaque antérieure éventuelle et contrôle scopique", "i": "plaque, vis, mèche, tournevis, amplificateur de brillance", "v": "Traçabilité de la cage, de la plaque, des vis et du substitut osseux." },
+      { "t": "Drainage et fermeture", "i": "drain selon l'équipe, fil résorbable, fil à peau", "v": "Compte final ; signaler tout hématome cervical ou gêne respiratoire en salle de réveil." }
+    ]
+  },
+  {
+    "id": "corporectomie-cervicale",
+    "titre": "Corporectomie cervicale antérieure avec reconstruction",
+    "spe": "Neurochirurgie et rachis",
+    "mots": "corporectomie somatectomie myélopathie cervicarthrosique fracture cervicale tumeur vertébrale cage plaque",
+    "indication": "Compression de la moelle cervicale en arrière d'un corps vertébral (arthrose étendue, fracture, tumeur).",
+    "principe": "Retirer un ou plusieurs corps vertébraux et les disques adjacents par voie antérieure, puis reconstruire par une cage ou un greffon et une plaque.",
+    "installation": [
+      "Décubitus dorsal, billot sous les épaules, tête en position neutre ou légère extension selon la stabilité du rachis.",
+      "En traumatologie : mobilisation en bloc, traction ou minerve retirée avec le chirurgien.",
+      "Protection des yeux et des points d'appui ; site de prélèvement iliaque préparé si un greffon est prévu.",
+      "Amplificateur de brillance, microscope, moteur avec fraise ; monitorage neurophysiologique selon l'équipe."
+    ],
+    "temps": [
+      { "t": "Abord antérolatéral et repérage du niveau", "i": "bistouri, ciseaux de dissection, écarteurs, repère métallique, amplificateur de brillance", "v": "Niveau confirmé ; tabliers plombés." },
+      { "t": "Écarteurs et discectomies adjacentes", "i": "écarteur autostatique cervical, distracteur à broches, bistouri lame fine, pinces à disque, curettes", "v": "" },
+      { "t": "Corporectomie", "i": "pince gouge, fraise, curettes, pinces emporte-pièce", "v": "Conserver l'os retiré s'il doit servir de greffe ; pièce en anatomopathologie pour une tumeur." },
+      { "t": "Libération de la moelle", "i": "microscope, pinces emporte-pièce fines, crochet, cotonoïdes, bipolaire", "v": "Compter les cotonoïdes ; hémostatiques prêts pour le saignement épidural." },
+      { "t": "Reconstruction du corps vertébral", "i": "mesureur, cage ou greffon, substitut osseux, impacteur", "v": "Taille vérifiée avant l'ouverture de l'implant." },
+      { "t": "Plaque antérieure et contrôle scopique", "i": "plaque, vis, mèche, tournevis, amplificateur de brillance", "v": "Traçabilité des implants." },
+      { "t": "Drainage et fermeture", "i": "drain, fil résorbable, fil à peau", "v": "Compte final ; collier cervical selon la prescription." }
+    ]
+  },
+  {
+    "id": "laminectomie-cervicale-posterieure",
+    "titre": "Décompression cervicale postérieure par laminectomie ou laminoplastie",
+    "spe": "Neurochirurgie et rachis",
+    "mots": "laminectomie cervicale laminoplastie canal cervical étroit myélopathie cervicarthrosique ostéosynthèse masses latérales",
+    "indication": "Canal cervical étroit étendu sur plusieurs niveaux avec myélopathie.",
+    "principe": "Élargir le canal par voie postérieure en retirant ou en ouvrant les lames ; une ostéosynthèse est associée selon la stabilité.",
+    "installation": [
+      "Décubitus ventral, tête fixée par une têtière à pointes, rachis cervical en position neutre.",
+      "Coussins thoraciques et iliaques, abdomen libre ; protection des yeux, des genoux, des pieds et des nerfs ulnaires.",
+      "Épaules abaissées par des bandes adhésives ; table légèrement proclive.",
+      "Amplificateur de brillance, moteur avec fraise ; monitorage neurophysiologique selon l'équipe."
+    ],
+    "temps": [
+      { "t": "Incision médiane postérieure et désinsertion musculaire", "i": "bistouri, bistouri électrique, rugines, écarteurs autostatiques", "v": "" },
+      { "t": "Repérage radioscopique du niveau", "i": "pince repère, amplificateur de brillance", "v": "Niveaux confirmés ; tabliers plombés." },
+      { "t": "Laminectomie ou ouverture des lames", "i": "fraise, pinces emporte-pièce fines, pince gouge, cire à os", "v": "Irrigation pendant le fraisage ; compter les cotonoïdes." },
+      { "t": "Libération du fourreau dural et hémostase", "i": "crochet, dissecteur, bipolaire, hémostatiques résorbables", "v": "Signaler toute brèche durale pour préparer la suture." },
+      { "t": "Ostéosynthèse ou maintien des lames, selon la technique", "i": "vis, tiges, mèche, taraud, tournevis, ou mini-plaques de laminoplastie", "v": "Traçabilité des implants ; contrôle scopique." },
+      { "t": "Drainage et fermeture plan par plan", "i": "drain, fil résorbable fort, fil à peau", "v": "Compte final ; retournement en bloc, contrôle des points de pointes et des yeux." }
+    ]
+  },
+  {
+    "id": "canal-lombaire-etroit",
+    "titre": "Décompression d'un canal lombaire étroit",
+    "spe": "Neurochirurgie et rachis",
+    "mots": "CLE sténose lombaire laminectomie lombaire recalibrage laminoarthrectomie claudication neurogène",
+    "indication": "Canal lombaire étroit responsable d'une claudication neurogène ou de radiculalgies, après échec du traitement médical.",
+    "principe": "Libérer le fourreau dural et les racines en retirant les lames, le ligament jaune et la partie interne des articulaires qui les compriment.",
+    "installation": [
+      "Décubitus ventral sur cadre ou coussins, ou position genu-pectorale selon l'équipe, abdomen libre.",
+      "Protection des yeux et du visage, des seins ou organes génitaux, des crêtes iliaques, des genoux et des pieds ; épaules à moins de 90 degrés.",
+      "Amplificateur de brillance pour le repérage : radioprotection.",
+      "Loupes ou microscope, moteur avec fraise selon l'équipe."
+    ],
+    "temps": [
+      { "t": "Repérage radioscopique et incision médiane", "i": "aiguille repère, amplificateur de brillance, bistouri", "v": "Niveau confirmé à voix haute avant l'incision." },
+      { "t": "Désinsertion des muscles paravertébraux", "i": "bistouri électrique, rugines, compresses, écarteurs autostatiques", "v": "Compter les compresses introduites dans le champ profond." },
+      { "t": "Résection des épineuses et des lames", "i": "pince gouge, pince coupante, pinces emporte-pièce de plusieurs tailles, fraise, cire à os", "v": "Variante selon l'équipe : recalibrage conservant l'arc postérieur." },
+      { "t": "Résection du ligament jaune", "i": "bistouri lame fine, dissecteur, pinces emporte-pièce, cotonoïdes", "v": "Compter les cotonoïdes." },
+      { "t": "Libération des récessus et des racines", "i": "pinces emporte-pièce fines, crochet, palpateur, écarteur à racine", "v": "Brèche durale possible : fil fin, colle et substitut dural disponibles." },
+      { "t": "Hémostase", "i": "bipolaire, hémostatiques résorbables, sérum", "v": "" },
+      { "t": "Drainage et fermeture", "i": "drain selon l'équipe, fil résorbable fort, fil à peau ou agrafes", "v": "Compte final ; contrôle des appuis au retournement." }
+    ]
+  },
+  {
+    "id": "arthrodese-lombaire-posterieure",
+    "titre": "Arthrodèse lombaire postérieure avec cage intersomatique",
+    "spe": "Neurochirurgie et rachis",
+    "mots": "TLIF PLIF spondylolisthésis vis pédiculaires cage intersomatique ostéosynthèse lombaire discopathie",
+    "indication": "Spondylolisthésis, instabilité ou discopathie évoluée avec lombalgie et radiculalgie rebelles.",
+    "principe": "Fixer les vertèbres par des vis pédiculaires et des tiges, libérer les racines et placer une cage avec greffe osseuse dans l'espace discal pour obtenir la fusion.",
+    "installation": [
+      "Décubitus ventral sur cadre ou coussins, abdomen libre, hanches en extension pour respecter la lordose.",
+      "Protection des yeux et du visage, des appuis thoraciques et iliaques, des genoux, des pieds et des nerfs ulnaires.",
+      "Table radiotransparente, amplificateur de brillance ou navigation : radioprotection.",
+      "Ancillaire et implants complets vérifiés avant l'induction ; récupérateur de sang selon l'équipe."
+    ],
+    "temps": [
+      { "t": "Repérage, incision et exposition", "i": "amplificateur de brillance, bistouri, bistouri électrique, rugines, écarteurs autostatiques", "v": "Niveaux confirmés ; compter les compresses." },
+      { "t": "Visée pédiculaire et pose des vis", "i": "pointe carrée, sonde pédiculaire, palpateur, taraud, vis pédiculaires, tournevis", "v": "Annoncer diamètre et longueur de chaque vis ; contrôles scopiques : tabliers plombés, ou champ respecté autour de la référence de navigation." },
+      { "t": "Décompression", "i": "pince gouge, ostéotome, marteau, pinces emporte-pièce, fraise", "v": "Recueillir l'os retiré dans une cupule pour la greffe ; compter les cotonoïdes." },
+      { "t": "Discectomie et préparation des plateaux", "i": "bistouri lame fine, pinces à disque, curettes, râpes, distracteurs", "v": "Écarteur à racine en place : surveiller la durée d'écartement avec le chirurgien." },
+      { "t": "Mise en place de la cage et de la greffe", "i": "cages d'essai, cage définitive, os autologue ou substitut osseux, impacteur, marteau", "v": "Taille confirmée avant l'ouverture de l'implant." },
+      { "t": "Pose des tiges et serrage", "i": "tiges, cintreuse, écrous ou bouchons, pinces de compression, clé dynamométrique", "v": "Serrage final de chaque bouchon vérifié avec le chirurgien." },
+      { "t": "Contrôle radiologique final", "i": "amplificateur de brillance de face et de profil", "v": "Traçabilité de tous les implants et du substitut osseux." },
+      { "t": "Drainage et fermeture", "i": "drain, fil résorbable fort, fil à peau ou agrafes", "v": "Compte final des compresses, cotonoïdes et instruments de l'ancillaire." }
+    ]
+  },
+  {
+    "id": "arthrodese-lombaire-anterieure",
+    "titre": "Arthrodèse lombaire par voie antérieure",
+    "spe": "Neurochirurgie et rachis",
+    "mots": "ALIF abord antérieur rétropéritonéal cage antérieure discopathie L5-S1 prothèse discale lombaire",
+    "indication": "Discopathie lombaire basse invalidante, le plus souvent L4-L5 ou L5-S1, après échec du traitement médical.",
+    "principe": "Aborder le disque par l'avant en passant derrière le péritoine, le retirer en totalité et le remplacer par une cage ; une prothèse discale est une variante selon l'indication.",
+    "installation": [
+      "Décubitus dorsal, membres inférieurs écartés ou joints selon l'équipe, billot lombaire éventuel.",
+      "Bras en abduction à moins de 90 degrés ou sur le thorax ; protection des appuis.",
+      "Table radiotransparente, amplificateur de brillance de face et de profil.",
+      "Boîte de chirurgie vasculaire et fils vasculaires en salle ; un chirurgien vasculaire ou viscéral réalise l'abord selon l'équipe."
+    ],
+    "temps": [
+      { "t": "Incision abdominale et abord rétropéritonéal", "i": "bistouri, bistouri électrique, écarteurs, tampons montés, ciseaux longs", "v": "Niveau repéré à la scopie avant l'incision." },
+      { "t": "Dissection et écartement des vaisseaux", "i": "dissecteurs, ligatures, clips vasculaires, valves ou broches d'écartement, écarteur autostatique sur cadre", "v": "Risque de plaie veineuse : clamps, fils vasculaires et double aspiration immédiatement disponibles." },
+      { "t": "Repérage radioscopique du disque", "i": "aiguille repère, amplificateur de brillance", "v": "Tabliers plombés ; niveau confirmé." },
+      { "t": "Discectomie complète", "i": "bistouri à manche long, pinces à disque, curettes longues, rugine", "v": "Compter les compresses, de préférence grandes et marquées." },
+      { "t": "Préparation des plateaux et essais", "i": "râpes, distracteurs, cages d'essai", "v": "" },
+      { "t": "Mise en place de la cage", "i": "cage définitive, substitut osseux ou greffe, impacteur, vis ou plaque selon l'implant", "v": "Traçabilité de la cage, des vis et du substitut ; contrôle scopique." },
+      { "t": "Retrait des écarteurs et fermeture de la paroi", "i": "drain selon l'équipe, fil résorbable fort, fil à peau", "v": "Compte final ; selon l'équipe, contrôle des pouls du membre inférieur après le retrait des écarteurs." }
+    ]
+  },
+  {
+    "id": "osteosynthese-rachis-thoraco-lombaire",
+    "titre": "Ostéosynthèse postérieure d'une fracture du rachis thoraco-lombaire",
+    "spe": "Neurochirurgie et rachis",
+    "mots": "fracture vertébrale burst traumatisme rachis vis pédiculaires percutanées tiges fixation postérieure laminectomie",
+    "indication": "Fracture thoracique ou lombaire instable, ou avec compression neurologique.",
+    "principe": "Stabiliser le rachis par des vis pédiculaires au-dessus et au-dessous de la fracture, reliées par des tiges, par voie ouverte ou percutanée ; une décompression est associée si besoin.",
+    "installation": [
+      "Retournement en bloc à plusieurs, coordonné par le chirurgien et l'anesthésiste, en respectant l'axe tête-cou-tronc.",
+      "Décubitus ventral sur cadre ou coussins, abdomen libre ; la position participe à la réduction.",
+      "Protection des yeux, du visage et des appuis ; lésions associées du polytraumatisé à prendre en compte.",
+      "Table radiotransparente, amplificateur de brillance de face et de profil : radioprotection."
+    ],
+    "temps": [
+      { "t": "Repérage radioscopique des pédicules", "i": "amplificateur de brillance, broche repère, crayon dermographique", "v": "Niveau fracturé et niveaux à instrumenter confirmés." },
+      { "t": "Incisions et abord", "i": "bistouri, bistouri électrique, rugines et écarteurs pour la voie ouverte, ou trocarts de visée pour la voie percutanée", "v": "" },
+      { "t": "Visée pédiculaire", "i": "trocart ou pointe carrée, sonde pédiculaire, broches guides, marteau, taraud", "v": "Voie percutanée : surveiller que les broches guides n'avancent pas ; les compter." },
+      { "t": "Pose des vis", "i": "vis pédiculaires, tournevis, prolongateurs pour la voie percutanée", "v": "Annoncer diamètre et longueur ; tabliers plombés à chaque contrôle." },
+      { "t": "Décompression éventuelle", "i": "pince gouge, pinces emporte-pièce, fraise, cotonoïdes, bipolaire", "v": "Compter les cotonoïdes." },
+      { "t": "Mise en place des tiges et réduction", "i": "tiges, cintreuse, porte-tige, bouchons, pinces de distraction et de compression, clé dynamométrique", "v": "" },
+      { "t": "Contrôle radiologique final", "i": "amplificateur de brillance", "v": "Traçabilité de tous les implants." },
+      { "t": "Fermeture", "i": "drain pour la voie ouverte, fil résorbable, fil à peau ou agrafes", "v": "Compte final, broches guides comprises ; retournement en bloc." }
+    ]
+  },
+  {
+    "id": "cimentoplastie-vertebrale",
+    "titre": "Cimentoplastie vertébrale et cyphoplastie",
+    "spe": "Neurochirurgie et rachis",
+    "mots": "vertébroplastie kyphoplastie cyphoplastie à ballonnets ciment acrylique tassement vertébral fracture ostéoporotique métastase vertébrale",
+    "indication": "Fracture-tassement vertébrale douloureuse, ostéoporotique, traumatique ou tumorale.",
+    "principe": "Injecter un ciment acrylique dans le corps vertébral par voie percutanée à travers les pédicules ; dans la cyphoplastie, un ballonnet crée d'abord une cavité et corrige la déformation.",
+    "installation": [
+      "Décubitus ventral sur coussins, abdomen libre ; installation douce chez le patient ostéoporotique.",
+      "Protection des yeux, du visage, des genoux et des pieds.",
+      "Un ou deux amplificateurs de brillance, face et profil : radioprotection renforcée, scopie fréquente.",
+      "Anesthésie locale avec sédation ou générale selon l'équipe ; kit de ciment conservé selon la notice."
+    ],
+    "temps": [
+      { "t": "Repérage radioscopique des pédicules", "i": "amplificateurs de brillance, repère métallique, crayon dermographique", "v": "Niveau confirmé ; tabliers, protège-thyroïde et dosimètres portés." },
+      { "t": "Incision ponctiforme et abord transpédiculaire", "i": "bistouri lame fine, trocart, marteau", "v": "" },
+      { "t": "Biopsie osseuse éventuelle", "i": "trocart à biopsie, pot pour anatomopathologie", "v": "Prélèvement étiqueté avec le niveau." },
+      { "t": "Création de la cavité (cyphoplastie)", "i": "mèche manuelle, ballonnets, seringue à manomètre, produit de contraste", "v": "Purger les ballonnets ; surveiller pression et volume annoncés." },
+      { "t": "Préparation du ciment", "i": "kit de mélange, ciment acrylique, seringues ou canules d'injection", "v": "Noter l'heure du mélange ; respecter les temps de la notice ; préparer à la demande du chirurgien." },
+      { "t": "Injection sous contrôle scopique continu", "i": "canules de remplissage, poussoir, amplificateur de brillance", "v": "Prévenir l'anesthésiste au moment de l'injection ; arrêt immédiat si une fuite est vue à l'écran." },
+      { "t": "Retrait des trocarts et pansement", "i": "fil à peau ou bandelettes adhésives, pansement", "v": "Attendre le durcissement du ciment avant de mobiliser le patient ; traçabilité du ciment et des ballonnets." }
+    ]
+  },
+  {
+    "id": "tumeur-intradurale-rachidienne",
+    "titre": "Exérèse d'une tumeur intradurale rachidienne",
+    "spe": "Neurochirurgie et rachis",
+    "mots": "neurinome schwannome méningiome rachidien tumeur intradurale extramédullaire épendymome laminectomie",
+    "indication": "Tumeur intradurale (méningiome, schwannome, plus rarement tumeur de la moelle) responsable d'une compression médullaire ou radiculaire.",
+    "principe": "Ouvrir le canal par laminectomie, inciser la dure-mère et retirer la tumeur sous microscope, puis refermer la dure-mère de façon étanche.",
+    "installation": [
+      "Décubitus ventral sur cadre ou coussins, abdomen libre ; têtière à pointes pour les niveaux cervicaux et thoraciques hauts.",
+      "Protection des yeux, du visage et de tous les appuis.",
+      "Amplificateur de brillance pour le repérage, microscope, aspirateur ultrasonique.",
+      "Monitorage neurophysiologique selon l'équipe : électrodes posées avant le drapage."
+    ],
+    "temps": [
+      { "t": "Repérage radioscopique, incision et exposition", "i": "amplificateur de brillance, bistouri, bistouri électrique, rugines, écarteurs autostatiques", "v": "Repérage difficile en thoracique : niveau confirmé avec l'imagerie." },
+      { "t": "Laminectomie ou laminotomie", "i": "pince gouge, pinces emporte-pièce, fraise ou craniotome fin, cire à os", "v": "Selon l'équipe, les lames sont conservées pour être reposées." },
+      { "t": "Ouverture et suspension de la dure-mère", "i": "bistouri lame fine, microciseaux, fils de suspension, cotonoïdes", "v": "Installer le microscope ; compter les cotonoïdes." },
+      { "t": "Dissection de la tumeur", "i": "microdissecteurs, microciseaux, bipolaire fine, aspirations fines", "v": "Prévenir en cas d'alerte du monitorage ; pas de curare selon le protocole." },
+      { "t": "Exérèse", "i": "aspirateur ultrasonique, pince à tumeur, bipolaire", "v": "Pièce identifiée pour l'anatomopathologie, extemporané selon l'équipe." },
+      { "t": "Hémostase et fermeture étanche de la dure-mère", "i": "fil fin, substitut dural, colle selon l'équipe", "v": "Compte des cotonoïdes avant la fermeture durale ; test d'étanchéité avec l'anesthésie selon l'équipe." },
+      { "t": "Fermeture plan par plan", "i": "fil résorbable fort, fil à peau ; drain selon l'équipe", "v": "Compte final ; consignes de décubitus selon la prescription." }
+    ]
+  },
+  {
+    "id": "canal-carpien",
+    "titre": "Libération du nerf médian au canal carpien",
+    "spe": "Neurochirurgie et rachis",
+    "mots": "syndrome du canal carpien nerf médian rétinaculum des fléchisseurs ligament annulaire antérieur neurolyse",
+    "indication": "Syndrome du canal carpien confirmé, rebelle au traitement médical ou avec signes de gravité.",
+    "principe": "Sectionner le rétinaculum des fléchisseurs pour décomprimer le nerf médian, à ciel ouvert ou sous endoscopie selon l'équipe.",
+    "installation": [
+      "Décubitus dorsal, membre supérieur sur table à bras, main en supination.",
+      "Garrot pneumatique à la racine du membre, sur une protection ; anesthésie locale ou locorégionale.",
+      "Protection du coude et de l'épaule : abduction à moins de 90 degrés.",
+      "Boîte de chirurgie de la main ; colonne d'endoscopie si technique endoscopique."
+    ],
+    "temps": [
+      { "t": "Mise en route du garrot", "i": "bande de vidange selon l'équipe, garrot pneumatique", "v": "Vérifier le côté ; noter l'heure de gonflage et la pression." },
+      { "t": "Incision palmaire", "i": "bistouri lame fine, crochets ou petits écarteurs, bipolaire fine", "v": "" },
+      { "t": "Section de l'aponévrose palmaire", "i": "bistouri, ciseaux fins, écarteurs", "v": "" },
+      { "t": "Section du rétinaculum des fléchisseurs", "i": "bistouri ou ciseaux fins, sonde cannelée ou spatule de protection ; lame endoscopique dans la variante endoscopique", "v": "" },
+      { "t": "Contrôle de la libération du nerf", "i": "écarteurs, dissecteur mousse", "v": "" },
+      { "t": "Lâcher du garrot et hémostase", "i": "bipolaire fine, compresses", "v": "Noter l'heure de dégonflage et la durée totale." },
+      { "t": "Fermeture cutanée et pansement", "i": "fil à peau fin, pansement, bande", "v": "Compte des compresses ; pansement non compressif laissant les doigts libres." }
+    ]
+  },
+  {
+    "id": "neurolyse-nerf-ulnaire-coude",
+    "titre": "Neurolyse du nerf ulnaire au coude",
+    "spe": "Neurochirurgie et rachis",
+    "mots": "nerf cubital nerf ulnaire tunnel cubital gouttière épitrochléo-olécrânienne transposition antérieure",
+    "indication": "Compression du nerf ulnaire au coude avec troubles sensitifs ou moteurs persistants.",
+    "principe": "Libérer le nerf dans son tunnel en arrière de l'épicondyle médial ; il est transposé en avant selon l'équipe et la stabilité du nerf.",
+    "installation": [
+      "Décubitus dorsal, membre supérieur sur table à bras, épaule en rotation externe, coude fléchi sur un coussin.",
+      "Garrot pneumatique haut situé, sur une protection.",
+      "Protection de l'épaule et du membre controlatéral.",
+      "Boîte de chirurgie de la main, bipolaire fine, lacs souples."
+    ],
+    "temps": [
+      { "t": "Mise en route du garrot", "i": "garrot pneumatique, bande de vidange selon l'équipe", "v": "Vérifier le côté ; noter l'heure de gonflage et la pression." },
+      { "t": "Incision médiale du coude", "i": "bistouri, crochets, écarteurs, bipolaire fine", "v": "" },
+      { "t": "Repérage du nerf en amont", "i": "ciseaux de dissection, pince fine, lacs souple", "v": "Lacs souple compté ; pas de traction sur le nerf." },
+      { "t": "Ouverture du tunnel et libération du nerf", "i": "ciseaux fins, bistouri lame fine, dissecteur mousse", "v": "" },
+      { "t": "Contrôle de la stabilité et transposition éventuelle", "i": "ciseaux, fil résorbable pour le lambeau de maintien", "v": "Geste variable selon l'équipe." },
+      { "t": "Lâcher du garrot et hémostase", "i": "bipolaire fine, compresses", "v": "Noter l'heure de dégonflage." },
+      { "t": "Fermeture", "i": "fil résorbable, fil à peau, pansement, drain selon l'équipe", "v": "Compte des compresses et du lacs." }
+    ]
+  }
+]

@@ -1,0 +1,843 @@
+[
+  {
+    "id": "cholecystectomie-coelio",
+    "titre": "Cholécystectomie cœlioscopique",
+    "spe": "Chirurgie viscérale et digestive",
+    "mots": "vésicule biliaire lithiase calcul cholécystite laparoscopie cœlioscopie cholangiographie Calot",
+    "indication": "Lithiase vésiculaire symptomatique ou compliquée (colique hépatique, cholécystite, suites de pancréatite ou de migration lithiasique).",
+    "principe": "Ablation de la vésicule biliaire sous cœlioscopie après contrôle du canal et de l'artère cystiques.",
+    "installation": [
+      "Décubitus dorsal, jambes écartées ou serrées selon l'équipe, un ou deux bras en abduction à moins de 90°.",
+      "Proclive et roulis vers la gauche pendant l'intervention : cale-pieds ou appuis et sangles pour éviter le glissement.",
+      "Protection des points d'appui (talons, sacrum, coudes, nerf ulnaire) et plaque de bistouri électrique sur une zone musclée.",
+      "Colonne de cœlioscopie à la tête ou à l'épaule droite du patient ; amplificateur de brillance et table radiotransparente si cholangiographie prévue."
+    ],
+    "temps": [
+      { "t": "Création du pneumopéritoine et mise en place des trocarts", "i": "bistouri lame froide, écarteurs de Farabeuf, trocart optique et trocarts opérateurs, optique, câble de lumière, tuyau d'insufflation, fils de repère aponévrotique", "v": "Vérifier la balance des blancs, la netteté et le fonctionnement de l'insufflateur avant l'incision. Boîte de laparotomie disponible en salle en cas de conversion." },
+      { "t": "Exploration et exposition de la vésicule", "i": "pinces à préhension atraumatiques, écarteur à foie si besoin", "v": "" },
+      { "t": "Dissection du triangle de Calot", "i": "crochet coagulateur, dissecteur, ciseaux, canule d'aspiration-lavage", "v": "Garder l'optique propre et l'aspiration prête : le chirurgien doit identifier sans doute le canal et l'artère cystiques." },
+      { "t": "Cholangiographie peropératoire (selon le protocole)", "i": "cathéter de cholangiographie, pince à cholangiographie, seringues de sérum et de produit de contraste, housse stérile d'amplificateur", "v": "Purger les seringues sans bulle d'air. Radioprotection de l'équipe et traçabilité de la dose délivrée." },
+      { "t": "Clippage et section du canal et de l'artère cystiques", "i": "pince à clips et chargeurs, ciseaux cœlioscopiques", "v": "Avoir des clips de recharge immédiatement disponibles." },
+      { "t": "Décollement de la vésicule du lit hépatique et hémostase", "i": "crochet coagulateur, pince à préhension, aspiration-lavage, sérum tiède", "v": "" },
+      { "t": "Extraction de la vésicule dans un sac", "i": "sac d'extraction, pince à préhension, pince de Kocher pour agrandir l'orifice si besoin", "v": "Pièce envoyée en anatomopathologie : étiquetage et bon vérifiés. Signaler toute ouverture de la vésicule avec calculs perdus." },
+      { "t": "Exsufflation et fermeture", "i": "fil résorbable aponévrotique, fil ou colle cutanée, drain selon l'équipe, pansements", "v": "Comptage final des compresses, aiguilles et instruments ; vérifier l'intégrité des instruments de cœlioscopie." }
+    ]
+  },
+  {
+    "id": "cholecystectomie-laparotomie",
+    "titre": "Cholécystectomie par laparotomie",
+    "spe": "Chirurgie viscérale et digestive",
+    "mots": "vésicule biliaire lithiase cholécystite sous-costale droite conversion voie ouverte",
+    "indication": "Cholécystectomie lorsque la cœlioscopie est contre-indiquée ou après conversion (cholécystite sévère, anatomie difficile, saignement).",
+    "principe": "Ablation de la vésicule biliaire par une incision sous-costale droite ou médiane, après ligature du canal et de l'artère cystiques.",
+    "installation": [
+      "Décubitus dorsal, bras en abduction à moins de 90°, billot sous la base du thorax selon l'équipe.",
+      "Protection des points d'appui (occiput, coudes, sacrum, talons) et plaque de bistouri électrique.",
+      "Écarteur autostatique à valves fixé à la table ; table radiotransparente et amplificateur si cholangiographie prévue."
+    ],
+    "temps": [
+      { "t": "Incision sous-costale droite ou médiane sus-ombilicale", "i": "bistouri lame froide, bistouri électrique, pinces à disséquer, écarteurs de Farabeuf, champs de bordure", "v": "Comptage initial des compresses, champs abdominaux, aiguilles et instruments tracé avant l'incision." },
+      { "t": "Exposition du pédicule hépatique", "i": "écarteur autostatique, valves malléables, champs abdominaux humides, pinces à préhension de la vésicule", "v": "Tout champ abdominal introduit est annoncé et repéré." },
+      { "t": "Dissection et ligature du canal et de l'artère cystiques", "i": "dissecteur, ciseaux longs, pinces de Bengoléa, ligatures de fil résorbable, clips", "v": "" },
+      { "t": "Cholangiographie peropératoire (selon le protocole)", "i": "cathéter de cholangiographie, seringues de sérum et de produit de contraste, housse d'amplificateur", "v": "Purger sans bulle d'air. Radioprotection et traçabilité de la dose." },
+      { "t": "Cholécystectomie et hémostase du lit vésiculaire", "i": "bistouri électrique, ciseaux, compresses montées, aspiration", "v": "Pièce pour anatomopathologie : étiquetage vérifié." },
+      { "t": "Lavage, vérification de l'hémostase et de la biliostase, drainage selon l'équipe", "i": "sérum tiède, drain, fil de fixation", "v": "Comptage des compresses et champs abdominaux avant la fermeture du péritoine." },
+      { "t": "Fermeture pariétale plan par plan", "i": "fils résorbables aponévrotiques, fil ou agrafes cutanées, pansements", "v": "Comptage final concordant annoncé au chirurgien et tracé." }
+    ]
+  },
+  {
+    "id": "appendicectomie-mcburney",
+    "titre": "Appendicectomie par laparotomie (McBurney)",
+    "spe": "Chirurgie viscérale et digestive",
+    "mots": "appendicite appendice fosse iliaque droite Mac Burney voie ouverte laparotomie",
+    "indication": "Appendicite aiguë lorsque la voie cœlioscopique n'est pas retenue.",
+    "principe": "Ablation de l'appendice par une courte incision en fosse iliaque droite, après ligature de son méso et de sa base.",
+    "installation": [
+      "Décubitus dorsal, bras droit en abduction ou le long du corps selon l'équipe.",
+      "Protection des points d'appui et plaque de bistouri électrique.",
+      "Opérateur à droite du patient ; aspiration et bistouri électrique vérifiés."
+    ],
+    "temps": [
+      { "t": "Incision en fosse iliaque droite", "i": "bistouri lame froide, bistouri électrique, pinces à disséquer, écarteurs de Farabeuf", "v": "Comptage initial tracé." },
+      { "t": "Ouverture de l'aponévrose, dissociation des muscles et ouverture du péritoine", "i": "ciseaux de Mayo, pinces de Kocher, écarteurs de Farabeuf, pinces de repère péritonéal", "v": "Prévoir un prélèvement bactériologique en cas d'épanchement, selon le protocole." },
+      { "t": "Recherche et extériorisation de l'appendice", "i": "pince de Babcock ou pince atraumatique, compresses", "v": "Limiter le nombre de petites compresses dans le champ et les suivre une à une." },
+      { "t": "Ligature et section du méso-appendice", "i": "pinces de Bengoléa ou de Kelly, ligatures de fil résorbable, ciseaux", "v": "" },
+      { "t": "Ligature de la base et section de l'appendice, enfouissement selon l'équipe", "i": "pince de Kocher, ligature résorbable, bistouri, antiseptique pour le moignon, bourse de fil résorbable", "v": "Temps septique : isoler et écarter les instruments souillés. Pièce pour anatomopathologie." },
+      { "t": "Toilette de la fosse iliaque et vérification de l'hémostase", "i": "aspiration, sérum tiède, compresses montées", "v": "Comptage avant la fermeture du péritoine." },
+      { "t": "Fermeture plan par plan", "i": "fils résorbables, fil ou agrafes cutanées, pansement", "v": "Comptage final tracé." }
+    ]
+  },
+  {
+    "id": "hernie-inguinale-voie-ouverte",
+    "titre": "Cure de hernie inguinale par voie ouverte avec prothèse (Lichtenstein)",
+    "spe": "Chirurgie viscérale et digestive",
+    "mots": "hernie de l'aine inguinale crurale fémorale Lichtenstein Shouldice plaque prothèse filet herniorraphie hernioplastie",
+    "indication": "Hernie inguinale symptomatique de l'adulte, traitée par voie antérieure.",
+    "principe": "Réduction du sac herniaire par une incision inguinale et renforcement de la paroi postérieure du canal inguinal par une prothèse pariétale.",
+    "installation": [
+      "Décubitus dorsal, bras en abduction ou le long du corps selon l'équipe.",
+      "Protection des points d'appui et plaque de bistouri électrique.",
+      "Opérateur du côté de la hernie ; anesthésie générale, rachianesthésie ou anesthésie locale selon le protocole."
+    ],
+    "temps": [
+      { "t": "Incision inguinale et ouverture de l'aponévrose du muscle oblique externe", "i": "bistouri lame froide, bistouri électrique, écarteurs de Farabeuf, ciseaux de Metzenbaum, pinces de repère", "v": "Côté à opérer vérifié à la check-list et concordant avec le marquage cutané et le dossier." },
+      { "t": "Dissection du cordon spermatique et mise sur lacs", "i": "dissecteur, lacs ou drain souple, écarteur autostatique", "v": "" },
+      { "t": "Dissection, réduction ou résection du sac herniaire", "i": "pinces à disséquer, ciseaux, pinces de Kelly, ligature résorbable", "v": "" },
+      { "t": "Mise en place et fixation de la prothèse", "i": "prothèse pariétale, ciseaux droits pour la découpe, fils de fixation selon l'équipe, porte-aiguille", "v": "Traçabilité de la prothèse (référence, lot, péremption) ; ouverture au dernier moment et manipulation avec des gants propres." },
+      { "t": "Vérification de l'hémostase et fermeture de l'aponévrose", "i": "bistouri électrique, fil résorbable", "v": "Comptage des compresses et aiguilles avant la fermeture." },
+      { "t": "Fermeture sous-cutanée et cutanée", "i": "fil résorbable, fil ou colle cutanée, pansement", "v": "Comptage final tracé." }
+    ]
+  },
+  {
+    "id": "hernie-inguinale-coelio",
+    "titre": "Cure de hernie inguinale par cœlioscopie (TAPP ou TEP)",
+    "spe": "Chirurgie viscérale et digestive",
+    "mots": "hernie de l'aine inguinale bilatérale laparoscopie TAPP TEP prothèse plaque prépéritonéale extrapéritonéale",
+    "indication": "Hernie inguinale de l'adulte, en particulier bilatérale ou récidivée après abord antérieur.",
+    "principe": "Mise en place d'une prothèse dans l'espace prépéritonéal, par voie transpéritonéale (TAPP) ou totalement extrapéritonéale (TEP), pour couvrir les orifices herniaires.",
+    "installation": [
+      "Décubitus dorsal, les deux bras le long du corps, vessie vide (miction préopératoire ou sondage selon le protocole).",
+      "Trendelenburg et roulis vers l'opérateur pendant l'intervention : sangles et protection des points d'appui.",
+      "Colonne de cœlioscopie aux pieds du patient ; opérateur du côté opposé à la hernie.",
+      "Plaque de bistouri électrique sur une zone musclée, à distance du champ."
+    ],
+    "temps": [
+      { "t": "Abord ombilical et mise en place des trocarts", "i": "bistouri lame froide, écarteurs de Farabeuf, trocart optique et trocarts opérateurs, optique, insufflateur, ballon de dissection pour la voie TEP selon l'équipe", "v": "Côté ou caractère bilatéral vérifié à la check-list. Contrôle de la colonne avant l'incision." },
+      { "t": "Ouverture du péritoine (TAPP) ou création de l'espace prépéritonéal (TEP)", "i": "ciseaux cœlioscopiques, pinces à préhension, crochet coagulateur", "v": "" },
+      { "t": "Dissection de l'espace prépéritonéal et réduction du sac herniaire", "i": "pinces atraumatiques, dissecteur, ciseaux, aspiration", "v": "" },
+      { "t": "Introduction et étalement de la prothèse", "i": "prothèse pariétale, pinces à préhension", "v": "Traçabilité de la prothèse (référence, lot, péremption). Éviter tout contact de la prothèse avec la peau." },
+      { "t": "Fixation de la prothèse selon l'équipe", "i": "agrafeuse à attaches, colle chirurgicale ou prothèse auto-agrippante", "v": "Tracer le dispositif de fixation utilisé." },
+      { "t": "Fermeture du péritoine (voie TAPP)", "i": "porte-aiguille cœlioscopique, fil résorbable ou fil cranté, agrafes selon l'équipe", "v": "Compter les aiguilles introduites et ressorties par les trocarts." },
+      { "t": "Exsufflation et fermeture des orifices", "i": "fil résorbable aponévrotique, fil ou colle cutanée, pansements", "v": "Comptage final tracé." }
+    ]
+  },
+  {
+    "id": "hernie-ombilicale",
+    "titre": "Cure de hernie ombilicale ou de la ligne blanche",
+    "spe": "Chirurgie viscérale et digestive",
+    "mots": "hernie ombilic épigastrique ligne blanche raphie prothèse plaque paroi",
+    "indication": "Hernie ombilicale ou épigastrique symptomatique ou à risque d'étranglement.",
+    "principe": "Réduction du sac herniaire et fermeture de l'orifice aponévrotique par suture simple ou avec renfort prothétique selon sa taille.",
+    "installation": [
+      "Décubitus dorsal, bras en abduction à moins de 90°.",
+      "Protection des points d'appui et plaque de bistouri électrique.",
+      "Désinfection soigneuse de l'ombilic lors de la préparation cutanée."
+    ],
+    "temps": [
+      { "t": "Incision péri-ombilicale ou médiane", "i": "bistouri lame froide, bistouri électrique, écarteurs de Farabeuf, pinces à disséquer", "v": "Comptage initial tracé." },
+      { "t": "Dissection du sac herniaire et désinsertion de l'ombilic", "i": "ciseaux de Metzenbaum, pinces de Kocher, pinces d'Allis", "v": "" },
+      { "t": "Ouverture ou réduction du sac et libération du collet", "i": "ciseaux, pinces à disséquer, ligature résorbable", "v": "" },
+      { "t": "Fermeture de l'orifice par suture ou mise en place d'une prothèse", "i": "fil aponévrotique, porte-aiguille, prothèse pariétale et fils de fixation selon l'équipe", "v": "Si prothèse : traçabilité (référence, lot, péremption)." },
+      { "t": "Réinsertion de l'ombilic et hémostase", "i": "fil résorbable, bistouri électrique", "v": "Comptage avant la fermeture." },
+      { "t": "Fermeture cutanée", "i": "fil résorbable ou colle cutanée, pansement modelant l'ombilic", "v": "Comptage final tracé." }
+    ]
+  },
+  {
+    "id": "eventration-voie-ouverte",
+    "titre": "Cure d'éventration par laparotomie avec prothèse",
+    "spe": "Chirurgie viscérale et digestive",
+    "mots": "éventration hernie incisionnelle paroi abdominale prothèse rétromusculaire plaque Rives Stoppa",
+    "indication": "Éventration sur cicatrice de laparotomie, symptomatique ou volumineuse.",
+    "principe": "Résection du sac d'éventration et reconstruction de la paroi abdominale avec une prothèse placée le plus souvent en position rétromusculaire.",
+    "installation": [
+      "Décubitus dorsal, bras en abduction à moins de 90°.",
+      "Protection des points d'appui, plaque de bistouri électrique, prévention de l'hypothermie (intervention parfois longue).",
+      "Sondage vésical selon le protocole ; champage large de l'abdomen."
+    ],
+    "temps": [
+      { "t": "Reprise et excision de l'ancienne cicatrice", "i": "bistouri lame froide, bistouri électrique, pinces de Kocher, écarteurs de Farabeuf", "v": "Comptage initial tracé." },
+      { "t": "Dissection du sac et libération des berges aponévrotiques", "i": "ciseaux de Metzenbaum, pinces à disséquer, pinces d'Allis", "v": "" },
+      { "t": "Ouverture du sac et adhésiolyse si nécessaire", "i": "ciseaux, champs abdominaux humides, valves", "v": "Signaler toute brèche digestive : le temps devient septique et la stratégie prothétique peut changer." },
+      { "t": "Préparation du plan de pose de la prothèse et fermeture du plan postérieur", "i": "bistouri électrique, écarteurs, fil résorbable", "v": "" },
+      { "t": "Mise en place et fixation de la prothèse", "i": "prothèse pariétale de grande taille, fils de fixation, ciseaux droits", "v": "Traçabilité de la prothèse. Changement de gants avant manipulation selon le protocole." },
+      { "t": "Drainage aspiratif selon l'équipe et fermeture de l'aponévrose antérieure", "i": "drains aspiratifs, fil de fixation, fil aponévrotique", "v": "Comptage des compresses, champs et aiguilles avant la fermeture aponévrotique." },
+      { "t": "Fermeture sous-cutanée et cutanée", "i": "fil résorbable, fil ou agrafes cutanées, pansement, ceinture de contention selon le protocole", "v": "Comptage final tracé." }
+    ]
+  },
+  {
+    "id": "eventration-coelio",
+    "titre": "Cure d'éventration par cœlioscopie",
+    "spe": "Chirurgie viscérale et digestive",
+    "mots": "éventration hernie incisionnelle laparoscopie prothèse intrapéritonéale biface IPOM paroi",
+    "indication": "Éventration de taille petite à moyenne accessible à un abord cœlioscopique.",
+    "principe": "Libération des adhérences puis couverture de l'orifice par une prothèse adaptée au contact des viscères, fixée à la face profonde de la paroi.",
+    "installation": [
+      "Décubitus dorsal, bras le long du corps ou en abduction selon le siège de l'éventration.",
+      "Sangles et protection des points d'appui : roulis et inclinaisons variables pendant l'intervention.",
+      "Colonne de cœlioscopie en face de l'opérateur ; trocarts placés à distance de l'éventration."
+    ],
+    "temps": [
+      { "t": "Création du pneumopéritoine à distance de l'éventration et mise en place des trocarts", "i": "bistouri lame froide, écarteurs de Farabeuf, trocarts, optique à vision oblique, insufflateur", "v": "Boîte de laparotomie disponible en cas de conversion." },
+      { "t": "Adhésiolyse et réduction du contenu du sac", "i": "ciseaux cœlioscopiques, pinces atraumatiques, aspiration-lavage", "v": "Usage prudent de la coagulation près du grêle. Signaler toute suspicion de plaie digestive." },
+      { "t": "Mesure de l'orifice et fermeture éventuelle du défect", "i": "règle stérile, aiguilles de repérage, fil non résorbable ou à résorption lente, passe-fil transpariétal", "v": "" },
+      { "t": "Introduction et positionnement de la prothèse", "i": "prothèse pour usage intrapéritonéal, fils de suspension, passe-fil", "v": "Respecter la face viscérale et la face pariétale de la prothèse. Traçabilité (référence, lot, péremption)." },
+      { "t": "Fixation de la prothèse", "i": "agrafeuse à attaches, fils transpariétaux selon l'équipe", "v": "Tracer le dispositif de fixation." },
+      { "t": "Contrôle, exsufflation et fermeture des orifices", "i": "fil résorbable aponévrotique, fil ou colle cutanée, pansements", "v": "Comptage final tracé, aiguilles comprises." }
+    ]
+  },
+  {
+    "id": "colectomie-droite-coelio",
+    "titre": "Colectomie droite cœlioscopique",
+    "spe": "Chirurgie viscérale et digestive",
+    "mots": "hémicolectomie droite côlon cæcum cancer colique iléo-colique laparoscopie anastomose iléo-colique",
+    "indication": "Tumeur du côlon droit ou du cæcum ; plus rarement atteinte iléo-cæcale inflammatoire.",
+    "principe": "Résection du côlon droit et de la dernière anse iléale avec leur méso, puis rétablissement de la continuité par anastomose iléo-colique.",
+    "installation": [
+      "Décubitus dorsal, jambes écartées ou serrées selon l'équipe, bras gauche le long du corps.",
+      "Trendelenburg et roulis vers la gauche : épaulières ou matelas antidérapant, sangles, protection des points d'appui.",
+      "Sondage vésical selon le protocole, prévention de l'hypothermie.",
+      "Colonne de cœlioscopie à droite du patient ; opérateur à gauche ou entre les jambes."
+    ],
+    "temps": [
+      { "t": "Pneumopéritoine, trocarts et exploration de la cavité abdominale", "i": "bistouri lame froide, écarteurs de Farabeuf, trocarts, optique, insufflateur, pinces atraumatiques", "v": "Boîte de laparotomie et écarteur autostatique disponibles en cas de conversion." },
+      { "t": "Ligature et section des vaisseaux coliques droits à leur origine", "i": "pince de thermofusion ou dissecteur à ultrasons, pince à clips, ciseaux", "v": "Clips de recharge disponibles." },
+      { "t": "Décollement colo-pariétal et mobilisation de l'angle colique droit", "i": "pinces atraumatiques, ciseaux coagulateurs, aspiration-lavage", "v": "" },
+      { "t": "Mini-laparotomie d'extraction avec protection pariétale", "i": "bistouri, écarteurs de Farabeuf, jupe de protection pariétale", "v": "Comptage des compresses introduites dans l'abdomen." },
+      { "t": "Section de l'iléon et du côlon transverse, ablation de la pièce", "i": "agrafeuses linéaires coupantes et chargeurs, pinces digestives, clamps souples", "v": "Temps septique : isoler les instruments souillés. Pièce pour anatomopathologie, orientée si demandé." },
+      { "t": "Anastomose iléo-colique manuelle ou mécanique", "i": "fils résorbables, porte-aiguille, agrafeuse linéaire, compresses imbibées d'antiseptique selon l'équipe", "v": "Tracer les agrafeuses et chargeurs utilisés." },
+      { "t": "Réintégration, fermeture de la brèche mésentérique selon l'équipe, contrôle", "i": "fil résorbable, aspiration, sérum tiède", "v": "Changement de gants et d'instruments après le temps septique selon le protocole." },
+      { "t": "Fermeture de l'incision et des orifices de trocarts", "i": "fils aponévrotiques, fil ou agrafes cutanées, pansements", "v": "Comptage final tracé." }
+    ]
+  },
+  {
+    "id": "colectomie-gauche-coelio",
+    "titre": "Colectomie gauche et sigmoïdectomie cœlioscopiques",
+    "spe": "Chirurgie viscérale et digestive",
+    "mots": "sigmoïdectomie hémicolectomie gauche côlon sigmoïde diverticulite sigmoïdite cancer laparoscopie anastomose colorectale agrafeuse circulaire",
+    "indication": "Cancer du côlon gauche ou du sigmoïde, maladie diverticulaire compliquée ou récidivante.",
+    "principe": "Résection du côlon gauche ou sigmoïde avec son méso, puis anastomose colorectale, le plus souvent mécanique par voie transanale.",
+    "installation": [
+      "Décubitus dorsal, jambes écartées sur jambières en légère flexion (position de double équipe), fesses au bord de la table.",
+      "Bras droit le long du corps ; Trendelenburg et roulis vers la droite : épaulières ou matelas antidérapant.",
+      "Protection des points d'appui, en particulier la tête de la fibula (nerf fibulaire commun) et les mollets.",
+      "Sondage vésical, prévention de l'hypothermie ; accès au périnée préservé pour l'agrafeuse circulaire.",
+      "Colonne de cœlioscopie à gauche du patient, vers les pieds."
+    ],
+    "temps": [
+      { "t": "Pneumopéritoine, trocarts et exploration", "i": "bistouri lame froide, écarteurs de Farabeuf, trocarts dont un pour agrafeuse, optique, insufflateur", "v": "Boîte de laparotomie disponible en cas de conversion." },
+      { "t": "Contrôle et section des vaisseaux mésentériques inférieurs", "i": "pince de thermofusion ou dissecteur à ultrasons, pince à clips, agrafeuse vasculaire selon l'équipe", "v": "" },
+      { "t": "Décollement du mésocôlon gauche et abaissement de l'angle colique gauche si nécessaire", "i": "pinces atraumatiques, ciseaux coagulateurs, aspiration-lavage", "v": "" },
+      { "t": "Section du haut rectum", "i": "agrafeuse linéaire coupante cœlioscopique et chargeurs", "v": "Vérifier le type de chargeur demandé avant de le donner. Tracer les chargeurs." },
+      { "t": "Extraction de la pièce par une courte incision avec protection pariétale", "i": "bistouri, jupe de protection pariétale, clamp digestif, bistouri pour la section colique", "v": "Pièce pour anatomopathologie. Temps septique." },
+      { "t": "Mise en place de l'enclume dans le côlon proximal", "i": "agrafeuse circulaire (enclume), bourse de fil monofilament, pince à bourse selon l'équipe", "v": "Confirmer le diamètre de l'agrafeuse circulaire avec le chirurgien avant ouverture." },
+      { "t": "Anastomose colorectale mécanique par voie transanale", "i": "agrafeuse circulaire, lubrifiant, bougies de calibrage selon l'équipe", "v": "Présenter les deux collerettes au chirurgien pour vérification ; envoi en anatomopathologie selon le protocole." },
+      { "t": "Test d'étanchéité, lavage et drainage selon l'équipe", "i": "seringue à embout conique ou rectoscope, sérum, clamp digestif souple, drain", "v": "" },
+      { "t": "Fermeture de l'incision et des orifices de trocarts", "i": "fils aponévrotiques, fil ou agrafes cutanées, pansements", "v": "Comptage final tracé. Contrôle des points d'appui à la levée des jambières." }
+    ]
+  },
+  {
+    "id": "colectomie-laparotomie",
+    "titre": "Colectomie par laparotomie",
+    "spe": "Chirurgie viscérale et digestive",
+    "mots": "colectomie segmentaire totale subtotale côlon cancer occlusion colite laparotomie médiane voie ouverte",
+    "indication": "Résection colique en urgence (occlusion, perforation, colite grave) ou lorsque la cœlioscopie n'est pas possible.",
+    "principe": "Résection d'un segment ou de la totalité du côlon par laparotomie médiane, suivie d'une anastomose ou d'une stomie selon le contexte.",
+    "installation": [
+      "Décubitus dorsal, bras en abduction ; jambes écartées sur jambières si un geste pelvien ou une anastomose transanale est envisagé.",
+      "Protection des points d'appui, prévention de l'hypothermie, sondage vésical.",
+      "Écarteur autostatique à valves ; site de stomie repéré en préopératoire si une stomie est possible."
+    ],
+    "temps": [
+      { "t": "Laparotomie médiane et exploration", "i": "bistouri lame froide, bistouri électrique, pinces de Kocher, écarteurs de Farabeuf, champs de bordure ou jupe de protection", "v": "Comptage initial des compresses, champs abdominaux, aiguilles et instruments tracé." },
+      { "t": "Exposition et refoulement du grêle", "i": "écarteur autostatique, valves, champs abdominaux humides", "v": "Annoncer chaque champ abdominal introduit." },
+      { "t": "Décollement et mobilisation du segment colique", "i": "ciseaux longs, bistouri électrique à pointe longue, pinces à disséquer longues", "v": "" },
+      { "t": "Ligature et section des pédicules vasculaires", "i": "pinces de Bengoléa, ligatures et fils sertis, pince de thermofusion selon l'équipe, clips", "v": "" },
+      { "t": "Section digestive et ablation de la pièce", "i": "clamps digestifs, agrafeuses linéaires et chargeurs, bistouri, compresses imbibées d'antiseptique selon l'équipe", "v": "Temps septique : cupule et instruments dédiés. Pièce pour anatomopathologie, orientée si demandé." },
+      { "t": "Anastomose ou confection d'une stomie", "i": "fils résorbables, agrafeuses, pinces d'Allis, matériel d'appareillage de stomie", "v": "Tracer les agrafeuses. Changement de gants et d'instruments après le temps septique selon le protocole." },
+      { "t": "Lavage, vérification de l'hémostase et drainage selon l'équipe", "i": "sérum tiède, aspiration, drains, fil de fixation", "v": "Comptage avant la fermeture du péritoine." },
+      { "t": "Fermeture pariétale", "i": "fil aponévrotique à résorption lente, fil ou agrafes cutanées, pansements", "v": "Comptage final concordant tracé." }
+    ]
+  },
+  {
+    "id": "intervention-hartmann",
+    "titre": "Intervention de Hartmann",
+    "spe": "Chirurgie viscérale et digestive",
+    "mots": "Hartmann sigmoïdectomie colostomie terminale moignon rectal péritonite diverticulaire perforation occlusion urgence",
+    "indication": "Péritonite par perforation sigmoïdienne ou tumeur colique gauche compliquée, lorsque l'anastomose immédiate est jugée trop risquée.",
+    "principe": "Résection du sigmoïde sans anastomose : le moignon rectal est fermé et le côlon d'amont est abouché à la peau en colostomie terminale iliaque gauche.",
+    "installation": [
+      "Décubitus dorsal, bras en abduction ; jambes écartées selon l'équipe.",
+      "Protection des points d'appui, prévention de l'hypothermie, sondage vésical.",
+      "Patient souvent instable : matériel d'aspiration puissant et grandes quantités de sérum tiède disponibles.",
+      "Site de stomie repéré en préopératoire quand le délai le permet."
+    ],
+    "temps": [
+      { "t": "Laparotomie médiane, prélèvements et exploration", "i": "bistouri, bistouri électrique, écarteurs, aspiration, flacons ou écouvillons de bactériologie", "v": "Prélèvement bactériologique du liquide péritonéal dès l'ouverture : étiquetage et acheminement rapides." },
+      { "t": "Exposition et mobilisation du sigmoïde", "i": "écarteur autostatique, valves, champs abdominaux, ciseaux longs", "v": "Suivre strictement les champs abdominaux introduits." },
+      { "t": "Ligature des vaisseaux et section du côlon d'amont", "i": "pinces de Bengoléa, ligatures, pince de thermofusion selon l'équipe, agrafeuse linéaire ou clamps digestifs", "v": "" },
+      { "t": "Section et fermeture du moignon rectal", "i": "agrafeuse linéaire et chargeurs, fil de repérage non résorbable selon l'équipe", "v": "Pièce pour anatomopathologie. Tracer les agrafeuses." },
+      { "t": "Lavage péritonéal abondant", "i": "sérum tiède en grande quantité, aspiration, cupules", "v": "Noter le volume de lavage utilisé selon le protocole." },
+      { "t": "Confection de la colostomie terminale iliaque gauche", "i": "bistouri, écarteurs de Farabeuf, pinces de Kocher, pince de Babcock", "v": "" },
+      { "t": "Drainage selon l'équipe et fermeture pariétale", "i": "drains, fil aponévrotique, agrafes cutanées", "v": "Comptage final concordant avant la fermeture, même en urgence." },
+      { "t": "Ouverture et fixation de la stomie à la peau, appareillage", "i": "fil résorbable fin, porte-aiguille, poche de stomie transparente", "v": "Protéger la laparotomie par le pansement avant d'ouvrir la stomie." }
+    ]
+  },
+  {
+    "id": "retablissement-continuite-hartmann",
+    "titre": "Rétablissement de continuité après intervention de Hartmann",
+    "spe": "Chirurgie viscérale et digestive",
+    "mots": "rétablissement continuité digestive Hartmann colostomie fermeture anastomose colorectale agrafeuse circulaire",
+    "indication": "Patient porteur d'une colostomie terminale après intervention de Hartmann, à distance de l'épisode initial.",
+    "principe": "Libération de la colostomie et du moignon rectal, puis anastomose colorectale, par cœlioscopie ou laparotomie selon l'équipe.",
+    "installation": [
+      "Décubitus dorsal, jambes écartées sur jambières, accès au périnée conservé.",
+      "Protection des points d'appui (tête de la fibula, mollets, sacrum), sondage vésical.",
+      "Stomie occluse par une compresse et un film adhésif ou une suture lors de la préparation cutanée, selon le protocole.",
+      "Colonne de cœlioscopie à gauche vers les pieds si abord cœlioscopique."
+    ],
+    "temps": [
+      { "t": "Désinsertion de la colostomie", "i": "bistouri, bistouri électrique, pinces d'Allis, écarteurs de Farabeuf, ciseaux", "v": "Temps septique initial : isoler ces instruments." },
+      { "t": "Préparation du côlon et mise en place de l'enclume", "i": "agrafeuse circulaire (enclume), bourse de fil monofilament, ciseaux", "v": "Confirmer le diamètre de l'agrafeuse avec le chirurgien." },
+      { "t": "Abord de la cavité abdominale et adhésiolyse", "i": "trocarts et optique ou écarteur autostatique, ciseaux, pinces atraumatiques", "v": "Signaler toute suspicion de plaie digestive." },
+      { "t": "Repérage et libération du moignon rectal", "i": "bougie rectale ou rectoscope, ciseaux, dissecteur", "v": "" },
+      { "t": "Mobilisation du côlon gauche pour une anastomose sans tension", "i": "pince de thermofusion ou ciseaux coagulateurs, pinces atraumatiques", "v": "" },
+      { "t": "Anastomose colorectale mécanique transanale et test d'étanchéité", "i": "agrafeuse circulaire, lubrifiant, seringue, sérum, clamp digestif souple", "v": "Présenter les collerettes au chirurgien. Tracer l'agrafeuse." },
+      { "t": "Stomie de protection selon l'équipe, drainage et fermeture", "i": "drain, fils aponévrotiques, fil ou agrafes cutanées, appareillage de stomie", "v": "Comptage final tracé." }
+    ]
+  },
+  {
+    "id": "proctectomie-coelio",
+    "titre": "Proctectomie avec exérèse du mésorectum (résection antérieure du rectum)",
+    "spe": "Chirurgie viscérale et digestive",
+    "mots": "rectum cancer rectal résection antérieure mésorectum ETM TME anastomose colorectale basse colo-anale iléostomie de protection",
+    "indication": "Cancer du rectum dont le siège permet de conserver le sphincter anal.",
+    "principe": "Exérèse du rectum et de son mésorectum avec ligature des vaisseaux mésentériques inférieurs, puis anastomose colorectale basse ou colo-anale, souvent protégée par une iléostomie temporaire.",
+    "installation": [
+      "Décubitus dorsal, jambes écartées sur jambières réglables, fesses dépassant légèrement du bord de la table.",
+      "Bras droit le long du corps, Trendelenburg marqué et roulis à droite : épaulières ou matelas antidérapant.",
+      "Protection renforcée des points d'appui (tête de la fibula, mollets, sacrum, épaules) : intervention longue.",
+      "Sondage vésical, prévention de l'hypothermie, site de stomie repéré en préopératoire."
+    ],
+    "temps": [
+      { "t": "Pneumopéritoine, trocarts et exploration", "i": "bistouri, trocarts dont un pour agrafeuse, optique à vision oblique, insufflateur", "v": "Boîte de laparotomie disponible en cas de conversion." },
+      { "t": "Section des vaisseaux mésentériques inférieurs et mobilisation du côlon gauche", "i": "pince de thermofusion ou dissecteur à ultrasons, pince à clips, pinces atraumatiques", "v": "" },
+      { "t": "Abaissement de l'angle colique gauche", "i": "ciseaux coagulateurs, pinces atraumatiques, aspiration", "v": "" },
+      { "t": "Dissection pelvienne dans le plan du mésorectum", "i": "crochet coagulateur ou ciseaux, écarteur cœlioscopique, lacs de traction, aspiration", "v": "Optique propre et évacuation des fumées : la vision du plan de dissection est essentielle." },
+      { "t": "Section du rectum sous la tumeur", "i": "agrafeuse linéaire articulée et chargeurs, toucher rectal ou lavage du moignon selon l'équipe", "v": "Tracer les chargeurs." },
+      { "t": "Extraction de la pièce avec protection pariétale et préparation du côlon", "i": "jupe de protection pariétale, clamp digestif, bistouri, enclume d'agrafeuse circulaire, bourse", "v": "Pièce pour anatomopathologie, non fixée ou fixée selon le protocole du laboratoire, orientée si demandé." },
+      { "t": "Anastomose colorectale basse mécanique ou colo-anale manuelle", "i": "agrafeuse circulaire, lubrifiant, écarteur anal et fils résorbables pour une anastomose manuelle", "v": "Vérification des collerettes. Test d'étanchéité selon l'équipe." },
+      { "t": "Iléostomie latérale de protection et drainage selon l'équipe", "i": "baguette ou dispositif de soutien de stomie selon l'équipe, drain, fil résorbable fin, poche de stomie", "v": "" },
+      { "t": "Fermeture des incisions", "i": "fils aponévrotiques, fil ou agrafes cutanées, pansements", "v": "Comptage final tracé. Contrôle cutané et vasculaire des membres inférieurs à la levée des jambières." }
+    ]
+  },
+  {
+    "id": "amputation-abdomino-perineale",
+    "titre": "Amputation abdomino-périnéale du rectum",
+    "spe": "Chirurgie viscérale et digestive",
+    "mots": "AAP amputation rectum cancer bas rectum canal anal colostomie définitive périnée Miles",
+    "indication": "Cancer du très bas rectum ou du canal anal ne permettant pas de conserver le sphincter.",
+    "principe": "Exérèse en bloc du rectum, du mésorectum, du canal anal et de l'appareil sphinctérien par un double abord abdominal et périnéal, avec colostomie iliaque gauche définitive.",
+    "installation": [
+      "Décubitus dorsal, jambes sur jambières réglables permettant de passer en position de taille pour le temps périnéal ; fesses dépassant du bord de la table.",
+      "Protection renforcée des points d'appui (tête de la fibula, mollets, sacrum, épaules).",
+      "Sondage vésical, prévention de l'hypothermie, site de colostomie repéré en préopératoire.",
+      "Deux tables d'instruments distinctes (temps abdominal et temps périnéal) selon l'équipe."
+    ],
+    "temps": [
+      { "t": "Abord abdominal (cœlioscopie ou laparotomie) et exploration", "i": "trocarts et optique ou écarteur autostatique, bistouri, bistouri électrique", "v": "Comptages distincts pour le champ abdominal et le champ périnéal." },
+      { "t": "Section des vaisseaux mésentériques inférieurs et mobilisation du côlon gauche", "i": "pince de thermofusion, pince à clips, ligatures", "v": "" },
+      { "t": "Dissection pelvienne du mésorectum jusqu'au plancher pelvien", "i": "ciseaux ou crochet coagulateur, valves pelviennes, aspiration", "v": "" },
+      { "t": "Section du côlon et confection de la colostomie terminale", "i": "agrafeuse linéaire, bistouri, écarteurs de Farabeuf, pince de Babcock", "v": "Tracer l'agrafeuse." },
+      { "t": "Temps périnéal : fermeture de l'anus et incision périnéale", "i": "fil de bourse, bistouri, bistouri électrique, écarteurs autostatiques périnéaux, pinces d'Allis", "v": "Temps septique : instruments du temps périnéal séparés." },
+      { "t": "Dissection périnéale et extraction de la pièce par le périnée", "i": "ciseaux forts, bistouri électrique, ligatures, valves", "v": "Pièce volumineuse pour anatomopathologie : contenant adapté et orientation si demandée." },
+      { "t": "Lavage, drainage pelvien et fermeture du périnée", "i": "sérum tiède, drains, fils résorbables, lambeau ou épiplooplastie selon l'équipe", "v": "Comptage du champ périnéal avant fermeture." },
+      { "t": "Fermeture abdominale et appareillage de la colostomie", "i": "fils aponévrotiques, fil ou agrafes cutanées, fil résorbable fin, poche de stomie", "v": "Comptage final abdominal tracé." }
+    ]
+  },
+  {
+    "id": "stomie-derivation",
+    "titre": "Confection d'une colostomie ou d'une iléostomie de dérivation",
+    "spe": "Chirurgie viscérale et digestive",
+    "mots": "stomie colostomie iléostomie latérale sur baguette dérivation anus artificiel occlusion stomathérapie",
+    "indication": "Dérivation des matières en amont d'un obstacle, d'une lésion périnéale ou pour protéger une anastomose.",
+    "principe": "Abouchement à la peau d'une anse colique ou iléale, le plus souvent en stomie latérale, par une courte incision élective ou sous cœlioscopie.",
+    "installation": [
+      "Décubitus dorsal, bras en abduction.",
+      "Protection des points d'appui et plaque de bistouri électrique.",
+      "Repérage préopératoire du site de stomie (stomathérapeute ou chirurgien) : veiller à ne pas l'effacer lors de la préparation cutanée."
+    ],
+    "temps": [
+      { "t": "Incision cutanée circulaire sur le site repéré", "i": "bistouri lame froide, pince de Kocher, bistouri électrique, écarteurs de Farabeuf", "v": "Vérifier le marquage du site avant le champage." },
+      { "t": "Traversée de la paroi : incision de l'aponévrose, dissociation du muscle, ouverture du péritoine", "i": "bistouri électrique, ciseaux, écarteurs de Farabeuf, pinces de repère", "v": "" },
+      { "t": "Repérage et extériorisation de l'anse", "i": "pince de Babcock, lacs, optique et trocarts si repérage cœlioscopique", "v": "" },
+      { "t": "Passage d'un dispositif de soutien sous l'anse selon l'équipe", "i": "baguette de stomie ou sonde souple, pince de Kelly", "v": "" },
+      { "t": "Fixation éventuelle à l'aponévrose", "i": "fil résorbable, porte-aiguille", "v": "Comptage avant l'ouverture de l'anse." },
+      { "t": "Ouverture de l'anse et suture muco-cutanée", "i": "bistouri électrique, fil résorbable fin, pinces à disséquer", "v": "Temps septique en fin d'intervention." },
+      { "t": "Appareillage immédiat", "i": "poche de stomie transparente, protecteur cutané, ciseaux pour la découpe", "v": "Découpe adaptée au diamètre de la stomie ; noter l'aspect de la muqueuse." }
+    ]
+  },
+  {
+    "id": "fermeture-ileostomie",
+    "titre": "Fermeture d'iléostomie ou de colostomie latérale",
+    "spe": "Chirurgie viscérale et digestive",
+    "mots": "fermeture stomie iléostomie de protection colostomie latérale rétablissement continuité voie élective",
+    "indication": "Stomie latérale temporaire devenue inutile, après contrôle de l'anastomose protégée.",
+    "principe": "Libération de l'anse stomisée par une incision autour de la stomie, résection-anastomose ou suture, puis réintégration dans l'abdomen.",
+    "installation": [
+      "Décubitus dorsal, bras en abduction.",
+      "Protection des points d'appui et plaque de bistouri électrique.",
+      "Stomie vidée, nettoyée puis occluse lors de la préparation cutanée selon le protocole."
+    ],
+    "temps": [
+      { "t": "Incision péristomiale", "i": "bistouri lame froide, pinces d'Allis ou fils tracteurs, bistouri électrique", "v": "Comptage initial tracé." },
+      { "t": "Libération de l'anse jusqu'au péritoine", "i": "ciseaux de Metzenbaum, écarteurs de Farabeuf, pinces à disséquer", "v": "Signaler toute brèche digestive." },
+      { "t": "Extériorisation de l'anse et vérification", "i": "pince de Babcock, compresses humides", "v": "" },
+      { "t": "Résection des berges et anastomose manuelle ou mécanique", "i": "agrafeuses linéaires et chargeurs ou fils résorbables, clamps digestifs souples, ciseaux", "v": "Temps septique. Pièce envoyée en anatomopathologie selon le protocole. Tracer les agrafeuses." },
+      { "t": "Réintégration de l'anse et fermeture de l'aponévrose", "i": "fil aponévrotique, écarteurs de Farabeuf", "v": "Changement de gants et d'instruments selon le protocole ; comptage avant la fermeture." },
+      { "t": "Fermeture cutanée partielle ou en bourse selon l'équipe", "i": "fil cutané, mèche ou pansement absorbant", "v": "Comptage final tracé." }
+    ]
+  },
+  {
+    "id": "rectopexie-coelio",
+    "titre": "Rectopexie cœlioscopique",
+    "spe": "Chirurgie viscérale et digestive",
+    "mots": "prolapsus rectal rectocèle rectopexie ventrale promontofixation prothèse laparoscopie statique pelvienne",
+    "indication": "Prolapsus rectal extériorisé ou trouble de la statique rectale invalidant.",
+    "principe": "Fixation du rectum au promontoire sacré, le plus souvent par une prothèse placée à sa face antérieure, pour corriger le prolapsus.",
+    "installation": [
+      "Décubitus dorsal, jambes écartées sur jambières, bras le long du corps.",
+      "Trendelenburg marqué : épaulières ou matelas antidérapant, protection des épaules et de la tête de la fibula.",
+      "Sondage vésical ; accès au périnée pour les touchers peropératoires.",
+      "Colonne de cœlioscopie aux pieds du patient."
+    ],
+    "temps": [
+      { "t": "Pneumopéritoine, trocarts et exposition du pelvis", "i": "bistouri, trocarts, optique à vision oblique, pinces atraumatiques, fil de suspension de l'utérus selon l'équipe", "v": "" },
+      { "t": "Ouverture du péritoine au promontoire et le long du rectum", "i": "ciseaux coagulateurs, pinces à préhension", "v": "" },
+      { "t": "Dissection de la face antérieure du rectum", "i": "ciseaux, dissecteur, valve vaginale ou bougie selon l'équipe", "v": "" },
+      { "t": "Mise en place et fixation de la prothèse sur le rectum", "i": "prothèse découpée en bandelette, porte-aiguille cœlioscopique, fils de fixation", "v": "Traçabilité de la prothèse. Compter les aiguilles introduites et ressorties." },
+      { "t": "Fixation de la prothèse au promontoire", "i": "fil non résorbable ou agrafeuse à attaches selon l'équipe", "v": "" },
+      { "t": "Fermeture du péritoine par-dessus la prothèse", "i": "fil résorbable ou fil cranté, porte-aiguille cœlioscopique", "v": "" },
+      { "t": "Exsufflation et fermeture des orifices", "i": "fil aponévrotique, fil ou colle cutanée, pansements", "v": "Comptage final tracé." }
+    ]
+  },
+  {
+    "id": "gastrectomie-totale",
+    "titre": "Gastrectomie totale ou partielle par laparotomie",
+    "spe": "Chirurgie viscérale et digestive",
+    "mots": "gastrectomie totale partielle des deux tiers estomac cancer gastrique curage anse en Y anastomose œso-jéjunale gastro-jéjunale",
+    "indication": "Cancer de l'estomac ; plus rarement ulcère compliqué ou tumeur stromale.",
+    "principe": "Ablation de tout ou partie de l'estomac avec curage ganglionnaire, puis rétablissement de la continuité par une anse jéjunale montée.",
+    "installation": [
+      "Décubitus dorsal, bras en abduction, billot sous la base du thorax selon l'équipe.",
+      "Protection des points d'appui, prévention de l'hypothermie, sondage vésical.",
+      "Écarteur autostatique à valves sous-costales fixé à la table ; sonde gastrique posée par l'anesthésie."
+    ],
+    "temps": [
+      { "t": "Laparotomie médiane sus-ombilicale ou bi-sous-costale et exploration", "i": "bistouri, bistouri électrique, écarteur autostatique, champs de bordure", "v": "Comptage initial tracé. Prévoir un prélèvement pour examen extemporané ou cytologie péritonéale selon l'équipe." },
+      { "t": "Décollement colo-épiploïque et libération de la grande courbure", "i": "pince de thermofusion ou dissecteur à ultrasons, pinces de Bengoléa, ligatures", "v": "" },
+      { "t": "Section du duodénum", "i": "agrafeuse linéaire coupante et chargeurs, fil de surjet d'enfouissement selon l'équipe", "v": "Tracer les chargeurs." },
+      { "t": "Curage ganglionnaire et ligature des pédicules gastriques", "i": "ciseaux fins, dissecteur, clips, ligatures, pots à prélèvement", "v": "Étiqueter chaque groupe ganglionnaire séparément selon la demande du chirurgien." },
+      { "t": "Section de l'œsophage ou de l'estomac et ablation de la pièce", "i": "clamp digestif, bistouri, agrafeuse linéaire, pince à bourse ou enclume d'agrafeuse circulaire", "v": "Demander à l'anesthésie de retirer la sonde gastrique avant la section. Pièce pour anatomopathologie, extemporané des tranches selon l'équipe." },
+      { "t": "Préparation de l'anse jéjunale en Y", "i": "agrafeuse linéaire, ligatures, ciseaux", "v": "" },
+      { "t": "Anastomose œso-jéjunale ou gastro-jéjunale", "i": "agrafeuse circulaire ou fils résorbables, porte-aiguille long", "v": "Vérifier les collerettes si agrafeuse circulaire." },
+      { "t": "Anastomose au pied de l'anse et fermeture des brèches", "i": "fils résorbables ou agrafeuse linéaire, fil non résorbable pour les brèches selon l'équipe", "v": "" },
+      { "t": "Drainage selon l'équipe et fermeture pariétale", "i": "drains, fil aponévrotique, fil ou agrafes cutanées", "v": "Comptage final concordant tracé." }
+    ]
+  },
+  {
+    "id": "sleeve-gastrectomie",
+    "titre": "Sleeve gastrectomie cœlioscopique",
+    "spe": "Chirurgie viscérale et digestive",
+    "mots": "sleeve gastrectomie longitudinale chirurgie bariatrique obésité laparoscopie tube de calibration",
+    "indication": "Obésité sévère ou morbide répondant aux critères de la chirurgie bariatrique, après décision pluridisciplinaire.",
+    "principe": "Résection verticale d'environ les deux tiers de l'estomac le long d'un tube de calibration, pour ne laisser qu'un tube gastrique étroit.",
+    "installation": [
+      "Table adaptée au poids du patient ; décubitus dorsal, jambes écartées, position demi-assise (proclive marqué).",
+      "Appuis plantaires, sangles larges aux cuisses et au thorax ; bras en abduction sur appuis larges.",
+      "Protection soigneuse des points d'appui : risque accru d'escarre et de compression nerveuse chez le patient obèse.",
+      "Trocarts et instruments longs disponibles ; colonne de cœlioscopie à la tête ou à l'épaule gauche."
+    ],
+    "temps": [
+      { "t": "Pneumopéritoine et mise en place des trocarts", "i": "bistouri, trocart à vision directe ou aiguille d'insufflation selon l'équipe, trocarts longs, optique à vision oblique", "v": "Vérifier la longueur des trocarts et instruments avant l'incision." },
+      { "t": "Exposition : écartement du lobe gauche du foie", "i": "écarteur à foie et son bras de fixation, pinces atraumatiques", "v": "" },
+      { "t": "Libération de la grande courbure gastrique jusqu'à l'angle de His", "i": "pince de thermofusion ou dissecteur à ultrasons, pinces atraumatiques", "v": "" },
+      { "t": "Mise en place du tube de calibration par l'anesthésiste", "i": "tube de calibration lubrifié", "v": "S'assurer avec l'anesthésie que toute sonde gastrique ou thermique œsophagienne est retirée avant l'agrafage." },
+      { "t": "Agrafage et section de l'estomac le long du tube", "i": "agrafeuse linéaire coupante et chargeurs successifs, renfort de ligne d'agrafes selon l'équipe", "v": "Vérifier la hauteur d'agrafes de chaque chargeur demandé. Compter et tracer les chargeurs." },
+      { "t": "Contrôle de la ligne d'agrafes, hémostase, test d'étanchéité selon l'équipe", "i": "clips, fil de surjet selon l'équipe, seringue de colorant dilué ou insufflation d'air", "v": "" },
+      { "t": "Extraction de la pièce par un orifice de trocart", "i": "pince à préhension forte, sac d'extraction selon l'équipe", "v": "Pièce pour anatomopathologie." },
+      { "t": "Exsufflation et fermeture", "i": "passe-fil pour l'aponévrose selon l'équipe, fil ou colle cutanée, drain selon l'équipe", "v": "Comptage final tracé. Contrôle des points d'appui en fin d'intervention." }
+    ]
+  },
+  {
+    "id": "bypass-gastrique",
+    "titre": "Bypass gastrique cœlioscopique (en Y)",
+    "spe": "Chirurgie viscérale et digestive",
+    "mots": "bypass by-pass gastrique court-circuit Roux-en-Y RYGB chirurgie bariatrique obésité anse alimentaire anse biliopancréatique",
+    "indication": "Obésité sévère ou morbide relevant de la chirurgie bariatrique, notamment avec reflux ou diabète, après décision pluridisciplinaire.",
+    "principe": "Création d'une petite poche gastrique reliée directement à une anse jéjunale, ce qui court-circuite l'estomac, le duodénum et le début du grêle.",
+    "installation": [
+      "Table adaptée au poids ; décubitus dorsal, jambes écartées, proclive marqué.",
+      "Appuis plantaires et sangles larges ; bras en abduction sur appuis larges.",
+      "Protection renforcée des points d'appui (patient obèse, intervention longue).",
+      "Trocarts et instruments longs ; colonne de cœlioscopie à la tête du patient."
+    ],
+    "temps": [
+      { "t": "Pneumopéritoine, trocarts et écartement du foie", "i": "bistouri, trocarts longs, optique à vision oblique, écarteur à foie", "v": "" },
+      { "t": "Confection de la poche gastrique", "i": "dissecteur, agrafeuse linéaire coupante et chargeurs, tube de calibration", "v": "Retrait des sondes œsogastriques par l'anesthésie avant agrafage. Tracer les chargeurs." },
+      { "t": "Mesure et section du jéjunum, ascension de l'anse alimentaire", "i": "pinces atraumatiques graduées ou repère de mesure, agrafeuse linéaire, pince de thermofusion", "v": "" },
+      { "t": "Anastomose gastro-jéjunale", "i": "agrafeuse linéaire ou circulaire selon l'équipe, porte-aiguille cœlioscopique, fils résorbables ou crantés", "v": "Compter les aiguilles introduites et ressorties." },
+      { "t": "Anastomose jéjuno-jéjunale au pied de l'anse", "i": "agrafeuse linéaire, fils résorbables, porte-aiguille cœlioscopique", "v": "" },
+      { "t": "Fermeture des brèches mésentériques", "i": "fil non résorbable, porte-aiguille cœlioscopique", "v": "" },
+      { "t": "Test d'étanchéité selon l'équipe et contrôle de l'hémostase", "i": "colorant dilué ou air injecté par la sonde, clamp digestif souple, aspiration", "v": "Coordination avec l'anesthésie pour l'injection par la sonde." },
+      { "t": "Exsufflation et fermeture", "i": "fils aponévrotiques, fil ou colle cutanée, drain selon l'équipe", "v": "Comptage final tracé, aiguilles comprises." }
+    ]
+  },
+  {
+    "id": "fundoplicature-coelio",
+    "titre": "Cure de hernie hiatale et fundoplicature cœlioscopique (Nissen, Toupet)",
+    "spe": "Chirurgie viscérale et digestive",
+    "mots": "reflux gastro-œsophagien RGO hernie hiatale Nissen Toupet valve anti-reflux fundoplicature piliers du diaphragme laparoscopie",
+    "indication": "Reflux gastro-œsophagien invalidant résistant ou dépendant du traitement médical, ou hernie hiatale symptomatique.",
+    "principe": "Réintégration de l'estomac dans l'abdomen, rapprochement des piliers du diaphragme et confection d'une valve anti-reflux avec la grosse tubérosité gastrique.",
+    "installation": [
+      "Décubitus dorsal, jambes écartées, proclive marqué : appuis plantaires et sangles.",
+      "Bras en abduction ; protection des points d'appui.",
+      "Opérateur entre les jambes ; colonne de cœlioscopie à la tête ou à l'épaule gauche du patient."
+    ],
+    "temps": [
+      { "t": "Pneumopéritoine, trocarts et écartement du lobe gauche du foie", "i": "bistouri, trocarts, optique à vision oblique, écarteur à foie", "v": "" },
+      { "t": "Ouverture du petit épiploon et dissection des piliers du diaphragme", "i": "dissecteur à ultrasons ou crochet coagulateur, pinces atraumatiques", "v": "" },
+      { "t": "Libération de l'œsophage abdominal et mise sur lacs", "i": "lacs, dissecteur, pince à préhension", "v": "Signaler à l'anesthésie toute ouverture pleurale annoncée par le chirurgien." },
+      { "t": "Libération de la grosse tubérosité (section des vaisseaux courts selon l'équipe)", "i": "pince de thermofusion ou dissecteur à ultrasons", "v": "" },
+      { "t": "Rapprochement des piliers en arrière de l'œsophage", "i": "porte-aiguille cœlioscopique, fils non résorbables, pousse-nœud selon l'équipe", "v": "Compter les aiguilles introduites et ressorties." },
+      { "t": "Confection de la valve, totale ou partielle", "i": "pinces atraumatiques, fils non résorbables, bougie de calibration selon l'équipe", "v": "Coordination avec l'anesthésie pour la mise en place de la bougie." },
+      { "t": "Contrôle, exsufflation et fermeture", "i": "aspiration, fils aponévrotiques, fil ou colle cutanée", "v": "Retrait du lacs vérifié. Comptage final tracé." }
+    ]
+  },
+  {
+    "id": "ulcere-perfore-suture",
+    "titre": "Suture d'ulcère gastro-duodénal perforé",
+    "spe": "Chirurgie viscérale et digestive",
+    "mots": "ulcère perforé duodénal gastrique péritonite pneumopéritoine suture épiploplastie urgence",
+    "indication": "Péritonite par perforation d'un ulcère duodénal ou gastrique.",
+    "principe": "Fermeture de la perforation par suture, souvent recouverte d'épiploon, associée à un lavage complet de la cavité péritonéale, par cœlioscopie ou laparotomie.",
+    "installation": [
+      "Décubitus dorsal, jambes écartées ou serrées selon l'équipe, bras en abduction.",
+      "Protection des points d'appui, sangles pour le proclive.",
+      "Sonde gastrique en place ; grandes quantités de sérum tiède et aspiration efficace disponibles."
+    ],
+    "temps": [
+      { "t": "Abord cœlioscopique ou laparotomie médiane sus-ombilicale", "i": "bistouri, trocarts et optique ou écarteur autostatique", "v": "Urgence : comptage initial réalisé malgré tout." },
+      { "t": "Prélèvement bactériologique et aspiration de l'épanchement", "i": "seringue ou flacons de bactériologie, aspiration-lavage", "v": "Étiquetage et acheminement rapide du prélèvement." },
+      { "t": "Exploration et repérage de la perforation", "i": "pinces atraumatiques, écarteur à foie", "v": "" },
+      { "t": "Biopsies des berges en cas d'ulcère gastrique", "i": "ciseaux ou pince à biopsie, pot à prélèvement", "v": "Pièce pour anatomopathologie étiquetée." },
+      { "t": "Suture de la perforation et épiploplastie", "i": "porte-aiguille, fils résorbables", "v": "Compter les aiguilles." },
+      { "t": "Lavage péritonéal abondant de tous les quadrants", "i": "sérum tiède, aspiration-lavage", "v": "Noter le volume de lavage selon le protocole." },
+      { "t": "Drainage selon l'équipe et fermeture", "i": "drain, fils aponévrotiques, fil ou agrafes cutanées", "v": "Comptage final tracé." }
+    ]
+  },
+  {
+    "id": "gastrostomie-chirurgicale",
+    "titre": "Gastrostomie ou jéjunostomie chirurgicale d'alimentation",
+    "spe": "Chirurgie viscérale et digestive",
+    "mots": "gastrostomie jéjunostomie alimentation entérale sonde nutrition Witzel",
+    "indication": "Nutrition entérale prolongée lorsque la pose endoscopique ou radiologique n'est pas possible.",
+    "principe": "Introduction d'une sonde d'alimentation dans l'estomac ou le jéjunum par une courte laparotomie, avec fixation du viscère à la paroi.",
+    "installation": [
+      "Décubitus dorsal, bras en abduction.",
+      "Protection des points d'appui (patients souvent dénutris et fragiles) et plaque de bistouri électrique.",
+      "Sonde d'alimentation vérifiée avant l'incision (type, calibre, ballonnet)."
+    ],
+    "temps": [
+      { "t": "Courte laparotomie médiane sus-ombilicale ou transrectale gauche", "i": "bistouri, bistouri électrique, écarteurs de Farabeuf", "v": "Comptage initial tracé." },
+      { "t": "Repérage et extériorisation de l'estomac ou de la première anse jéjunale", "i": "pinces de Babcock, compresses humides", "v": "" },
+      { "t": "Confection d'une ou deux bourses", "i": "fils résorbables, porte-aiguille", "v": "" },
+      { "t": "Passage transpariétal de la sonde par une contre-incision", "i": "bistouri, pince de Kelly, sonde de gastrostomie ou de jéjunostomie", "v": "Tester le ballonnet avant la pose si la sonde en comporte un." },
+      { "t": "Ouverture du viscère, introduction de la sonde et serrage des bourses", "i": "bistouri électrique, aspiration, seringue d'eau stérile pour le ballonnet", "v": "Temps septique bref. Tracer la référence et le calibre de la sonde." },
+      { "t": "Fixation du viscère au péritoine pariétal", "i": "fils résorbables", "v": "" },
+      { "t": "Fermeture pariétale et fixation de la sonde à la peau", "i": "fil aponévrotique, fil cutané, fil de fixation, pansement", "v": "Comptage final tracé. Noter le repère de la sonde à la peau." }
+    ]
+  },
+  {
+    "id": "occlusion-grele",
+    "titre": "Traitement chirurgical d'une occlusion du grêle (section de bride, résection)",
+    "spe": "Chirurgie viscérale et digestive",
+    "mots": "occlusion intestinale grêle bride adhérences adhésiolyse résection du grêle hernie étranglée volvulus diverticule de Meckel urgence",
+    "indication": "Occlusion du grêle sur bride ou adhérences avec signes de souffrance ou échec du traitement médical.",
+    "principe": "Levée de l'obstacle par section de la bride ou libération des adhérences, vérification de la vitalité de l'anse et résection-anastomose si elle est nécrosée.",
+    "installation": [
+      "Décubitus dorsal, bras en abduction.",
+      "Protection des points d'appui, prévention de l'hypothermie, sondage vésical.",
+      "Sonde gastrique en aspiration avant l'induction (risque d'inhalation) ; aspiration de salle vérifiée."
+    ],
+    "temps": [
+      { "t": "Laparotomie médiane ou abord cœlioscopique selon l'équipe", "i": "bistouri, bistouri électrique, écarteurs, trocarts et optique si cœlioscopie", "v": "Abdomen déjà opéré : ouverture prudente, ciseaux à disposition plutôt que bistouri électrique au contact des anses." },
+      { "t": "Exploration et repérage de l'obstacle", "i": "écarteur autostatique, champs abdominaux humides, pinces atraumatiques", "v": "Suivre strictement les champs abdominaux." },
+      { "t": "Section de la bride ou adhésiolyse", "i": "ciseaux de Metzenbaum, pinces à disséquer atraumatiques", "v": "" },
+      { "t": "Évaluation de la vitalité de l'anse", "i": "champs imbibés de sérum chaud", "v": "Garder du sérum chaud disponible." },
+      { "t": "Résection du grêle et anastomose si nécessaire", "i": "clamps digestifs, agrafeuses linéaires ou fils résorbables, ligatures pour le méso", "v": "Temps septique. Pièce pour anatomopathologie. Tracer les agrafeuses." },
+      { "t": "Vidange rétrograde du grêle selon l'équipe, lavage", "i": "aspiration, sérum tiède", "v": "Coordination avec l'anesthésie pour l'aspiration par la sonde gastrique." },
+      { "t": "Fermeture pariétale", "i": "fil aponévrotique, fil ou agrafes cutanées", "v": "Comptage final concordant tracé." }
+    ]
+  },
+  {
+    "id": "laparotomie-peritonite",
+    "titre": "Laparotomie pour péritonite",
+    "spe": "Chirurgie viscérale et digestive",
+    "mots": "péritonite laparotomie exploratrice urgence perforation lavage péritonéal toilette sepsis abdomen aigu",
+    "indication": "Péritonite généralisée par perforation ou infection d'un organe intra-abdominal.",
+    "principe": "Exploration complète de l'abdomen, traitement de la cause (suture, résection, stomie), prélèvements et lavage abondant de la cavité péritonéale.",
+    "installation": [
+      "Décubitus dorsal, bras en abduction ; jambes écartées si une cause colique ou pelvienne est suspectée.",
+      "Protection des points d'appui, réchauffement actif, sondage vésical.",
+      "Patient souvent instable : anticiper le matériel (agrafeuses, matériel de stomie, drains, sérum tiède en quantité)."
+    ],
+    "temps": [
+      { "t": "Laparotomie médiane", "i": "bistouri, bistouri électrique, pinces de Kocher, écarteurs de Farabeuf", "v": "Comptage initial réalisé malgré l'urgence." },
+      { "t": "Prélèvements bactériologiques et aspiration de l'épanchement", "i": "seringue, flacons ou écouvillons, aspiration", "v": "Prélèvements faits dès l'ouverture, étiquetés et acheminés sans délai." },
+      { "t": "Exploration systématique et recherche de la cause", "i": "écarteur autostatique, valves, champs abdominaux", "v": "Suivi strict des champs abdominaux." },
+      { "t": "Traitement de la cause", "i": "agrafeuses, clamps digestifs, fils résorbables, ligatures, selon le geste décidé", "v": "Adapter la table au geste annoncé. Pièce éventuelle pour anatomopathologie." },
+      { "t": "Lavage péritonéal abondant", "i": "sérum tiède, aspiration, cupules", "v": "Noter le volume de lavage selon le protocole." },
+      { "t": "Stomie et drainage selon l'équipe", "i": "matériel de stomie, drains, fil de fixation", "v": "" },
+      { "t": "Fermeture pariétale, peau fermée ou laissée ouverte selon l'équipe", "i": "fil aponévrotique à résorption lente, agrafes cutanées, pansement absorbant", "v": "Comptage final concordant avant la fermeture ; toute discordance est signalée immédiatement." }
+    ]
+  },
+  {
+    "id": "coelioscopie-exploratrice",
+    "titre": "Cœlioscopie exploratrice",
+    "spe": "Chirurgie viscérale et digestive",
+    "mots": "cœlioscopie laparoscopie diagnostique exploratrice biopsies péritonéales carcinose bilan d'extension douleur abdominale",
+    "indication": "Douleur abdominale aiguë sans diagnostic, ou bilan d'extension d'un cancer avec biopsies.",
+    "principe": "Exploration visuelle de toute la cavité abdominale sous cœlioscopie, avec prélèvements et geste thérapeutique adapté si une lésion est trouvée.",
+    "installation": [
+      "Décubitus dorsal, bras le long du corps ou en abduction selon l'équipe ; jambes écartées chez la femme si un geste pelvien est possible.",
+      "Sangles et protection des points d'appui : la table sera inclinée dans toutes les directions.",
+      "Colonne de cœlioscopie mobile ; boîte de laparotomie disponible en salle."
+    ],
+    "temps": [
+      { "t": "Création du pneumopéritoine et trocart optique", "i": "bistouri, écarteurs de Farabeuf, trocart optique, optique, insufflateur", "v": "Contrôle de la colonne avant l'incision." },
+      { "t": "Mise en place des trocarts opérateurs sous contrôle de la vue", "i": "trocarts de travail, bistouri", "v": "" },
+      { "t": "Exploration systématique quadrant par quadrant", "i": "pinces atraumatiques, palpateur, aspiration-lavage", "v": "Anticiper les changements d'inclinaison de la table avec l'anesthésie." },
+      { "t": "Prélèvements : liquide péritonéal, biopsies", "i": "seringue, pince à biopsie, ciseaux, pots à prélèvement, sac d'extraction", "v": "Identifier chaque prélèvement par son siège ; distinguer bactériologie, cytologie et anatomopathologie." },
+      { "t": "Geste thérapeutique éventuel ou conversion", "i": "selon la lésion découverte", "v": "Adapter rapidement la table d'instruments au geste annoncé." },
+      { "t": "Contrôle de l'hémostase, exsufflation et fermeture", "i": "fils aponévrotiques, fil ou colle cutanée, pansements", "v": "Comptage final tracé." }
+    ]
+  },
+  {
+    "id": "hepatectomie",
+    "titre": "Hépatectomie",
+    "spe": "Chirurgie viscérale et digestive",
+    "mots": "hépatectomie droite gauche segmentectomie métastasectomie foie métastases hépatiques carcinome hépatocellulaire clampage pédiculaire Pringle",
+    "indication": "Tumeur primitive ou métastases du foie accessibles à une exérèse.",
+    "principe": "Résection d'une partie du foie (segment, lobe ou hémi-foie) après contrôle des pédicules vasculaires et biliaires, en préservant un volume de foie suffisant.",
+    "installation": [
+      "Décubitus dorsal, bras droit en abduction ou le long du corps selon l'équipe, billot sous la base du thorax selon l'équipe.",
+      "Protection des points d'appui, réchauffement actif, sondage vésical : intervention longue à risque hémorragique.",
+      "Écarteur autostatique sous-costal fixé à la table ; échographe peropératoire avec sonde et housse stériles.",
+      "Aspiration double, récupérateur de sang selon le protocole, dispositifs de section parenchymateuse vérifiés."
+    ],
+    "temps": [
+      { "t": "Incision sous-costale droite élargie ou médiane, exploration", "i": "bistouri, bistouri électrique, écarteur autostatique à valves, champs de bordure", "v": "Comptage initial tracé. Disponibilité des produits sanguins vérifiée à la check-list." },
+      { "t": "Mobilisation du foie par section de ses ligaments", "i": "ciseaux longs, bistouri électrique à pointe longue, pinces à disséquer longues, ligatures", "v": "" },
+      { "t": "Échographie peropératoire", "i": "sonde d'échographie, housse stérile, gel stérile ou sérum", "v": "" },
+      { "t": "Contrôle du pédicule hépatique et préparation du clampage", "i": "dissecteur, lacs, tourniquet ou clamp vasculaire atraumatique", "v": "Noter l'heure de chaque clampage et déclampage pédiculaire et l'annoncer à l'équipe." },
+      { "t": "Contrôle des pédicules et des veines du territoire à réséquer", "i": "clamps vasculaires, agrafeuse vasculaire, fils monofilaments vasculaires, clips", "v": "Fils vasculaires prêts montés sur porte-aiguille long." },
+      { "t": "Section du parenchyme hépatique", "i": "dissecteur ultrasonique ou pince de Kelly, pince bipolaire, clips, ligatures fines, pince de thermofusion", "v": "Enchaîner clips et ligatures sans délai ; surveiller le volume aspiré et le communiquer à l'anesthésie." },
+      { "t": "Hémostase et biliostase de la tranche", "i": "fils monofilaments fins, coagulation, agents hémostatiques locaux selon l'équipe", "v": "Pièce pour anatomopathologie, orientée si demandé. Tracer les agents hémostatiques utilisés." },
+      { "t": "Drainage selon l'équipe et fermeture pariétale", "i": "drain, fil de fixation, fils aponévrotiques, fil ou agrafes cutanées", "v": "Comptage final concordant tracé, clamps et lacs compris." }
+    ]
+  },
+  {
+    "id": "duodenopancreatectomie-cephalique",
+    "titre": "Duodénopancréatectomie céphalique",
+    "spe": "Chirurgie viscérale et digestive",
+    "mots": "DPC Whipple pancréas tête du pancréas cancer ampullome cholangiocarcinome anastomose pancréatico-jéjunale hépatico-jéjunale gastro-jéjunale",
+    "indication": "Tumeur de la tête du pancréas, de l'ampoule de Vater, du bas cholédoque ou du duodénum.",
+    "principe": "Exérèse en bloc de la tête du pancréas, du duodénum, de la voie biliaire basse et de la vésicule, puis reconstruction par trois anastomoses : pancréatique, biliaire et digestive.",
+    "installation": [
+      "Décubitus dorsal, bras en abduction, billot sous la base du thorax selon l'équipe.",
+      "Protection renforcée des points d'appui et réchauffement actif : intervention très longue.",
+      "Sondage vésical ; écarteur autostatique à valves fixé à la table.",
+      "Circuit d'examen extemporané organisé avec le laboratoire avant le début."
+    ],
+    "temps": [
+      { "t": "Laparotomie bi-sous-costale ou médiane et exploration", "i": "bistouri, bistouri électrique, écarteur autostatique, champs de bordure", "v": "Comptage initial tracé. Biopsies extemporanées possibles dès l'exploration." },
+      { "t": "Décollement duodéno-pancréatique et exposition des vaisseaux mésentériques", "i": "ciseaux longs, dissecteur, pinces à disséquer longues, ligatures fines, clips", "v": "" },
+      { "t": "Cholécystectomie, dissection du pédicule hépatique et section de la voie biliaire", "i": "dissecteur, lacs, ligatures, clamp atraumatique de type bulldog, ciseaux", "v": "Prélèvement bactériologique de bile selon le protocole." },
+      { "t": "Section de l'estomac ou du duodénum et section du jéjunum", "i": "agrafeuses linéaires coupantes et chargeurs", "v": "Retrait ou mobilisation de la sonde gastrique par l'anesthésie avant l'agrafage. Tracer les chargeurs." },
+      { "t": "Section de l'isthme du pancréas", "i": "bistouri lame froide, fils d'hémostase monofilaments fins, lacs", "v": "Tranche pancréatique pour examen extemporané selon l'équipe : identification précise du prélèvement." },
+      { "t": "Libération de la lame rétroportale et ablation de la pièce", "i": "clips, ligatures fines, pince de thermofusion, clamps vasculaires et fils vasculaires disponibles", "v": "Pièce orientée et repérée par des fils selon la demande ; tranches biliaire et pancréatique identifiées." },
+      { "t": "Anastomose pancréatico-jéjunale ou pancréatico-gastrique", "i": "fils monofilaments fins, porte-aiguille fin, drain tuteur selon l'équipe", "v": "Nombreuses aiguilles fines : comptage au fur et à mesure." },
+      { "t": "Anastomose hépatico-jéjunale puis gastro- ou duodéno-jéjunale", "i": "fils résorbables fins, fils résorbables digestifs, clamps digestifs souples", "v": "" },
+      { "t": "Drainage et fermeture pariétale", "i": "drains, fil de fixation, fils aponévrotiques, fil ou agrafes cutanées", "v": "Comptage final concordant tracé." }
+    ]
+  },
+  {
+    "id": "pancreatectomie-gauche",
+    "titre": "Pancréatectomie gauche (avec ou sans splénectomie)",
+    "spe": "Chirurgie viscérale et digestive",
+    "mots": "pancréatectomie distale caudale splénopancréatectomie gauche SPG queue corps du pancréas tumeur kystique neuroendocrine",
+    "indication": "Tumeur du corps ou de la queue du pancréas.",
+    "principe": "Résection du pancréas à gauche de l'isthme, en emportant ou en conservant la rate selon la lésion, par cœlioscopie ou laparotomie.",
+    "installation": [
+      "Décubitus dorsal, jambes écartées pour la cœlioscopie, billot ou roulis à droite selon l'équipe.",
+      "Proclive : appuis plantaires et sangles ; protection des points d'appui.",
+      "Sondage vésical, réchauffement ; boîte de laparotomie et matériel vasculaire disponibles en salle."
+    ],
+    "temps": [
+      { "t": "Abord (pneumopéritoine et trocarts, ou laparotomie) et exploration", "i": "bistouri, trocarts et optique ou écarteur autostatique", "v": "Vérifier à la check-list les vaccinations si une splénectomie est prévue, selon le protocole." },
+      { "t": "Ouverture de l'arrière-cavité des épiploons et exposition du pancréas", "i": "pince de thermofusion ou dissecteur à ultrasons, pinces atraumatiques, écarteur", "v": "" },
+      { "t": "Dissection du bord inférieur et tunnellisation en arrière du pancréas", "i": "dissecteur, lacs, aspiration", "v": "" },
+      { "t": "Contrôle de l'artère et de la veine spléniques", "i": "clips, agrafeuse vasculaire, ligatures", "v": "Saignement possible : aspiration prête, compresses cœlioscopiques comptées." },
+      { "t": "Section du pancréas", "i": "agrafeuse linéaire avec chargeur adapté à l'épaisseur du pancréas, ou bistouri et fils monofilaments", "v": "Tracer les chargeurs." },
+      { "t": "Libération du pancréas gauche, avec ou sans la rate", "i": "pince de thermofusion, pinces atraumatiques, clips", "v": "" },
+      { "t": "Extraction de la pièce dans un sac", "i": "sac d'extraction de grande taille, bistouri pour agrandir l'orifice ou incision sus-pubienne", "v": "Pièce pour anatomopathologie, tranche pancréatique repérée si demandé." },
+      { "t": "Drainage et fermeture", "i": "drain, fil de fixation, fils aponévrotiques, fil ou agrafes cutanées", "v": "Comptage final tracé." }
+    ]
+  },
+  {
+    "id": "splenectomie-coelio",
+    "titre": "Splénectomie cœlioscopique",
+    "spe": "Chirurgie viscérale et digestive",
+    "mots": "splénectomie rate purpura thrombopénique maladie hématologique laparoscopie hile splénique rate accessoire",
+    "indication": "Maladie hématologique (thrombopénie immunologique, anémie hémolytique), tumeur ou kyste de la rate.",
+    "principe": "Ablation de la rate sous cœlioscopie après section de ses ligaments et contrôle des vaisseaux du hile.",
+    "installation": [
+      "Décubitus latéral droit ou trois quarts droit, billot sous le flanc ou table cassée selon l'équipe.",
+      "Appuis antérieur et postérieur, bras gauche sur un appui-bras, coussin entre les jambes ; protection du creux axillaire, de la tête de la fibula et des malléoles.",
+      "Proclive : sangles de maintien.",
+      "Boîte de laparotomie et matériel vasculaire disponibles en salle (risque hémorragique)."
+    ],
+    "temps": [
+      { "t": "Pneumopéritoine et mise en place des trocarts", "i": "bistouri, trocarts dont un pour agrafeuse, optique à vision oblique, insufflateur", "v": "Disponibilité des produits sanguins et des plaquettes vérifiée selon le contexte." },
+      { "t": "Exploration et recherche de rates accessoires", "i": "pinces atraumatiques", "v": "" },
+      { "t": "Section des ligaments de la rate et des vaisseaux courts", "i": "pince de thermofusion ou dissecteur à ultrasons, pinces atraumatiques", "v": "" },
+      { "t": "Dissection et section du hile splénique", "i": "dissecteur, agrafeuse linéaire avec chargeur vasculaire, clips", "v": "Aspiration prête et compresses cœlioscopiques comptées. Tracer les chargeurs." },
+      { "t": "Mise en sac de la rate", "i": "sac d'extraction résistant de grande taille", "v": "Vérifier l'intégrité du sac avant et après l'extraction." },
+      { "t": "Extraction, avec fragmentation dans le sac ou par une courte incision selon l'équipe", "i": "pince à anneaux, pince de Kocher, bistouri", "v": "Pièce pour anatomopathologie ; préciser si elle est fragmentée." },
+      { "t": "Contrôle de l'hémostase, drainage selon l'équipe, fermeture", "i": "aspiration-lavage, drain, fils aponévrotiques, fil ou colle cutanée", "v": "Comptage final tracé. Contrôle des points d'appui à la remise en décubitus dorsal." }
+    ]
+  },
+  {
+    "id": "oesophagectomie-lewis-santy",
+    "titre": "Œsophagectomie par double voie abdominale et thoracique (Lewis-Santy)",
+    "spe": "Chirurgie viscérale et digestive",
+    "mots": "œsophagectomie Lewis Santy cancer de l'œsophage cardia gastroplastie tubulisation gastrique thoracotomie droite anastomose œso-gastrique",
+    "indication": "Cancer du tiers moyen ou inférieur de l'œsophage ou de la jonction œso-gastrique.",
+    "principe": "Ablation de l'œsophage et remplacement par l'estomac transformé en tube, préparé par voie abdominale puis ascensionné et anastomosé dans le thorax par thoracotomie droite.",
+    "installation": [
+      "Premier temps en décubitus dorsal, bras en abduction (jambes écartées si cœlioscopie).",
+      "Second temps en décubitus latéral gauche pour la thoracotomie droite : appuis pubien et sacré, bras droit sur un appui-bras, coussin entre les jambes, billot thoracique.",
+      "Protection des points d'appui dans les deux positions (creux axillaire, tête de la fibula, malléoles, oreille).",
+      "Intubation sélective pour l'exclusion pulmonaire ; deux champages successifs et deux préparations de table."
+    ],
+    "temps": [
+      { "t": "Abord abdominal (laparotomie ou cœlioscopie) et exploration", "i": "bistouri, bistouri électrique, écarteur autostatique ou trocarts et optique", "v": "Comptage initial tracé." },
+      { "t": "Libération de l'estomac en préservant son arcade vasculaire droite", "i": "pince de thermofusion ou dissecteur à ultrasons, pinces atraumatiques, ligatures", "v": "" },
+      { "t": "Curage ganglionnaire, section du pédicule gastrique gauche, dissection du hiatus", "i": "clips, ligatures, dissecteur, lacs, pots à prélèvement", "v": "Étiqueter séparément les groupes ganglionnaires." },
+      { "t": "Tubulisation gastrique et jéjunostomie d'alimentation selon l'équipe", "i": "agrafeuse linéaire et chargeurs, fil de surjet, sonde de jéjunostomie", "v": "Sonde gastrique retirée par l'anesthésie avant l'agrafage. Tracer les chargeurs." },
+      { "t": "Fermeture abdominale et changement de position", "i": "drain selon l'équipe, fils aponévrotiques, agrafes cutanées, pansements", "v": "Comptage complet et concordant avant la fermeture abdominale ; nouveau comptage initial pour le temps thoracique." },
+      { "t": "Thoracotomie droite et dissection de l'œsophage avec curage médiastinal", "i": "écarteur de thoracotomie, valves malléables, ciseaux longs, dissecteur, clips, ligatures", "v": "Exclusion pulmonaire demandée à l'anesthésie avant l'ouverture de la plèvre." },
+      { "t": "Ascension du tube gastrique, section de l'œsophage et ablation de la pièce", "i": "clamp digestif, pince à bourse ou bourse manuelle, bistouri", "v": "Pièce pour anatomopathologie, tranche supérieure en extemporané selon l'équipe." },
+      { "t": "Anastomose œso-gastrique intrathoracique", "i": "agrafeuse circulaire ou fils résorbables, agrafeuse linéaire", "v": "Vérifier les collerettes. Repositionnement de la sonde gastrique par l'anesthésie sous contrôle du chirurgien." },
+      { "t": "Drainage thoracique et fermeture de la thoracotomie", "i": "drains thoraciques, système de recueil, fils de rapprochement costal, fils résorbables", "v": "Comptage final thoracique. Drains raccordés et système de recueil vérifiés avant la mobilisation du patient." }
+    ]
+  },
+  {
+    "id": "hemorroidectomie",
+    "titre": "Hémorroïdectomie pédiculaire (Milligan et Morgan)",
+    "spe": "Chirurgie viscérale et digestive",
+    "mots": "hémorroïdes hémorroïdectomie Milligan Morgan proctologie paquets hémorroïdaires tripédiculaire",
+    "indication": "Maladie hémorroïdaire évoluée ou résistante aux traitements médicaux et instrumentaux.",
+    "principe": "Exérèse des trois paquets hémorroïdaires principaux avec ligature de leur pédicule, en conservant des ponts de peau et de muqueuse entre les plaies.",
+    "installation": [
+      "Position de la taille (gynécologique), fesses dépassant du bord de la table ; décubitus ventral en position genu-pectorale selon l'équipe.",
+      "Jambières bien réglées : protection de la tête de la fibula, des mollets et du sacrum.",
+      "Éclairage dirigé sur le périnée ; opérateur assis entre les jambes, table d'instruments à sa portée."
+    ],
+    "temps": [
+      { "t": "Examen sous anesthésie, exposition du canal anal", "i": "écarteur anal, lubrifiant, pinces de Kocher ou pinces d'Allis pour repérer les paquets", "v": "Comptage initial des compresses, y compris les petites compresses et mèches." },
+      { "t": "Infiltration locale selon le protocole", "i": "seringue, aiguille, solution prescrite par le chirurgien ou l'anesthésiste", "v": "Faire vérifier le produit et la concentration par le prescripteur avant de le servir." },
+      { "t": "Incision cutanée et dissection du premier paquet en le séparant du sphincter", "i": "bistouri lame froide ou bistouri électrique, ciseaux, pinces à disséquer", "v": "" },
+      { "t": "Ligature du pédicule et section du paquet", "i": "fil résorbable serti, porte-aiguille, ciseaux", "v": "" },
+      { "t": "Même geste sur les deux autres paquets", "i": "mêmes instruments", "v": "Pièces pour anatomopathologie, identifiées selon la demande du chirurgien." },
+      { "t": "Vérification de l'hémostase et des ponts cutanéo-muqueux", "i": "bistouri électrique, compresses montées", "v": "Aucune compresse libre laissée dans le canal anal." },
+      { "t": "Pansement", "i": "pansement gras ou mèche hémostatique selon l'équipe, compresses, slip filet", "v": "Comptage final tracé ; toute mèche laissée en place est notée au dossier." }
+    ]
+  },
+  {
+    "id": "fistule-anale",
+    "titre": "Traitement chirurgical d'une fistule anale",
+    "spe": "Chirurgie viscérale et digestive",
+    "mots": "fistule anale fistulotomie séton drainage élastique proctologie trajet fistuleux orifice primaire",
+    "indication": "Fistule anale, souvent révélée par un abcès ou un écoulement chronique.",
+    "principe": "Repérage du trajet entre l'orifice interne et l'orifice externe, puis mise à plat du trajet ou drainage par un séton selon la quantité de sphincter traversée.",
+    "installation": [
+      "Position de la taille, fesses au bord de la table ; décubitus ventral selon l'équipe.",
+      "Protection des points d'appui sur les jambières (tête de la fibula, mollets).",
+      "Éclairage dirigé sur le périnée ; opérateur assis."
+    ],
+    "temps": [
+      { "t": "Examen sous anesthésie", "i": "écarteur anal, lubrifiant", "v": "Comptage initial tracé." },
+      { "t": "Repérage du trajet et de l'orifice interne", "i": "stylets malléables, cathéter court et seringue (air, colorant ou autre produit selon l'équipe)", "v": "" },
+      { "t": "Incision ou excision de l'orifice externe et du trajet extra-sphinctérien", "i": "bistouri électrique, bistouri lame froide, pinces d'Allis, ciseaux", "v": "" },
+      { "t": "Fistulotomie ou mise en place d'un séton de drainage", "i": "lacs élastique ou fil souple, fil de fixation du séton, ciseaux", "v": "Tracer la présence et le nombre de sétons laissés en place." },
+      { "t": "Curetage et prélèvements", "i": "curette, pots à prélèvement", "v": "Prélèvement bactériologique ou anatomopathologique selon la demande." },
+      { "t": "Hémostase et pansement", "i": "bistouri électrique, pansement gras, compresses, slip filet", "v": "Comptage final tracé." }
+    ]
+  },
+  {
+    "id": "fissurectomie-anale",
+    "titre": "Fissurectomie anale",
+    "spe": "Chirurgie viscérale et digestive",
+    "mots": "fissure anale fissurectomie anoplastie sphinctérotomie proctologie",
+    "indication": "Fissure anale chronique ou hyperalgique résistante au traitement médical.",
+    "principe": "Exérèse de la fissure et de ses annexes (marisque, papille) ; un geste associé d'anoplastie ou de sphinctérotomie est réalisé selon l'équipe.",
+    "installation": [
+      "Position de la taille, fesses au bord de la table ; décubitus ventral selon l'équipe.",
+      "Protection des points d'appui sur les jambières.",
+      "Éclairage dirigé sur le périnée ; opérateur assis."
+    ],
+    "temps": [
+      { "t": "Examen sous anesthésie et exposition douce du canal anal", "i": "écarteur anal, lubrifiant", "v": "Comptage initial tracé." },
+      { "t": "Infiltration locale selon le protocole", "i": "seringue, aiguille, solution prescrite", "v": "Faire vérifier le produit par le prescripteur." },
+      { "t": "Exérèse de la fissure et de ses annexes", "i": "bistouri électrique à pointe fine, pinces d'Allis, ciseaux, pinces à disséquer", "v": "Pièce pour anatomopathologie." },
+      { "t": "Geste associé selon l'équipe (anoplastie, sphinctérotomie)", "i": "fil résorbable fin, porte-aiguille, bistouri lame froide", "v": "" },
+      { "t": "Hémostase", "i": "bistouri électrique, compresses montées", "v": "Aucune compresse libre laissée dans le canal anal." },
+      { "t": "Pansement", "i": "pansement gras, compresses, slip filet", "v": "Comptage final tracé." }
+    ]
+  },
+  {
+    "id": "abces-marge-anale",
+    "titre": "Incision et drainage d'un abcès de la marge anale",
+    "spe": "Chirurgie viscérale et digestive",
+    "mots": "abcès anal périanal marge anale ischio-rectal drainage incision mise à plat urgence proctologie",
+    "indication": "Abcès de la marge anale ou de la fosse ischio-rectale : urgence chirurgicale.",
+    "principe": "Évacuation de la collection par une incision cutanée large, lavage et recherche d'une fistule à l'origine de l'abcès.",
+    "installation": [
+      "Position de la taille, fesses au bord de la table ; décubitus ventral ou latéral selon l'équipe.",
+      "Protection des points d'appui sur les jambières.",
+      "Éclairage dirigé ; aspiration disponible."
+    ],
+    "temps": [
+      { "t": "Examen sous anesthésie", "i": "écarteur anal, lubrifiant", "v": "Comptage initial tracé." },
+      { "t": "Incision de l'abcès", "i": "bistouri lame froide, bistouri électrique", "v": "" },
+      { "t": "Prélèvement bactériologique du pus", "i": "seringue ou écouvillon", "v": "Étiquetage et acheminement du prélèvement." },
+      { "t": "Évacuation, effondrement des logettes et excision des berges", "i": "pince de Kelly, curette, ciseaux, aspiration", "v": "" },
+      { "t": "Recherche d'un trajet fistuleux et séton éventuel", "i": "stylet malléable, lacs élastique selon l'équipe", "v": "Tracer tout séton laissé en place." },
+      { "t": "Lavage et pansement", "i": "sérum, antiseptique selon le protocole, mèche ou lame de drainage selon l'équipe, compresses", "v": "Comptage final ; noter toute mèche ou lame laissée dans la cavité." }
+    ]
+  },
+  {
+    "id": "sinus-pilonidal",
+    "titre": "Exérèse d'un sinus pilonidal",
+    "spe": "Chirurgie viscérale et digestive",
+    "mots": "kyste pilonidal sinus pilonidal sacro-coccygien pli interfessier exérèse cicatrisation dirigée lambeau",
+    "indication": "Sinus pilonidal infecté à répétition ou suppuration chronique du pli interfessier, à distance d'un abcès.",
+    "principe": "Exérèse en bloc du kyste et de ses trajets jusqu'au plan pré-sacré ; la plaie est laissée en cicatrisation dirigée ou fermée, parfois par un lambeau, selon l'équipe.",
+    "installation": [
+      "Décubitus ventral, bassin légèrement surélevé par un billot, table cassée selon l'équipe.",
+      "Coussins sous le thorax et les crêtes iliaques pour libérer l'abdomen ; protection du visage, des yeux, des seins ou organes génitaux, des genoux et des orteils.",
+      "Fesses écartées par des bandes adhésives fixées à la table ; dépilation de la zone selon le protocole.",
+      "Retournement en équipe avec l'anesthésie, sonde d'intubation sécurisée."
+    ],
+    "temps": [
+      { "t": "Repérage des orifices et des trajets", "i": "stylet, cathéter court et seringue de colorant selon l'équipe", "v": "Comptage initial tracé." },
+      { "t": "Incision cutanée en quartier d'orange autour des orifices", "i": "bistouri lame froide, pinces d'Allis", "v": "" },
+      { "t": "Exérèse en bloc jusqu'au plan pré-sacré", "i": "bistouri électrique, pinces de Kocher, écarteurs de Farabeuf", "v": "Pièce pour anatomopathologie." },
+      { "t": "Hémostase soigneuse", "i": "bistouri électrique, compresses, ligatures fines si besoin", "v": "" },
+      { "t": "Plaie laissée ouverte ou fermeture selon l'équipe", "i": "fils résorbables et fil cutané, drain aspiratif si fermeture ou lambeau", "v": "Comptage avant fermeture ou méchage." },
+      { "t": "Pansement", "i": "mèche d'alginate ou pansement gras, compresses, pansement absorbant", "v": "Noter la mèche laissée en place. Vérifier les points d'appui et le visage au retournement." }
+    ]
+  }
+]

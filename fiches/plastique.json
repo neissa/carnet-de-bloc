@@ -1,0 +1,649 @@
+[
+  {
+    "id": "exerese-tumeur-cutanee",
+    "titre": "Exérèse-suture d'une tumeur cutanée",
+    "spe": "Chirurgie plastique et reconstructrice",
+    "mots": "carcinome basocellulaire épidermoïde naevus lésion cutanée exérèse fuseau marges anapath CBC CE kyste lipome",
+    "indication": "Lésion cutanée suspecte ou confirmée (carcinome, naevus atypique) ou lésion bénigne gênante, accessible à une fermeture directe.",
+    "principe": "Retirer la lésion en fuseau avec des marges de sécurité, puis fermer directement plan par plan. La pièce est orientée et adressée en anatomopathologie.",
+    "installation": [
+      "Position selon la localisation de la lésion, le plus souvent sous anesthésie locale.",
+      "Protection des points d'appui et confort du patient éveillé ; protection oculaire si lésion de la face.",
+      "Plaque de bistouri électrique à distance du site, éclairage centré, table d'instruments de petite chirurgie.",
+      "Pots et bons d'anatomopathologie préparés avant l'incision."
+    ],
+    "temps": [
+      { "t": "Vérification du site et dessin des marges", "i": "feutre dermographique, réglet", "v": "Vérifier avec le patient et le dossier la lésion et le côté ; ne pas effacer le dessin lors de la préparation cutanée." },
+      { "t": "Infiltration d'anesthésique local", "i": "seringue, aiguille fine, anesthésique local prescrit", "v": "Annoncer le produit et vérifier l'absence d'allergie ; solution adrénalinée selon la prescription et la localisation." },
+      { "t": "Incision et exérèse en fuseau", "i": "bistouri lame 15, pince à disséquer à griffes, ciseaux fins, crochets de Gillies", "v": "" },
+      { "t": "Orientation et conditionnement de la pièce", "i": "fil repère, pot, bon d'anatomopathologie", "v": "Repérer la pièce par un fil selon la convention annoncée par le chirurgien ; un pot par lésion, étiqueté avec la localisation exacte." },
+      { "t": "Hémostase et décollement des berges", "i": "bistouri électrique bipolaire, ciseaux à disséquer", "v": "" },
+      { "t": "Fermeture en deux plans et pansement", "i": "fil résorbable pour le plan profond, fil cutané fin, porte-aiguille fin, bandelettes adhésives, pansement", "v": "Compte des aiguilles et des compresses ; tracer les prélèvements envoyés." }
+    ]
+  },
+  {
+    "id": "reprise-elargie-melanome-ganglion-sentinelle",
+    "titre": "Reprise d'exérèse élargie d'un mélanome avec ganglion sentinelle",
+    "spe": "Chirurgie plastique et reconstructrice",
+    "mots": "mélanome reprise marges GS ganglion sentinelle sonde gamma lymphoscintigraphie bleu colorant",
+    "indication": "Mélanome confirmé après une première exérèse, nécessitant des marges élargies et, selon la décision pluridisciplinaire, une étude du ganglion sentinelle.",
+    "principe": "Reprendre la cicatrice avec des marges adaptées et prélever le ou les premiers ganglions de drainage, repérés par un traceur radioactif et parfois un colorant.",
+    "installation": [
+      "Position permettant d'accéder à la cicatrice et à l'aire ganglionnaire (axillaire, inguinale ou cervicale) ; un changement de position peut être nécessaire.",
+      "Protection des points d'appui, membre concerné dégagé dans le champ.",
+      "Sonde de détection gamma vérifiée et housse stérile ; résultats de la lymphoscintigraphie disponibles en salle.",
+      "Plaque de bistouri électrique, pots d'anatomopathologie séparés pour la reprise et pour chaque ganglion."
+    ],
+    "temps": [
+      { "t": "Vérification du site et repérage", "i": "feutre dermographique, réglet, sonde de détection gamma sous housse stérile", "v": "Vérifier le côté, la cicatrice et l'aire ganglionnaire marquée ; préserver le repère cutané de médecine nucléaire." },
+      { "t": "Injection du colorant (selon l'équipe)", "i": "seringue, aiguille fine, colorant prescrit", "v": "Prévenir l'anesthésiste au moment de l'injection : risque de réaction allergique." },
+      { "t": "Incision en regard du ganglion et dissection", "i": "bistouri, ciseaux à disséquer, écarteurs de Farabeuf, pince à disséquer, clips ou ligatures", "v": "" },
+      { "t": "Exérèse du ganglion sentinelle", "i": "sonde de détection gamma, pince à préhension, pot identifié", "v": "Noter le comptage annoncé pour chaque ganglion ; un pot par ganglion, numéroté et localisé." },
+      { "t": "Hémostase et fermeture de l'aire ganglionnaire", "i": "bistouri électrique, drain aspiratif selon l'équipe, fils résorbables, fil cutané", "v": "" },
+      { "t": "Reprise élargie de la cicatrice", "i": "bistouri, pince à griffes, ciseaux, fil repère", "v": "Pièce orientée par un fil ; changer d'instruments et de gants entre les deux sites selon le protocole." },
+      { "t": "Couverture de la perte de substance et pansement", "i": "fils de suture, ou matériel de greffe de peau ou de lambeau local selon le cas", "v": "Compte final ; vérifier la concordance des pots et des bons avant la sortie de salle." }
+    ]
+  },
+  {
+    "id": "greffe-peau-mince",
+    "titre": "Greffe de peau mince",
+    "spe": "Chirurgie plastique et reconstructrice",
+    "mots": "dermatome greffon perte de substance GPM peau mince expansée filet mesh site donneur cuisse",
+    "indication": "Perte de substance cutanée bien vascularisée et bourgeonnante, non suturable, après traumatisme, exérèse, brûlure ou plaie chronique.",
+    "principe": "Prélever au dermatome une fine couche d'épiderme et de derme superficiel sur un site donneur, puis l'appliquer sur la zone receveuse préparée. Le site donneur cicatrise spontanément.",
+    "installation": [
+      "Position selon la zone receveuse et le site donneur, souvent la face antérieure ou latérale de la cuisse.",
+      "Protection des points d'appui ; plaque de bistouri électrique à distance des deux sites.",
+      "Dermatome électrique ou pneumatique testé avant l'incision, lames à usage unique, expanseur de greffe disponible.",
+      "Deux champs opératoires distincts : site donneur et site receveur."
+    ],
+    "temps": [
+      { "t": "Préparation du site receveur", "i": "curette, bistouri, ciseaux, compresses, sérum physiologique", "v": "Prélèvements bactériologiques si demandés ; hémostase soigneuse avant la pose du greffon." },
+      { "t": "Réglage et montage du dermatome", "i": "dermatome, lame neuve, garde de largeur, tournevis ou clé", "v": "Vérifier le sens de la lame, le serrage et l'épaisseur annoncée à voix haute par le chirurgien." },
+      { "t": "Prélèvement du greffon", "i": "huile de vaseline stérile, planchettes ou abaisse-langue pour tendre la peau, pinces à disséquer sans griffes", "v": "Lubrifier la peau ; recueillir le greffon face dermique repérée et le garder humide dans une compresse imbibée de sérum." },
+      { "t": "Hémostase et pansement du site donneur", "i": "compresses imbibées selon le protocole, pansement d'alginate ou interface grasse", "v": "" },
+      { "t": "Expansion du greffon (selon l'indication)", "i": "expanseur de greffe, plaques supports", "v": "Vérifier le rapport d'expansion demandé ; poser le greffon face dermique vers le haut selon le modèle de l'appareil." },
+      { "t": "Application et fixation du greffon", "i": "pinces fines, ciseaux, agrafeuse cutanée ou fil fin résorbable, colle biologique selon l'équipe", "v": "Face dermique contre le lit receveur." },
+      { "t": "Pansement de la greffe", "i": "interface grasse, compresses, bourdonnet ou pansement à pression négative selon l'équipe, bandes, attelle si besoin", "v": "Compter les agrafes si demandé ; immobiliser le segment greffé avant le transfert du patient." }
+    ]
+  },
+  {
+    "id": "greffe-peau-totale",
+    "titre": "Greffe de peau totale",
+    "spe": "Chirurgie plastique et reconstructrice",
+    "mots": "GPT peau totale greffon dégraissage bourdonnet face main site donneur",
+    "indication": "Perte de substance de petite taille en zone visible ou fonctionnelle (face, main), où l'on recherche une peau de meilleure qualité et peu rétractile.",
+    "principe": "Prélever au bistouri un fuseau de peau de pleine épaisseur, le dégraisser puis le suturer sur la zone receveuse. Le site donneur est fermé par suture directe.",
+    "installation": [
+      "Position selon la zone à greffer ; site donneur accessible dans le champ (région sus-claviculaire, rétro-auriculaire, pli inguinal ou face interne du bras selon le chirurgien).",
+      "Protection des points d'appui, protection oculaire si chirurgie de la face.",
+      "Table de petite chirurgie avec instruments fins ; plaque de bistouri électrique."
+    ],
+    "temps": [
+      { "t": "Préparation du site receveur et patron", "i": "feutre dermographique, papier ou compresse pour le patron, réglet", "v": "Vérifier le côté et la lésion ; conserver le patron stérile pour le prélèvement." },
+      { "t": "Prélèvement du greffon au site donneur", "i": "bistouri lame 15, pince à griffes fine, ciseaux", "v": "Confirmer le site donneur prévu avant l'incision." },
+      { "t": "Dégraissage du greffon", "i": "ciseaux courbes fins, pince fine, compresse humide", "v": "Garder le greffon humide et identifié sur la table ; ne jamais le laisser dans une compresse destinée à être jetée." },
+      { "t": "Fermeture du site donneur", "i": "fil résorbable, fil cutané, porte-aiguille", "v": "" },
+      { "t": "Suture du greffon sur le site receveur", "i": "fil fin, porte-aiguille fin, ciseaux", "v": "Garder des fils longs si un bourdonnet est prévu." },
+      { "t": "Bourdonnet et pansement", "i": "interface grasse, compresses ou mousse, fils du bourdonnet", "v": "Compte des aiguilles et des compresses, bourdonnet déduit et tracé." }
+    ]
+  },
+  {
+    "id": "lambeau-local-cutane",
+    "titre": "Lambeau cutané local de couverture",
+    "spe": "Chirurgie plastique et reconstructrice",
+    "mots": "lambeau local avancement rotation transposition LLL Limberg plastie face perte de substance",
+    "indication": "Perte de substance cutanée, souvent après exérèse tumorale de la face, non suturable directement et pour laquelle une greffe serait insuffisante.",
+    "principe": "Mobiliser la peau voisine, qui garde sa vascularisation par son pédicule, et la déplacer par avancement, rotation ou transposition pour couvrir la perte de substance.",
+    "installation": [
+      "Position selon la localisation ; décubitus dorsal avec têtière pour la face.",
+      "Protection oculaire et des points d'appui ; champs laissant visibles les repères anatomiques.",
+      "Instruments fins de plastie, bistouri électrique bipolaire, éclairage frontal ou loupes selon le chirurgien."
+    ],
+    "temps": [
+      { "t": "Dessin du lambeau", "i": "feutre dermographique, réglet, compas", "v": "Préserver le dessin lors de la préparation cutanée ; vérifier le côté." },
+      { "t": "Exérèse de la lésion (si elle est faite dans le même temps)", "i": "bistouri lame 15, pince à griffes, ciseaux, fil repère, pot", "v": "Pièce orientée ; attendre le résultat de l'examen extemporané s'il est demandé avant la couverture." },
+      { "t": "Incision et levée du lambeau", "i": "bistouri, crochets de Gillies, ciseaux à disséquer fins", "v": "" },
+      { "t": "Hémostase", "i": "bistouri électrique bipolaire, compresses", "v": "" },
+      { "t": "Mise en place et suture du lambeau", "i": "fil résorbable fin, fil cutané fin, porte-aiguille fin", "v": "" },
+      { "t": "Fermeture du site donneur et pansement", "i": "fils de suture, lame de drainage selon le cas, pansement non compressif", "v": "Pansement sans compression sur le pédicule ; compte final." }
+    ]
+  },
+  {
+    "id": "plastie-en-z-bride-cicatricielle",
+    "titre": "Plastie en Z d'une bride cicatricielle",
+    "spe": "Chirurgie plastique et reconstructrice",
+    "mots": "plastie en Z bride rétraction cicatrice séquelle brûlure trident reprise de cicatrice",
+    "indication": "Cicatrice rétractile ou bride limitant un mouvement ou déformant un relief, souvent en séquelle de brûlure.",
+    "principe": "Tracer deux lambeaux triangulaires de part et d'autre de la bride et les entrecroiser pour allonger la cicatrice et changer son orientation.",
+    "installation": [
+      "Position selon la localisation ; membre sur table à bras si la bride siège au membre supérieur.",
+      "Garrot pneumatique à la racine du membre selon l'équipe ; protection des points d'appui.",
+      "Instruments fins de plastie, bistouri électrique bipolaire."
+    ],
+    "temps": [
+      { "t": "Dessin de la plastie", "i": "feutre dermographique, réglet, compas", "v": "Vérifier le côté ; ne pas effacer le tracé au badigeonnage." },
+      { "t": "Gonflage du garrot (si utilisé)", "i": "garrot pneumatique, bande de vidange", "v": "Noter l'heure et la pression de gonflage ; annoncer régulièrement la durée." },
+      { "t": "Incision et levée des lambeaux triangulaires", "i": "bistouri lame 15, crochets de Gillies, ciseaux fins", "v": "" },
+      { "t": "Libération de la bride et hémostase", "i": "ciseaux à disséquer, bistouri électrique bipolaire", "v": "" },
+      { "t": "Transposition et suture des lambeaux", "i": "fil cutané fin, porte-aiguille fin", "v": "" },
+      { "t": "Lâcher du garrot, pansement et attelle", "i": "pansement gras, compresses, bandes, attelle de posture selon la prescription", "v": "Noter l'heure du lâcher ; compte final." }
+    ]
+  },
+  {
+    "id": "expansion-cutanee",
+    "titre": "Pose d'une prothèse d'expansion cutanée",
+    "spe": "Chirurgie plastique et reconstructrice",
+    "mots": "expandeur expanseur expansion tissulaire valve gonflage cuir chevelu séquelle brûlure naevus géant",
+    "indication": "Besoin de peau de même qualité au voisinage d'une lésion étendue à retirer (cicatrice, séquelle de brûlure, alopécie cicatricielle, naevus étendu).",
+    "principe": "Glisser sous la peau saine voisine un ballonnet gonflable relié à une valve. Il sera rempli progressivement en consultation, puis retiré lors d'un second temps où la peau gagnée couvrira la zone à traiter.",
+    "installation": [
+      "Position selon la zone à expandre ; têtière si cuir chevelu.",
+      "Protection des points d'appui ; plaque de bistouri électrique.",
+      "Prothèse d'expansion de la forme et du volume commandés, disponible en salle avec une taille de secours si possible.",
+      "Sérum physiologique stérile, seringues et aiguille adaptée pour le remplissage."
+    ],
+    "temps": [
+      { "t": "Dessin de la loge et de l'emplacement de la valve", "i": "feutre dermographique, réglet", "v": "Vérifier le côté et la zone ; préserver le dessin." },
+      { "t": "Incision et décollement de la loge", "i": "bistouri, ciseaux à disséquer longs, écarteurs, valve éclairante selon l'équipe", "v": "" },
+      { "t": "Hémostase et lavage de la loge", "i": "bistouri électrique, sérum, solution antiseptique selon le protocole", "v": "" },
+      { "t": "Vérification et mise en place de la prothèse", "i": "prothèse d'expansion, cupule de sérum, seringue", "v": "Annoncer et faire confirmer référence et volume avant ouverture ; tester l'étanchéité ; changer de gants et limiter les manipulations." },
+      { "t": "Positionnement de la valve et remplissage initial", "i": "seringue, sérum physiologique, aiguille adaptée à la valve", "v": "Noter le volume injecté en peropératoire." },
+      { "t": "Drainage et fermeture en plusieurs plans", "i": "drain aspiratif, fils résorbables, fil cutané", "v": "Tracer le dispositif (référence, lot, volume, site) ; attention aux aiguilles près du ballonnet." }
+    ]
+  },
+  {
+    "id": "lambeau-gastrocnemien-medial",
+    "titre": "Lambeau musculaire pédiculé de gastrocnémien médial",
+    "spe": "Chirurgie plastique et reconstructrice",
+    "mots": "jumeau interne gastrocnémien lambeau pédiculé couverture genou jambe tiers proximal exposition osseuse matériel",
+    "indication": "Perte de substance du genou ou du tiers proximal de la jambe avec exposition de l'os, de l'articulation ou de matériel.",
+    "principe": "Détacher le chef médial du muscle gastrocnémien en conservant son pédicule vasculaire proximal, le basculer sur la perte de substance, puis le recouvrir d'une greffe de peau mince.",
+    "installation": [
+      "Décubitus dorsal, coussin sous la fesse opposée ou membre en rotation externe, genou fléchi selon le chirurgien.",
+      "Garrot pneumatique à la racine de la cuisse ; protection des points d'appui et du membre controlatéral.",
+      "Cuisse homolatérale ou controlatérale dans le champ pour le prélèvement de peau mince.",
+      "Dermatome vérifié, bistouri électrique, aspiration."
+    ],
+    "temps": [
+      { "t": "Parage de la perte de substance", "i": "bistouri, curette, pince gouge, ciseaux, flacons de prélèvements", "v": "Prélèvements bactériologiques identifiés et tracés avant toute antibiothérapie peropératoire si demandé." },
+      { "t": "Gonflage du garrot et incision postéro-médiale du mollet", "i": "garrot, bistouri, écarteurs de Farabeuf", "v": "Noter l'heure et la pression du garrot ; vérifier le côté." },
+      { "t": "Dissection et libération du muscle", "i": "ciseaux à disséquer longs, pinces à disséquer, bistouri électrique, clips ou ligatures", "v": "" },
+      { "t": "Section distale et passage du lambeau vers la perte de substance", "i": "bistouri, pinces de préhension atraumatiques, écarteurs", "v": "" },
+      { "t": "Lâcher du garrot et hémostase", "i": "bistouri électrique, compresses, ligatures", "v": "Noter l'heure du lâcher." },
+      { "t": "Fixation du lambeau et drainage", "i": "fils résorbables, drains aspiratifs", "v": "" },
+      { "t": "Greffe de peau mince sur le muscle", "i": "dermatome, lame, huile de vaseline, expanseur de greffe, agrafes ou fil fin", "v": "Greffon gardé humide et identifié sur la table." },
+      { "t": "Fermeture du site donneur et pansement", "i": "fils de suture, pansement gras, compresses, attelle postérieure", "v": "Pansement non compressif sur le lambeau, avec une fenêtre de surveillance ; compte final." }
+    ]
+  },
+  {
+    "id": "lambeau-libre-couverture",
+    "titre": "Lambeau libre de couverture (microchirurgie)",
+    "spe": "Chirurgie plastique et reconstructrice",
+    "mots": "lambeau libre microchirurgie anastomose microscope antérolatéral de cuisse ALT grand dorsal libre gracilis couverture jambe",
+    "indication": "Perte de substance étendue ou complexe (traumatique, tumorale, infectieuse), sans solution locale, notamment au tiers distal de la jambe.",
+    "principe": "Prélever à distance un bloc de tissu avec son artère et sa veine, puis le brancher par sutures microchirurgicales sur des vaisseaux proches de la perte de substance.",
+    "installation": [
+      "Position permettant le travail simultané sur le site donneur et le site receveur ; deux équipes et deux tables d'instruments si possible.",
+      "Protection renforcée des points d'appui : intervention longue. Sonde urinaire et réchauffement actif du patient.",
+      "Garrot au membre receveur selon l'équipe.",
+      "Microscope opératoire ou loupes, housse stérile, boîte de microchirurgie vérifiée, doppler stérile.",
+      "Salle maintenue chaude ; bistouri électrique mono et bipolaire, coagulation fine."
+    ],
+    "temps": [
+      { "t": "Parage et préparation du site receveur", "i": "bistouri, curette, pince gouge, ciseaux, flacons de prélèvements", "v": "Vérifier le côté ; prélèvements bactériologiques tracés." },
+      { "t": "Dissection des vaisseaux receveurs", "i": "ciseaux fins, pinces fines, lacs vasculaires, bipolaire fine, clips", "v": "" },
+      { "t": "Levée du lambeau sur le site donneur", "i": "doppler stérile, bistouri, ciseaux à disséquer, écarteurs, clips, lacs", "v": "Préserver les repères doppler dessinés avant l'intervention." },
+      { "t": "Section du pédicule et transfert du lambeau", "i": "clips ou ligatures, sérum hépariné selon le protocole, cupule", "v": "Noter l'heure du clampage : début de l'ischémie du lambeau." },
+      { "t": "Anastomoses microchirurgicales artérielle et veineuse", "i": "microscope, micro-porte-aiguille, micro-pinces, micro-ciseaux, clamps microvasculaires, fils très fins, fond de contraste, sérum hépariné, coupleur veineux selon l'équipe", "v": "Limiter les vibrations et les déplacements en salle ; compter les micro-aiguilles et les clamps un par un ; noter l'heure du déclampage." },
+      { "t": "Contrôle de la perméabilité et mise en place du lambeau", "i": "doppler stérile, fils résorbables, drains", "v": "Maintenir le patient réchauffé ; signaler tout changement de couleur du lambeau." },
+      { "t": "Fermeture du site donneur", "i": "drains aspiratifs, fils, matériel de greffe de peau si besoin", "v": "" },
+      { "t": "Pansement", "i": "pansement gras, compresses, attelle", "v": "Aucune compression sur le pédicule ; laisser une zone visible pour la surveillance ; compte final complet." }
+    ]
+  },
+  {
+    "id": "lambeau-escarre",
+    "titre": "Excision d'escarre et couverture par lambeau",
+    "spe": "Chirurgie plastique et reconstructrice",
+    "mots": "escarre ischiatique sacrée trochantérienne lambeau grand fessier ischio-jambiers fascia lata paraplégique excision",
+    "indication": "Escarre profonde, sacrée, ischiatique ou trochantérienne, chez un patient préparé (état nutritionnel, plaie propre, prise en charge de la cause).",
+    "principe": "Exciser en bloc l'escarre et sa poche, régulariser la saillie osseuse sous-jacente, puis combler et couvrir par un lambeau musculo-cutané ou fascio-cutané de voisinage.",
+    "installation": [
+      "Décubitus ventral ou latéral selon la localisation, sur coussins adaptés.",
+      "Protection très attentive des points d'appui : peau fragile, patient souvent paraplégique, spasticité possible.",
+      "Sonde urinaire vérifiée ; plaque de bistouri électrique sur une zone saine.",
+      "Aspiration, instruments osseux et flacons de prélèvements bactériologiques prêts."
+    ],
+    "temps": [
+      { "t": "Dessin du lambeau et repérage de la poche", "i": "feutre dermographique, colorant pour marquer la poche selon l'équipe, stylet", "v": "Vérifier le côté ; contrôler l'état cutané des zones d'appui dès l'installation et le tracer." },
+      { "t": "Excision en bloc de l'escarre", "i": "bistouri, bistouri électrique, pinces à préhension fortes, écarteurs", "v": "Pièce envoyée en anatomopathologie ou en bactériologie selon la demande." },
+      { "t": "Régularisation osseuse et prélèvements", "i": "rugine, ciseau à os et marteau, pince gouge, râpe, flacons", "v": "Prélèvements osseux identifiés et tracés ; changer d'instruments et de gants après le temps septique selon le protocole." },
+      { "t": "Hémostase et lavage", "i": "bistouri électrique, sérum en grande quantité, compresses abdominales", "v": "Compte des compresses rigoureux : cavité profonde." },
+      { "t": "Levée du lambeau", "i": "bistouri, ciseaux à disséquer longs, écarteurs, clips ou ligatures", "v": "" },
+      { "t": "Mise en place du lambeau et drainage", "i": "drains aspiratifs, fils résorbables de gros calibre", "v": "" },
+      { "t": "Fermeture du site donneur et pansement", "i": "fils résorbables, fil cutané ou agrafes, pansement", "v": "Organiser le retournement et le transfert sans appui ni cisaillement sur le lambeau ; lit adapté prévu." }
+    ]
+  },
+  {
+    "id": "excision-greffe-brulure",
+    "titre": "Excision-greffe d'une brûlure profonde",
+    "spe": "Chirurgie plastique et reconstructrice",
+    "mots": "brûlé brûlure excision tangentielle avulsion greffe peau mince dermatome expansée substitut dermique allogreffe",
+    "indication": "Brûlure profonde qui ne cicatrisera pas spontanément dans un délai acceptable.",
+    "principe": "Retirer les tissus brûlés jusqu'à un plan sain qui saigne, puis couvrir dans le même temps ou secondairement par une greffe de peau mince, souvent expansée.",
+    "installation": [
+      "Position selon les zones brûlées et les sites donneurs ; changements de position possibles pendant l'intervention.",
+      "Salle chauffée, réchauffement actif du patient et des solutés : risque majeur d'hypothermie.",
+      "Protection des points d'appui en tenant compte des zones brûlées ; plaque de bistouri électrique sur peau saine.",
+      "Dermatome et lames en nombre suffisant, expanseur de greffe, compresses en grande quantité.",
+      "Garrot stérile pour les membres selon l'équipe ; produits sanguins disponibles selon la prescription."
+    ],
+    "temps": [
+      { "t": "Ablation des pansements et préparation cutanée", "i": "solution antiseptique selon le protocole, brosses douces, champs", "v": "Limiter le temps de découverte du patient ; confirmer avec le chirurgien les zones à exciser et les sites donneurs." },
+      { "t": "Excision des zones brûlées", "i": "couteau à greffe ou dermatome à main, bistouri électrique, pinces à griffes, ciseaux", "v": "Surveiller et annoncer les pertes sanguines ; peser ou compter les compresses selon le protocole." },
+      { "t": "Hémostase", "i": "bistouri électrique, compresses imbibées de solution vasoconstrictrice selon le protocole, bandes", "v": "Si un garrot est utilisé, noter les heures de gonflage et de lâcher." },
+      { "t": "Prélèvement de peau mince", "i": "dermatome, lames, huile de vaseline, planchettes, pinces sans griffes", "v": "Vérifier le réglage d'épaisseur ; garder les greffons humides et identifiés." },
+      { "t": "Expansion des greffons", "i": "expanseur de greffe, plaques supports", "v": "Confirmer le rapport d'expansion demandé." },
+      { "t": "Pose et fixation des greffons", "i": "pinces fines, agrafeuse cutanée ou fils, colle biologique selon l'équipe", "v": "Compter les agrafes si le protocole le prévoit." },
+      { "t": "Pansements des zones greffées et des sites donneurs", "i": "interface grasse, compresses, bandes, attelles de posture", "v": "Compte final ; tracer la peau conservée si une partie est gardée selon le protocole de l'établissement." }
+    ]
+  },
+  {
+    "id": "incisions-de-decharge-brulure",
+    "titre": "Incisions de décharge d'une brûlure circulaire",
+    "spe": "Chirurgie plastique et reconstructrice",
+    "mots": "escarrotomie incisions de décharge brûlure circulaire aponévrotomie syndrome des loges urgence brûlé",
+    "indication": "Brûlure profonde circulaire d'un membre, du cou ou du thorax, qui comprime la circulation ou gêne la ventilation : geste urgent.",
+    "principe": "Inciser la peau brûlée rigide sur toute sa longueur, jusqu'au tissu sain, pour lever l'effet de garrot. Le geste peut être étendu à l'aponévrose selon les constatations.",
+    "installation": [
+      "Décubitus dorsal, membres concernés accessibles sur toute leur circonférence.",
+      "Salle chauffée et réchauffement du patient dès l'arrivée.",
+      "Bistouri électrique avec plaque sur peau saine, compresses en quantité, pansements gras prêts.",
+      "Geste parfois réalisé en urgence hors du bloc : préparer un plateau complet et transportable."
+    ],
+    "temps": [
+      { "t": "Repérage des tracés d'incision", "i": "feutre dermographique", "v": "Confirmer avec le chirurgien les segments concernés." },
+      { "t": "Incision de la peau brûlée", "i": "bistouri électrique, bistouri froid, pinces à disséquer", "v": "" },
+      { "t": "Contrôle de l'ouverture des berges et extension si besoin", "i": "ciseaux, écarteurs de Farabeuf", "v": "" },
+      { "t": "Hémostase", "i": "bistouri électrique, compresses, ligatures", "v": "Saignement parfois abondant sur les berges saines : compresses comptées." },
+      { "t": "Pansement", "i": "interface grasse ou pansement selon le protocole du centre, compresses, bandes", "v": "Bandage non serré ; membres surélevés pour le transfert." }
+    ]
+  },
+  {
+    "id": "reconstruction-mammaire-prothese",
+    "titre": "Reconstruction mammaire par prothèse ou expandeur",
+    "spe": "Chirurgie plastique et reconstructrice",
+    "mots": "RMI RMD reconstruction mammaire implant prothèse expandeur expanseur rétropectoral prépectoral matrice",
+    "indication": "Reconstruction du sein après mastectomie, dans le même temps opératoire ou à distance, quand les tissus locaux permettent de couvrir un implant.",
+    "principe": "Créer une loge, sous le muscle grand pectoral ou devant lui selon l'équipe, et y placer un implant définitif ou une prothèse d'expansion remplie progressivement.",
+    "installation": [
+      "Décubitus dorsal, bras en abduction sur appuis-bras ou le long du corps selon l'équipe, épaules symétriques.",
+      "Table permettant le passage en position demi-assise pour juger la symétrie : fixer la tête et les bras en conséquence.",
+      "Protection des points d'appui ; plaque de bistouri électrique.",
+      "Implants et gabarits d'essai des tailles prévues disponibles en salle, non ouverts.",
+      "Écarteur éclairant ou lumière frontale."
+    ],
+    "temps": [
+      { "t": "Vérification du côté et des dessins", "i": "feutre dermographique", "v": "Côté confirmé au dossier et avec la patiente ; dessins préopératoires à préserver lors du badigeonnage." },
+      { "t": "Incision et création de la loge", "i": "bistouri, bistouri électrique, écarteur éclairant, ciseaux longs, pinces à disséquer longues", "v": "" },
+      { "t": "Hémostase et lavage de la loge", "i": "bistouri électrique long, sérum, solution antiseptique selon le protocole", "v": "" },
+      { "t": "Essai avec les gabarits et passage en demi-assis", "i": "gabarits d'essai stériles, agrafes provisoires", "v": "Prévenir l'anesthésiste avant le changement de position ; vérifier la tête, les bras et les tubulures." },
+      { "t": "Ouverture et mise en place de l'implant définitif", "i": "implant ou expandeur, cupule, gants neufs, manchon d'insertion selon l'équipe", "v": "Lire à voix haute référence, volume, côté et date de péremption, et attendre la confirmation du chirurgien avant d'ouvrir ; manipuler le moins possible." },
+      { "t": "Remplissage initial si expandeur", "i": "seringue, sérum physiologique, aiguille adaptée", "v": "Noter le volume injecté." },
+      { "t": "Drainage et fermeture", "i": "drain aspiratif, fils résorbables, fil cutané", "v": "Aiguilles éloignées de l'implant ; compte final." },
+      { "t": "Pansement et traçabilité", "i": "pansement, soutien-gorge de contention selon la prescription", "v": "Étiquettes de l'implant dans le dossier et pour la carte remise à la patiente." }
+    ]
+  },
+  {
+    "id": "reconstruction-mammaire-grand-dorsal",
+    "titre": "Reconstruction mammaire par lambeau de grand dorsal",
+    "spe": "Chirurgie plastique et reconstructrice",
+    "mots": "grand dorsal LGD lambeau pédiculé musculo-cutané reconstruction mammaire autologue latissimus dorsi",
+    "indication": "Reconstruction du sein après mastectomie lorsque la peau thoracique est insuffisante ou fragilisée, notamment après radiothérapie.",
+    "principe": "Prélever dans le dos le muscle grand dorsal avec une palette de peau, le faire passer vers l'avant par un tunnel axillaire en gardant son pédicule, et modeler le sein, avec ou sans implant.",
+    "installation": [
+      "Premier temps en décubitus latéral, bras opéré soutenu sur un appui, billot axillaire et appuis de maintien.",
+      "Second temps en décubitus dorsal après retournement, puis position demi-assise pour le modelage.",
+      "Protection des points d'appui dans les deux positions ; second jeu de champs prévu.",
+      "Réchauffement du patient ; bistouri électrique ; implants disponibles si une prothèse est prévue."
+    ],
+    "temps": [
+      { "t": "Vérification du côté et des dessins", "i": "feutre dermographique", "v": "Côté confirmé ; dessin de la palette dorsale à préserver." },
+      { "t": "Incision dorsale et levée du lambeau", "i": "bistouri, bistouri électrique, écarteurs longs, valve éclairante, ciseaux longs, clips ou ligatures", "v": "" },
+      { "t": "Dissection du pédicule et tunnelisation vers la région mammaire", "i": "ciseaux à disséquer, pinces longues, écarteurs", "v": "" },
+      { "t": "Drainage et fermeture du dos", "i": "drains aspiratifs, fils résorbables, fil cutané, points de capitonnage selon l'équipe", "v": "Compte complet des compresses et des aiguilles avant le retournement." },
+      { "t": "Retournement en décubitus dorsal", "i": "pansement dorsal, nouveaux champs, nouvelle préparation cutanée", "v": "Manœuvre coordonnée avec l'anesthésiste ; protéger le lambeau et les drains, recontrôler les points d'appui." },
+      { "t": "Reprise de la cicatrice de mastectomie et mise en place du lambeau", "i": "bistouri, ciseaux, écarteurs, fils résorbables", "v": "" },
+      { "t": "Mise en place d'un implant (si prévu) et modelage", "i": "gabarits d'essai, implant, gants neufs", "v": "Référence, volume et côté annoncés et confirmés avant ouverture ; traçabilité de l'implant." },
+      { "t": "Drainage, fermeture et pansement", "i": "drain aspiratif, fils, pansement non compressif", "v": "Pas de compression sur le pédicule dans le creux axillaire ; compte final." }
+    ]
+  },
+  {
+    "id": "reconstruction-mammaire-diep",
+    "titre": "Reconstruction mammaire par lambeau libre abdominal (DIEP)",
+    "spe": "Chirurgie plastique et reconstructrice",
+    "mots": "DIEP lambeau libre perforante épigastrique inférieure profonde reconstruction mammaire autologue microchirurgie mammaire interne",
+    "indication": "Reconstruction du sein par les propres tissus de la patiente, lorsqu'elle dispose d'un excédent de peau et de graisse sous l'ombilic.",
+    "principe": "Prélever la peau et la graisse du bas-ventre sur des vaisseaux perforants, en respectant le muscle, puis les brancher sous microscope sur des vaisseaux du thorax, le plus souvent les vaisseaux mammaires internes.",
+    "installation": [
+      "Décubitus dorsal, bras selon l'équipe, table permettant la flexion du tronc pour la fermeture abdominale.",
+      "Intervention longue : protection renforcée des points d'appui, sonde urinaire, prévention thrombo-embolique mécanique selon le protocole.",
+      "Réchauffement actif du patient et salle maintenue chaude.",
+      "Deux équipes et deux tables si possible ; microscope sous housse, boîte de microchirurgie, doppler stérile.",
+      "Imagerie de repérage des perforantes affichée en salle."
+    ],
+    "temps": [
+      { "t": "Vérification du côté, des dessins et des repères des perforantes", "i": "feutre dermographique, doppler", "v": "Côté à reconstruire confirmé ; dessins et repères doppler à préserver." },
+      { "t": "Incision abdominale et dissection des perforantes", "i": "bistouri, bipolaire fine, ciseaux fins, écarteurs, lacs vasculaires, clips fins", "v": "" },
+      { "t": "Préparation des vaisseaux receveurs thoraciques", "i": "bistouri, rugine, pince gouge, écarteur autostatique, micro-instruments", "v": "Abord des vaisseaux mammaires internes avec ou sans résection de cartilage costal selon l'équipe." },
+      { "t": "Section du pédicule et transfert du lambeau", "i": "clips, ligatures, sérum hépariné selon le protocole", "v": "Noter l'heure du clampage ; peser le lambeau si demandé." },
+      { "t": "Anastomoses microchirurgicales", "i": "microscope, micro-porte-aiguille, micro-pinces, micro-ciseaux, clamps microvasculaires, fils très fins, coupleur veineux selon l'équipe", "v": "Calme en salle, pas de choc sur la table ; compter micro-aiguilles et clamps ; noter l'heure du déclampage." },
+      { "t": "Modelage du sein", "i": "fils résorbables, drain aspiratif, agrafes provisoires", "v": "Prévenir l'anesthésiste avant le passage en demi-assis." },
+      { "t": "Fermeture abdominale et transposition de l'ombilic", "i": "fils résorbables de gros calibre, drains aspiratifs, fil cutané", "v": "Flexion de la table à la demande ; position à maintenir pour le transfert en lit." },
+      { "t": "Pansements", "i": "pansement non compressif, compresses", "v": "Fenêtre de surveillance sur la palette cutanée ; aucune compression sur le lambeau ; compte final complet." }
+    ]
+  },
+  {
+    "id": "reconstruction-plaque-areolo-mamelonnaire",
+    "titre": "Reconstruction de la plaque aréolo-mamelonnaire",
+    "spe": "Chirurgie plastique et reconstructrice",
+    "mots": "PAM aréole mamelon reconstruction tatouage dermopigmentation greffe peau totale lambeau local",
+    "indication": "Dernier temps de la reconstruction mammaire, une fois le volume et la symétrie du sein stabilisés.",
+    "principe": "Reconstruire le relief du mamelon par un petit lambeau local ou une greffe du mamelon opposé, et l'aréole par une greffe de peau totale ou un tatouage, selon l'équipe.",
+    "installation": [
+      "Décubitus dorsal ou demi-assis, souvent sous anesthésie locale.",
+      "Les deux seins dans le champ pour juger la symétrie.",
+      "Instruments fins de plastie ; matériel de dermopigmentation et pigments stériles si un tatouage est prévu.",
+      "Site donneur éventuel accessible (pli inguinal ou autre selon le chirurgien)."
+    ],
+    "temps": [
+      { "t": "Repérage de la position et dessin", "i": "feutre dermographique, réglet, patron d'aréole", "v": "Dessin fait en position assise ou debout avant l'installation : à préserver." },
+      { "t": "Infiltration d'anesthésique local", "i": "seringue, aiguille fine, anesthésique local prescrit", "v": "Vérifier l'absence d'allergie." },
+      { "t": "Levée et suture du lambeau de mamelon", "i": "bistouri lame 15, crochets fins, ciseaux fins, fil fin", "v": "" },
+      { "t": "Prélèvement et pose d'une greffe de peau totale pour l'aréole (selon la technique)", "i": "bistouri, ciseaux à dégraisser, fils, bourdonnet", "v": "Confirmer le site donneur ; greffon gardé humide et identifié." },
+      { "t": "Tatouage (selon la technique)", "i": "dermographe stérile, pigments, cupules", "v": "Tracer les références des pigments utilisés." },
+      { "t": "Pansement protecteur du mamelon", "i": "interface grasse, compresses découpées en anneau", "v": "Pansement sans écrasement du relief ; compte des aiguilles." }
+    ]
+  },
+  {
+    "id": "lipomodelage",
+    "titre": "Lipomodelage (transfert de graisse autologue)",
+    "spe": "Chirurgie plastique et reconstructrice",
+    "mots": "lipofilling lipostructure greffe de graisse autogreffe adipocytaire centrifugation reconstruction mammaire retouche",
+    "indication": "Correction d'un défaut de volume ou de contour, en particulier pour compléter une reconstruction mammaire ou traiter une séquelle cicatricielle.",
+    "principe": "Aspirer de la graisse sur une zone donneuse, la préparer (centrifugation, décantation ou filtration selon l'équipe), puis la réinjecter en petites quantités dans la zone à corriger.",
+    "installation": [
+      "Position selon les zones donneuses (abdomen, flancs, cuisses) et receveuses ; un changement de position peut être nécessaire.",
+      "Protection des points d'appui ; prévention de l'hypothermie si les surfaces découvertes sont larges.",
+      "Centrifugeuse ou système de préparation vérifié avant l'intervention.",
+      "Canules de prélèvement et de réinjection, seringues à embout verrouillable en nombre suffisant."
+    ],
+    "temps": [
+      { "t": "Vérification des dessins des zones donneuses et receveuses", "i": "feutre dermographique", "v": "Côté et zones confirmés ; dessins à préserver." },
+      { "t": "Infiltration des zones donneuses", "i": "canule d'infiltration, seringues, solution préparée selon la prescription", "v": "Préparation de la solution contrôlée et étiquetée ; noter le volume infiltré." },
+      { "t": "Prélèvement de la graisse", "i": "bistouri lame 11, canule de prélèvement, seringues", "v": "" },
+      { "t": "Préparation de la graisse", "i": "centrifugeuse ou dispositif de décantation ou de filtration, bouchons stériles, portoir, compresses", "v": "Respecter l'asepsie du circuit ; équilibrer la centrifugeuse ; ne garder que la fraction demandée." },
+      { "t": "Transfert en petites seringues et réinjection", "i": "raccords de transfert, petites seringues, canules de réinjection fines, aiguille ou trocart pour les points d'entrée", "v": "Noter le volume réinjecté par site et par côté." },
+      { "t": "Fermeture des points d'entrée et pansement", "i": "fil cutané fin, bandelettes adhésives, pansement, vêtement de contention sur les zones donneuses", "v": "Pas de compression sur la zone greffée ; compte final." }
+    ]
+  },
+  {
+    "id": "reduction-mammaire",
+    "titre": "Plastie mammaire de réduction",
+    "spe": "Chirurgie plastique et reconstructrice",
+    "mots": "réduction mammaire hypertrophie mammoplastie plastie mammaire ptôse mastopexie T inversé cicatrice verticale symétrisation",
+    "indication": "Hypertrophie mammaire gênante, ptôse du sein (mastopexie sans réduction) ou symétrisation du sein opposé après reconstruction.",
+    "principe": "Retirer l'excès de glande, de graisse et de peau en gardant l'aréole vascularisée sur un pédicule, puis remonter l'aréole et remodeler le sein.",
+    "installation": [
+      "Décubitus dorsal, bras en abduction symétrique, épaules alignées.",
+      "Table permettant la position demi-assise en cours d'intervention : tête et bras fixés en conséquence.",
+      "Protection des points d'appui ; plaque de bistouri électrique.",
+      "Balance stérile ou protégée pour peser les pièces ; deux pots identifiés droit et gauche."
+    ],
+    "temps": [
+      { "t": "Vérification des dessins préopératoires", "i": "feutre dermographique, réglet", "v": "Dessins faits debout avant l'installation : ne pas les effacer au badigeonnage ; repasser les traits si besoin." },
+      { "t": "Infiltration et désépidermisation autour de l'aréole", "i": "solution d'infiltration selon l'équipe, patron d'aréole, bistouri, ciseaux à désépidermiser, lacs ou garrot de base du sein", "v": "" },
+      { "t": "Dissection du pédicule porteur de l'aréole", "i": "bistouri, bistouri électrique, crochets, écarteurs", "v": "" },
+      { "t": "Résection glandulaire", "i": "bistouri, bistouri électrique, pinces à préhension", "v": "Peser chaque pièce et annoncer le poids par côté ; pièces séparées droite et gauche pour l'anatomopathologie." },
+      { "t": "Hémostase", "i": "bistouri électrique, compresses", "v": "Compte des compresses avant la fermeture de chaque sein." },
+      { "t": "Remodelage et agrafage provisoire en position demi-assise", "i": "agrafeuse cutanée, pince à ôter les agrafes, fils résorbables", "v": "Prévenir l'anesthésiste avant le changement de position ; compter les agrafes provisoires." },
+      { "t": "Drainage selon l'équipe et fermeture", "i": "drains aspiratifs, fils résorbables, fil pour surjet intradermique", "v": "" },
+      { "t": "Pansement", "i": "bandelettes adhésives, compresses, soutien-gorge de contention", "v": "Compte final ; vérifier la concordance côté, poids et étiquetage des pièces." }
+    ]
+  },
+  {
+    "id": "augmentation-mammaire",
+    "titre": "Augmentation mammaire par implants",
+    "spe": "Chirurgie plastique et reconstructrice",
+    "mots": "prothèses mammaires implants augmentation hypotrophie hypoplasie silicone rétroglandulaire rétropectoral dual plane",
+    "indication": "Hypotrophie ou hypoplasie mammaire, asymétrie ou malformation du sein.",
+    "principe": "Placer un implant derrière la glande ou derrière le muscle grand pectoral, par une incision sous-mammaire, aréolaire ou axillaire selon l'équipe.",
+    "installation": [
+      "Décubitus dorsal, bras en abduction symétrique, épaules alignées.",
+      "Table permettant la position demi-assise pour contrôler la symétrie.",
+      "Protection des points d'appui ; plaque de bistouri électrique.",
+      "Implants des tailles prévues et tailles voisines disponibles, gabarits d'essai stériles.",
+      "Écarteur éclairant ou lumière frontale."
+    ],
+    "temps": [
+      { "t": "Vérification des dessins et des implants prévus", "i": "feutre dermographique", "v": "Dessins à préserver ; vérifier la présence en salle des implants commandés, droit et gauche." },
+      { "t": "Incision et abord", "i": "bistouri, bistouri électrique, crochets, écarteurs de Farabeuf", "v": "" },
+      { "t": "Création de la loge", "i": "écarteur éclairant, bistouri électrique long, ciseaux longs, pinces à disséquer longues", "v": "" },
+      { "t": "Hémostase et lavage de la loge", "i": "bistouri électrique long, sérum, solution antiseptique selon le protocole", "v": "Compresses comptées à chaque loge." },
+      { "t": "Essai avec les gabarits en position demi-assise", "i": "gabarits d'essai, agrafes provisoires", "v": "Prévenir l'anesthésiste avant le changement de position ; noter la taille retenue pour chaque côté." },
+      { "t": "Ouverture et insertion des implants définitifs", "i": "implants, gants neufs, cupule, manchon d'insertion selon l'équipe", "v": "Lire à voix haute référence, volume, profil, côté et péremption ; attendre la confirmation avant ouverture ; contact minimal avec l'implant." },
+      { "t": "Fermeture en plusieurs plans", "i": "fils résorbables, fil pour surjet intradermique, drain selon l'équipe", "v": "Protéger l'implant des aiguilles ; compte final." },
+      { "t": "Pansement et traçabilité", "i": "pansement, soutien-gorge ou bande de contention selon la prescription", "v": "Étiquettes des implants au dossier, par côté, et carte d'implant pour la patiente." }
+    ]
+  },
+  {
+    "id": "changement-implants-mammaires",
+    "titre": "Changement ou ablation d'implants mammaires",
+    "spe": "Chirurgie plastique et reconstructrice",
+    "mots": "explantation changement prothèses capsulectomie capsulotomie coque rupture implant sérome LAGC",
+    "indication": "Coque périprothétique gênante, rupture ou usure de l'implant, épanchement tardif, souhait de changement de volume ou de retrait.",
+    "principe": "Reprendre l'ancienne cicatrice, retirer l'implant, traiter la capsule (ouverture ou exérèse) et, selon le cas, poser un nouvel implant.",
+    "installation": [
+      "Décubitus dorsal, bras en abduction symétrique ; position demi-assise possible en cours d'intervention.",
+      "Protection des points d'appui ; plaque de bistouri électrique.",
+      "Compte rendu ou carte des implants en place consultés ; nouveaux implants et gabarits disponibles si un changement est prévu.",
+      "Pots d'anatomopathologie et flacons pour liquide prêts, identifiés par côté."
+    ],
+    "temps": [
+      { "t": "Vérification du côté et reprise de la cicatrice", "i": "feutre dermographique, bistouri, crochets", "v": "Geste uni ou bilatéral confirmé." },
+      { "t": "Ouverture de la capsule et prélèvements", "i": "bistouri électrique, seringue, flacons", "v": "S'il existe un épanchement, le prélever en totalité pour analyse selon la demande du chirurgien." },
+      { "t": "Ablation de l'implant", "i": "écarteurs, cupule, compresses", "v": "Noter l'état de l'implant (intact ou rompu) et son identification ; devenir de l'implant selon la procédure de l'établissement." },
+      { "t": "Capsulotomie ou capsulectomie", "i": "bistouri électrique long, ciseaux longs, pinces à préhension, écarteur éclairant", "v": "Capsule adressée en anatomopathologie, pot identifié par côté." },
+      { "t": "Hémostase et lavage de la loge", "i": "bistouri électrique, sérum, solution antiseptique selon le protocole", "v": "En cas de rupture, retrait soigneux du gel : compresses comptées." },
+      { "t": "Mise en place du nouvel implant (si prévu)", "i": "gabarits d'essai, implant, gants neufs", "v": "Référence, volume, côté et péremption annoncés et confirmés avant ouverture." },
+      { "t": "Drainage, fermeture, pansement", "i": "drains aspiratifs, fils résorbables, fil cutané, pansement", "v": "Traçabilité de l'implant retiré et de l'implant posé ; compte final." }
+    ]
+  },
+  {
+    "id": "cure-gynecomastie",
+    "titre": "Cure de gynécomastie",
+    "spe": "Chirurgie plastique et reconstructrice",
+    "mots": "gynécomastie mastectomie sous-cutanée homme lipoaspiration thoracique péri-aréolaire adipomastie",
+    "indication": "Augmentation de volume persistante et gênante de la glande mammaire chez l'homme, après bilan étiologique.",
+    "principe": "Réduire le volume par lipoaspiration et par exérèse de la glande à travers une courte incision au bord de l'aréole, les deux gestes étant souvent associés.",
+    "installation": [
+      "Décubitus dorsal, bras en abduction symétrique.",
+      "Protection des points d'appui ; plaque de bistouri électrique.",
+      "Matériel de lipoaspiration vérifié, bocal gradué, solution d'infiltration préparée selon la prescription.",
+      "Pots d'anatomopathologie droit et gauche."
+    ],
+    "temps": [
+      { "t": "Vérification des dessins", "i": "feutre dermographique", "v": "Dessins à préserver ; geste uni ou bilatéral confirmé." },
+      { "t": "Infiltration", "i": "canule d'infiltration, seringues ou pompe, solution préparée", "v": "Noter le volume infiltré par côté." },
+      { "t": "Lipoaspiration", "i": "bistouri lame 11, canules, tubulure, aspirateur", "v": "Noter le volume aspiré par côté." },
+      { "t": "Incision péri-aréolaire et exérèse glandulaire", "i": "bistouri lame 15, crochets, ciseaux, bistouri électrique", "v": "Pièces séparées droite et gauche pour l'anatomopathologie." },
+      { "t": "Hémostase et drainage selon l'équipe", "i": "bistouri électrique, écarteur éclairant, drains aspiratifs", "v": "" },
+      { "t": "Fermeture et contention", "i": "fil résorbable, fil cutané fin, pansement, gilet de contention", "v": "Compte final ; gilet à la bonne taille disponible en salle." }
+    ]
+  },
+  {
+    "id": "abdominoplastie",
+    "titre": "Abdominoplastie",
+    "spe": "Chirurgie plastique et reconstructrice",
+    "mots": "plastie abdominale dermolipectomie abdominale tablier diastasis transposition ombilic séquelle amaigrissement",
+    "indication": "Excès de peau et de graisse de l'abdomen, souvent après amaigrissement important ou grossesses, avec ou sans écartement des muscles grands droits.",
+    "principe": "Décoller la paroi cutanéo-graisseuse jusqu'au rebord costal, retirer l'excès situé sous l'ombilic, retendre le plan musculaire si besoin et replacer l'ombilic.",
+    "installation": [
+      "Décubitus dorsal, bras en croix, table permettant la flexion du tronc et des hanches pour la fermeture.",
+      "Protection des points d'appui ; sonde urinaire selon la durée prévue ; prévention thrombo-embolique mécanique selon le protocole.",
+      "Réchauffement du patient : large surface découverte.",
+      "Bistouri électrique, aspiration, matériel de lipoaspiration si un geste associé est prévu, balance pour la pièce."
+    ],
+    "temps": [
+      { "t": "Vérification des dessins", "i": "feutre dermographique, réglet", "v": "Dessins faits debout : à préserver lors de la préparation cutanée." },
+      { "t": "Incision sus-pubienne et libération de l'ombilic", "i": "bistouri, crochets, ciseaux, bistouri électrique", "v": "" },
+      { "t": "Décollement du lambeau abdominal", "i": "bistouri électrique, écarteurs longs, valve éclairante, pinces à hémostase", "v": "" },
+      { "t": "Plicature des muscles grands droits (si diastasis)", "i": "fil non résorbable ou à résorption lente de gros calibre, porte-aiguille long", "v": "Prévenir l'anesthésiste : la tension pariétale augmente." },
+      { "t": "Flexion de la table et résection de l'excédent", "i": "pince de marquage ou agrafes repères, bistouri, pinces à préhension", "v": "Coordonner la mise en flexion avec l'anesthésiste ; peser la pièce ; anatomopathologie selon la demande." },
+      { "t": "Transposition de l'ombilic", "i": "feutre, bistouri, ciseaux, fil fin", "v": "" },
+      { "t": "Drainage ou capitonnage selon l'équipe, puis fermeture", "i": "drains aspiratifs, fils résorbables, fil pour surjet intradermique", "v": "Compte des compresses avant la fermeture : large décollement." },
+      { "t": "Pansement et contention", "i": "pansement, gaine abdominale", "v": "Transfert en lit en maintenant la position demi-assise, cuisses fléchies." }
+    ]
+  },
+  {
+    "id": "dermolipectomie-membres",
+    "titre": "Dermolipectomie des bras ou des cuisses",
+    "spe": "Chirurgie plastique et reconstructrice",
+    "mots": "brachioplastie lifting des bras cruroplastie lifting de cuisse dermolipectomie séquelle amaigrissement chirurgie bariatrique",
+    "indication": "Excès de peau de la face interne des bras ou des cuisses, le plus souvent après amaigrissement massif.",
+    "principe": "Retirer un fuseau de peau et de graisse à la face interne du membre, parfois après lipoaspiration, puis refermer en ancrant la cicatrice dans le pli axillaire ou inguinal.",
+    "installation": [
+      "Bras : décubitus dorsal, bras en abduction sur appuis, membres libres dans le champ.",
+      "Cuisses : décubitus dorsal, hanches en abduction et genoux fléchis, ou jambières selon l'équipe.",
+      "Protection des points d'appui et des nerfs exposés par l'abduction (pas d'étirement excessif) ; réchauffement du patient.",
+      "Sonde urinaire selon la durée pour les cuisses ; matériel de lipoaspiration si un geste associé est prévu."
+    ],
+    "temps": [
+      { "t": "Vérification des dessins", "i": "feutre dermographique", "v": "Dessins faits debout : à préserver." },
+      { "t": "Infiltration et lipoaspiration (selon l'équipe)", "i": "solution préparée, canules, aspirateur", "v": "Noter les volumes infiltrés et aspirés par côté." },
+      { "t": "Incision et décollement superficiel", "i": "bistouri, bistouri électrique, crochets, pinces à préhension", "v": "" },
+      { "t": "Résection de l'excédent cutané", "i": "pince de marquage ou agrafes repères, bistouri, ciseaux", "v": "Pièces pesées par côté si demandé." },
+      { "t": "Hémostase et drainage selon l'équipe", "i": "bistouri électrique, drains aspiratifs", "v": "" },
+      { "t": "Fermeture en plusieurs plans", "i": "fils résorbables, fil pour surjet intradermique", "v": "Compte final." },
+      { "t": "Pansement et contention", "i": "pansement, manchons ou panty de contention", "v": "Contention non garrottante ; vêtement à la bonne taille disponible." }
+    ]
+  },
+  {
+    "id": "lipoaspiration",
+    "titre": "Lipoaspiration",
+    "spe": "Chirurgie plastique et reconstructrice",
+    "mots": "liposuccion lipoaspiration canule infiltration tumescente lipodystrophie culotte de cheval lipoedème",
+    "indication": "Surcharge graisseuse localisée résistante aux mesures hygiéno-diététiques, ou geste associé à une autre plastie.",
+    "principe": "Infiltrer la graisse avec une solution préparée, puis l'aspirer par de fines canules introduites par de courtes incisions, en tunnels croisés.",
+    "installation": [
+      "Position selon les zones à traiter ; retournement possible en cours d'intervention.",
+      "Protection des points d'appui dans chaque position ; réchauffement du patient et des solutés d'infiltration selon le protocole.",
+      "Aspirateur ou dispositif d'aspiration vérifié, bocaux gradués, jeu de canules de différents diamètres.",
+      "Solution d'infiltration préparée selon la prescription, étiquetée."
+    ],
+    "temps": [
+      { "t": "Vérification des dessins", "i": "feutre dermographique", "v": "Dessins faits debout : à préserver ; zones et côtés confirmés." },
+      { "t": "Incisions punctiformes", "i": "bistouri lame 11", "v": "" },
+      { "t": "Infiltration", "i": "canule d'infiltration, pompe ou seringues, solution préparée", "v": "Double contrôle de la préparation ; noter le volume infiltré par zone." },
+      { "t": "Aspiration", "i": "canules, tubulure, aspirateur, bocal gradué", "v": "Annoncer régulièrement le volume aspiré ; le noter par zone ; signaler un aspirat très sanglant." },
+      { "t": "Changement de position (si besoin)", "i": "nouveaux champs, préparation cutanée", "v": "Retournement coordonné avec l'anesthésiste ; recontrôler les points d'appui ; compte avant de retourner." },
+      { "t": "Contrôle de la symétrie et fermeture des incisions", "i": "fil cutané fin ou bandelettes adhésives", "v": "" },
+      { "t": "Pansement et contention", "i": "pansements absorbants, vêtement compressif", "v": "Tracer les volumes totaux infiltrés et aspirés ; vêtement à la bonne taille." }
+    ]
+  },
+  {
+    "id": "blepharoplastie",
+    "titre": "Blépharoplastie",
+    "spe": "Chirurgie plastique et reconstructrice",
+    "mots": "paupières blépharoplastie supérieure inférieure dermatochalasis poches graisseuses ptosis",
+    "indication": "Excès de peau des paupières supérieures, parfois gênant le champ visuel, ou poches graisseuses des paupières inférieures.",
+    "principe": "Retirer un fuseau de peau, parfois une bandelette de muscle et les hernies graisseuses, puis suturer finement dans le pli de la paupière ou sous les cils.",
+    "installation": [
+      "Décubitus dorsal, tête sur têtière, léger proclive.",
+      "Souvent sous anesthésie locale avec ou sans sédation : patient rassuré, bras maintenus sans contrainte.",
+      "Champ laissant les deux yeux visibles ; protection cornéenne selon l'équipe.",
+      "Instruments très fins, bistouri électrique bipolaire fine ou cautère."
+    ],
+    "temps": [
+      { "t": "Dessin de la résection", "i": "feutre dermographique fin, compas, pince pour estimer l'excédent", "v": "Dessin fait patient assis ou en début d'installation : à préserver ; antiseptique adapté à la région oculaire." },
+      { "t": "Infiltration d'anesthésique local", "i": "seringue, aiguille très fine, anesthésique prescrit", "v": "Vérifier l'absence d'allergie." },
+      { "t": "Incision et résection cutanée", "i": "bistouri lame 15, ciseaux fins, pince fine à griffes", "v": "" },
+      { "t": "Résection des poches graisseuses", "i": "pince fine, ciseaux, bipolaire fine", "v": "Si de l'oxygène est administré au masque ou aux lunettes, le signaler avant toute coagulation : risque de feu." },
+      { "t": "Hémostase", "i": "bipolaire fine, compresses ou bâtonnets", "v": "" },
+      { "t": "Suture cutanée", "i": "fil très fin, porte-aiguille fin, ciseaux", "v": "Compte des aiguilles fines." },
+      { "t": "Soins de fin d'intervention", "i": "sérum, pommade ophtalmique selon la prescription, compresses froides, bandelettes adhésives", "v": "Retirer les protections cornéennes si elles ont été posées et le tracer." }
+    ]
+  },
+  {
+    "id": "rhinoplastie",
+    "titre": "Rhinoplastie",
+    "spe": "Chirurgie plastique et reconstructrice",
+    "mots": "nez rhinoplastie septoplastie rhinoseptoplastie bosse ostéotomies cartilages alaires voie fermée voie ouverte",
+    "indication": "Déformation du nez congénitale ou post-traumatique, avec ou sans gêne respiratoire liée à une déviation de la cloison.",
+    "principe": "Par voie endonasale ou par voie externe, décoller la peau du squelette nasal, puis remodeler os et cartilages : réduction de la bosse, ostéotomies, travail de la pointe, geste sur la cloison si besoin.",
+    "installation": [
+      "Décubitus dorsal, tête sur têtière, léger proclive.",
+      "Protection oculaire ; sonde d'intubation fixée sur la ligne médiane, sans déformer la lèvre ni le nez.",
+      "Lumière frontale ; aspiration ; bistouri électrique bipolaire.",
+      "Tamponnement pharyngé posé par l'anesthésiste ou le chirurgien selon l'équipe."
+    ],
+    "temps": [
+      { "t": "Préparation des fosses nasales et infiltration", "i": "mèches ou cotons imbibés selon la prescription, spéculum nasal, pince baïonnette, seringue, aiguille fine", "v": "Compter les mèches et cotons posés dans les fosses nasales ; tracer la pose du tamponnement pharyngé." },
+      { "t": "Incisions et décollement", "i": "bistouri lame 15, ciseaux fins courbes, crochets doubles, écarteur à nez, décolleur", "v": "" },
+      { "t": "Réduction de la bosse ostéo-cartilagineuse", "i": "ostéotome, marteau, râpes, ciseaux", "v": "" },
+      { "t": "Geste sur la cloison (si prévu)", "i": "spéculum long, décolleur-aspirateur, pince à cloison, bistouri", "v": "Conserver les fragments de cartilage en milieu humide, identifiés : ils peuvent servir de greffons." },
+      { "t": "Ostéotomies", "i": "ostéotomes fins, marteau", "v": "" },
+      { "t": "Travail de la pointe et greffons cartilagineux", "i": "fils fins, ciseaux fins, pince fine, planche à découper stérile", "v": "" },
+      { "t": "Fermeture et méchage ou attelles internes selon l'équipe", "i": "fil résorbable fin, fil cutané fin, mèches ou lames, pommade selon la prescription", "v": "Compte des mèches et cotons ; noter le type et le nombre de mèches laissées en place." },
+      { "t": "Attelle externe", "i": "bandelettes adhésives, attelle thermoformable ou plâtrée, eau chaude", "v": "Vérifier et tracer le retrait du tamponnement pharyngé avant l'extubation." }
+    ]
+  },
+  {
+    "id": "otoplastie",
+    "titre": "Otoplastie pour oreilles décollées",
+    "spe": "Chirurgie plastique et reconstructrice",
+    "mots": "oreilles décollées otoplastie anthélix conque pavillon enfant",
+    "indication": "Décollement des pavillons source de gêne, le plus souvent chez l'enfant à partir de l'âge scolaire ou chez l'adulte.",
+    "principe": "Par une incision derrière l'oreille, remodeler le cartilage pour recréer le pli de l'anthélix et rapprocher la conque du crâne, par sutures et parfois résection de cartilage.",
+    "installation": [
+      "Décubitus dorsal, tête sur têtière, rotation de la tête d'un côté puis de l'autre.",
+      "Les deux oreilles visibles dans le champ pour comparer ; cheveux dégagés sans rasage ou selon le protocole.",
+      "Protection oculaire ; attention à la sonde d'intubation lors des rotations de la tête.",
+      "Instruments fins, bistouri électrique bipolaire."
+    ],
+    "temps": [
+      { "t": "Dessin et repérage du futur pli", "i": "feutre dermographique, aiguilles et colorant pour le repérage transfixiant selon l'équipe", "v": "Geste uni ou bilatéral confirmé." },
+      { "t": "Infiltration", "i": "seringue, aiguille fine, solution prescrite", "v": "" },
+      { "t": "Incision rétro-auriculaire et décollement", "i": "bistouri lame 15, ciseaux fins, crochets, décolleur", "v": "" },
+      { "t": "Affaiblissement ou résection du cartilage", "i": "bistouri, râpe fine, ciseaux", "v": "" },
+      { "t": "Sutures de plicature et de fixation de la conque", "i": "fil non résorbable ou à résorption lente fin, porte-aiguille fin", "v": "Compte des aiguilles avant de changer de côté." },
+      { "t": "Hémostase et fermeture cutanée", "i": "bipolaire, fil résorbable fin", "v": "" },
+      { "t": "Même geste du côté opposé et contrôle de la symétrie", "i": "mêmes instruments", "v": "Rotation de la tête coordonnée avec l'anesthésiste." },
+      { "t": "Pansement modelant", "i": "interface grasse modelée dans les reliefs, compresses, bande en casque", "v": "Pansement maintenant sans plier ni écraser le pavillon." }
+    ]
+  },
+  {
+    "id": "lifting-cervico-facial",
+    "titre": "Lifting cervico-facial",
+    "spe": "Chirurgie plastique et reconstructrice",
+    "mots": "lifting facial cervico-facial SMAS platysma vieillissement ovale visage",
+    "indication": "Relâchement de la peau et des tissus profonds du visage et du cou lié au vieillissement.",
+    "principe": "Par une incision cachée autour de l'oreille et dans les cheveux, décoller la peau, retendre le plan musculo-aponévrotique profond, puis redraper la peau et retirer l'excédent.",
+    "installation": [
+      "Décubitus dorsal, tête sur têtière, léger proclive, rotation alternée de la tête.",
+      "Protection oculaire ; sonde d'intubation fixée sur la ligne médiane ; cheveux préparés en mèches.",
+      "Protection des points d'appui : intervention longue ; réchauffement du patient.",
+      "Lumière frontale ou écarteur éclairant, bistouri électrique bipolaire, aspiration fine."
+    ],
+    "temps": [
+      { "t": "Dessin des incisions et infiltration", "i": "feutre dermographique, seringues, aiguilles longues, solution prescrite", "v": "Noter le volume infiltré." },
+      { "t": "Incision et décollement cutané", "i": "bistouri lame 15, ciseaux à lifting, crochets, écarteur éclairant", "v": "" },
+      { "t": "Traitement du plan profond", "i": "ciseaux, pinces longues, fils à résorption lente ou non résorbables", "v": "Silence en salle si le chirurgien le demande : dissection proche des branches du nerf facial." },
+      { "t": "Hémostase", "i": "bipolaire, compresses", "v": "Hémostase longue et soigneuse ; pression artérielle suivie avec l'anesthésiste." },
+      { "t": "Redrapage et résection de l'excédent cutané", "i": "pince de marquage, bistouri, ciseaux, agrafes ou points repères", "v": "" },
+      { "t": "Drainage selon l'équipe et fermeture", "i": "drains aspiratifs fins, fils fins, agrafes dans le cuir chevelu", "v": "Compte des aiguilles et des agrafes avant de passer au côté opposé." },
+      { "t": "Même geste du côté opposé", "i": "mêmes instruments", "v": "Rotation de la tête coordonnée avec l'anesthésiste." },
+      { "t": "Lavage des cheveux et pansement", "i": "sérum, compresses, bandes ou casque de contention", "v": "Pansement modérément compressif, oreilles protégées ; compte final." }
+    ]
+  }
+]

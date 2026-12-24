@@ -1,0 +1,891 @@
+[
+  {
+    "id": "aerateurs-transtympaniques",
+    "titre": "Pose d'aérateurs transtympaniques",
+    "spe": "ORL et chirurgie maxillo-faciale",
+    "mots": "ATT yoyo diabolo drain transtympanique paracentèse otite séromuqueuse OSM enfant tympan",
+    "indication": "Otite séromuqueuse chronique avec retentissement auditif ou otites moyennes aiguës à répétition, surtout chez l'enfant.",
+    "principe": "Sous microscope, on incise le tympan, on aspire l'épanchement de la caisse puis on place un petit aérateur dans l'incision pour ventiler l'oreille moyenne.",
+    "installation": [
+      "Décubitus dorsal, tête tournée du côté opposé à l'oreille opérée, calée sur un rond de tête.",
+      "Geste souvent bilatéral : vérifier le ou les côtés à la check-list.",
+      "Microscope opératoire réglé et équilibré avant l'entrée du patient, housse selon le protocole.",
+      "Anesthésie générale courte, au masque ou avec un dispositif supraglottique selon l'anesthésiste."
+    ],
+    "temps": [
+      { "t": "Exposition du tympan", "i": "spéculums d'oreille de plusieurs tailles, microscope, micro-aspirations, anse ou curette à cérumen", "v": "Vérifier le côté avant de tourner la tête." },
+      { "t": "Paracentèse", "i": "couteau à paracentèse (lancette)", "v": "" },
+      { "t": "Aspiration de l'épanchement", "i": "micro-aspirations fines, tubulure d'aspiration", "v": "Prélèvement bactériologique sur demande du chirurgien." },
+      { "t": "Mise en place de l'aérateur", "i": "aérateur du modèle demandé, micro-pince, pointe mousse", "v": "Traçabilité du dispositif : modèle et côté. Petit matériel facile à égarer, le présenter sur un support." },
+      { "t": "Soins locaux", "i": "gouttes auriculaires selon prescription, coton", "v": "" },
+      { "t": "Côté opposé si bilatéral", "i": "second jeu d'instruments ou mêmes instruments selon le protocole", "v": "Retourner la tête avec l'anesthésiste, sans mobiliser le dispositif de ventilation." }
+    ]
+  },
+  {
+    "id": "tympanoplastie",
+    "titre": "Tympanoplastie (myringoplastie)",
+    "spe": "ORL et chirurgie maxillo-faciale",
+    "mots": "myringoplastie perforation tympan greffe aponévrose temporale cartilage tragus otite chronique oreille",
+    "indication": "Perforation tympanique séquellaire, source d'otorrhées ou de surdité.",
+    "principe": "On ferme la perforation avec un greffon prélevé sur le patient (aponévrose temporale, périchondre ou cartilage) glissé sous le tympan restant.",
+    "installation": [
+      "Décubitus dorsal, tête tournée du côté opposé, patient sanglé car la table est souvent inclinée latéralement.",
+      "Tonte ou dégagement des cheveux rétro-auriculaires selon le protocole.",
+      "Microscope opératoire housé, face au chirurgien ; table d'instruments du côté de l'IBODE instrumentiste.",
+      "Monitorage du nerf facial selon l'équipe : électrodes posées avant le champage."
+    ],
+    "temps": [
+      { "t": "Infiltration", "i": "seringue, aiguille fine, anesthésique local adrénaliné selon prescription", "v": "Étiqueter toutes les seringues et cupules." },
+      { "t": "Voie d'abord et prélèvement du greffon", "i": "bistouri lame 15, ciseaux, écarteur autostatique, décolleur, bistouri bipolaire", "v": "Greffon conservé sur la table à un endroit convenu, jamais dans une compresse." },
+      { "t": "Décollement du lambeau tympano-méatal", "i": "micro-instruments d'oreille : bistouri rond, décolleur, micro-ciseaux, micro-aspirations", "v": "" },
+      { "t": "Avivement des berges et contrôle des osselets", "i": "micro-crochet, pointe, micro-pince", "v": "" },
+      { "t": "Mise en place du greffon", "i": "greffon préparé, éponge résorbable, micro-pince", "v": "" },
+      { "t": "Reposition du lambeau et méchage du conduit", "i": "éponge résorbable ou mèche selon l'équipe", "v": "Noter le type de méchage sur le dossier." },
+      { "t": "Fermeture et pansement", "i": "fils résorbables, fil cutané, pansement compressif d'oreille", "v": "" }
+    ]
+  },
+  {
+    "id": "mastoidectomie-cholesteatome",
+    "titre": "Mastoïdectomie et chirurgie du cholestéatome",
+    "spe": "ORL et chirurgie maxillo-faciale",
+    "mots": "cholestéatome tympanoplastie technique fermée cavité évidement otite chronique mastoïde fraisage ossiculoplastie",
+    "indication": "Cholestéatome de l'oreille moyenne ou otite chronique avec atteinte mastoïdienne.",
+    "principe": "On fraise la mastoïde pour exposer et retirer la totalité du cholestéatome, puis on reconstruit le tympan et si possible la chaîne des osselets.",
+    "installation": [
+      "Décubitus dorsal, tête tournée du côté opposé, patient sanglé, table inclinable latéralement.",
+      "Microscope housé ; optiques d'otoendoscopie selon l'équipe.",
+      "Moteur d'otologie avec irrigation, testé avant l'incision ; pédale placée au pied de l'opérateur.",
+      "Monitorage du nerf facial : électrodes posées avant le champage, prévenir l'anesthésiste pour la curarisation."
+    ],
+    "temps": [
+      { "t": "Incision rétro-auriculaire et prélèvement de greffons", "i": "bistouri, bistouri électrique, écarteurs autostatiques, rugine, ciseaux", "v": "Vérifier le côté. Greffons d'aponévrose et de cartilage conservés à un endroit convenu." },
+      { "t": "Mastoïdectomie", "i": "moteur, pièce à main, fraises coupantes puis diamantées de diamètres décroissants, irrigation-aspiration", "v": "Irrigation continue pendant le fraisage. Anticiper les changements de fraise." },
+      { "t": "Abord de la caisse du tympan", "i": "micro-instruments d'oreille, fraises diamantées fines, stimulateur du nerf facial", "v": "Proximité du nerf facial : silence et monitorage audible." },
+      { "t": "Exérèse du cholestéatome", "i": "micro-décolleurs, micro-pinces, micro-aspirations, optiques 0° et 30° selon l'équipe", "v": "Pièce adressée en anatomopathologie." },
+      { "t": "Reconstruction ossiculaire éventuelle", "i": "prothèse ossiculaire ou osselet remodelé, micro-pince", "v": "Traçabilité de la prothèse. N'ouvrir l'implant qu'à la demande." },
+      { "t": "Reconstruction du tympan", "i": "cartilage, aponévrose, éponge résorbable", "v": "" },
+      { "t": "Fermeture et méchage", "i": "fils résorbables, fil cutané, mèche ou éponge de conduit, pansement compressif", "v": "Noter le méchage." }
+    ]
+  },
+  {
+    "id": "chirurgie-otospongiose",
+    "titre": "Chirurgie de l'otospongiose (stapédotomie)",
+    "spe": "ORL et chirurgie maxillo-faciale",
+    "mots": "otospongiose étrier stapédectomie platinotomie piston surdité de transmission oreille",
+    "indication": "Surdité de transmission liée au blocage de l'étrier par une otospongiose.",
+    "principe": "On retire la partie haute de l'étrier, on perfore la platine et on place un piston accroché à l'enclume pour rétablir la transmission du son.",
+    "installation": [
+      "Décubitus dorsal, tête tournée du côté opposé, patient sanglé.",
+      "Microscope housé ; laser otologique selon l'équipe, avec les consignes de sécurité laser.",
+      "Calme en salle : geste de grande précision, éviter tout choc sur la table.",
+      "Boîte de micro-instruments d'otologie et jeu de pistons de différentes tailles disponibles."
+    ],
+    "temps": [
+      { "t": "Infiltration et lambeau tympano-méatal", "i": "spéculum d'oreille autostatique, anesthésique adrénaliné selon prescription, bistouri rond, décolleur", "v": "Vérifier le côté." },
+      { "t": "Exposition de l'étrier", "i": "curette à os ou fraise diamantée fine, micro-crochet", "v": "" },
+      { "t": "Contrôle de la chaîne et ablation de la superstructure de l'étrier", "i": "micro-ciseaux, micro-crochets, laser selon l'équipe", "v": "" },
+      { "t": "Perforation de la platine", "i": "tréphine manuelle, micro-fraise ou laser selon l'équipe", "v": "Aspiration très fine et prudente : ne pas aspirer au contact de la fenêtre ovale." },
+      { "t": "Mesure et pose du piston", "i": "mesureur, piston de la longueur demandée, pince à sertir, micro-pince", "v": "Traçabilité de l'implant. Vérifier la taille à voix haute avant ouverture." },
+      { "t": "Étanchéité et reposition du lambeau", "i": "fragment de tissu conjonctif ou de graisse, éponge résorbable", "v": "" },
+      { "t": "Méchage du conduit", "i": "mèche ou éponge, pansement d'oreille", "v": "Noter le méchage." }
+    ]
+  },
+  {
+    "id": "implant-cochleaire",
+    "titre": "Implantation cochléaire",
+    "spe": "ORL et chirurgie maxillo-faciale",
+    "mots": "implant cochléaire surdité profonde électrodes cochlée tympanotomie postérieure",
+    "indication": "Surdité sévère à profonde pour laquelle l'appareillage auditif classique est insuffisant.",
+    "principe": "On place un récepteur sous la peau derrière l'oreille et on glisse son porte-électrodes dans la cochlée en passant par la mastoïde.",
+    "installation": [
+      "Décubitus dorsal, tête tournée du côté opposé, patient sanglé.",
+      "Monitorage du nerf facial posé avant le champage.",
+      "Microscope housé, moteur d'otologie avec irrigation.",
+      "Implant, implant de secours et matériel de mesure du fabricant présents en salle avant l'incision."
+    ],
+    "temps": [
+      { "t": "Incision rétro-auriculaire et lambeaux", "i": "bistouri, bistouri électrique, écarteurs autostatiques, rugine", "v": "Vérifier le côté." },
+      { "t": "Mastoïdectomie", "i": "moteur, fraises coupantes et diamantées, irrigation-aspiration", "v": "" },
+      { "t": "Tympanotomie postérieure", "i": "fraises diamantées fines, stimulateur du nerf facial", "v": "Temps à risque pour le nerf facial." },
+      { "t": "Préparation de la loge du récepteur", "i": "gabarit du fabricant, rugine, fraise", "v": "" },
+      { "t": "Ouverture de la cochlée et insertion du porte-électrodes", "i": "micro-crochet, pince d'insertion, implant", "v": "Implant ouvert au dernier moment. Une fois l'implant en place, plus de bistouri monopolaire : bipolaire uniquement." },
+      { "t": "Tests peropératoires", "i": "antenne sous housse stérile, matériel de mesure", "v": "Coordination avec le technicien ou l'audioprothésiste présent." },
+      { "t": "Fermeture", "i": "fils résorbables, fil cutané, pansement compressif", "v": "Traçabilité de l'implant et remise de la carte au dossier." }
+    ]
+  },
+  {
+    "id": "otoplastie",
+    "titre": "Otoplastie",
+    "spe": "ORL et chirurgie maxillo-faciale",
+    "mots": "oreilles décollées anthélix conque pavillon plastie enfant",
+    "indication": "Oreilles décollées gênantes, chez l'enfant ou l'adulte.",
+    "principe": "Par une incision derrière le pavillon, on remodèle le cartilage (pli de l'anthélix, conque) pour rapprocher l'oreille du crâne.",
+    "installation": [
+      "Décubitus dorsal, tête sur un rond, mobile d'un côté à l'autre.",
+      "Les deux oreilles dans le champ pour comparer la symétrie.",
+      "Cheveux dégagés ; yeux protégés."
+    ],
+    "temps": [
+      { "t": "Dessin et infiltration", "i": "crayon dermographique, seringue, anesthésique adrénaliné selon prescription", "v": "" },
+      { "t": "Incision rétro-auriculaire et résection cutanée", "i": "bistouri lame 15, crochets, ciseaux fins, bistouri bipolaire", "v": "" },
+      { "t": "Décollement et remodelage du cartilage", "i": "décolleur, râpe ou bistouri pour affaiblir le cartilage, aiguilles de repérage", "v": "" },
+      { "t": "Plicature et fixation", "i": "fils non résorbables ou à résorption lente selon l'équipe, porte-aiguille fin", "v": "" },
+      { "t": "Hémostase et fermeture", "i": "bistouri bipolaire, fil cutané", "v": "" },
+      { "t": "Côté opposé puis pansement", "i": "mêmes instruments, pansement gras modelant, bandage en casque", "v": "Pansement non serré : risque de souffrance cutanée du pavillon." }
+    ]
+  },
+  {
+    "id": "septoplastie",
+    "titre": "Septoplastie",
+    "spe": "ORL et chirurgie maxillo-faciale",
+    "mots": "cloison nasale déviation septum obstruction nasale nez",
+    "indication": "Déviation de la cloison nasale responsable d'une obstruction nasale gênante.",
+    "principe": "Par voie endonasale, on décolle la muqueuse de la cloison, on retire ou on redresse le cartilage et l'os déviés, puis on replace la muqueuse.",
+    "installation": [
+      "Décubitus dorsal, léger proclive, tête sur têtière ou rond.",
+      "Yeux protégés et occlus ; sonde d'intubation orale préformée fixée vers le bas.",
+      "Packing pharyngé selon l'équipe.",
+      "Lumière frontale ou colonne d'endoscopie selon l'opérateur."
+    ],
+    "temps": [
+      { "t": "Méchage vasoconstricteur et infiltration", "i": "mèches ou cotons, pince coudée, spéculum nasal, anesthésique adrénaliné selon prescription", "v": "Compter les mèches et le packing, l'inscrire au tableau." },
+      { "t": "Incision de la muqueuse septale", "i": "bistouri lame 15, spéculum nasal, crochet", "v": "" },
+      { "t": "Décollement sous-périchondral et sous-périosté", "i": "décolleur, décolleur-aspirateur, spéculum long", "v": "" },
+      { "t": "Résection ou remodelage du cartilage et de l'os déviés", "i": "ciseaux à cloison, pince emporte-pièce, ostéotome fin, maillet, pince à os", "v": "Conserver le cartilage retiré sur la table : il peut être remis en place." },
+      { "t": "Fermeture", "i": "fil résorbable fin, porte-aiguille", "v": "" },
+      { "t": "Contention endonasale", "i": "lames de silicone ou méchage selon l'équipe", "v": "Noter le type et le nombre de mèches ou d'attelles." },
+      { "t": "Aspiration du pharynx et retrait du packing", "i": "aspiration, pince", "v": "Retrait du packing annoncé à voix haute à l'anesthésiste avant l'extubation." }
+    ]
+  },
+  {
+    "id": "turbinoplastie",
+    "titre": "Turbinoplastie inférieure",
+    "spe": "ORL et chirurgie maxillo-faciale",
+    "mots": "cornets turbinectomie radiofréquence cautérisation obstruction nasale rhinite hypertrophie",
+    "indication": "Hypertrophie des cornets inférieurs avec obstruction nasale résistante au traitement médical.",
+    "principe": "On réduit le volume des cornets inférieurs, par résection partielle, réduction sous-muqueuse ou coagulation selon l'équipe.",
+    "installation": [
+      "Décubitus dorsal, léger proclive, tête sur têtière.",
+      "Yeux protégés ; sonde orale fixée vers le bas, packing pharyngé selon l'équipe.",
+      "Colonne d'endoscopie avec optique 0° ou lumière frontale."
+    ],
+    "temps": [
+      { "t": "Méchage vasoconstricteur", "i": "mèches ou cotons, pince coudée, spéculum nasal", "v": "Compter les mèches." },
+      { "t": "Contrôle endoscopique des fosses nasales", "i": "optique 0°, antibuée, aspiration", "v": "" },
+      { "t": "Réduction du cornet", "i": "selon la technique : électrode de radiofréquence, bistouri bipolaire, microdébrideur ou ciseaux à cornet", "v": "Vérifier les réglages du générateur avec l'opérateur." },
+      { "t": "Hémostase", "i": "bistouri bipolaire, aspiration coagulante", "v": "" },
+      { "t": "Méchage éventuel et retrait du packing", "i": "mèches ou tampons selon l'équipe", "v": "Noter le méchage. Packing retiré avant l'extubation." }
+    ]
+  },
+  {
+    "id": "rhinoplastie",
+    "titre": "Rhinoplastie et rhinoseptoplastie",
+    "spe": "ORL et chirurgie maxillo-faciale",
+    "mots": "rhinoseptoplastie nez bosse pointe ostéotomies esthétique fonctionnelle",
+    "indication": "Déformation de la pyramide nasale, constitutionnelle ou post-traumatique, souvent associée à une déviation de cloison.",
+    "principe": "Par voie endonasale ou par une courte incision de la columelle, on remodèle les os et les cartilages du nez.",
+    "installation": [
+      "Décubitus dorsal, léger proclive, tête sur têtière.",
+      "Visage entier dans le champ ; yeux protégés par pommade et occlusion fine.",
+      "Sonde orale préformée fixée au milieu du menton, sans déformer la lèvre.",
+      "Packing pharyngé selon l'équipe ; lumière frontale."
+    ],
+    "temps": [
+      { "t": "Méchage et infiltration", "i": "mèches, anesthésique adrénaliné selon prescription", "v": "Compter les mèches et le packing." },
+      { "t": "Incisions et décollement du dorsum", "i": "bistouri lame 15, crochets doubles, ciseaux fins, décolleur, écarteur à valve éclairante", "v": "" },
+      { "t": "Septoplastie et prélèvement de cartilage", "i": "décolleur, ciseaux à cloison, pince emporte-pièce", "v": "Cartilage conservé humide sur la table pour les greffons." },
+      { "t": "Résection de la bosse", "i": "râpes, ostéotome, maillet, ciseaux", "v": "" },
+      { "t": "Ostéotomies", "i": "ostéotomes fins droits et courbes, maillet", "v": "" },
+      { "t": "Travail de la pointe", "i": "fils fins, greffons cartilagineux, plaque de taille", "v": "" },
+      { "t": "Fermeture", "i": "fils résorbables fins, fil cutané fin si voie externe", "v": "" },
+      { "t": "Contention", "i": "lames de silicone ou mèches, bandelettes adhésives, attelle nasale", "v": "Noter le méchage. Packing retiré avant l'extubation." }
+    ]
+  },
+  {
+    "id": "meatotomie-moyenne",
+    "titre": "Méatotomie moyenne endoscopique",
+    "spe": "ORL et chirurgie maxillo-faciale",
+    "mots": "sinus maxillaire sinusite balle fongique aspergillome endoscopie endonasale FESS",
+    "indication": "Sinusite maxillaire chronique, balle fongique ou corps étranger du sinus maxillaire.",
+    "principe": "Sous endoscope, on élargit l'orifice naturel du sinus maxillaire dans le méat moyen pour le vider et le drainer.",
+    "installation": [
+      "Décubitus dorsal, léger proclive, tête sur têtière légèrement tournée vers l'opérateur.",
+      "Colonne d'endoscopie en face de l'opérateur ; optiques 0° et angulées prêtes.",
+      "Yeux protégés mais accessibles ; sonde orale vers le bas, packing pharyngé selon l'équipe.",
+      "Scanner des sinus affiché en salle."
+    ],
+    "temps": [
+      { "t": "Méchage vasoconstricteur", "i": "mèches ou cotons, pince coudée", "v": "Compter les mèches. Vérifier le côté sur le scanner." },
+      { "t": "Exploration endoscopique", "i": "optique 0°, antibuée, aspiration, décolleur", "v": "" },
+      { "t": "Ouverture du méat moyen", "i": "faucille, pince rétrograde, pinces droites et coudées", "v": "" },
+      { "t": "Élargissement de l'orifice du sinus", "i": "pinces coupantes, microdébrideur selon l'équipe", "v": "" },
+      { "t": "Nettoyage du sinus", "i": "canules d'aspiration courbes, optique angulée, sérum de lavage", "v": "Prélèvements identifiés : bactériologie, mycologie, anatomopathologie selon la demande." },
+      { "t": "Hémostase et méchage éventuel", "i": "bistouri bipolaire, mèche ou tampon résorbable selon l'équipe", "v": "Noter le méchage. Packing retiré avant l'extubation." }
+    ]
+  },
+  {
+    "id": "ethmoidectomie-endoscopique",
+    "titre": "Ethmoïdectomie endoscopique",
+    "spe": "ORL et chirurgie maxillo-faciale",
+    "mots": "polypose nasosinusienne polypes sinusite chronique ethmoïde sphénoïdotomie FESS navigation",
+    "indication": "Polypose naso-sinusienne ou sinusite chronique résistante au traitement médical.",
+    "principe": "Sous endoscope, on retire les polypes et on ouvre les cellules de l'ethmoïde, avec ouverture des sinus voisins selon le cas.",
+    "installation": [
+      "Décubitus dorsal, léger proclive, tête sur têtière.",
+      "Colonne d'endoscopie en face de l'opérateur ; système de navigation selon l'équipe, installé et calibré avant le champage.",
+      "Yeux protégés mais laissés accessibles au contrôle pendant l'intervention, selon l'équipe.",
+      "Sonde orale vers le bas, packing pharyngé selon l'équipe ; scanner affiché."
+    ],
+    "temps": [
+      { "t": "Méchage vasoconstricteur", "i": "mèches ou cotons, pince coudée", "v": "Compter les mèches." },
+      { "t": "Ablation des polypes", "i": "optique 0°, microdébrideur, pinces droites", "v": "Polypes adressés en anatomopathologie, côtés séparés." },
+      { "t": "Ouverture du méat moyen et du sinus maxillaire", "i": "faucille, pince rétrograde, pinces coupantes", "v": "" },
+      { "t": "Ethmoïdectomie antérieure", "i": "pinces droites et angulées, curette, aspiration", "v": "Orbite et base du crâne toutes proches : signaler toute anomalie de l'œil." },
+      { "t": "Ethmoïdectomie postérieure, sphénoïdotomie selon le cas", "i": "pinces angulées, optiques angulées, pince emporte-pièce", "v": "" },
+      { "t": "Hémostase et méchage", "i": "bistouri bipolaire, mèches ou tampons résorbables selon l'équipe", "v": "Noter le méchage de chaque côté." },
+      { "t": "Retrait du packing", "i": "aspiration, pince", "v": "Annoncer le retrait à l'anesthésiste avant l'extubation." }
+    ]
+  },
+  {
+    "id": "reduction-fracture-os-propres-nez",
+    "titre": "Réduction d'une fracture des os propres du nez",
+    "spe": "ORL et chirurgie maxillo-faciale",
+    "mots": "OPN fracture nez traumatisme réduction attelle",
+    "indication": "Fracture déplacée des os du nez, réduite après la fonte de l'œdème, dans un délai fixé par le chirurgien.",
+    "principe": "On remet les os du nez en place par des manœuvres externes et endonasales, puis on les maintient par un méchage et une attelle.",
+    "installation": [
+      "Décubitus dorsal, léger proclive, tête sur un rond.",
+      "Anesthésie générale courte ; protection des voies aériennes selon l'anesthésiste, packing selon l'équipe.",
+      "Yeux protégés ; attelle nasale prête avant le début du geste."
+    ],
+    "temps": [
+      { "t": "Méchage vasoconstricteur", "i": "mèches, spéculum nasal, pince coudée", "v": "Compter les mèches." },
+      { "t": "Réduction des os du nez", "i": "élévateur à os du nez, pince à réduction", "v": "" },
+      { "t": "Réduction de la cloison si besoin", "i": "pince à cloison, spéculum", "v": "" },
+      { "t": "Méchage endonasal", "i": "mèches ou tampons selon l'équipe", "v": "Noter le méchage." },
+      { "t": "Contention externe", "i": "bandelettes adhésives, attelle plâtrée ou thermoformable", "v": "Saignement possible vers le pharynx : aspiration prête au réveil." }
+    ]
+  },
+  {
+    "id": "ligature-artere-sphenopalatine",
+    "titre": "Ligature endoscopique de l'artère sphénopalatine",
+    "spe": "ORL et chirurgie maxillo-faciale",
+    "mots": "épistaxis saignement de nez hémostase clip coagulation sphénopalatine urgence",
+    "indication": "Épistaxis grave persistant malgré le méchage.",
+    "principe": "Sous endoscope, on repère l'artère à son entrée dans la fosse nasale, en arrière du méat moyen, et on l'occlut par clip ou coagulation.",
+    "installation": [
+      "Décubitus dorsal, proclive, tête sur têtière.",
+      "Patient qui a saigné et avalé du sang : deux aspirations fonctionnelles, induction à risque d'inhalation.",
+      "Colonne d'endoscopie, optique 0° ; packing pharyngé selon l'équipe.",
+      "Vérifier la disponibilité des produits sanguins selon la prescription."
+    ],
+    "temps": [
+      { "t": "Déméchage et nettoyage", "i": "pince, aspirations, sérum, mèches vasoconstrictrices", "v": "Compter les mèches retirées et les nouvelles. Vérifier le côté." },
+      { "t": "Incision de la muqueuse de la paroi latérale", "i": "optique 0°, bistouri ou pointe coagulante, décolleur", "v": "" },
+      { "t": "Décollement du lambeau et repérage de l'artère", "i": "décolleur-aspirateur, pince fine", "v": "" },
+      { "t": "Occlusion de l'artère", "i": "pince à clips endonasale et clips, ou pince bipolaire endonasale", "v": "Traçabilité des clips posés." },
+      { "t": "Reposition du lambeau et contrôle", "i": "aspiration, tampon résorbable selon l'équipe", "v": "" },
+      { "t": "Retrait du packing", "i": "pince, aspiration", "v": "Aspirer le pharynx : caillots fréquents." }
+    ]
+  },
+  {
+    "id": "adenoidectomie",
+    "titre": "Adénoïdectomie",
+    "spe": "ORL et chirurgie maxillo-faciale",
+    "mots": "végétations adénoïdes cavum rhinopharynx enfant otites obstruction nasale",
+    "indication": "Hypertrophie des végétations adénoïdes chez l'enfant : obstruction nasale, otites ou infections à répétition, troubles du sommeil.",
+    "principe": "On retire les végétations du rhinopharynx, par curetage ou sous contrôle de la vue selon l'équipe.",
+    "installation": [
+      "Décubitus dorsal, tête en légère extension, billot sous les épaules selon l'équipe.",
+      "Opérateur à la tête du patient ; voies aériennes partagées avec l'anesthésiste.",
+      "Ouvre-bouche adapté à l'âge ; aspiration vérifiée."
+    ],
+    "temps": [
+      { "t": "Mise en place de l'ouvre-bouche", "i": "ouvre-bouche à abaisse-langue, lames de tailles adaptées", "v": "Dents de lait mobiles à signaler. Sonde ni coudée ni déplacée par la lame." },
+      { "t": "Examen du voile et du cavum", "i": "abaisse-langue, miroir ou optique, doigt de l'opérateur", "v": "" },
+      { "t": "Ablation des végétations", "i": "curette à végétations de taille adaptée, ou aspiration coagulante ou microdébrideur selon l'équipe", "v": "" },
+      { "t": "Hémostase par compression", "i": "tampons montés sur pince longue", "v": "Compter les tampons : aucun ne doit rester dans le cavum." },
+      { "t": "Contrôle et aspiration du pharynx", "i": "aspiration, miroir ou optique", "v": "" },
+      { "t": "Retrait de l'ouvre-bouche", "i": "", "v": "Vérifier les dents et les lèvres. Prélèvement en anatomopathologie seulement sur demande." }
+    ]
+  },
+  {
+    "id": "amygdalectomie",
+    "titre": "Amygdalectomie",
+    "spe": "ORL et chirurgie maxillo-faciale",
+    "mots": "amygdales angines apnées enfant tonsillectomie SAOS phlegmon",
+    "indication": "Hypertrophie des amygdales avec apnées du sommeil, angines à répétition ou phlegmon récidivant.",
+    "principe": "On dissèque chaque amygdale palatine dans le plan de sa capsule, puis on fait l'hémostase des loges.",
+    "installation": [
+      "Décubitus dorsal, tête en extension modérée, billot sous les épaules selon l'équipe.",
+      "Opérateur à la tête ; ouvre-bouche à abaisse-langue maintenu en suspension sur un appui, jamais sur le thorax.",
+      "Sonde préformée fixée au milieu de la lèvre inférieure ; lumière frontale.",
+      "Deux aspirations disponibles."
+    ],
+    "temps": [
+      { "t": "Mise en place de l'ouvre-bouche", "i": "ouvre-bouche à abaisse-langue, jeu de lames", "v": "Dents mobiles à signaler. Vérifier avec l'anesthésiste que la sonde n'est ni comprimée ni déplacée." },
+      { "t": "Incision du pilier antérieur", "i": "pince à amygdale, bistouri ou ciseaux, bistouri électrique", "v": "Risque de feu des voies aériennes : oxygène au plus bas possible en accord avec l'anesthésiste." },
+      { "t": "Dissection de l'amygdale", "i": "décolleur, ciseaux courbes, pince bipolaire, aspiration", "v": "" },
+      { "t": "Section du pôle inférieur", "i": "serre-nœud, ou ciseaux et coagulation selon l'équipe", "v": "" },
+      { "t": "Hémostase de la loge", "i": "tampons montés, pince bipolaire longue, fil résorbable selon l'équipe", "v": "Compter les tampons." },
+      { "t": "Côté opposé", "i": "mêmes instruments", "v": "" },
+      { "t": "Contrôle final", "i": "aspiration, compresses", "v": "Relâcher puis remettre l'ouvre-bouche selon l'habitude de l'opérateur pour vérifier l'absence de saignement." },
+      { "t": "Retrait de l'ouvre-bouche", "i": "", "v": "Vérifier dents et lèvres. Pièces séparées droite et gauche si l'anatomopathologie est demandée." }
+    ]
+  },
+  {
+    "id": "uvulo-palato-pharyngoplastie",
+    "titre": "Uvulo-palato-pharyngoplastie",
+    "spe": "ORL et chirurgie maxillo-faciale",
+    "mots": "UPPP UVPP ronflement ronchopathie apnées du sommeil SAOS voile luette pharyngoplastie",
+    "indication": "Ronflement ou apnées du sommeil avec obstacle au niveau du voile et des amygdales, après bilan spécialisé.",
+    "principe": "On retire les amygdales et l'excès de voile et de luette, puis on suture les piliers pour élargir l'oropharynx.",
+    "installation": [
+      "Décubitus dorsal, tête en extension modérée, billot selon l'équipe.",
+      "Ouvre-bouche à abaisse-langue en suspension ; opérateur à la tête.",
+      "Patient apnéique : intubation parfois difficile, matériel adapté en salle.",
+      "Lumière frontale, deux aspirations."
+    ],
+    "temps": [
+      { "t": "Mise en place de l'ouvre-bouche", "i": "ouvre-bouche à abaisse-langue", "v": "Sonde vérifiée avec l'anesthésiste." },
+      { "t": "Amygdalectomie bilatérale", "i": "pince à amygdale, décolleur, ciseaux, pince bipolaire", "v": "Risque de feu avec le bistouri électrique près de la sonde." },
+      { "t": "Résection du bord libre du voile et de la luette", "i": "pince à disséquer longue, bistouri ou bistouri électrique, ciseaux", "v": "" },
+      { "t": "Suture des piliers et du voile", "i": "porte-aiguille long, fil résorbable, pince longue", "v": "" },
+      { "t": "Hémostase et contrôle", "i": "pince bipolaire, tampons montés, aspiration", "v": "Compter les tampons." },
+      { "t": "Retrait de l'ouvre-bouche", "i": "", "v": "Extubation et surveillance respiratoire rapprochées chez le patient apnéique." }
+    ]
+  },
+  {
+    "id": "microlaryngoscopie-en-suspension",
+    "titre": "Laryngoscopie en suspension et microchirurgie laryngée",
+    "spe": "ORL et chirurgie maxillo-faciale",
+    "mots": "LES microlaryngoscopie cordes vocales polype nodule kyste œdème de Reinke phonochirurgie biopsie larynx",
+    "indication": "Lésion bénigne des cordes vocales (polype, kyste, nodule, œdème) ou biopsie d'une lésion du larynx.",
+    "principe": "Un laryngoscope rigide maintenu en suspension expose le larynx ; l'exérèse se fait sous microscope avec des micro-instruments longs.",
+    "installation": [
+      "Décubitus dorsal, tête en extension sur têtière ou billot, opérateur assis à la tête.",
+      "Protège-dents ; yeux protégés.",
+      "Bras de suspension appuyé sur une tablette, jamais sur le thorax du patient.",
+      "Microscope à longue focale ou optiques rigides ; sonde d'intubation de petit calibre ou jet-ventilation selon l'anesthésiste."
+    ],
+    "temps": [
+      { "t": "Protection dentaire et exposition", "i": "protège-dents, laryngoscopes de plusieurs tailles, source de lumière froide", "v": "État dentaire noté avant la pose." },
+      { "t": "Mise en suspension", "i": "bras de suspension, tablette d'appui", "v": "" },
+      { "t": "Mise en place du microscope", "i": "microscope housé ou optiques 0° et 30°", "v": "" },
+      { "t": "Exérèse de la lésion", "i": "micro-pinces, micro-ciseaux droits et courbes, bistouri de microchirurgie laryngée, micro-aspiration", "v": "" },
+      { "t": "Hémostase", "i": "petits cotons montés imbibés de vasoconstricteur selon prescription", "v": "Compter les cotons introduits dans le larynx." },
+      { "t": "Conditionnement des prélèvements", "i": "pots identifiés", "v": "Fragments minuscules : les déposer directement dans le pot, côté précisé." },
+      { "t": "Retrait du laryngoscope", "i": "", "v": "Vérifier dents, lèvres et langue." }
+    ]
+  },
+  {
+    "id": "panendoscopie-vads",
+    "titre": "Panendoscopie des voies aérodigestives supérieures",
+    "spe": "ORL et chirurgie maxillo-faciale",
+    "mots": "VADS pan-endoscopie bilan cancer biopsies œsophagoscopie hypopharynx larynx endoscopie rigide",
+    "indication": "Bilan d'un cancer des voies aérodigestives supérieures : extension, biopsies et recherche d'une seconde localisation.",
+    "principe": "Sous anesthésie générale, on examine au tube rigide la bouche, le pharynx, le larynx et l'œsophage, avec bronchoscopie selon l'équipe, et on biopsie les lésions.",
+    "installation": [
+      "Décubitus dorsal, tête en extension sur têtière, opérateur à la tête.",
+      "Protège-dents ; yeux protégés.",
+      "Sonde d'intubation de petit calibre, voies aériennes partagées avec l'anesthésiste.",
+      "Laryngoscopes, hypopharyngoscope, œsophagoscopes, optiques et lumière froide testés avant l'induction."
+    ],
+    "temps": [
+      { "t": "Palpation de la bouche, de l'oropharynx et du cou", "i": "gants, abaisse-langue, ouvre-bouche", "v": "" },
+      { "t": "Laryngoscopie directe", "i": "laryngoscope, optiques 0° et angulées, aspiration longue", "v": "Protège-dents en place." },
+      { "t": "Hypopharyngoscopie", "i": "hypopharyngoscope, aspiration longue", "v": "" },
+      { "t": "Œsophagoscopie", "i": "œsophagoscope rigide lubrifié ou endoscope souple selon l'équipe", "v": "Risque de perforation : aucun geste en force." },
+      { "t": "Bronchoscopie selon l'équipe", "i": "bronchoscope rigide ou fibroscope", "v": "Coordination étroite avec l'anesthésiste pour la ventilation." },
+      { "t": "Biopsies", "i": "pinces à biopsie longues, pots identifiés", "v": "Un pot par site, étiqueté avec le siège et le côté." },
+      { "t": "Contrôle de l'hémostase et retrait", "i": "cotons montés, aspiration", "v": "Compter les cotons. Vérifier les dents." }
+    ]
+  },
+  {
+    "id": "cordectomie-laser",
+    "titre": "Cordectomie au laser",
+    "spe": "ORL et chirurgie maxillo-faciale",
+    "mots": "laser CO2 corde vocale cancer glotte larynx dysplasie endoscopie",
+    "indication": "Cancer limité ou lésion précancéreuse d'une corde vocale.",
+    "principe": "En laryngoscopie en suspension, on résèque tout ou partie de la corde vocale avec un laser couplé au microscope.",
+    "installation": [
+      "Décubitus dorsal, tête en extension, laryngoscope en suspension sur une tablette.",
+      "Laser testé avant l'entrée du patient ; signalisation sur les portes, lunettes adaptées pour toute l'équipe.",
+      "Yeux du patient occlus et couverts de compresses humides ; champs humides autour de la bouche.",
+      "Sonde d'intubation spéciale laser, ballonnet rempli de sérum selon le protocole ; aspiration des fumées."
+    ],
+    "temps": [
+      { "t": "Exposition et suspension", "i": "protège-dents, laryngoscope pour laser avec canal d'aspiration des fumées, bras de suspension", "v": "" },
+      { "t": "Protection de la sonde et de la sous-glotte", "i": "cotons humides montés sur fil", "v": "Compter les cotons et les garder humides pendant tout le geste." },
+      { "t": "Réglage du laser", "i": "microscope, micromanipulateur, laser", "v": "Laser en veille dès que l'opérateur ne tire pas. Oxygène au plus bas possible en accord avec l'anesthésiste." },
+      { "t": "Exérèse de la corde", "i": "micro-pinces, aspiration, pince coagulante de microchirurgie", "v": "Seringue de sérum prête sur la table en cas de feu des voies aériennes." },
+      { "t": "Orientation de la pièce", "i": "support d'orientation, aiguilles ou encre selon le protocole", "v": "Pièce orientée avec schéma pour l'anatomopathologie, recoupes en pots séparés." },
+      { "t": "Hémostase et retrait des cotons", "i": "cotons imbibés de vasoconstricteur selon prescription", "v": "Compte des cotons vérifié avant le retrait du laryngoscope." },
+      { "t": "Retrait du laryngoscope", "i": "", "v": "Vérifier les dents." }
+    ]
+  },
+  {
+    "id": "laryngectomie-totale",
+    "titre": "Laryngectomie totale",
+    "spe": "ORL et chirurgie maxillo-faciale",
+    "mots": "LT pharyngolaryngectomie cancer larynx trachéostome définitif prothèse phonatoire",
+    "indication": "Cancer évolué du larynx ou de l'hypopharynx, ou récidive après radiothérapie.",
+    "principe": "On retire tout le larynx, on referme le pharynx et on abouche définitivement la trachée à la peau. Des curages ganglionnaires sont le plus souvent associés.",
+    "installation": [
+      "Décubitus dorsal, billot sous les épaules, tête en extension sur un rond.",
+      "Bras le long du corps, points d'appui protégés : intervention longue.",
+      "Champ large du menton au thorax ; sonde vésicale et réchauffement selon le protocole.",
+      "Sonde d'intubation armée stérile et raccords stériles prêts pour l'intubation par le champ."
+    ],
+    "temps": [
+      { "t": "Incision cervicale et lambeau", "i": "bistouri, bistouri électrique, crochets, écarteurs", "v": "" },
+      { "t": "Curages ganglionnaires", "i": "ciseaux à disséquer, pinces fines, bipolaire, ligatures, clips", "v": "Curages orientés, pots séparés par côté et par niveau." },
+      { "t": "Libération du larynx", "i": "ciseaux, ligatures, pinces hémostatiques, rugine", "v": "" },
+      { "t": "Section de la trachée et intubation par le champ", "i": "bistouri, sonde armée stérile, raccords stériles, fils de suspension", "v": "Temps coordonné avec l'anesthésiste : tout doit être prêt avant la section." },
+      { "t": "Ouverture du pharynx et ablation du larynx", "i": "ciseaux, pinces de préhension, aspiration", "v": "Pièce orientée, recoupes identifiées, examen extemporané selon la demande." },
+      { "t": "Sonde d'alimentation et prothèse phonatoire selon l'équipe", "i": "sonde nasogastrique, kit de prothèse phonatoire", "v": "Traçabilité de la prothèse." },
+      { "t": "Fermeture du pharynx", "i": "fil résorbable, porte-aiguille, pinces atraumatiques", "v": "" },
+      { "t": "Confection du trachéostome", "i": "fils, canule adaptée", "v": "" },
+      { "t": "Drainage et fermeture", "i": "drains aspiratifs, fils, agrafes selon l'équipe", "v": "Compte final des compresses, des instruments et des aiguilles." }
+    ]
+  },
+  {
+    "id": "extraction-corps-etranger-endoscopie-rigide",
+    "titre": "Extraction endoscopique d'un corps étranger des voies aériennes ou de l'œsophage",
+    "spe": "ORL et chirurgie maxillo-faciale",
+    "mots": "corps étranger bronchoscopie rigide œsophagoscopie inhalation ingestion pile bouton enfant urgence",
+    "indication": "Corps étranger inhalé dans les voies aériennes ou bloqué dans l'œsophage, souvent chez l'enfant.",
+    "principe": "Sous anesthésie générale, on introduit un tube rigide muni d'une optique, on saisit le corps étranger avec une pince adaptée et on le retire sous contrôle de la vue.",
+    "installation": [
+      "Décubitus dorsal, tête en extension, billot sous les épaules selon l'âge.",
+      "Tout le matériel est monté et testé avant l'induction : tubes adaptés à l'âge, optiques, lumière froide, pinces, aspirations.",
+      "Pour les voies aériennes, raccord de ventilation sur le bronchoscope, en lien direct avec l'anesthésiste.",
+      "Protection des dents et des gencives."
+    ],
+    "temps": [
+      { "t": "Vérification du matériel", "i": "tubes rigides de plusieurs tailles, optiques, pinces à corps étranger, aspirations rigides et souples", "v": "Essayer la pince sur un objet identique si l'on en dispose." },
+      { "t": "Exposition", "i": "laryngoscope, protège-dents ou compresse", "v": "" },
+      { "t": "Introduction du tube rigide", "i": "tube lubrifié, optique, lumière froide", "v": "Ventilation partagée : annoncer chaque geste à l'anesthésiste." },
+      { "t": "Repérage et aspiration des sécrétions", "i": "aspiration longue", "v": "" },
+      { "t": "Préhension et extraction", "i": "pince à corps étranger adaptée à sa forme", "v": "Le corps étranger est souvent retiré en bloc avec le tube : préparer la réintroduction immédiate." },
+      { "t": "Contrôle endoscopique", "i": "optique, aspiration", "v": "Recherche d'un second corps étranger et de lésions de la muqueuse." },
+      { "t": "Devenir du corps étranger", "i": "pot identifié", "v": "Conservé et tracé selon le protocole de l'établissement." }
+    ]
+  },
+  {
+    "id": "parotidectomie",
+    "titre": "Parotidectomie",
+    "spe": "ORL et chirurgie maxillo-faciale",
+    "mots": "parotide glande salivaire tumeur adénome pléomorphe nerf facial exofaciale superficielle totale",
+    "indication": "Tumeur de la glande parotide.",
+    "principe": "On retire une partie ou la totalité de la glande en repérant et en préservant le nerf facial qui la traverse.",
+    "installation": [
+      "Décubitus dorsal, billot sous les épaules, tête tournée du côté opposé.",
+      "Hémiface du côté opéré visible dans le champ (œil et commissure des lèvres), avec un champ transparent selon l'équipe.",
+      "Monitorage du nerf facial : électrodes posées avant le champage ; prévenir l'anesthésiste pour la curarisation.",
+      "Loupes ou microscope selon l'opérateur."
+    ],
+    "temps": [
+      { "t": "Incision et lambeau cutané", "i": "bistouri, crochets, ciseaux à disséquer, bistouri bipolaire", "v": "Vérifier le côté." },
+      { "t": "Libération du bord postérieur de la glande", "i": "écarteurs, ciseaux, pinces fines, tampons montés", "v": "" },
+      { "t": "Repérage du tronc du nerf facial", "i": "pince bipolaire fine, ciseaux fins, stimulateur de nerf", "v": "Hémostase à la bipolaire uniquement près du nerf. Surveiller les contractions du visage." },
+      { "t": "Dissection des branches et exérèse de la glande", "i": "pinces fines, ciseaux fins, ligatures fines, lacs", "v": "" },
+      { "t": "Conditionnement de la pièce", "i": "fil repère, pot", "v": "Pièce orientée ; examen extemporané selon la demande." },
+      { "t": "Hémostase et contrôle du nerf", "i": "bipolaire, stimulateur, sérum de lavage", "v": "" },
+      { "t": "Drainage et fermeture", "i": "drain aspiratif, fils résorbables, fil cutané", "v": "Compte final." }
+    ]
+  },
+  {
+    "id": "sous-maxillectomie",
+    "titre": "Sous-maxillectomie",
+    "spe": "ORL et chirurgie maxillo-faciale",
+    "mots": "submandibulectomie glande sous-maxillaire submandibulaire lithiase calcul salivaire glande salivaire",
+    "indication": "Lithiase ou infection chronique de la glande sous-maxillaire, ou tumeur de la glande.",
+    "principe": "On retire la glande sous-maxillaire par une incision cervicale, en préservant le rameau du nerf facial destiné à la lèvre, le nerf lingual et le nerf hypoglosse.",
+    "installation": [
+      "Décubitus dorsal, billot sous les épaules, tête en extension tournée du côté opposé.",
+      "Commissure des lèvres visible selon l'équipe ; monitorage nerveux selon l'équipe.",
+      "Bistouri bipolaire fin disponible."
+    ],
+    "temps": [
+      { "t": "Incision cervicale", "i": "bistouri, crochets, bistouri électrique", "v": "Vérifier le côté." },
+      { "t": "Ouverture du plan musculaire superficiel et ligature de la veine faciale", "i": "ciseaux, pince à disséquer fine, ligatures", "v": "" },
+      { "t": "Dissection de la glande et ligature de l'artère faciale", "i": "ciseaux, pinces hémostatiques, ligatures, écarteurs", "v": "" },
+      { "t": "Repérage du nerf lingual", "i": "écarteur pour récliner le muscle, pince bipolaire fine", "v": "" },
+      { "t": "Ligature du canal salivaire et ablation de la glande", "i": "ligature résorbable, ciseaux", "v": "Pièce en anatomopathologie ; calcul éventuel à signaler." },
+      { "t": "Hémostase, drainage et fermeture", "i": "bipolaire, drain aspiratif, fils", "v": "Compte final." }
+    ]
+  },
+  {
+    "id": "curage-ganglionnaire-cervical",
+    "titre": "Curage ganglionnaire cervical",
+    "spe": "ORL et chirurgie maxillo-faciale",
+    "mots": "évidement cervical curage fonctionnel radical ganglions cou cancer VADS aires ganglionnaires",
+    "indication": "Cancer des voies aérodigestives supérieures, de la thyroïde ou de la peau avec atteinte ou risque d'atteinte des ganglions du cou.",
+    "principe": "On retire en bloc le tissu ganglionnaire d'un côté du cou, par niveaux, en préservant si possible le muscle sterno-cléido-mastoïdien, la veine jugulaire interne et le nerf spinal.",
+    "installation": [
+      "Décubitus dorsal, billot sous les épaules, tête en extension tournée du côté opposé.",
+      "Bras le long du corps, points d'appui protégés.",
+      "Champ large de la mandibule à la clavicule, incluant l'épaule selon l'équipe.",
+      "Pots ou support d'orientation préparés pour séparer les niveaux ganglionnaires."
+    ],
+    "temps": [
+      { "t": "Incision et lambeaux", "i": "bistouri, bistouri électrique, crochets, écarteurs", "v": "Vérifier le côté." },
+      { "t": "Repérage du nerf spinal", "i": "ciseaux fins, pince bipolaire fine, lacs, stimulateur selon l'équipe", "v": "" },
+      { "t": "Dissection le long de l'axe jugulo-carotidien", "i": "ciseaux à disséquer, pinces fines, ligatures, clips, lacs vasculaires", "v": "Matériel vasculaire disponible en salle en cas de plaie de la veine jugulaire." },
+      { "t": "Partie basse du curage", "i": "ligatures, clips", "v": "À gauche, risque de fuite de lymphe : ligatures soigneuses." },
+      { "t": "Conditionnement du curage", "i": "fils repères, pots étiquetés", "v": "Curage orienté ou séparé par niveaux, côté noté sur chaque pot." },
+      { "t": "Lavage et contrôle de l'hémostase", "i": "sérum tiède, bipolaire", "v": "Manœuvre d'hyperpression demandée à l'anesthésiste pour dépister un saignement ou une fuite." },
+      { "t": "Drainage et fermeture", "i": "drains aspiratifs, fils, agrafes selon l'équipe", "v": "Compte final." }
+    ]
+  },
+  {
+    "id": "kyste-tractus-thyreoglosse",
+    "titre": "Exérèse d'un kyste du tractus thyréoglosse",
+    "spe": "ORL et chirurgie maxillo-faciale",
+    "mots": "KTT kyste thyréoglosse Sistrunk os hyoïde kyste médian du cou fistule enfant",
+    "indication": "Kyste ou fistule de la ligne médiane du cou, souvent chez l'enfant ou l'adulte jeune.",
+    "principe": "On retire le kyste et son trajet en bloc, avec la partie médiane de l'os hyoïde, jusqu'à la base de la langue, pour limiter les récidives.",
+    "installation": [
+      "Décubitus dorsal, billot sous les épaules, tête en extension dans l'axe.",
+      "Champ du menton au sternum.",
+      "Accès à la bouche possible pour un contrôle au doigt de la base de langue, selon l'équipe."
+    ],
+    "temps": [
+      { "t": "Incision cervicale horizontale", "i": "bistouri, crochets, bistouri électrique", "v": "" },
+      { "t": "Dissection du kyste", "i": "ciseaux à disséquer, pinces fines, bipolaire, écarteurs", "v": "Éviter l'ouverture du kyste : aspiration prête." },
+      { "t": "Libération et section du corps de l'os hyoïde", "i": "rugine, pince coupante à os ou ciseaux forts", "v": "" },
+      { "t": "Dissection du trajet jusqu'à la base de langue", "i": "ciseaux, pince de préhension, ligature résorbable", "v": "" },
+      { "t": "Ablation de la pièce", "i": "pot", "v": "Pièce en anatomopathologie." },
+      { "t": "Hémostase, drainage et fermeture", "i": "bipolaire, drain ou lame selon l'équipe, fils", "v": "Compte final." }
+    ]
+  },
+  {
+    "id": "adenectomie-cervicale",
+    "titre": "Adénectomie cervicale",
+    "spe": "ORL et chirurgie maxillo-faciale",
+    "mots": "biopsie ganglionnaire ganglion adénopathie cervicotomie lymphome exérèse ganglion",
+    "indication": "Ganglion du cou persistant sans diagnostic, en particulier en cas de suspicion de lymphome.",
+    "principe": "On retire un ganglion entier, sans le fragmenter, pour permettre son analyse.",
+    "installation": [
+      "Décubitus dorsal, billot sous les épaules, tête tournée du côté opposé.",
+      "Ganglion repéré et marqué avant le champage.",
+      "Prévenir le laboratoire selon le protocole si la pièce doit partir à l'état frais."
+    ],
+    "temps": [
+      { "t": "Repérage et infiltration", "i": "crayon dermographique, seringue, anesthésique selon prescription", "v": "Vérifier le côté." },
+      { "t": "Incision", "i": "bistouri, crochets, bistouri électrique", "v": "" },
+      { "t": "Dissection du ganglion", "i": "ciseaux à disséquer, pinces fines, écarteurs, bipolaire", "v": "Dans la partie postérieure du cou, attention au nerf spinal." },
+      { "t": "Ligature du pédicule et ablation", "i": "ligature fine ou bipolaire", "v": "Ne pas écraser le ganglion avec la pince." },
+      { "t": "Conditionnement des prélèvements", "i": "pots, compresse humide, milieux de transport", "v": "Pièce fraîche acheminée sans délai, fixée ou partagée pour la bactériologie selon la demande." },
+      { "t": "Fermeture", "i": "fils résorbables, fil cutané, pansement", "v": "" }
+    ]
+  },
+  {
+    "id": "glossectomie-partielle",
+    "titre": "Glossectomie partielle",
+    "spe": "ORL et chirurgie maxillo-faciale",
+    "mots": "langue cancer pelviglossectomie hémiglossectomie cavité buccale tumeur plancher buccal",
+    "indication": "Cancer de la langue mobile ou du plancher buccal accessible par la bouche.",
+    "principe": "On retire la tumeur avec une marge de tissu sain par voie buccale, puis on ferme directement ou on laisse cicatriser selon la taille. Un curage est souvent associé.",
+    "installation": [
+      "Décubitus dorsal, tête en légère extension sur un rond.",
+      "Intubation nasotrachéale le plus souvent, sonde fixée vers le front.",
+      "Packing pharyngé ; ouvre-bouche ou cale.",
+      "Lumière frontale ; yeux protégés."
+    ],
+    "temps": [
+      { "t": "Ouvre-bouche et packing", "i": "ouvre-bouche, cale, packing, pince longue", "v": "Compter le packing et l'inscrire au tableau." },
+      { "t": "Traction de la langue", "i": "fil tracteur, pince repère", "v": "" },
+      { "t": "Tracé des limites d'exérèse", "i": "crayon ou bistouri électrique, réglet", "v": "" },
+      { "t": "Exérèse de la tumeur", "i": "bistouri électrique ou laser selon l'équipe, ciseaux, pinces hémostatiques", "v": "Risque de feu près de la sonde : oxygène au plus bas possible en accord avec l'anesthésiste." },
+      { "t": "Hémostase", "i": "ligatures, bipolaire", "v": "" },
+      { "t": "Orientation de la pièce et recoupes", "i": "fils repères, support, pots étiquetés", "v": "Pièce orientée avec schéma ; recoupes en pots séparés ; examen extemporané selon la demande." },
+      { "t": "Fermeture", "i": "fil résorbable, porte-aiguille", "v": "" },
+      { "t": "Retrait du packing", "i": "pince, aspiration", "v": "Retrait annoncé à l'anesthésiste." }
+    ]
+  },
+  {
+    "id": "exerese-buccale-lambeau-libre",
+    "titre": "Exérèse tumorale de la cavité buccale avec reconstruction par lambeau libre",
+    "spe": "ORL et chirurgie maxillo-faciale",
+    "mots": "lambeau libre fibula péroné antébrachial microchirurgie mandibulectomie reconstruction cancer buccopharyngectomie",
+    "indication": "Cancer étendu de la cavité buccale ou de l'oropharynx dont l'exérèse laisse une perte de substance importante.",
+    "principe": "Une équipe retire la tumeur et fait les curages ; une seconde prélève un lambeau à distance avec ses vaisseaux, qui est ensuite suturé sous microscope aux vaisseaux du cou.",
+    "installation": [
+      "Décubitus dorsal, billot sous les épaules ; site de prélèvement du lambeau installé et champé en même temps.",
+      "Intervention très longue : matelas adapté, tous les points d'appui protégés, réchauffement, sonde vésicale.",
+      "Deux équipes, deux tables d'instruments distinctes : ne pas mélanger le matériel du temps tumoral et celui du prélèvement.",
+      "Microscope housé, micro-instruments ; garrot pneumatique sur le membre prélevé selon l'équipe."
+    ],
+    "temps": [
+      { "t": "Trachéotomie et curages", "i": "boîte de cervicotomie, canule de trachéotomie, ligatures, clips", "v": "Curages orientés par côté et par niveau. Vaisseaux receveurs préservés." },
+      { "t": "Exérèse de la tumeur", "i": "bistouri électrique, écarteurs, scie si résection osseuse", "v": "Pièce orientée, recoupes identifiées, examen extemporané selon la demande." },
+      { "t": "Prélèvement du lambeau", "i": "boîte dédiée, bipolaire fine, clips, lacs, scie si lambeau osseux", "v": "Noter l'heure de gonflage du garrot et l'heure de section du pédicule." },
+      { "t": "Mise en forme et fixation du lambeau", "i": "plaques et vis d'ostéosynthèse si lambeau osseux, moteur, fils", "v": "Traçabilité des implants." },
+      { "t": "Anastomoses vasculaires sous microscope", "i": "micro-instruments, clamps vasculaires, fils très fins, sérum hépariné selon prescription", "v": "Calme en salle ; ne pas heurter la table ni le microscope. Noter la durée d'ischémie du lambeau." },
+      { "t": "Fermeture du site receveur", "i": "fils résorbables, drains", "v": "Drains placés à distance du pédicule ; pas de pansement compressif sur le cou." },
+      { "t": "Fermeture du site donneur", "i": "fils, drain, greffe de peau selon le cas, attelle selon l'équipe", "v": "" },
+      { "t": "Compte final et transmissions", "i": "", "v": "Transmettre le mode de surveillance du lambeau et la position de tête à respecter." }
+    ]
+  },
+  {
+    "id": "avulsion-dents-de-sagesse",
+    "titre": "Avulsion des dents de sagesse",
+    "spe": "ORL et chirurgie maxillo-faciale",
+    "mots": "dents de sagesse DDS troisièmes molaires germectomie extraction dentaire avulsions multiples stomatologie",
+    "indication": "Dents de sagesse incluses ou enclavées, sources d'infection, de douleurs ou gênant un traitement orthodontique.",
+    "principe": "Par voie buccale, on dégage la dent de la gencive et de l'os, on la sectionne si besoin, puis on l'extrait et on suture.",
+    "installation": [
+      "Décubitus dorsal ou demi-assis, tête sur un rond.",
+      "Intubation nasotrachéale ou orale selon l'équipe ; packing pharyngé.",
+      "Ouvre-bouche ou cale ; yeux protégés.",
+      "Moteur chirurgical avec irrigation, testé avant le geste."
+    ],
+    "temps": [
+      { "t": "Packing et infiltration", "i": "packing, pince longue, seringue, anesthésique adrénaliné selon prescription", "v": "Compter le packing et l'inscrire au tableau." },
+      { "t": "Incision et décollement de la gencive", "i": "bistouri lame 15, décolleur, écarteur", "v": "" },
+      { "t": "Dégagement osseux", "i": "pièce à main, fraise, irrigation, aspiration", "v": "Irrigation continue pendant le fraisage." },
+      { "t": "Section de la dent si besoin et extraction", "i": "fraise à sectionner, élévateurs, syndesmotome, davier", "v": "" },
+      { "t": "Nettoyage de l'alvéole", "i": "curette, pince, sérum de lavage", "v": "" },
+      { "t": "Suture", "i": "fil résorbable, porte-aiguille, ciseaux", "v": "" },
+      { "t": "Autres dents", "i": "mêmes instruments", "v": "Vérifier que le nombre de dents et de fragments extraits correspond au programme." },
+      { "t": "Aspiration et retrait du packing", "i": "aspiration, pince", "v": "Retrait annoncé à l'anesthésiste avant l'extubation." }
+    ]
+  },
+  {
+    "id": "enucleation-kyste-maxillaires",
+    "titre": "Énucléation d'un kyste des maxillaires",
+    "spe": "ORL et chirurgie maxillo-faciale",
+    "mots": "kyste dentaire radiculaire folliculaire mandibule maxillaire résection apicale stomatologie",
+    "indication": "Kyste du maxillaire ou de la mandibule, le plus souvent d'origine dentaire.",
+    "principe": "Par voie buccale, on ouvre l'os en regard du kyste, on le retire en entier et on traite la dent en cause.",
+    "installation": [
+      "Décubitus dorsal, tête sur un rond.",
+      "Intubation nasotrachéale ou orale selon le siège ; packing pharyngé.",
+      "Ouvre-bouche ou cale, écarteurs de joue ; moteur avec irrigation.",
+      "Imagerie affichée en salle."
+    ],
+    "temps": [
+      { "t": "Packing et infiltration", "i": "packing, seringue, anesthésique adrénaliné selon prescription", "v": "Compter le packing." },
+      { "t": "Incision et lambeau de gencive", "i": "bistouri lame 15, décolleur, écarteurs", "v": "" },
+      { "t": "Ouverture osseuse", "i": "pièce à main, fraise, irrigation, pince à os", "v": "" },
+      { "t": "Énucléation du kyste", "i": "curettes, décolleur, pince", "v": "Pièce adressée en anatomopathologie." },
+      { "t": "Traitement de la dent en cause", "i": "davier et élévateurs, ou fraise pour résection de l'apex selon le cas", "v": "" },
+      { "t": "Lavage et suture", "i": "sérum, fil résorbable", "v": "" },
+      { "t": "Retrait du packing", "i": "pince, aspiration", "v": "Retrait annoncé à l'anesthésiste." }
+    ]
+  },
+  {
+    "id": "osteosynthese-fracture-mandibule",
+    "titre": "Ostéosynthèse d'une fracture de la mandibule",
+    "spe": "ORL et chirurgie maxillo-faciale",
+    "mots": "mandibule fracture mini-plaques blocage maxillo-mandibulaire BMM arcs symphyse angle condyle traumatologie face",
+    "indication": "Fracture déplacée de la mandibule.",
+    "principe": "On rétablit l'engrènement normal des dents par un blocage des deux mâchoires, puis on fixe le foyer par des mini-plaques vissées, le plus souvent par voie buccale.",
+    "installation": [
+      "Décubitus dorsal, tête sur un rond.",
+      "Intubation nasotrachéale pour laisser la bouche libre et contrôler l'occlusion ; packing pharyngé.",
+      "Moteur avec irrigation ; boîte d'ostéosynthèse maxillo-faciale et matériel de blocage.",
+      "Yeux protégés ; champ incluant le cou si un abord cutané est prévu."
+    ],
+    "temps": [
+      { "t": "Packing et infiltration", "i": "packing, pince longue, anesthésique adrénaliné selon prescription", "v": "Compter le packing et l'inscrire au tableau." },
+      { "t": "Pose du matériel de blocage", "i": "arcs ou vis de blocage, fils d'acier, porte-fil, pince coupante", "v": "Risque de piqûre avec les fils d'acier. Récupérer et compter les chutes de fil." },
+      { "t": "Abord du foyer", "i": "bistouri, décolleur, écarteurs", "v": "" },
+      { "t": "Réduction et blocage en occlusion", "i": "daviers, fils d'acier ou élastiques", "v": "" },
+      { "t": "Ostéosynthèse", "i": "mini-plaques, vis, foret, mesureur, tournevis, pince à former, guide transjugal selon le siège", "v": "Irrigation pendant le forage. Traçabilité des plaques et des vis." },
+      { "t": "Contrôle de l'occlusion", "i": "pince coupante", "v": "" },
+      { "t": "Lavage et suture", "i": "sérum, fil résorbable", "v": "" },
+      { "t": "Retrait du packing", "i": "pince, aspiration", "v": "Packing retiré avant tout blocage laissé en place. Si blocage maintenu, pince coupante avec le patient jusqu'en salle de réveil." }
+    ]
+  },
+  {
+    "id": "fracture-os-zygomatique",
+    "titre": "Réduction et ostéosynthèse d'une fracture de l'os zygomatique",
+    "spe": "ORL et chirurgie maxillo-faciale",
+    "mots": "zygoma malaire pommette fracture crochet mini-plaques traumatologie face arcade zygomatique",
+    "indication": "Fracture déplacée de l'os zygomatique : pommette enfoncée, gêne à l'ouverture de la bouche ou troubles de la vision.",
+    "principe": "On relève l'os enfoncé avec un crochet ou un élévateur, puis on le fixe par des mini-plaques s'il reste instable.",
+    "installation": [
+      "Décubitus dorsal, tête sur un rond, légèrement tournée du côté opposé.",
+      "Les deux pommettes dans le champ pour comparer.",
+      "Protection des yeux, l'œil du côté opéré restant accessible au contrôle.",
+      "Boîte d'ostéosynthèse maxillo-faciale disponible même si une simple réduction est prévue."
+    ],
+    "temps": [
+      { "t": "Repérage", "i": "crayon dermographique", "v": "Vérifier le côté." },
+      { "t": "Réduction", "i": "crochet à os zygomatique ou élévateur, bistouri lame 11", "v": "" },
+      { "t": "Contrôle de la stabilité et de la symétrie", "i": "", "v": "" },
+      { "t": "Abords complémentaires si fracture instable", "i": "bistouri, décolleur, écarteurs fins, protecteur de cornée", "v": "" },
+      { "t": "Ostéosynthèse", "i": "mini-plaques, vis, foret, tournevis, irrigation", "v": "Traçabilité des implants." },
+      { "t": "Contrôle de la mobilité de l'œil", "i": "pince fine pour test de mobilité", "v": "" },
+      { "t": "Fermeture", "i": "fils fins résorbables et cutanés", "v": "Pas de pansement compressif sur l'œil ; transmettre la surveillance visuelle." }
+    ]
+  },
+  {
+    "id": "fracture-plancher-orbite",
+    "titre": "Réparation d'une fracture du plancher de l'orbite",
+    "spe": "ORL et chirurgie maxillo-faciale",
+    "mots": "plancher orbitaire orbite fracture blow-out incarcération diplopie énophtalmie traumatologie face",
+    "indication": "Fracture du plancher de l'orbite avec muscle coincé, vision double ou enfoncement de l'œil. L'incarcération musculaire, surtout chez l'enfant, est une urgence.",
+    "principe": "Par une incision de la paupière inférieure ou de la conjonctive, on libère le contenu de l'orbite piégé dans la fracture, puis on reconstruit le plancher avec un implant ou un greffon.",
+    "installation": [
+      "Décubitus dorsal, tête sur un rond, léger proclive.",
+      "Les deux yeux dans le champ selon l'équipe ; protecteur de cornée prêt.",
+      "Lumière frontale, loupes selon l'opérateur.",
+      "Implants de plancher de plusieurs tailles disponibles en salle."
+    ],
+    "temps": [
+      { "t": "Test de mobilité de l'œil", "i": "pince fine", "v": "Vérifier le côté." },
+      { "t": "Protection de la cornée et incision", "i": "protecteur de cornée, bistouri lame 15, ciseaux fins, crochets fins", "v": "" },
+      { "t": "Décollement du plancher", "i": "décolleur fin, lames malléables, aspiration fine", "v": "La traction sur l'œil peut ralentir le cœur : prévenir l'anesthésiste et relâcher à sa demande." },
+      { "t": "Libération des tissus incarcérés", "i": "décolleur, pince fine", "v": "" },
+      { "t": "Reconstruction du plancher", "i": "implant découpé à la demande ou greffon, ciseaux à implant, vis selon le cas", "v": "Traçabilité de l'implant." },
+      { "t": "Nouveau test de mobilité", "i": "pince fine", "v": "" },
+      { "t": "Fermeture", "i": "fils fins", "v": "Pas de pansement occlusif compressif ; transmettre la surveillance de la vision et de la pupille." }
+    ]
+  },
+  {
+    "id": "osteotomie-le-fort-1",
+    "titre": "Ostéotomie maxillaire de Le Fort I",
+    "spe": "ORL et chirurgie maxillo-faciale",
+    "mots": "Le Fort 1 orthognathique dysmorphose maxillaire avancée ostéotomie bimaxillaire gouttière occlusion",
+    "indication": "Dysmorphose des mâchoires avec trouble de l'articulé dentaire, après préparation orthodontique.",
+    "principe": "On sectionne horizontalement le maxillaire au-dessus des racines dentaires, on le mobilise, puis on le fixe par des mini-plaques dans la position prévue, guidée par une gouttière.",
+    "installation": [
+      "Décubitus dorsal, proclive, tête sur un rond.",
+      "Intubation nasotrachéale solidement fixée vers le front ; packing pharyngé.",
+      "Yeux protégés ; visage entier dans le champ.",
+      "Gouttières et planification vérifiées au nom du patient ; moteur, scie et boîte d'ostéosynthèse prêts."
+    ],
+    "temps": [
+      { "t": "Packing et infiltration", "i": "packing, anesthésique adrénaliné selon prescription", "v": "Compter le packing et l'inscrire au tableau." },
+      { "t": "Incision et décollement", "i": "bistouri ou bistouri électrique, décolleurs, écarteurs", "v": "" },
+      { "t": "Ostéotomie", "i": "scie ou instrument à ultrasons, ostéotomes droits et courbes, ostéotome à cloison, maillet", "v": "La sonde nasotrachéale est proche du trait : signaler toute fuite à l'anesthésiste." },
+      { "t": "Mobilisation du maxillaire", "i": "pinces de mobilisation, décolleur", "v": "Temps hémorragique : aspiration efficace, compresses comptées." },
+      { "t": "Mise en place de la gouttière et blocage", "i": "gouttière, fils d'acier ou élastiques, porte-fil, pince coupante", "v": "Vérifier qu'il s'agit de la bonne gouttière pour ce temps." },
+      { "t": "Ostéosynthèse", "i": "mini-plaques, vis, foret, tournevis, pince à former", "v": "Traçabilité des implants." },
+      { "t": "Déblocage et contrôle de l'occlusion", "i": "pince coupante", "v": "Récupérer les chutes de fil." },
+      { "t": "Suture", "i": "fil résorbable", "v": "" },
+      { "t": "Retrait du packing", "i": "pince, aspiration", "v": "Packing retiré avant la pose des élastiques. Pince coupante ou ciseaux avec le patient si élastiques en place." }
+    ]
+  },
+  {
+    "id": "osteotomie-sagittale-mandibulaire",
+    "titre": "Ostéotomie sagittale des branches montantes de la mandibule",
+    "spe": "ORL et chirurgie maxillo-faciale",
+    "mots": "OSBM clivage sagittal mandibule orthognathique avancée recul rétrognathie prognathie bimaxillaire",
+    "indication": "Mandibule trop en arrière ou trop en avant avec trouble de l'articulé dentaire, après préparation orthodontique.",
+    "principe": "On clive chaque branche de la mandibule dans son épaisseur pour avancer ou reculer l'arcade dentaire, puis on fixe en bonne occlusion.",
+    "installation": [
+      "Décubitus dorsal, léger proclive, tête sur un rond.",
+      "Intubation nasotrachéale fixée vers le front ; packing pharyngé.",
+      "Yeux protégés ; visage entier dans le champ.",
+      "Gouttière vérifiée au nom du patient ; scie, ostéotomes et boîte d'ostéosynthèse prêts."
+    ],
+    "temps": [
+      { "t": "Packing et infiltration", "i": "packing, anesthésique adrénaliné selon prescription", "v": "Compter le packing." },
+      { "t": "Incision et décollement", "i": "bistouri, décolleurs, écarteurs de branche montante", "v": "" },
+      { "t": "Traits d'ostéotomie", "i": "scie ou fraise, irrigation", "v": "" },
+      { "t": "Clivage", "i": "ostéotomes fins, maillet, écarteur de clivage", "v": "Nerf alvéolaire inférieur dans le foyer : gestes doux, aspiration prudente." },
+      { "t": "Côté opposé", "i": "mêmes instruments", "v": "" },
+      { "t": "Gouttière et blocage en occlusion", "i": "gouttière, fils d'acier ou élastiques, pince coupante", "v": "" },
+      { "t": "Ostéosynthèse", "i": "mini-plaques et vis ou vis seules selon l'équipe, guide transjugal, foret, tournevis", "v": "Traçabilité des implants." },
+      { "t": "Déblocage, contrôle de l'occlusion et suture", "i": "pince coupante, fil résorbable", "v": "Récupérer les chutes de fil." },
+      { "t": "Retrait du packing", "i": "pince, aspiration", "v": "Packing retiré avant la pose des élastiques." }
+    ]
+  },
+  {
+    "id": "genioplastie",
+    "titre": "Génioplastie",
+    "spe": "ORL et chirurgie maxillo-faciale",
+    "mots": "menton mentoplastie ostéotomie symphyse rétrogénie orthognathique profil",
+    "indication": "Menton trop reculé, trop avancé ou asymétrique, souvent en complément d'une chirurgie des mâchoires.",
+    "principe": "Par voie buccale, on sectionne horizontalement le bas du menton sous les racines des dents, on déplace le fragment et on le fixe.",
+    "installation": [
+      "Décubitus dorsal, tête sur un rond.",
+      "Intubation nasotrachéale ou orale selon l'équipe ; packing pharyngé.",
+      "Visage dans le champ pour juger du profil ; yeux protégés."
+    ],
+    "temps": [
+      { "t": "Packing et infiltration", "i": "packing, anesthésique adrénaliné selon prescription", "v": "Compter le packing." },
+      { "t": "Incision de la lèvre inférieure, côté gencive", "i": "bistouri ou bistouri électrique, écarteurs", "v": "" },
+      { "t": "Décollement et repérage des nerfs du menton", "i": "décolleur, écarteurs fins", "v": "" },
+      { "t": "Repères et ostéotomie", "i": "fraise ou crayon pour le repère médian, scie, ostéotome, maillet, irrigation", "v": "" },
+      { "t": "Déplacement et fixation", "i": "pince de préhension, plaque préformée ou vis, foret, tournevis", "v": "Traçabilité des implants." },
+      { "t": "Suture en deux plans", "i": "fils résorbables", "v": "" },
+      { "t": "Retrait du packing et pansement", "i": "pince, aspiration, bandes adhésives compressives", "v": "Retrait du packing annoncé à l'anesthésiste." }
+    ]
+  },
+  {
+    "id": "drainage-cellulite-cervico-faciale",
+    "titre": "Drainage d'une cellulite cervico-faciale d'origine dentaire",
+    "spe": "ORL et chirurgie maxillo-faciale",
+    "mots": "cellulite dentaire abcès phlegmon trismus collection drainage urgence infection lames",
+    "indication": "Infection d'origine dentaire collectée dans les tissus de la face ou du cou, ou accompagnée de signes de gravité.",
+    "principe": "On incise, on ouvre toutes les loges infectées, on lave abondamment et on laisse un drainage. La dent en cause est traitée dans le même temps si possible.",
+    "installation": [
+      "Décubitus dorsal, billot sous les épaules si le patient le tolère.",
+      "Intubation souvent difficile (bouche qui s'ouvre mal, œdème) : matériel d'intubation difficile et de trachéotomie en salle.",
+      "Champ large de la face au thorax.",
+      "Organisation de la salle selon le protocole des interventions septiques."
+    ],
+    "temps": [
+      { "t": "Sécurisation des voies aériennes", "i": "matériel de l'anesthésiste, boîte de trachéotomie prête non ouverte", "v": "IBODE disponible pour aider l'anesthésiste ; chirurgien présent à l'induction." },
+      { "t": "Incision", "i": "bistouri, bistouri électrique", "v": "" },
+      { "t": "Ouverture des loges", "i": "pince mousse, doigt, écarteurs, aspiration", "v": "Prélèvements bactériologiques dès l'ouverture, acheminés rapidement." },
+      { "t": "Lavage abondant", "i": "sérum, seringue de lavage, antiseptique selon le protocole", "v": "" },
+      { "t": "Traitement de la dent en cause", "i": "davier, élévateur, syndesmotome", "v": "" },
+      { "t": "Drainage", "i": "lames ou drains, fil de fixation", "v": "Noter le nombre et le siège des lames." },
+      { "t": "Pansement", "i": "pansement absorbant", "v": "" }
+    ]
+  },
+  {
+    "id": "cheiloplastie-fente-labiale",
+    "titre": "Chéiloplastie pour fente labiale",
+    "spe": "ORL et chirurgie maxillo-faciale",
+    "mots": "fente labiale labio-palatine bec-de-lièvre chéilorhinoplastie nourrisson malformation lèvre",
+    "indication": "Fente labiale congénitale du nourrisson, opérée selon le calendrier du centre de référence.",
+    "principe": "On dessine des lambeaux sur les berges de la fente, on reconstitue le muscle de la lèvre et on suture en trois plans : muqueuse, muscle, peau. Le nez est corrigé dans le même temps selon l'équipe.",
+    "installation": [
+      "Nourrisson en décubitus dorsal, tête en légère extension sur un petit rond, en bout de table.",
+      "Prévention du refroidissement : matelas chauffant, salle réchauffée.",
+      "Sonde orale préformée fixée au milieu du menton sans déformer la lèvre ; packing selon l'équipe.",
+      "Instruments fins de chirurgie plastique pédiatrique ; loupes pour l'opérateur."
+    ],
+    "temps": [
+      { "t": "Dessin et mesures", "i": "crayon fin ou encre, compas, réglet", "v": "" },
+      { "t": "Infiltration", "i": "seringue, aiguille fine, anesthésique adrénaliné selon prescription", "v": "Quantités limitées chez le nourrisson : annoncer les volumes à l'anesthésiste." },
+      { "t": "Incisions", "i": "bistouri lame 11 ou 15, crochets fins", "v": "" },
+      { "t": "Dissection du muscle et des lambeaux", "i": "ciseaux fins, pince fine, bipolaire fine", "v": "" },
+      { "t": "Suture de la muqueuse et du muscle", "i": "fils résorbables fins, porte-aiguille fin", "v": "" },
+      { "t": "Suture cutanée et temps nasal selon l'équipe", "i": "fil très fin, conformateur de narine selon l'équipe", "v": "Traçabilité du conformateur s'il est posé." },
+      { "t": "Retrait du packing et pansement", "i": "pince, aspiration douce, pansement léger", "v": "Vérifier le retrait du packing avant l'extubation." }
+    ]
+  },
+  {
+    "id": "palatoplastie-fente-palatine",
+    "titre": "Palatoplastie pour fente palatine",
+    "spe": "ORL et chirurgie maxillo-faciale",
+    "mots": "fente palatine vélaire staphylorraphie uranostaphylorraphie véloplastie voile palais nourrisson",
+    "indication": "Fente du voile et du palais chez le nourrisson ou le jeune enfant, opérée selon le calendrier du centre de référence.",
+    "principe": "On ferme la fente en reconstituant les muscles du voile et en suturant le palais plan par plan : côté nez, muscle, côté bouche.",
+    "installation": [
+      "Enfant en décubitus dorsal, billot sous les épaules, tête en extension, en bout de table.",
+      "Opérateur à la tête ; ouvre-bouche à abaisse-langue avec écarteurs de joue.",
+      "Prévention du refroidissement.",
+      "Sonde orale préformée médiane ; packing pharyngé."
+    ],
+    "temps": [
+      { "t": "Ouvre-bouche et packing", "i": "ouvre-bouche pédiatrique, packing, pince", "v": "Sonde vérifiée avec l'anesthésiste. Compter le packing." },
+      { "t": "Infiltration", "i": "seringue, aiguille fine, anesthésique adrénaliné selon prescription", "v": "" },
+      { "t": "Incisions des berges", "i": "bistouri lame 15 ou 11, bistouri coudé selon l'équipe", "v": "" },
+      { "t": "Décollement des lambeaux du palais", "i": "décolleurs coudés, ciseaux fins, aspiration fine", "v": "" },
+      { "t": "Dissection des muscles du voile", "i": "ciseaux fins, pince fine, bipolaire fine", "v": "" },
+      { "t": "Suture en trois plans", "i": "fils résorbables fins, porte-aiguille long et fin", "v": "Compter les aiguilles, petites et difficiles à retrouver en bouche." },
+      { "t": "Hémostase et contrôle", "i": "bipolaire, compresses", "v": "" },
+      { "t": "Retrait du packing et de l'ouvre-bouche", "i": "pince, aspiration douce", "v": "Langue parfois gonflée après un ouvre-bouche prolongé : le transmettre pour la surveillance respiratoire." }
+    ]
+  }
+]

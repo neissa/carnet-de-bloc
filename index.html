@@ -124,46 +124,31 @@ dialog img{width:100%;border-radius:14px;background:#fff}
 </dialog>
 
 <script src="guide.js"></script>
+<script src="fiches.js"></script>
 <script>
 // ---------- Données : un seul objet, enregistré dans le navigateur (localStorage) ----------
 const CLE = 'bloc-v1';
-let d = JSON.parse(localStorage.getItem(CLE)) || { interventions: [], fiches: [], traces: [] };
+let d = JSON.parse(localStorage.getItem(CLE)) || { fiches: [], guides: [] };
+d.guides ??= []; // absent des sauvegardes d'avant l'éditeur de guide
 const sauver = () => localStorage.setItem(CLE, JSON.stringify(d));
+// Guide affiché = contenu fourni (guide.js) + interventions ajoutées ou modifiées sur cet appareil (même id = remplacement).
+function guideTous() {
+  const l = GUIDE.map(g => d.guides.find(p => p.id === g.id) || g).concat(d.guides.filter(p => !GUIDE.some(g => g.id === p.id)));
+  const ordre = [...new Set(l.map(g => g.spe))];
+  return l.sort((a, b) => ordre.indexOf(a.spe) - ordre.indexOf(b.spe));
+}
+const lignes = s => s.split('\n').map(x => x.trim()).filter(Boolean);
+// Une ligne « temps | instruments | vigilance » devient un temps opératoire.
+const lireTemps = s => lignes(s).map(l => { const [t, i = '', v = ''] = l.split('|').map(x => x.trim()); return { t, i, v }; });
+console.assert(JSON.stringify(lireTemps('Incision | bistouri | côté\n\nFermeture')) === '[{"t":"Incision","i":"bistouri","v":"côté"},{"t":"Fermeture","i":"","v":""}]', 'lireTemps');
 
 // Icônes dessinées pour cette application (traits simples), une par onglet.
 const ONGLETS = {
   guide: ['Guide', '<path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M5 17a3 3 0 0 1 3-3h11"/>'],
   lexique: ['Lexique', '<path d="M9 6h11M9 12h11M9 18h11M4.5 6h.01M4.5 12h.01M4.5 18h.01"/>'],
   fiches: ['Mon bloc', '<circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/>'],
-  programme: ['Programme', '<rect x="4" y="5" width="16" height="15" rx="3"/><path d="M4 10h16M8 3v4M16 3v4"/>'],
-  traces: ['Traçabilité', '<path d="M4 6v12M8 6v12M11 6v12M15 6v12M18 6v12M20.5 6v12"/>'],
 };
-const STATUTS = ['Prévue', 'En salle', 'En cours', 'Terminée', 'Annulée'];
-const TYPES_TRACE = ['DMI', 'Boîte stérile', 'Ouverture de salle'];
-const COMPT = ['Compresses', 'Champs abdominaux', 'Aiguilles', 'Lames', 'Instruments'];
 const RUBRIQUES = [['installation', 'Installation du patient'], ['boites', "Boîtes d'instruments"], ['dm', 'DM et consommables'], ['notes', 'Préférences et notes']];
-// Version simplifiée, inspirée de la check-list HAS « Sécurité du patient au bloc » : pas le document officiel.
-const CHECK = [
-  ['Avant induction anesthésique', [
-    'Identité du patient vérifiée',
-    'Intervention et site opératoire confirmés',
-    "Mode d'installation connu et cohérent",
-    'Préparation cutanée documentée',
-    'Matériel nécessaire vérifié et fonctionnel',
-    'Risques du patient vérifiés (allergie, inhalation, saignement)']],
-  ['Avant incision (temps de pause)', [
-    'Vérification ultime croisée en équipe (identité, intervention, site, installation)',
-    'Informations essentielles partagées (durée, points critiques)',
-    'Antibioprophylaxie effectuée selon le protocole',
-    'Préparation du champ opératoire réalisée']],
-  ['Après intervention', [
-    'Intervention enregistrée confirmée oralement',
-    'Compte final des compresses, aiguilles et instruments correct',
-    'Prélèvements et pièces opératoires étiquetés',
-    'Événements indésirables signalés',
-    'Prescriptions postopératoires faites conjointement']],
-];
-const NB_CHECK = CHECK.reduce((n, [, l]) => n + l.length, 0);
 
 // ---------- Outils ----------
 const $ = s => document.querySelector(s);
@@ -173,8 +158,6 @@ const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 
 // 'sv' (suédois) donne la date locale au format AAAA-MM-JJ, celui des champs <input type="date">.
 const aujourdhui = () => new Date().toLocaleDateString('sv');
 const champ = (nom, lib, attr = '', val = '') => `<label class="champ">${lib}<input class="field" name="${nom}" value="${esc(val)}" ${attr}></label>`;
-const options = (liste, choisi) => liste.map(o => `<option${o === choisi ? ' selected' : ''}>${esc(o)}</option>`).join('');
-const nomInter = id => { const i = d.interventions.find(x => x.id === id); return i ? `${i.intervention} (${i.date}, salle ${i.salle})` : id ? '(intervention supprimée)' : ''; };
 const tete = (titre, retour) => `${retour ? `<button class="btn btn--plain retour" data-a="retour"><span aria-hidden="true">‹</span> ${retour}</button>` : ''}<h1>${esc(titre)}</h1>`;
 const section = (titre, corps) => `<h2 class="list-section-header">${titre}</h2>${corps}`;
 
@@ -182,17 +165,6 @@ const section = (titre, corps) => `<h2 class="list-section-header">${titre}</h2>
 const sans = s => String(s).toLowerCase().replace(/œ/g, 'oe').normalize('NFD').replace(/\p{M}/gu, '');
 const trouve = (texte, q) => sans(q).split(/\s+/).every(mot => sans(texte).includes(mot));
 console.assert(sans('Cholécystectomie Cœlio') === 'cholecystectomie coelio' && trouve('Césarienne obstétrique', 'cesar obst') && !trouve('Césarienne', 'hanche'), 'recherche');
-
-// Écart d'un comptage = attendu (initial + ajouts) − retrouvé. null tant que le compte final n'est pas saisi.
-const ecart = c => c.f === '' || c.f == null ? null : (+c.i || 0) + (+c.a || 0) - (+c.f);
-function etatCompt(i) {
-  const utilises = Object.values(i.compt || {}).filter(c => (+c.i || 0) + (+c.a || 0) > 0 || (c.f !== '' && c.f != null));
-  if (!utilises.length) return '—';
-  const e = utilises.map(ecart);
-  return e.some(x => x) ? 'ÉCART' : e.includes(null) ? 'En cours' : 'Conforme';
-}
-console.assert(ecart({ i: 10, a: 5, f: 15 }) === 0 && ecart({ i: 10, a: 5, f: 14 }) === 1 && ecart({ i: 1, a: 0, f: '' }) === null, 'ecart');
-console.assert(etatCompt({ compt: { a: { i: 10, a: 0, f: 9 } } }) === 'ÉCART' && etatCompt({ compt: { a: { i: 10, a: 0, f: '' } } }) === 'En cours' && etatCompt({}) === '—', 'etatCompt');
 
 // ---------- Morceaux d'écran réutilisés ----------
 // Liste à titres de groupe ; suppose les éléments déjà regroupés (c'est le cas dans guide.js).
@@ -205,7 +177,7 @@ function groupes(liste, cle, ligne) {
   return h ? h + '</ul>' : '<p class="t-secondary">Aucun résultat.</p>';
 }
 const listes = {
-  guide: q => groupes(GUIDE.filter(g => trouve(`${g.titre} ${g.spe} ${g.mots}`, q)), 'spe', g =>
+  guide: q => groupes(guideTous().filter(g => trouve(`${g.titre} ${g.spe} ${g.mots}`, q)), 'spe', g =>
     `<li><button class="list-row" data-a="guide" data-id="${g.id}">${esc(g.titre)}<span class="chevron" aria-hidden="true">›</span></button></li>`),
   // n = position de l'instrument dans guide.js ; son illustration, si elle existe, est img/n.jpg.
   lexique: q => groupes(INSTRUMENTS.map((i, n) => ({ ...i, n })).filter(i => trouve(`${i.nom} ${i.fam} ${i.usage}`, q)), 'fam', i =>
@@ -219,32 +191,38 @@ const ficheHtml = f => `<details class="card"><summary>${esc(f.titre)}${f.chirur
 // e = la fiche en cours de modification, ou les valeurs de départ d'une nouvelle fiche.
 const formFiche = e => `<form class="card form" data-type="fiches"><h2>${e.id ? 'Modifier la fiche' : 'Nouvelle fiche personnelle'}</h2><input type="hidden" name="id" value="${esc(e.id)}">
   ${champ('titre', 'Nom de la fiche', 'required', e.titre)}${champ('chirurgien', 'Chirurgien', '', e.chirurgien)}
-  <label class="champ">Intervention du guide<select class="field" name="guide"><option value="">Aucune</option>${GUIDE.map(g => `<option value="${g.id}"${g.id === e.guide ? ' selected' : ''}>${esc(g.titre)}</option>`).join('')}</select></label>
+  <label class="champ">Intervention du guide<select class="field" name="guide"><option value="">Aucune</option>${guideTous().map(g => `<option value="${g.id}"${g.id === e.guide ? ' selected' : ''}>${esc(g.titre)}</option>`).join('')}</select></label>
   ${RUBRIQUES.map(([k, lib]) => `<label class="champ">${lib}<textarea class="field" name="${k}" rows="3">${esc(e[k])}</textarea></label>`).join('')}
   <button class="btn btn--prominent">Enregistrer</button></form>`;
 
-function tableTraces(liste, avecInter) {
-  return `<div class="card scroll"><table><thead><tr><th>Quand</th><th>Type</th><th>Libellé</th><th>Réf. / lot</th><th>Péremption</th><th>Salle</th>${avecInter ? '<th>Intervention</th>' : ''}<th></th></tr></thead><tbody>${
-    liste.map(t => `<tr><td>${new Date(t.quand).toLocaleString('fr-FR', { dateStyle: 'short', timeStyle: 'short' })}</td><td>${esc(t.type)}</td><td>${esc(t.libelle)}</td><td>${esc(t.ref)}</td>
-      <td>${esc(t.peremption)}${t.peremption && t.peremption < aujourdhui() ? ' <span class="alerte">PÉRIMÉ</span>' : ''}</td><td>${esc(t.salle)}</td>${avecInter ? `<td>${esc(nomInter(t.inter))}</td>` : ''}
-      <td><button class="btn btn--plain btn--sm danger" data-a="suppr" data-t="traces" data-id="${esc(t.id)}">Supprimer</button></td></tr>`).join('') || '<tr><td colspan="8" class="t-secondary">Aucune ligne.</td></tr>'
-  }</tbody></table></div>`;
-}
-const formTrace = avecSalle => `<form class="card form" data-type="traces"><h2>Tracer un élément</h2>
-  <label class="champ">Type<select class="field" name="type">${options(TYPES_TRACE)}</select></label>
-  ${champ('libelle', 'Libellé', 'required')}${champ('ref', 'Référence / lot')}${champ('peremption', 'Péremption', 'type="date"')}${avecSalle ? champ('salle', 'Salle') : ''}
-  <button class="btn btn--prominent">Tracer</button></form>`;
-
 // ---------- Vues : chaque fonction renvoie le HTML d'un écran ----------
-const vue = { onglet: 'guide', date: aujourdhui(), inter: null, guide: null, edit: null };
+const vue = { onglet: 'guide', guide: null, edit: null, editG: null };
 
 const vues = {
-  guide: () => tete('Guide') + vueListe('Rechercher une intervention'),
+  guide: () => tete('Guide') + vueListe('Rechercher une intervention') + '<p style="margin-top:24px"><button class="btn btn--tinted" data-a="edit-guide" data-id="nouveau">Nouvelle intervention</button></p>',
   lexique: () => tete('Lexique') + vueListe('Rechercher un instrument'),
 
+  // Formulaire d'ajout ou de modification d'une intervention du guide (vue.editG = son id, ou « nouveau »).
+  guideForm() {
+    const g = guideTous().find(x => x.id === vue.editG) || { installation: [], temps: [] };
+    const zone = (nom, lib, val, n = 3) => `<label class="champ">${lib}<textarea class="field" name="${nom}" rows="${n}">${esc(val)}</textarea></label>`;
+    return `${tete(g.id ? 'Modifier la fiche' : 'Nouvelle intervention', 'Annuler')}
+    <form class="card form" data-type="guides" style="grid-template-columns:1fr"><input type="hidden" name="id" value="${esc(g.id)}">
+      ${champ('titre', 'Intervention', 'required', g.titre)}
+      ${champ('spe', 'Spécialité', 'required list="spes"', g.spe)}<datalist id="spes">${[...new Set(guideTous().map(x => x.spe))].map(s => `<option value="${esc(s)}">`).join('')}</datalist>
+      ${champ('mots', 'Mots-clés de recherche', '', g.mots)}
+      ${zone('indication', 'Indication', g.indication, 2)}${zone('principe', 'Principe', g.principe)}
+      ${zone('installation', 'Installation (une ligne par point)', g.installation.join('\n'), 5)}
+      ${zone('temps', 'Temps opératoires (une ligne par temps : temps | instruments | vigilance)', g.temps.map(t => [t.t, t.i, t.v].join(' | ').replace(/[ |]+$/, '')).join('\n'), 9)}
+      <button class="btn btn--prominent">Enregistrer</button></form>`;
+  },
+
   guideFiche() {
-    const g = GUIDE.find(x => x.id === vue.guide), mes = d.fiches.filter(f => f.guide === g.id);
-    return `${tete(g.titre, 'Guide')}<p class="t-secondary">${esc(g.spe)}</p>
+    const g = guideTous().find(x => x.id === vue.guide), mes = d.fiches.filter(f => f.guide === g.id);
+    const perso = d.guides.includes(g), fourni = GUIDE.some(x => x.id === g.id);
+    return `${tete(g.titre, 'Guide')}<p class="t-secondary">${esc(g.spe)}${perso ? ' · fiche modifiée sur cet appareil' : ''}</p>
+    <p><button class="btn btn--tinted btn--sm" data-a="edit-guide" data-id="${esc(g.id)}">Modifier cette fiche</button>
+      ${perso ? `<button class="btn btn--plain btn--sm danger" data-a="suppr" data-t="guides" data-id="${esc(g.id)}">${fourni ? "Rétablir l'original" : 'Supprimer'}</button>` : ''}</p>
     ${section('Présentation', `<div class="card"><p><strong>Indication.</strong> ${esc(g.indication)}</p><p><strong>Principe.</strong> ${esc(g.principe)}</p></div>`)}
     ${section('Installation', `<ul class="list">${g.installation.map(x => `<li class="list-row">${esc(x)}</li>`).join('')}</ul>`)}
     ${section('Temps opératoires', `<ol class="list">${g.temps.map((t, n) => `<li class="list-row etape"><span aria-hidden="true">${n + 1}</span><div><strong>${esc(t.t)}</strong>${t.i ? `<span class="t-secondary">Instruments : ${esc(t.i)}</span>` : ''}${t.v ? `<span>Vigilance : ${esc(t.v)}</span>` : ''}</div></li>`).join('')}</ol>`)}
@@ -260,58 +238,11 @@ const vues = {
       <label class="champ">Importer une sauvegarde (remplace tout)<input class="field" type="file" accept=".json,application/json"></label></div>`)}`;
   },
 
-  programme() {
-    const l = d.interventions.filter(i => i.date === vue.date).sort((a, b) => (a.heure + a.salle).localeCompare(b.heure + b.salle));
-    return `${tete('Programme')}<label class="champ" style="max-width:220px">Jour<input class="field" type="date" data-date value="${vue.date}"></label>
-    <div class="card scroll"><table><thead><tr><th>Heure</th><th>Salle</th><th>Intervention</th><th>Patient</th><th>Chirurgien</th><th>IBODE</th><th>Statut</th><th>Check-list</th><th>Comptage</th><th></th></tr></thead><tbody>${
-      l.map(i => { const c = etatCompt(i); return `<tr><td>${esc(i.heure)}</td><td>${esc(i.salle)}</td><td>${esc(i.intervention)}</td><td>${esc(i.patient)}</td><td>${esc(i.chirurgien)}</td><td>${esc(i.ibode)}</td>
-        <td><select class="field" data-statut="${esc(i.id)}" aria-label="Statut">${options(STATUTS, i.statut)}</select></td>
-        <td>${Object.values(i.check || {}).filter(Boolean).length}/${NB_CHECK}</td><td class="${c === 'ÉCART' ? 'alerte' : ''}">${c}</td>
-        <td style="white-space:nowrap"><button class="btn btn--tinted btn--sm" data-a="ouvrir" data-id="${esc(i.id)}">Ouvrir</button> <button class="btn btn--plain btn--sm danger" data-a="suppr" data-t="interventions" data-id="${esc(i.id)}">Supprimer</button></td></tr>`; }).join('') || '<tr><td colspan="10" class="t-secondary">Aucune intervention ce jour.</td></tr>'
-    }</tbody></table></div>
-    <form class="card form" data-type="interventions"><h2>Ajouter une intervention</h2>
-      ${champ('heure', 'Heure', 'type="time" required')}${champ('salle', 'Salle', 'required')}${champ('intervention', 'Intervention', 'required')}
-      ${champ('patient', 'Patient (initiales fictives)')}${champ('chirurgien', 'Chirurgien')}${champ('ibode', 'IBODE')}
-      <label class="champ">Fiche personnelle<select class="field" name="fiche"><option value="">Aucune</option>${d.fiches.map(f => `<option value="${esc(f.id)}">${esc(f.titre)}${f.chirurgien ? ` — ${esc(f.chirurgien)}` : ''}</option>`).join('')}</select></label>
-      <button class="btn btn--prominent">Ajouter</button></form>`;
-  },
-
-  inter() {
-    const i = d.interventions.find(x => x.id === vue.inter), f = d.fiches.find(x => x.id === i.fiche);
-    return `${tete(i.intervention, 'Programme')}
-    <p class="t-secondary">Salle ${esc(i.salle)}, ${esc(i.heure)} · Patient : ${esc(i.patient) || '—'} · Chirurgien : ${esc(i.chirurgien) || '—'} · IBODE : ${esc(i.ibode) || '—'}</p>
-    ${f ? ficheHtml(f) + (f.guide ? `<p><button class="btn btn--tinted" data-a="guide" data-id="${esc(f.guide)}">Voir cette intervention dans le guide</button></p>` : '') : ''}
-    <p class="t-footnote t-secondary" style="margin-top:24px">Check-list sécurité : version simplifiée, non officielle.</p>
-    ${CHECK.map(([phase, items], p) => `<h2 class="list-section-header" id="ph${p}">${phase}</h2><div class="list" role="group" aria-labelledby="ph${p}">${items.map((t, k) => `<label class="list-row"><input type="checkbox" data-check="${p}-${k}"${i.check?.[`${p}-${k}`] ? ' checked' : ''}>${t}</label>`).join('')}</div>`).join('')}
-    <h2 class="list-section-header">Comptages : <span id="etat"></span></h2>
-    <div class="card scroll"><table><thead><tr><th>Élément</th><th>Initial</th><th>Ajouts</th><th>Compte final</th><th>Résultat</th></tr></thead><tbody>${
-      COMPT.map(n => { const c = i.compt?.[n] || {}; return `<tr><th scope="row">${n}</th>${[['i', 'initial'], ['a', 'ajouts'], ['f', 'final']].map(([k, lib]) =>
-        `<td><input class="field" type="number" min="0" inputmode="numeric" data-compt="${n}" data-k="${k}" value="${esc(c[k])}" aria-label="${n} ${lib}"></td>`).join('')}<td data-ecart="${n}" aria-live="polite"></td></tr>`; }).join('')
-    }</tbody></table></div>
-    ${section("Traçabilité de l'intervention", tableTraces(d.traces.filter(t => t.inter === i.id)))}${formTrace(false)}`;
-  },
-
-  traces() {
-    return tete('Traçabilité') + tableTraces([...d.traces].sort((a, b) => b.quand.localeCompare(a.quand)), true) + formTrace(true);
-  },
 };
-
-function majCompt() {
-  const i = d.interventions.find(x => x.id === vue.inter);
-  for (const n of COMPT) {
-    const e = ecart(i.compt?.[n] || {}), td = $(`[data-ecart="${n}"]`);
-    td.textContent = e == null ? '' : e === 0 ? 'OK' : e > 0 ? `Manque ${e}` : `${-e} en trop`;
-    td.className = e ? 'alerte' : 'ok';
-  }
-  const etat = etatCompt(i);
-  $('#etat').textContent = etat;
-  $('#etat').className = etat === 'ÉCART' ? 'alerte' : '';
-}
 
 function render() {
   $('#nav').innerHTML = Object.entries(ONGLETS).map(([k, [lib, icone]]) => `<button class="tab" data-a="onglet" data-id="${k}"${k === vue.onglet ? ' aria-current="page"' : ''}><svg viewBox="0 0 24 24" aria-hidden="true">${icone}</svg>${lib}</button>`).join('');
-  $('#vue').innerHTML = vues[vue.inter ? 'inter' : vue.guide ? 'guideFiche' : vue.onglet]();
-  if (vue.inter) majCompt();
+  $('#vue').innerHTML = vues[vue.editG ? 'guideForm' : vue.guide ? 'guideFiche' : vue.onglet]();
 }
 
 // ---------- Actions : un seul écouteur par type d'événement, pour toute la page ----------
@@ -324,14 +255,15 @@ document.addEventListener('click', e => {
     $('#zoom img').alt = $('#zoom-nom').textContent = INSTRUMENTS[id].nom;
     return $('#zoom').showModal();
   }
-  if (a === 'onglet') { vue.onglet = id; vue.inter = vue.guide = vue.edit = null; }
-  else if (a === 'guide') { vue.onglet = 'guide'; vue.guide = id; vue.inter = vue.edit = null; }
-  else if (a === 'ouvrir') vue.inter = id;
-  else if (a === 'retour') vue.inter = vue.guide = vue.edit = null;
+  if (a === 'onglet') { vue.onglet = id; vue.guide = vue.edit = vue.editG = null; }
+  else if (a === 'guide') { vue.onglet = 'guide'; vue.guide = id; vue.edit = null; }
+  else if (a === 'retour') { if (vue.editG) vue.editG = null; else vue.guide = vue.edit = null; } // « Annuler » ramène à la fiche
   else if (a === 'editer') vue.edit = id;
+  else if (a === 'edit-guide') vue.editG = id;
   else if (a === 'suppr') {
     if (!confirm('Supprimer définitivement ?')) return;
-    d[t] = d[t].filter(x => x.id !== id); // les lignes de traçabilité d'une intervention supprimée sont conservées
+    d[t] = d[t].filter(x => x.id !== id);
+    if (t === 'guides' && !GUIDE.some(g => g.id === id)) vue.guide = null; // fiche ajoutée ici : elle n'existe plus
   } else if (a === 'export') {
     const lien = document.createElement('a');
     lien.href = URL.createObjectURL(new Blob([JSON.stringify(d, null, 1)], { type: 'application/json' }));
@@ -347,36 +279,27 @@ document.addEventListener('click', e => {
 $('#vue').addEventListener('submit', e => {
   e.preventDefault();
   const t = e.target.dataset.type, v = Object.fromEntries(new FormData(e.target));
-  if (t === 'interventions') { v.date = vue.date; v.statut = STATUTS[0]; }
-  if (t === 'traces') {
-    v.quand = new Date().toISOString();
-    v.inter = vue.inter;
-    if (vue.inter) v.salle = d.interventions.find(x => x.id === vue.inter).salle;
-  }
-  const existant = v.id && d[t].find(x => x.id === v.id);
-  if (existant) Object.assign(existant, v); else d[t].push({ ...v, id: uid() });
-  vue.edit = null;
+  if (t === 'guides') { v.installation = lignes(v.installation); v.temps = lireTemps(v.temps); }
+  v.id ||= uid(); // une fiche du guide modifiée garde son id : elle remplace l'originale
+  const existant = d[t].find(x => x.id === v.id);
+  if (existant) Object.assign(existant, v); else d[t].push(v);
+  if (t === 'guides') vue.guide = v.id;
+  vue.edit = vue.editG = null;
   sauver(); render();
 });
 
 // Recherche : on ne redessine que la liste, pour garder le curseur dans le champ.
 $('#vue').addEventListener('input', e => { if ('q' in e.target.dataset) $('#liste').innerHTML = listes[vue.onglet](e.target.value); });
 
+// Import d'une sauvegarde.
 $('#vue').addEventListener('change', async e => {
-  const el = e.target, ds = el.dataset, i = d.interventions.find(x => x.id === vue.inter);
-  if ('date' in ds) { if (el.value) { vue.date = el.value; render(); } return; }
-  if (ds.statut) d.interventions.find(x => x.id === ds.statut).statut = el.value;
-  else if (ds.check) (i.check ??= {})[ds.check] = el.checked;
-  else if (ds.compt) { ((i.compt ??= {})[ds.compt] ??= {})[ds.k] = el.value; majCompt(); } // pas de render() : on garde le curseur dans le tableau
-  else if (el.type === 'file') {
-    try {
-      const n = JSON.parse(await el.files[0].text());
-      if (!['interventions', 'fiches', 'traces'].every(k => Array.isArray(n[k]))) throw 0;
-      if (!confirm('Remplacer toutes les données actuelles ?')) return;
-      d = n; render();
-    } catch { return alert('Fichier invalide.'); }
-  } else return;
-  sauver();
+  if (e.target.type !== 'file') return;
+  try {
+    const n = JSON.parse(await e.target.files[0].text());
+    if (!Array.isArray(n.fiches)) throw 0;
+    if (!confirm('Remplacer toutes les données actuelles ?')) return;
+    d = n; d.guides ??= []; sauver(); render();
+  } catch { alert('Fichier invalide.'); }
 });
 
 render();

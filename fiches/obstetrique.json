@@ -1,0 +1,369 @@
+[
+  {
+    "id": "cesarienne-urgence",
+    "titre": "Césarienne en urgence (code rouge ou orange)",
+    "spe": "Obstétrique",
+    "mots": "césarienne urgente code rouge code orange extrême urgence anomalie rythme cardiaque fœtal ARCF procidence cordon hématome rétroplacentaire HRP échec extraction délai décision naissance",
+    "indication": "Menace vitale ou risque à court terme pour la mère ou l'enfant imposant une naissance rapide, pendant le travail ou en dehors.",
+    "principe": "Extraire l'enfant par laparotomie et hystérotomie segmentaire dans le délai fixé par le code couleur de l'établissement, puis refermer l'utérus et la paroi comme pour une césarienne classique.",
+    "installation": [
+      "Décubitus dorsal avec inclinaison latérale gauche de la table jusqu'à la naissance, pour limiter la compression de la veine cave.",
+      "Bras en abduction modérée sur appuis-bras, plaque de bistouri électrique posée, sonde vésicale mise en place ou vérifiée.",
+      "Badigeon rapide et drapage simplifié selon le protocole ; l'anesthésie (extension de péridurale, rachianesthésie ou générale) dépend du degré d'urgence.",
+      "Boîte de césarienne ouverte en priorité, aspiration fonctionnelle, table de réanimation néonatale prête et pédiatre prévenu."
+    ],
+    "temps": [
+      { "t": "Check-list adaptée à l'urgence et comptage initial", "i": "boîte de césarienne, compresses, champs abdominaux", "v": "Comptage initial des compresses et champs abdominaux même en code rouge, au besoin à voix haute pendant l'installation. Noter l'heure de la décision et l'heure d'entrée en salle." },
+      { "t": "Incision pariétale rapide", "i": "bistouri froid, ciseaux de Mayo, pinces de Kocher, écarteurs de Farabeuf", "v": "Incision transversale avec ouverture par étirement digital le plus souvent ; médiane selon l'équipe et le contexte. Noter l'heure d'incision." },
+      { "t": "Hystérotomie segmentaire transversale", "i": "bistouri froid, valve sus-pubienne, aspiration", "v": "Aspiration du liquide amniotique dès l'ouverture ; observer sa couleur." },
+      { "t": "Extraction de l'enfant et clampage du cordon", "i": "deux pinces de Kocher, ciseaux, champ stérile pour l'enfant, seringues pour gaz du sang au cordon", "v": "Noter l'heure de naissance. Prélèvements au cordon selon le protocole. Remise de l'enfant à la sage-femme ou au pédiatre sans faute d'asepsie." },
+      { "t": "Délivrance et vérification de la cavité utérine", "i": "cupule, compresses abdominales, pinces en cœur", "v": "Noter l'heure de délivrance. Prévenir l'anesthésiste pour l'injection de l'utérotonique. Placenta conservé pour examen ou anatomopathologie selon la prescription." },
+      { "t": "Hystérorraphie", "i": "porte-aiguille, fil résorbable, pinces en cœur ou pinces d'Allis, pince à disséquer", "v": "Rattraper pendant ce temps ce qui a été abrégé : comptage, traçabilité, antibioprophylaxie vérifiée avec l'anesthésiste." },
+      { "t": "Contrôle de l'hémostase et toilette péritonéale", "i": "compresses abdominales, aspiration, bistouri électrique", "v": "Premier comptage des compresses et champs abdominaux avant la fermeture du péritoine ou de l'aponévrose. Estimer les pertes sanguines (aspiration et pesée des champs)." },
+      { "t": "Fermeture pariétale et pansement", "i": "fil résorbable pour l'aponévrose, fil ou agrafes cutanées, pansement", "v": "Comptage final. Vérifier la couleur des urines et l'absence de saignement vaginal anormal à l'expression utérine en fin d'intervention." }
+    ]
+  },
+  {
+    "id": "cesarienne-iterative",
+    "titre": "Césarienne itérative (utérus cicatriciel)",
+    "spe": "Obstétrique",
+    "mots": "césarienne itérative utérus cicatriciel bicicatriciel multicicatriciel adhérences reprise cicatrice déhiscence",
+    "indication": "Nouvelle césarienne chez une patiente déjà césarisée, programmée ou décidée en cours de travail.",
+    "principe": "Reprendre l'ancienne voie d'abord, libérer les adhérences éventuelles, puis réaliser l'hystérotomie segmentaire et la fermeture en tenant compte d'un segment inférieur fragilisé et d'une vessie parfois ascensionnée.",
+    "installation": [
+      "Décubitus dorsal avec inclinaison latérale gauche jusqu'à la naissance.",
+      "Bras sur appuis-bras, plaque de bistouri électrique, sonde vésicale en place et perméable.",
+      "Boîte de césarienne complétée par des ciseaux de dissection et des écarteurs plus profonds ; boîte d'hystérectomie d'hémostase disponible en salle ou à proximité selon le protocole.",
+      "Vérifier au dossier la localisation du placenta ; un placenta inséré sur la cicatrice modifie la préparation."
+    ],
+    "temps": [
+      { "t": "Check-list et comptage initial", "i": "boîte de césarienne, compresses, champs abdominaux", "v": "Comptage initial. Vérifier la disponibilité des produits sanguins selon le protocole si un risque hémorragique est annoncé." },
+      { "t": "Reprise de l'ancienne cicatrice", "i": "bistouri froid, pinces de Kocher, bistouri électrique, écarteurs de Farabeuf", "v": "Excision de l'ancienne cicatrice cutanée selon l'équipe : prévoir une cupule et demander si la pièce est à adresser. Noter l'heure d'incision." },
+      { "t": "Ouverture prudente et libération des adhérences", "i": "ciseaux de Metzenbaum, pince à disséquer, tampons montés, valves", "v": "Temps plus long et plus hémorragique qu'une première césarienne. Risque de plaie vésicale ou digestive : surveiller la couleur des urines dans la poche." },
+      { "t": "Décollement vésico-utérin et hystérotomie segmentaire", "i": "ciseaux de Metzenbaum, bistouri froid, valve sus-pubienne, aspiration", "v": "Segment inférieur parfois très fin, voire déhiscent." },
+      { "t": "Extraction de l'enfant, clampage du cordon, délivrance", "i": "pinces de Kocher, ciseaux, champ pour l'enfant, cupule", "v": "Noter l'heure de naissance et l'heure de délivrance. Signaler toute délivrance difficile : elle fait craindre une anomalie d'insertion du placenta." },
+      { "t": "Hystérorraphie et contrôle de l'hémostase", "i": "porte-aiguille, fil résorbable, pinces en cœur, compresses abdominales", "v": "Premier comptage des compresses et champs abdominaux. En cas de doute sur la vessie, un test d'étanchéité peut être demandé : prévoir seringue et colorant selon le protocole." },
+      { "t": "Fermeture pariétale et pansement", "i": "fil résorbable, fil ou agrafes cutanées, drain selon l'équipe, pansement", "v": "Comptage final. Estimation des pertes sanguines. Vérification du globe utérin et des saignements vaginaux." }
+    ]
+  },
+  {
+    "id": "cesarienne-placenta-accreta",
+    "titre": "Césarienne pour placenta accreta ou prævia",
+    "spe": "Obstétrique",
+    "mots": "placenta accreta increta percreta spectre accreta prævia praevia recouvrant césarienne-hystérectomie traitement conservateur hémorragie",
+    "indication": "Placenta inséré bas ou anormalement adhérent au myomètre, le plus souvent sur un utérus cicatriciel, diagnostiqué avant la naissance.",
+    "principe": "Extraire l'enfant par une hystérotomie placée à distance du placenta, sans forcer la délivrance, puis soit retirer l'utérus avec le placenta en place, soit laisser le placenta dans l'utérus (traitement conservateur), selon la décision de l'équipe et de la patiente.",
+    "installation": [
+      "Décubitus dorsal avec inclinaison latérale gauche, membres inférieurs écartés sur jambières selon l'équipe pour surveiller le saignement vaginal et accéder au périnée.",
+      "Protection des points d'appui renforcée (intervention longue), bras accessibles à l'anesthésie, réchauffement de la patiente et des solutés.",
+      "Intervention programmée en centre adapté : boîte de césarienne et boîte d'hystérectomie ouvertes, matériel vasculaire et urologique disponible, récupérateur de sang selon le protocole.",
+      "Produits sanguins disponibles et vérifiés avant l'incision ; sondes urétérales posées en début d'intervention selon l'équipe."
+    ],
+    "temps": [
+      { "t": "Check-list renforcée et comptage initial", "i": "boîte de césarienne, boîte d'hystérectomie, compresses, champs abdominaux, clamps vasculaires", "v": "Faire préciser la stratégie prévue (hystérectomie ou conservation) et les intervenants à appeler. Comptage initial rigoureux : le nombre de champs utilisés sera élevé." },
+      { "t": "Laparotomie large", "i": "bistouri froid, bistouri électrique, écarteur autostatique, champs de bordure", "v": "Incision médiane ou transversale large selon l'équipe. Noter l'heure d'incision." },
+      { "t": "Hystérotomie à distance du placenta et extraction de l'enfant", "i": "bistouri froid, pinces de Kocher, ciseaux, aspiration, champ pour l'enfant", "v": "L'incision utérine est souvent corporéale ou fundique. Noter l'heure de naissance." },
+      { "t": "Section du cordon au ras, sans tentative de délivrance forcée", "i": "ligature résorbable, ciseaux", "v": "Ne pas tirer sur le cordon. C'est le moment où l'hémorragie peut débuter brutalement : aspiration double et champs prêts." },
+      { "t": "Fermeture rapide de l'hystérotomie", "i": "porte-aiguille, fil résorbable gros calibre, pinces en cœur", "v": "Noter l'heure de début d'une éventuelle hémorragie et tenir le relevé des pertes à voix haute pour l'anesthésie." },
+      { "t": "Hystérectomie placenta en place, ou conservation utérine", "i": "pinces de Jean-Louis Faure, ciseaux de Mayo et de Metzenbaum, dissecteur, fils résorbables, ligatures", "v": "Dissection vésicale difficile et hémorragique : risque de plaie de vessie et d'uretère. En cas de conservation, le placenta reste dans l'utérus : le noter clairement sur la feuille de bloc." },
+      { "t": "Contrôle de l'hémostase, vérification vésicale et urétérale", "i": "compresses abdominales, aspiration, seringue et colorant ou cystoscope selon l'équipe", "v": "Premier comptage. Pièce (utérus et placenta) adressée en anatomopathologie, étiquetée et tracée." },
+      { "t": "Drainage selon l'équipe, fermeture pariétale, pansement", "i": "drain, fil résorbable, fil ou agrafes cutanées, pansement", "v": "Comptage final. Estimation précise des pertes sanguines (aspiration, pesée des champs, sac de recueil sous-fessier)." }
+    ]
+  },
+  {
+    "id": "cerclage-col",
+    "titre": "Cerclage du col utérin par voie vaginale",
+    "spe": "Obstétrique",
+    "mots": "cerclage McDonald béance cervicale incompétence cervico-isthmique bandelette cerclage prophylactique cerclage à chaud cerclage en urgence menace fausse couche tardive",
+    "indication": "Béance du col exposant à une fausse couche tardive ou à un accouchement très prématuré, en prévention en fin de premier trimestre ou plus tard devant un col qui se modifie.",
+    "principe": "Passer un fil ou une bandelette non résorbable en bourse autour du col, par voie vaginale, puis le serrer pour maintenir le col fermé jusqu'au terme.",
+    "installation": [
+      "Position gynécologique, fesses au bord de la table, léger Trendelenburg selon l'équipe.",
+      "Jambières réglées sans compression du creux poplité ni de la tête du péroné, hanches sans hyperflexion ; bras sur appuis-bras.",
+      "Éclairage centré sur le périnée, opérateur assis, table d'instruments à portée.",
+      "Désinfection vulvo-vaginale douce avec un antiseptique adapté à la grossesse, selon le protocole."
+    ],
+    "temps": [
+      { "t": "Check-list et comptage initial", "i": "boîte de voie basse, compresses vaginales, tampons montés", "v": "Vérifier le terme et la réalisation d'un contrôle de la vitalité fœtale avant le geste selon le protocole. Comptage initial des compresses." },
+      { "t": "Exposition du col", "i": "valves vaginales, pinces à col atraumatiques (pinces en cœur)", "v": "Préhension douce du col : pas de pince traumatisante. En cas de poche des eaux visible (cerclage en urgence), manipulation très prudente." },
+      { "t": "Passage du fil en bourse autour du col", "i": "bandelette ou fil non résorbable de gros calibre sur aiguille, porte-aiguille long, pince à disséquer longue", "v": "Le fil est passé en plusieurs prises à la jonction entre le col et le vagin. Aucun nom de dispositif n'est imposé : présenter celui prévu par l'opérateur." },
+      { "t": "Serrage et nœud", "i": "ciseaux longs", "v": "Chefs laissés longs pour faciliter l'ablation. Faire préciser la position du nœud pour la noter au compte rendu." },
+      { "t": "Contrôle de l'hémostase et toilette vaginale", "i": "tampons montés, compresses vaginales", "v": "Comptage final des compresses vaginales : aucune ne doit rester en place. Signaler tout écoulement de liquide évoquant une rupture des membranes." },
+      { "t": "Traçabilité", "i": "", "v": "Tracer le type et la référence du fil ou de la bandelette. L'ablation est à prévoir en fin de grossesse : l'information doit figurer au dossier." }
+    ]
+  },
+  {
+    "id": "cerclage-cervico-isthmique",
+    "titre": "Cerclage cervico-isthmique par voie abdominale",
+    "spe": "Obstétrique",
+    "mots": "cerclage abdominal cervico-isthmique Benson bandelette isthme échec cerclage vaginal col court trachélectomie laparotomie cœlioscopie",
+    "indication": "Béance cervicale avec échec d'un cerclage vaginal ou col trop court ou absent pour être cerclé par voie basse ; geste réalisé avant la grossesse ou en début de grossesse.",
+    "principe": "Placer une bandelette non résorbable autour de l'isthme utérin, en dedans des vaisseaux utérins, par laparotomie ou cœlioscopie selon l'équipe. La bandelette reste en place et l'accouchement se fait par césarienne.",
+    "installation": [
+      "Décubitus dorsal pour une laparotomie ; jambes écartées et bras le long du corps pour une cœlioscopie, avec Trendelenburg.",
+      "Protection des points d'appui, épaulières ou matelas antidérapant en cas de Trendelenburg, plaque de bistouri électrique.",
+      "Sonde vésicale en place. Pas de manipulateur utérin si la patiente est enceinte.",
+      "Boîte de laparotomie gynécologique ou colonne de cœlioscopie, bandelette de cerclage prête."
+    ],
+    "temps": [
+      { "t": "Check-list et comptage initial", "i": "boîte de laparotomie ou instruments de cœlioscopie, compresses, champs abdominaux", "v": "Faire préciser si la patiente est enceinte et le terme. Comptage initial." },
+      { "t": "Voie d'abord", "i": "bistouri froid, bistouri électrique, écarteurs, ou trocarts et optique", "v": "Incision transversale sus-pubienne le plus souvent en laparotomie. Noter l'heure d'incision." },
+      { "t": "Ouverture du péritoine vésico-utérin et abaissement de la vessie", "i": "ciseaux de Metzenbaum, pince à disséquer, tampons montés", "v": "Utérus gravide fragile et très vascularisé : manipulation douce, pas de traction." },
+      { "t": "Repérage des pédicules utérins et passage de la bandelette à l'isthme", "i": "dissecteur, bandelette non résorbable sur aiguille ou passe-fil", "v": "Temps à risque de saignement par plaie des vaisseaux utérins : aspiration et clips ou ligatures prêts." },
+      { "t": "Serrage et nœud de la bandelette", "i": "porte-aiguille, ciseaux", "v": "Faire préciser la position du nœud (en avant ou en arrière) pour le compte rendu." },
+      { "t": "Fermeture du péritoine, hémostase et fermeture pariétale", "i": "fil résorbable, compresses, fil ou agrafes cutanées, pansement", "v": "Comptage final des compresses et champs abdominaux. Tracer la bandelette implantée. Contrôle de la vitalité fœtale après le geste selon le protocole." }
+    ]
+  },
+  {
+    "id": "revision-uterine",
+    "titre": "Délivrance artificielle et révision utérine",
+    "spe": "Obstétrique",
+    "mots": "DA RU délivrance artificielle révision utérine rétention placentaire non-délivrance hémorragie de la délivrance HPP post-partum cotylédon",
+    "indication": "Placenta non décollé après la naissance, hémorragie du post-partum, ou doute sur l'intégrité du placenta ou de la cavité utérine.",
+    "principe": "Introduire une main dans l'utérus pour décoller et extraire le placenta (délivrance artificielle), ou pour vérifier que la cavité est vide et la paroi intacte (révision utérine).",
+    "installation": [
+      "Position gynécologique, sur la table d'accouchement ou la table d'opération, fesses au bord.",
+      "Jambières sans compression du creux poplité ; bras accessible pour l'anesthésie, qui assure l'analgésie du geste.",
+      "Sac de recueil gradué glissé sous les fesses, éclairage sur le périnée.",
+      "Chariot d'hémorragie du post-partum à proximité, sonde vésicale évacuatrice prête."
+    ],
+    "temps": [
+      { "t": "Préparation et asepsie", "i": "antiseptique, champs stériles, sonde vésicale évacuatrice, casaque et gants longs stériles", "v": "Noter l'heure du diagnostic d'hémorragie et l'heure du geste. Vérifier que le sac de recueil est en place et lisible." },
+      { "t": "Introduction de la main et repérage du placenta", "i": "gants longs de révision utérine", "v": "L'autre main de l'opérateur abaisse le fond utérin à travers la paroi abdominale : dégager l'abdomen." },
+      { "t": "Décollement et extraction du placenta", "i": "plateau ou cupule pour le placenta", "v": "Noter l'heure de délivrance. Signaler un placenta qui ne se clive pas : cela fait craindre une anomalie d'insertion." },
+      { "t": "Révision de la cavité utérine", "i": "", "v": "Examen du placenta et des membranes sur le plateau pour vérifier qu'ils sont complets. Placenta conservé pour examen ou anatomopathologie selon la prescription." },
+      { "t": "Massage utérin et utérotoniques", "i": "", "v": "Les utérotoniques et l'antibioprophylaxie sont administrés par l'équipe d'anesthésie selon le protocole : noter les heures." },
+      { "t": "Examen de la filière génitale sous valves si le saignement persiste", "i": "valves vaginales, pinces en cœur, compresses vaginales, fil résorbable", "v": "Comptage des compresses vaginales. Relever les pertes sanguines et les annoncer à voix haute, à intervalles réguliers." }
+    ]
+  },
+  {
+    "id": "tamponnement-intra-uterin",
+    "titre": "Tamponnement intra-utérin par ballonnet",
+    "spe": "Obstétrique",
+    "mots": "ballonnet ballon tamponnement intra-utérin hémorragie post-partum HPP atonie utérine méchage vaginal",
+    "indication": "Hémorragie du post-partum par atonie utérine persistant après révision utérine et traitement utérotonique, avant de recourir à un geste invasif.",
+    "principe": "Gonfler un ballonnet dans la cavité utérine pour comprimer la paroi de l'intérieur et arrêter le saignement ; il est retiré dans les heures qui suivent selon le protocole.",
+    "installation": [
+      "Position gynécologique, fesses au bord de la table, sac de recueil gradué sous les fesses.",
+      "Jambières sans compression du creux poplité ; accès aux bras et aux voies veineuses pour l'anesthésie.",
+      "Chariot d'hémorragie du post-partum en salle, éclairage sur le périnée, échographe disponible selon l'équipe.",
+      "Sonde vésicale à demeure posée ou vérifiée."
+    ],
+    "temps": [
+      { "t": "Vérification de la vacuité utérine et de la filière génitale", "i": "valves vaginales, pinces en cœur, gants longs stériles", "v": "Le ballonnet n'est posé qu'après s'être assuré de l'absence de rétention et de déchirure. Noter l'heure." },
+      { "t": "Préparation du ballonnet", "i": "ballonnet de tamponnement intra-utérin, seringue de grand volume, sérum physiologique stérile, poche de recueil", "v": "Se conformer à la notice du dispositif pour le liquide et le volume maximal. Vérifier l'intégrité du ballonnet avant la pose." },
+      { "t": "Introduction du ballonnet dans la cavité utérine", "i": "valves vaginales, pinces en cœur ou pince longue", "v": "La pose est manuelle ou sous valves, parfois sous contrôle échographique selon l'équipe." },
+      { "t": "Remplissage progressif", "i": "seringue, sérum physiologique stérile", "v": "Compter à voix haute et noter le volume total injecté ainsi que l'heure de pose." },
+      { "t": "Maintien du ballonnet et raccordement du drainage", "i": "mèche ou compresses vaginales selon l'équipe, poche de recueil", "v": "Toute mèche ou compresse laissée dans le vagin est comptée, tracée et signalée dans les transmissions pour son ablation." },
+      { "t": "Contrôle de l'efficacité", "i": "", "v": "Surveiller le saignement par le drain du ballonnet et dans le sac de recueil. Si le saignement continue, l'équipe passe sans délai à l'étape suivante (embolisation ou chirurgie) : anticiper l'ouverture de la boîte de laparotomie." }
+    ]
+  },
+  {
+    "id": "ligatures-vasculaires-hpp",
+    "titre": "Ligatures vasculaires pour hémorragie du post-partum",
+    "spe": "Obstétrique",
+    "mots": "ligature artères utérines ligature étagée triple ligature Tsirulnikov ligature artères hypogastriques iliaques internes LBAH HPP hémorragie post-partum dévascularisation",
+    "indication": "Hémorragie du post-partum grave résistant au traitement médical, en cours de césarienne ou lorsque l'embolisation n'est pas possible.",
+    "principe": "Réduire l'apport de sang à l'utérus en liant des deux côtés les artères utérines, parfois complétées par les ligaments ronds et utéro-ovariens (triple ligature) ou par les artères hypogastriques, tout en conservant l'utérus.",
+    "installation": [
+      "Décubitus dorsal, membres inférieurs écartés sur jambières selon l'équipe pour surveiller le saignement vaginal.",
+      "Bras accessibles à l'anesthésie, protection des points d'appui, réchauffement de la patiente.",
+      "Boîte de césarienne ou de laparotomie complétée par des valves profondes, un dissecteur et des fils résorbables de gros calibre sur grande aiguille.",
+      "Boîte d'hystérectomie d'hémostase disponible en salle ; sac de recueil gradué sous les fesses."
+    ],
+    "temps": [
+      { "t": "Laparotomie ou reprise de la césarienne", "i": "bistouri froid, écarteur autostatique, champs abdominaux, aspiration", "v": "Noter l'heure d'incision. Comptage initial ou reprise du comptage de la césarienne en cours : ne pas mélanger les lots." },
+      { "t": "Extériorisation de l'utérus et exposition des pédicules", "i": "champs abdominaux humides, valves", "v": "Les champs sont nombreux dans ce contexte : tenir le décompte par écrit au fur et à mesure." },
+      { "t": "Ligature bilatérale des artères utérines", "i": "porte-aiguille, fil résorbable de gros calibre sur grande aiguille, pince à disséquer", "v": "La ligature prend le pédicule en masse en s'appuyant sur le myomètre. Risque urétéral : la vessie est abaissée au préalable." },
+      { "t": "Ligatures complémentaires des ligaments ronds et utéro-ovariens selon l'équipe", "i": "porte-aiguille, fil résorbable", "v": "" },
+      { "t": "Ligature des artères hypogastriques selon l'équipe", "i": "ciseaux de Metzenbaum, dissecteur, lacs, fil résorbable ou non selon l'équipe, valves profondes", "v": "Temps délicat : risque de plaie de la veine iliaque et de l'uretère. Avoir clamps vasculaires et fils vasculaires à disposition." },
+      { "t": "Évaluation de l'efficacité", "i": "compresses abdominales, aspiration", "v": "Surveiller le saignement vaginal dans le sac de recueil. En cas d'échec, enchaînement sur une compression utérine ou une hystérectomie : boîte prête." },
+      { "t": "Fermeture", "i": "fil résorbable, drain selon l'équipe, fil ou agrafes cutanées, pansement", "v": "Comptage final. Estimation des pertes sanguines totales depuis l'accouchement." }
+    ]
+  },
+  {
+    "id": "compression-uterine-b-lynch",
+    "titre": "Compression utérine (B-Lynch, capitonnage)",
+    "spe": "Obstétrique",
+    "mots": "B-Lynch plicature suture compressive capitonnage utérin Cho Hayman atonie utérine HPP hémorragie post-partum bretelles",
+    "indication": "Hémorragie du post-partum par atonie utérine résistant au traitement médical, lorsque la compression manuelle de l'utérus réduit le saignement.",
+    "principe": "Maintenir l'utérus comprimé par des sutures résorbables, passées en bretelles autour du fond utérin ou transfixiant ses deux faces (capitonnage), pour arrêter le saignement en conservant l'utérus.",
+    "installation": [
+      "Décubitus dorsal, membres inférieurs écartés sur jambières pour qu'un aide puisse contrôler le saignement vaginal.",
+      "Bras accessibles à l'anesthésie, protection des points d'appui, réchauffement.",
+      "Boîte de césarienne ou de laparotomie ; fil résorbable de gros calibre sur grande aiguille, ou aiguille droite pour le capitonnage, selon l'équipe.",
+      "Sac de recueil gradué sous les fesses, boîte d'hystérectomie disponible."
+    ],
+    "temps": [
+      { "t": "Laparotomie ou reprise de la césarienne, extériorisation de l'utérus", "i": "bistouri froid, écarteur autostatique, champs abdominaux", "v": "Noter l'heure. Comptage initial ou poursuite du comptage en cours." },
+      { "t": "Test de compression manuelle", "i": "", "v": "L'opérateur comprime l'utérus entre ses mains pendant qu'un aide regarde si le saignement vaginal diminue : ce test conditionne l'indication." },
+      { "t": "Vérification de la vacuité utérine", "i": "bistouri froid, pinces en cœur, compresses abdominales", "v": "L'hystérotomie est rouverte, ou réalisée après un accouchement par voie basse, selon la technique choisie." },
+      { "t": "Passage des sutures compressives", "i": "fil résorbable de gros calibre sur grande aiguille courbe ou aiguille droite, porte-aiguille", "v": "Préparer plusieurs fils identiques. Fil à résorption assez rapide, selon le choix de l'équipe." },
+      { "t": "Serrage des fils sous compression manuelle par l'aide", "i": "ciseaux", "v": "L'aide maintient l'utérus comprimé pendant le serrage." },
+      { "t": "Fermeture de l'hystérotomie et contrôle du saignement", "i": "fil résorbable, compresses abdominales, aspiration", "v": "Contrôle du saignement vaginal avant de refermer. Premier comptage." },
+      { "t": "Fermeture pariétale", "i": "fil résorbable, drain selon l'équipe, fil ou agrafes cutanées, pansement", "v": "Comptage final. Estimation des pertes sanguines. Tracer la technique réalisée pour le suivi." }
+    ]
+  },
+  {
+    "id": "hysterectomie-hemostase",
+    "titre": "Hystérectomie d'hémostase",
+    "spe": "Obstétrique",
+    "mots": "hystérectomie d'hémostase hystérectomie obstétricale péripartum subtotale totale HPP hémorragie post-partum sauvetage maternel",
+    "indication": "Hémorragie obstétricale menaçant la vie après échec ou impossibilité des traitements conservateurs, ou d'emblée dans certaines situations (placenta accreta, rupture utérine non réparable).",
+    "principe": "Retirer l'utérus pour supprimer la source du saignement, en conservant les annexes ; l'hystérectomie est le plus souvent subtotale (col laissé en place) car plus rapide, totale si le saignement vient du segment inférieur ou du col.",
+    "installation": [
+      "Décubitus dorsal, membres inférieurs écartés sur jambières selon l'équipe ; la patiente est souvent déjà installée pour une césarienne.",
+      "Protection des points d'appui, bras accessibles pour les voies veineuses et le monitorage, réchauffement de la patiente et des perfusions.",
+      "Boîte d'hystérectomie par voie haute, écarteur autostatique, valves profondes, deux aspirations, ligatures et fils résorbables de gros calibre en nombre.",
+      "Sonde vésicale en place ; sac de recueil gradué sous les fesses."
+    ],
+    "temps": [
+      { "t": "Laparotomie ou reprise de la césarienne, exposition", "i": "bistouri froid, écarteur autostatique, champs abdominaux, valves", "v": "Noter l'heure de décision et d'incision. Comptage en continu : les champs sont utilisés en grand nombre et dans l'urgence." },
+      { "t": "Section des ligaments ronds et des ligaments utéro-ovariens", "i": "pinces de Jean-Louis Faure ou pinces de Kocher longues, ciseaux de Mayo, ligatures résorbables", "v": "Les annexes sont conservées. Servir pinces et ligatures par paires, des deux côtés." },
+      { "t": "Décollement vésico-utérin", "i": "ciseaux de Metzenbaum, pince à disséquer, tampons montés", "v": "Tissus œdématiés et fragiles : risque de plaie vésicale. Surveiller la couleur des urines." },
+      { "t": "Ligature des pédicules utérins", "i": "pinces de Jean-Louis Faure, ciseaux de Mayo, fil résorbable de gros calibre serti", "v": "Temps qui arrête l'essentiel du saignement. Risque urétéral." },
+      { "t": "Section de l'isthme (subtotale) ou ouverture du vagin (totale), ablation de la pièce", "i": "bistouri froid ou ciseaux, pinces de Museux ou pinces en cœur, cupule", "v": "Utérus adressé en anatomopathologie, étiqueté et tracé. Préciser sur le bon si le placenta est encore en place." },
+      { "t": "Fermeture du moignon cervical ou de la tranche vaginale", "i": "porte-aiguille, fil résorbable", "v": "En cas d'hystérectomie totale, les instruments ayant touché le vagin sont mis à part." },
+      { "t": "Contrôle de l'hémostase", "i": "compresses abdominales, aspiration, bistouri électrique, agents hémostatiques locaux selon l'équipe", "v": "Premier comptage. Si un tamponnement par champs est laissé en place, leur nombre est noté sur la feuille de bloc et transmis par écrit." },
+      { "t": "Drainage selon l'équipe, fermeture pariétale, pansement", "i": "drain, fil résorbable, fil ou agrafes cutanées, pansement", "v": "Comptage final. Estimation des pertes sanguines totales. Relever les heures clés pour le dossier." }
+    ]
+  },
+  {
+    "id": "rupture-uterine",
+    "titre": "Laparotomie pour rupture utérine",
+    "spe": "Obstétrique",
+    "mots": "rupture utérine déhiscence utérus cicatriciel suture utérine hémopéritoine urgence vitale code rouge",
+    "indication": "Déchirure de la paroi utérine pendant le travail ou la grossesse, le plus souvent sur un utérus cicatriciel, suspectée ou constatée.",
+    "principe": "Ouvrir l'abdomen en urgence, extraire l'enfant s'il n'est pas né, faire le bilan des lésions puis suturer l'utérus, ou le retirer si la réparation n'est pas possible.",
+    "installation": [
+      "Décubitus dorsal avec inclinaison latérale gauche si l'enfant n'est pas né ; installation la plus rapide possible.",
+      "Bras sur appuis-bras, plaque de bistouri électrique, sonde vésicale posée ou vérifiée.",
+      "Boîte de césarienne ouverte en premier, boîte d'hystérectomie disponible, deux aspirations.",
+      "Table de réanimation néonatale prête et pédiatre prévenu si l'enfant est à naître."
+    ],
+    "temps": [
+      { "t": "Check-list adaptée à l'urgence et comptage initial", "i": "boîte de césarienne, compresses, champs abdominaux", "v": "Noter l'heure de décision et d'entrée en salle. Comptage initial même dans l'urgence." },
+      { "t": "Laparotomie rapide", "i": "bistouri froid, ciseaux de Mayo, pinces de Kocher, écarteurs", "v": "Noter l'heure d'incision. Hémopéritoine possible dès l'ouverture : aspiration en marche." },
+      { "t": "Extraction de l'enfant et du placenta", "i": "pinces de Kocher, ciseaux, champ pour l'enfant, cupule", "v": "L'enfant peut se trouver en partie ou en totalité dans l'abdomen. Noter l'heure de naissance et l'heure de délivrance." },
+      { "t": "Bilan des lésions", "i": "valves, compresses abdominales, pinces en cœur, aspiration", "v": "La déchirure peut s'étendre à la vessie ou aux pédicules utérins : surveiller la couleur des urines." },
+      { "t": "Suture de l'utérus, ou hystérectomie si la réparation est impossible", "i": "porte-aiguille, fil résorbable, pinces en cœur, ciseaux", "v": "Les berges sont parfois régularisées avant la suture. Anticiper l'ouverture de la boîte d'hystérectomie si l'opérateur l'annonce." },
+      { "t": "Réparation d'une plaie vésicale associée si besoin", "i": "fil résorbable fin, seringue et colorant pour test d'étanchéité selon l'équipe", "v": "" },
+      { "t": "Toilette péritonéale et contrôle de l'hémostase", "i": "sérum tiède, aspiration, compresses abdominales", "v": "Premier comptage. Estimation des pertes sanguines, hémopéritoine compris." },
+      { "t": "Fermeture pariétale et pansement", "i": "drain selon l'équipe, fil résorbable, fil ou agrafes cutanées, pansement", "v": "Comptage final." }
+    ]
+  },
+  {
+    "id": "geu-coelioscopie",
+    "titre": "Grossesse extra-utérine par cœlioscopie",
+    "spe": "Obstétrique",
+    "mots": "GEU grossesse extra-utérine ectopique tubaire salpingectomie salpingotomie cœlioscopie laparoscopie hémopéritoine",
+    "indication": "Grossesse implantée hors de l'utérus, le plus souvent dans une trompe, lorsque le traitement médical n'est pas indiqué ou a échoué, ou en urgence en cas de rupture.",
+    "principe": "Par cœlioscopie, retirer la trompe porteuse de la grossesse (salpingectomie) ou l'inciser pour en aspirer le contenu en la conservant (salpingotomie), et évacuer le sang présent dans l'abdomen.",
+    "installation": [
+      "Décubitus dorsal, jambes écartées sur jambières basses, bras le long du corps, puis Trendelenburg une fois les trocarts en place.",
+      "Épaulières ou matelas antidérapant, protection des coudes et des mains, jambières sans compression du creux poplité.",
+      "Sonde vésicale ; canulation utérine selon l'équipe.",
+      "Colonne de cœlioscopie aux pieds ou sur le côté, aspiration-lavage de gros débit, boîte de laparotomie disponible en salle si la patiente est instable."
+    ],
+    "temps": [
+      { "t": "Check-list et comptage initial", "i": "instruments de cœlioscopie, compresses, aiguilles", "v": "Vérifier le côté annoncé et l'état hémodynamique avec l'anesthésie. Comptage initial." },
+      { "t": "Création du pneumopéritoine et mise en place des trocarts", "i": "bistouri froid, trocart optique, optique, trocarts opérateurs, câble de lumière, tuyau d'insufflation", "v": "Technique d'introduction ouverte ou à l'aiguille selon l'équipe. Noter l'heure d'incision." },
+      { "t": "Exploration et aspiration de l'hémopéritoine", "i": "canule d'aspiration-lavage, pinces atraumatiques, sérum tiède", "v": "Relever le volume de sang aspiré avant de commencer le lavage, pour l'estimation des pertes." },
+      { "t": "Salpingectomie ou salpingotomie", "i": "pince bipolaire, ciseaux, pince fenêtrée, crochet ou pointe monopolaire pour la salpingotomie", "v": "Le geste dépend de l'état de la trompe, de l'autre trompe et du projet de la patiente : faire confirmer par l'opérateur." },
+      { "t": "Extraction de la pièce", "i": "sac d'extraction, pince à préhension", "v": "Pièce adressée en anatomopathologie, étiquetée avec le côté." },
+      { "t": "Lavage, contrôle de l'hémostase et vérification de l'autre annexe", "i": "canule d'aspiration-lavage, pince bipolaire", "v": "Noter le volume de lavage utilisé pour le soustraire du contenu du bocal d'aspiration." },
+      { "t": "Exsufflation, retrait des trocarts sous contrôle de la vue, fermeture", "i": "fil résorbable pour l'aponévrose, fil ou colle cutanée, pansements", "v": "Comptage final. Vérifier l'intégrité des instruments et de leurs gaines isolantes." }
+    ]
+  },
+  {
+    "id": "aspiration-endo-uterine",
+    "titre": "Aspiration endo-utérine (fausse couche, IVG instrumentale)",
+    "spe": "Obstétrique",
+    "mots": "aspiration endo-utérine curetage évacuateur fausse couche FCS grossesse arrêtée rétention trophoblastique IVG instrumentale interruption volontaire de grossesse môle hydatiforme",
+    "indication": "Évacuation du contenu de l'utérus au premier trimestre : grossesse arrêtée, fausse couche incomplète ou hémorragique, interruption volontaire de grossesse instrumentale, grossesse môlaire.",
+    "principe": "Dilater le col puis aspirer le contenu de la cavité utérine à l'aide d'une canule reliée à une source de vide.",
+    "installation": [
+      "Position gynécologique, fesses au bord de la table.",
+      "Jambières sans compression du creux poplité ni de la tête du péroné ; bras sur appuis-bras.",
+      "Système d'aspiration monté et testé avant l'installation, avec bocal de recueil.",
+      "Éclairage centré sur le périnée, échographe disponible selon l'équipe."
+    ],
+    "temps": [
+      { "t": "Check-list et préparation", "i": "boîte de curetage, canules d'aspiration de plusieurs diamètres, tuyau d'aspiration stérile", "v": "Vérifier l'identité, l'indication et le terme. Vérifier si une préparation du col a été faite et si un prélèvement est prévu." },
+      { "t": "Désinfection vulvo-vaginale et exposition du col", "i": "antiseptique, spéculum ou valves, pince de Pozzi", "v": "Comptage initial des compresses." },
+      { "t": "Dilatation du col", "i": "bougies de Hegar présentées dans l'ordre croissant", "v": "Temps à risque de perforation utérine et de fausse route : dilatation progressive, sans forcer." },
+      { "t": "Aspiration du contenu utérin", "i": "canule d'aspiration de diamètre adapté au terme, source de vide", "v": "Surveiller l'aspect et le volume du contenu du bocal. Signaler toute suspicion de tissu graisseux ou digestif, signe d'alerte de perforation." },
+      { "t": "Vérification de la vacuité", "i": "curette mousse selon l'équipe, sonde d'échographie avec protection", "v": "Le contrôle se fait par l'opérateur, à l'échographie ou avec une curette mousse selon l'équipe." },
+      { "t": "Retrait des instruments et contrôle du saignement", "i": "tampons montés, compresses vaginales", "v": "Comptage final : aucune compresse dans le vagin. Estimer les pertes sanguines." },
+      { "t": "Devenir du produit d'aspiration", "i": "pot de prélèvement", "v": "Envoi en anatomopathologie selon l'indication et le protocole (systématique en cas de suspicion de môle). Respecter la procédure de l'établissement pour les produits de conception." }
+    ]
+  },
+  {
+    "id": "curetage-retention-post-partum",
+    "titre": "Curetage ou aspiration pour rétention placentaire du post-partum",
+    "spe": "Obstétrique",
+    "mots": "rétention placentaire rétention trophoblastique post-partum post-abortum curetage échoguidé curette mousse hémorragie secondaire endométrite",
+    "indication": "Persistance de fragments placentaires dans l'utérus après un accouchement ou une fausse couche tardive, responsable de saignements ou d'infection.",
+    "principe": "Retirer les fragments restants par aspiration ou à la curette mousse, sous contrôle échographique, dans un utérus du post-partum volumineux et fragile.",
+    "installation": [
+      "Position gynécologique, fesses au bord de la table.",
+      "Jambières sans compression du creux poplité ; bras accessibles pour l'anesthésie.",
+      "Échographe en salle, écran visible par l'opérateur, sonde abdominale tenue par un aide.",
+      "Système d'aspiration testé ; sac de recueil gradué sous les fesses si le saignement est actif."
+    ],
+    "temps": [
+      { "t": "Check-list et préparation", "i": "boîte de curetage, grande curette mousse, canules d'aspiration de gros diamètre, pinces en cœur", "v": "Vérifier le délai depuis l'accouchement et la prescription de l'antibioprophylaxie selon le protocole. Comptage initial des compresses." },
+      { "t": "Désinfection et exposition du col", "i": "antiseptique, valves vaginales, pinces en cœur", "v": "Le col du post-partum est mou et fragile : préhension avec des pinces atraumatiques." },
+      { "t": "Dilatation du col si nécessaire", "i": "bougies de Hegar", "v": "Le col est souvent encore perméable dans les suites proches de l'accouchement." },
+      { "t": "Évacuation de la rétention sous échoguidage", "i": "canule d'aspiration ou grande curette mousse, pince à faux germes selon l'équipe", "v": "Paroi utérine molle : risque de perforation plus élevé qu'en dehors de la grossesse. Geste doux pour limiter le risque d'accolement des parois (synéchies)." },
+      { "t": "Contrôle échographique de la vacuité et du saignement", "i": "sonde d'échographie, tampons montés", "v": "Utérotoniques administrés par l'anesthésie selon le protocole. Estimer les pertes sanguines." },
+      { "t": "Retrait des instruments et prélèvements", "i": "pot de prélèvement, écouvillon selon la prescription", "v": "Produit adressé en anatomopathologie ; prélèvement bactériologique selon la prescription. Comptage final des compresses vaginales." }
+    ]
+  },
+  {
+    "id": "suture-perinee-complet",
+    "titre": "Suture d'un périnée complet (lésion du sphincter anal)",
+    "spe": "Obstétrique",
+    "mots": "périnée complet périnée complet compliqué LOSA lésion obstétricale du sphincter anal déchirure 3e degré 4e degré sphinctérorraphie déchirure périnéale sévère",
+    "indication": "Déchirure périnéale de l'accouchement atteignant le sphincter anal, avec ou sans ouverture de la muqueuse du canal anal.",
+    "principe": "Réparer plan par plan, de la profondeur vers la superficie : muqueuse anale si elle est ouverte, sphincter anal, muscles du périnée, vagin puis peau.",
+    "installation": [
+      "Position gynécologique, fesses dépassant légèrement le bord de la table, au bloc ou en salle d'intervention.",
+      "Jambières sans compression du creux poplité ; analgésie efficace assurée par l'anesthésie (péridurale complétée ou autre).",
+      "Bon éclairage centré sur le périnée, opérateur assis, aide pour l'exposition.",
+      "Nouvelle désinfection périnéale et drapage stérile ; sondage vésical selon le protocole."
+    ],
+    "temps": [
+      { "t": "Check-list et comptage initial", "i": "boîte de suture périnéale, compresses vaginales, tampon vaginal avec fil repère", "v": "Comptage initial des compresses. Si un tampon est placé dans le vagin pour isoler le champ, il porte un repère et il est noté." },
+      { "t": "Bilan des lésions", "i": "valves vaginales, pinces d'Allis, compresses", "v": "Le toucher rectal fait partie du bilan : prévoir un changement de gants pour l'opérateur. Le degré de la déchirure sera à reporter au compte rendu." },
+      { "t": "Suture de la muqueuse anale si elle est ouverte", "i": "fil résorbable fin, porte-aiguille fin, pince à disséquer fine", "v": "Temps septique : changement de gants et d'instruments ensuite, selon le protocole." },
+      { "t": "Repérage et suture du sphincter anal", "i": "pinces d'Allis pour saisir les deux extrémités du sphincter, fil résorbable à résorption lente", "v": "Suture bout à bout ou en paletot selon l'équipe." },
+      { "t": "Suture des muscles du périnée et du vagin", "i": "fil résorbable, porte-aiguille, ciseaux", "v": "" },
+      { "t": "Fermeture cutanée", "i": "fil résorbable fin", "v": "" },
+      { "t": "Contrôles finaux", "i": "gants propres, lubrifiant", "v": "Toucher rectal et toucher vaginal de contrôle par l'opérateur. Retrait du tampon vaginal et comptage final des compresses : aucune compresse dans le vagin. Estimer les pertes sanguines." }
+    ]
+  },
+  {
+    "id": "dechirure-cervico-vaginale-thrombus",
+    "titre": "Suture de déchirure cervico-vaginale et évacuation de thrombus génital",
+    "spe": "Obstétrique",
+    "mots": "déchirure du col déchirure vaginale dôme vaginal thrombus vaginal hématome puerpéral périgénital examen sous valves hémorragie post-partum HPP méchage",
+    "indication": "Saignement du post-partum d'origine cervicale ou vaginale malgré un utérus bien rétracté, ou hématome douloureux de la paroi vaginale ou de la vulve après l'accouchement.",
+    "principe": "Exposer le col et le vagin sous valves pour suturer les déchirures qui saignent ; en cas d'hématome, l'inciser, évacuer les caillots, faire l'hémostase puis fermer ou mécher la cavité.",
+    "installation": [
+      "Position gynécologique, fesses au bord de la table, au bloc opératoire.",
+      "Jambières sans compression du creux poplité ; analgésie ou anesthésie efficace, indispensable à une bonne exposition.",
+      "Éclairage puissant et orientable, un ou deux aides pour tenir les valves, sac de recueil gradué sous les fesses.",
+      "Chariot d'hémorragie du post-partum à proximité ; sonde vésicale selon le protocole."
+    ],
+    "temps": [
+      { "t": "Check-list et comptage initial", "i": "boîte de voie basse, valves vaginales de plusieurs tailles, compresses vaginales, mèche", "v": "Noter l'heure de début de l'hémorragie et l'heure du geste. Comptage initial des compresses." },
+      { "t": "Exposition et bilan sous valves", "i": "valves vaginales, pinces en cœur", "v": "Le col est déroulé sur toute sa circonférence à l'aide de plusieurs pinces en cœur : en prévoir au moins trois ou quatre." },
+      { "t": "Suture de la déchirure cervicale", "i": "fil résorbable, porte-aiguille long, pince à disséquer longue, ciseaux longs", "v": "La suture commence au-dessus de l'angle supérieur de la déchirure." },
+      { "t": "Suture des déchirures vaginales", "i": "fil résorbable, porte-aiguille long, tampons montés", "v": "Tenir le compte des compresses utilisées en profondeur, une par une." },
+      { "t": "Incision et évacuation d'un thrombus, hémostase", "i": "bistouri froid, aspiration, pinces hémostatiques, fil résorbable, cupule pour les caillots", "v": "Quantifier les caillots évacués pour l'estimation des pertes. Le vaisseau qui saigne n'est pas toujours retrouvé." },
+      { "t": "Capitonnage ou méchage vaginal selon l'équipe", "i": "mèche vaginale, sonde vésicale à demeure", "v": "Toute mèche laissée en place est comptée, notée sur la feuille de bloc et transmise par écrit pour son ablation." },
+      { "t": "Contrôle final", "i": "", "v": "Comptage final des compresses vaginales. Relevé des pertes sanguines. En cas de saignement persistant, un recours à l'embolisation peut être décidé : anticiper le transfert." }
+    ]
+  }
+]

@@ -1,0 +1,523 @@
+[
+  {
+    "id": "lobo-isthmectomie-thyroidienne",
+    "titre": "Lobo-isthmectomie thyroïdienne",
+    "spe": "Cou et thorax",
+    "mots": "thyroïde lobectomie thyroïdienne hémithyroïdectomie nodule isthme loboisthmectomie cervicotomie",
+    "indication": "Nodule thyroïdien unilatéral suspect, toxique ou compressif, quand un seul lobe doit être retiré.",
+    "principe": "Ablation d'un lobe de la thyroïde et de l'isthme, en préservant le nerf récurrent et les glandes parathyroïdes du côté opéré.",
+    "installation": [
+      "Décubitus dorsal, billot sous les épaules, tête en extension modérée calée dans une têtière ou un rond de tête.",
+      "Bras le long du corps, protection des coudes et des talons, yeux occlus et protégés.",
+      "Neuromonitorage du nerf récurrent (sonde d'intubation à électrodes) selon l'équipe : vérifier le montage avant le champage.",
+      "Bistouri électrique, pince de coagulation bipolaire ou dispositif de thermofusion selon l'équipe, aspiration."
+    ],
+    "temps": [
+      { "t": "Incision cervicale basse et décollement des lambeaux cutanés", "i": "bistouri lame froide, bistouri électrique, pinces à disséquer, écarteurs de Farabeuf, écarteur autostatique cervical", "v": "Vérifier le côté à opérer à la check-list, avant l'incision." },
+      { "t": "Ouverture de la ligne médiane et écartement des muscles sous-hyoïdiens", "i": "ciseaux de dissection, pinces à disséquer fines, écarteurs de Farabeuf", "v": "" },
+      { "t": "Libération du pôle supérieur et ligature du pédicule thyroïdien supérieur", "i": "dissecteur, ligatures fines, clips, pince bipolaire ou thermofusion", "v": "Ligatures et clips prêts à l'avance : le pédicule est court et profond." },
+      { "t": "Bascule du lobe, repérage du nerf récurrent et des parathyroïdes", "i": "tampons montés, dissecteur fin, pince bipolaire fine, sonde de stimulation si neuromonitorage", "v": "Champ exsangue indispensable : aspiration douce, pas de coagulation monopolaire près du nerf." },
+      { "t": "Ligature des branches de l'artère thyroïdienne inférieure et libération du lobe de la trachée", "i": "ligatures fines, clips, ciseaux fins, pince bipolaire", "v": "" },
+      { "t": "Section de l'isthme et exérèse de la pièce", "i": "pince de thermofusion ou fil de suture pour la tranche, ciseaux", "v": "Pièce identifiée avec le côté, orientée selon la demande du chirurgien ; examen extemporané selon le protocole." },
+      { "t": "Contrôle de l'hémostase et drainage éventuel", "i": "sérum tiède, pince bipolaire, hémostatique local selon l'équipe, drain aspiratif selon l'équipe", "v": "Une manœuvre d'hyperpression peut être demandée à l'anesthésiste pour dépister un saignement." },
+      { "t": "Fermeture plan par plan", "i": "fils résorbables, surjet intradermique ou colle cutanée, pansement", "v": "Comptage des compresses et des aiguilles avant la fermeture. Pansement non circulaire pour surveiller le cou (hématome compressif)." }
+    ]
+  },
+  {
+    "id": "parathyroidectomie",
+    "titre": "Parathyroïdectomie",
+    "spe": "Cou et thorax",
+    "mots": "parathyroïde adénome parathyroïdien hyperparathyroïdie PTH calcium cervicotomie HPT",
+    "indication": "Hyperparathyroïdie primaire par adénome, ou hyperparathyroïdie secondaire ou tertiaire résistante au traitement médical.",
+    "principe": "Ablation de la ou des glandes parathyroïdes pathologiques, par abord ciblé sur un adénome localisé ou par exploration des quatre glandes.",
+    "installation": [
+      "Décubitus dorsal, billot sous les épaules, tête en extension modérée dans une têtière.",
+      "Bras le long du corps, protection des points d'appui et des yeux.",
+      "Imagerie de repérage préopératoire disponible en salle.",
+      "Organisation des prélèvements anticipée : examen extemporané et dosage peropératoire de la parathormone selon le protocole."
+    ],
+    "temps": [
+      { "t": "Incision cervicale, médiane ou latéralisée sur l'adénome", "i": "bistouri lame froide, bistouri électrique, écarteurs de Farabeuf, écarteur autostatique", "v": "Vérifier le côté de l'adénome sur l'imagerie et à la check-list." },
+      { "t": "Abord de la loge thyroïdienne et bascule du lobe thyroïdien", "i": "ciseaux de dissection, pinces fines, tampons montés", "v": "" },
+      { "t": "Repérage du nerf récurrent et recherche de la glande pathologique", "i": "dissecteur fin, pince bipolaire fine, aspiration fine", "v": "Champ exsangue : la glande se reconnaît à sa couleur, le sang gêne l'identification." },
+      { "t": "Exérèse de la glande après contrôle de son pédicule", "i": "clips fins, ligatures fines, ciseaux fins", "v": "Chaque glande est placée dans un pot séparé, étiqueté avec son siège exact (supérieure ou inférieure, droite ou gauche)." },
+      { "t": "Confirmation : examen extemporané ou dosage de parathormone", "i": "pots et bons d'anatomopathologie, tubes de prélèvement sanguin", "v": "Noter l'heure de l'exérèse : les prélèvements sanguins sont faits à des temps précis selon le protocole." },
+      { "t": "Exploration des autres glandes si nécessaire", "i": "mêmes instruments de dissection fine", "v": "En cas de réimplantation d'un fragment de glande, garder le tissu dans du sérum froid selon le protocole et tracer le site." },
+      { "t": "Hémostase et fermeture", "i": "pince bipolaire, fils résorbables, surjet intradermique, drain selon l'équipe", "v": "Comptage des compresses et des aiguilles avant la fermeture." }
+    ]
+  },
+  {
+    "id": "curage-ganglionnaire-cervical-thyroide",
+    "titre": "Curage ganglionnaire cervical pour cancer thyroïdien",
+    "spe": "Cou et thorax",
+    "mots": "curage central latéral récurrentiel jugulo-carotidien évidement ganglionnaire cancer thyroïde ganglions cou",
+    "indication": "Cancer de la thyroïde avec atteinte ganglionnaire prouvée ou suspectée, le plus souvent associé à une thyroïdectomie totale.",
+    "principe": "Exérèse en bloc du tissu cellulo-ganglionnaire du compartiment central (autour de la trachée et des nerfs récurrents) et, si besoin, du compartiment latéral le long des vaisseaux jugulo-carotidiens.",
+    "installation": [
+      "Décubitus dorsal, billot sous les épaules, tête en extension et tournée du côté opposé pour un curage latéral.",
+      "Bras le long du corps, protection des points d'appui et des yeux.",
+      "Champage large, remontant jusqu'à la mandibule et à la mastoïde pour un curage latéral.",
+      "Neuromonitorage selon l'équipe ; nombreux pots d'anatomopathologie préparés et étiquetés à l'avance."
+    ],
+    "temps": [
+      { "t": "Incision cervicale, prolongée latéralement si curage latéral", "i": "bistouri lame froide, bistouri électrique, écarteurs de Farabeuf, crochets", "v": "Vérifier le ou les côtés du curage à la check-list." },
+      { "t": "Curage du compartiment central après la thyroïdectomie", "i": "dissecteur fin, pince bipolaire fine, clips, ciseaux fins", "v": "Dissection au contact du nerf récurrent et des parathyroïdes : pas de traction ni de coagulation à l'aveugle." },
+      { "t": "Abord du compartiment latéral : libération du muscle sterno-cléido-mastoïdien", "i": "écarteurs, lacs, bistouri électrique", "v": "" },
+      { "t": "Dissection le long de la veine jugulaire interne et de la carotide", "i": "ciseaux de dissection, dissecteur, lacs vasculaires, clips, ligatures", "v": "Clamps vasculaires et fils vasculaires fins disponibles en cas de plaie veineuse." },
+      { "t": "Exérèse du tissu ganglionnaire en préservant le nerf spinal accessoire, le nerf vague et le nerf phrénique", "i": "pince bipolaire, clips, ligatures fines", "v": "À gauche, risque de plaie du canal thoracique à la base du cou : signaler tout écoulement clair ou laiteux." },
+      { "t": "Conditionnement des pièces", "i": "pots, étiquettes, bons d'anatomopathologie", "v": "Un pot par secteur ganglionnaire, avec le côté et le secteur annoncés à voix haute par le chirurgien." },
+      { "t": "Hémostase, drainage aspiratif et fermeture", "i": "drains aspiratifs, fils résorbables, surjet intradermique ou agrafes", "v": "Comptage avant la fermeture. Repérer chaque drain (côté, loge) sur le pansement et dans le dossier." }
+    ]
+  },
+  {
+    "id": "tracheotomie-chirurgicale",
+    "titre": "Trachéotomie chirurgicale",
+    "spe": "Cou et thorax",
+    "mots": "trachéo trachée canule ventilation prolongée sevrage voies aériennes",
+    "indication": "Ventilation mécanique prolongée, obstruction des voies aériennes supérieures ou protection des voies aériennes.",
+    "principe": "Ouverture de la face antérieure de la trachée cervicale et mise en place d'une canule pour assurer la ventilation.",
+    "installation": [
+      "Décubitus dorsal, billot sous les épaules, tête en extension et strictement dans l'axe.",
+      "Bras le long du corps, protection des points d'appui.",
+      "Canules de plusieurs tailles en salle, ballonnet testé avant l'incision, raccord de ventilation stérile prêt.",
+      "Coordination étroite avec l'anesthésiste, qui gère la sonde d'intubation pendant l'ouverture trachéale."
+    ],
+    "temps": [
+      { "t": "Incision cervicale basse entre le cartilage cricoïde et la fourchette sternale", "i": "bistouri lame froide, bistouri électrique, écarteurs de Farabeuf", "v": "" },
+      { "t": "Ouverture de la ligne médiane et écartement des muscles sous-hyoïdiens", "i": "ciseaux de dissection, pinces à disséquer, écarteurs de Farabeuf", "v": "Rester strictement médian : les écarteurs doivent être tenus de façon symétrique." },
+      { "t": "Refoulement ou section de l'isthme thyroïdien", "i": "dissecteur, pinces hémostatiques, ligatures ou fil serti pour la tranche, pince bipolaire", "v": "Hémostase soigneuse avant d'ouvrir la trachée." },
+      { "t": "Exposition et ouverture de la trachée", "i": "crochet trachéal, bistouri lame froide neuve, écarteur trachéal à trois branches, aspiration", "v": "Risque de feu des voies aériennes : ne pas utiliser le bistouri électrique à l'ouverture de la trachée, concentration d'oxygène abaissée par l'anesthésiste." },
+      { "t": "Retrait progressif de la sonde d'intubation et mise en place de la canule", "i": "canule de trachéotomie avec mandrin, seringue pour le ballonnet, raccord de ventilation stérile", "v": "Temps critique : canule lubrifiée et prête en main, aspiration fonctionnelle, sonde d'intubation retirée seulement jusqu'au-dessus de l'orifice tant que la ventilation par la canule n'est pas confirmée." },
+      { "t": "Gonflage du ballonnet et contrôle de la ventilation", "i": "seringue, raccord au circuit de ventilation", "v": "Attendre la confirmation de l'anesthésiste (courbe de capnographie) avant de lâcher la canule." },
+      { "t": "Fixation de la canule et fermeture partielle de la peau", "i": "fils non résorbables cutanés, cordon ou collier de fixation, compresse fendue", "v": "Comptage avant la fermeture. Tracer le type et la taille de la canule ; la boîte et l'écarteur trachéal suivent le patient selon le protocole." }
+    ]
+  },
+  {
+    "id": "lobectomie-pulmonaire-vats",
+    "titre": "Lobectomie pulmonaire par vidéothoracoscopie",
+    "spe": "Cou et thorax",
+    "mots": "poumon cancer VATS thoracoscopie CTVA lobectomie vidéo-assistée curage médiastinal CBNPC",
+    "indication": "Cancer bronchopulmonaire localisé à un lobe, plus rarement lésion bénigne ou infectieuse détruisant un lobe.",
+    "principe": "Ablation d'un lobe du poumon après section séparée de sa veine, de ses artères et de sa bronche, par de petites incisions et sous contrôle vidéo, avec curage ganglionnaire en cas de cancer.",
+    "installation": [
+      "Décubitus latéral sur le côté sain, table cassée ou billot sous le thorax pour ouvrir les espaces intercostaux ; intubation sélective pour exclure le poumon opéré.",
+      "Bras supérieur sur un appui-bras, coussin sous l'aisselle déclive, coussin entre les genoux, protection du nerf fibulaire et des malléoles, appuis pubien et sacré ou matelas à dépression.",
+      "Tête dans l'axe du rachis, œil et oreille déclives vérifiés après la mise en position.",
+      "Colonne vidéo et écrans de part et d'autre, optique à vision oblique, agrafeuses endoscopiques avec recharges vasculaires et parenchymateuses.",
+      "Boîte de thoracotomie et clamps vasculaires ouverts ou immédiatement disponibles pour une conversion."
+    ],
+    "temps": [
+      { "t": "Incisions : orifice d'optique et mini-thoracotomie d'utilité", "i": "bistouri lame froide, bistouri électrique, trocart, protecteur de paroi souple, optique", "v": "Vérifier le côté à la check-list et l'exclusion pulmonaire avec l'anesthésiste avant d'entrer dans la plèvre." },
+      { "t": "Exploration de la cavité et libération des adhérences", "i": "pince à préhension pulmonaire atraumatique, crochet ou ciseaux coagulateurs, aspiration longue", "v": "" },
+      { "t": "Dissection du hile et section de la veine du lobe", "i": "dissecteur long, lacs, tampons montés endoscopiques, agrafeuse endoscopique avec recharge vasculaire", "v": "Vérifier le type de recharge à voix haute avec le chirurgien avant chaque agrafage. Tampon monté toujours prêt pour comprimer un saignement." },
+      { "t": "Section des branches artérielles du lobe", "i": "dissecteur, lacs, agrafeuse avec recharge vasculaire, clips ou ligatures", "v": "Temps le plus à risque hémorragique : matériel de conversion prêt, aspiration fonctionnelle." },
+      { "t": "Section de la bronche lobaire", "i": "agrafeuse endoscopique avec recharge adaptée à la bronche", "v": "Avant l'agrafage, l'anesthésiste peut réventiler le poumon pour vérifier que les lobes restants se regonflent." },
+      { "t": "Achèvement des scissures et extraction du lobe", "i": "agrafeuse avec recharges parenchymateuses, sac d'extraction", "v": "Extraction toujours dans un sac. Pièce identifiée (lobe, côté) ; examen extemporané de la tranche bronchique selon la demande." },
+      { "t": "Curage ganglionnaire médiastinal", "i": "pince à préhension, dissecteur, ciseaux coagulateurs ou thermofusion, clips", "v": "Un pot par site ganglionnaire, numéroté selon l'annonce du chirurgien." },
+      { "t": "Test d'aérostase, drainage thoracique et fermeture", "i": "sérum tiède, drain thoracique, système de recueil, fils de fixation, fils résorbables", "v": "Comptage des compresses, tampons montés et aiguilles avant la fermeture. Système de drainage préparé et raccordé avant la réexpansion pulmonaire." }
+    ]
+  },
+  {
+    "id": "lobectomie-pulmonaire-thoracotomie",
+    "titre": "Lobectomie pulmonaire par thoracotomie",
+    "spe": "Cou et thorax",
+    "mots": "poumon cancer thoracotomie postéro-latérale lobectomie ouverte curage médiastinal bilobectomie",
+    "indication": "Cancer bronchopulmonaire d'un lobe quand la voie vidéo-assistée n'est pas adaptée (tumeur volumineuse ou proximale, adhérences) ou après conversion.",
+    "principe": "Ablation d'un lobe pulmonaire par ouverture du thorax entre deux côtes, avec contrôle séparé de la veine, des artères et de la bronche, et curage ganglionnaire.",
+    "installation": [
+      "Décubitus latéral sur le côté sain, table cassée ou billot sous le thorax ; intubation sélective.",
+      "Bras supérieur sur un appui-bras sans étirement de l'épaule, coussin sous l'aisselle déclive, coussin entre les genoux, protection du nerf fibulaire et des malléoles.",
+      "Maintien par appuis pubien et sacré ou matelas à dépression ; plaque de bistouri posée à distance du champ.",
+      "Boîte de thoracotomie avec écarteur intercostal, clamps vasculaires et bronchiques, agrafeuses et recharges."
+    ],
+    "temps": [
+      { "t": "Thoracotomie : incision cutanée et section ou écartement des muscles de la paroi", "i": "bistouri lame froide, bistouri électrique, écarteurs de Farabeuf, compresses abdominales", "v": "Vérifier le côté à la check-list. Les compresses de paroi sont comptées dès leur mise en place." },
+      { "t": "Ouverture de l'espace intercostal et mise en place de l'écarteur", "i": "rugine, bistouri électrique, écarteur intercostal de type Finochietto, champs de bordure", "v": "Demander l'exclusion du poumon à l'anesthésiste avant l'ouverture de la plèvre." },
+      { "t": "Exploration et libération du poumon, section du ligament triangulaire", "i": "pinces à préhension pulmonaire, ciseaux longs, pinces à disséquer longues, tampons montés", "v": "" },
+      { "t": "Dissection du hile, ligature ou agrafage de la veine et des artères du lobe", "i": "dissecteur long, lacs, ligatures, fils vasculaires, clamps vasculaires, agrafeuse avec recharges vasculaires", "v": "Fils vasculaires montés et clamps à portée de main pendant tout le temps vasculaire." },
+      { "t": "Section et fermeture de la bronche lobaire", "i": "clamp bronchique, agrafeuse ou fils de suture bronchique, bistouri", "v": "Instruments ayant touché la lumière bronchique considérés comme souillés et écartés." },
+      { "t": "Section des scissures et exérèse de la pièce", "i": "agrafeuse avec recharges parenchymateuses, ciseaux", "v": "Pièce identifiée (lobe, côté) ; examen extemporané de la tranche bronchique selon la demande." },
+      { "t": "Curage ganglionnaire médiastinal", "i": "ciseaux longs, pinces longues, clips, pince bipolaire", "v": "Un pot par site ganglionnaire, étiqueté selon l'annonce du chirurgien." },
+      { "t": "Test d'aérostase et mise en place des drains thoraciques", "i": "sérum tiède, drains thoraciques, système de recueil, fils de fixation", "v": "Premier comptage avant de retirer l'écarteur. Repérer chaque drain (antérieur, postérieur) s'il y en a deux." },
+      { "t": "Fermeture de la thoracotomie", "i": "rapprocheur de côtes, gros fils résorbables péricostaux, fils résorbables musculaires, fil ou agrafes cutanées", "v": "Comptage final avant la fermeture des plans musculaires. Remise à plat de la table avant de serrer les points costaux." }
+    ]
+  },
+  {
+    "id": "lobectomie-pulmonaire-robot-assistee",
+    "titre": "Lobectomie pulmonaire robot-assistée",
+    "spe": "Cou et thorax",
+    "mots": "poumon cancer robot RATS chirurgie robotique lobectomie thoracoscopie robot-assistée",
+    "indication": "Cancer bronchopulmonaire localisé à un lobe, dans les centres équipés d'un robot chirurgical.",
+    "principe": "Même intervention que la lobectomie par vidéothoracoscopie, les instruments étant portés par les bras d'un robot piloté par le chirurgien depuis une console.",
+    "installation": [
+      "Décubitus latéral sur le côté sain, table cassée, intubation sélective ; mêmes protections que pour la vidéothoracoscopie.",
+      "La position ne peut plus être modifiée une fois le robot arrimé : vérifier tous les points d'appui et la tête avant l'arrimage.",
+      "Chariot patient amené selon le plan de salle de l'équipe, bras houssés stérilement, console et colonne vidéo disposées pour laisser l'accès à l'anesthésiste.",
+      "Boîte de thoracotomie ouverte ou immédiatement disponible ; procédure de désarrimage en urgence connue de toute l'équipe."
+    ],
+    "temps": [
+      { "t": "Mise en place des trocarts robotiques et du trocart de l'aide", "i": "bistouri lame froide, trocarts robotiques, trocart d'assistance, optique", "v": "Vérifier le côté à la check-list et l'exclusion pulmonaire avant le premier trocart." },
+      { "t": "Insufflation éventuelle de dioxyde de carbone et arrimage du robot", "i": "tubulure d'insufflation, instruments robotiques (pince bipolaire, pince à préhension, dissecteur)", "v": "Surveiller l'absence de conflit entre les bras et le patient (bras, hanche, tête). Tracer le nombre d'utilisations des instruments robotiques." },
+      { "t": "Dissection du hile et section de la veine et des artères du lobe", "i": "agrafeuse avec recharges vasculaires (robotique ou tenue par l'aide), clips, lacs, tampons montés", "v": "Le chirurgien est à distance du patient : l'aide et l'IBODE gèrent aspiration et tampons en cas de saignement. Tampon monté toujours prêt." },
+      { "t": "Section de la bronche et des scissures", "i": "agrafeuse avec recharges adaptées", "v": "Annoncer à voix haute le type de recharge avant chaque agrafage." },
+      { "t": "Extraction du lobe dans un sac", "i": "sac d'extraction, agrandissement d'un orifice au bistouri", "v": "Pièce identifiée (lobe, côté) ; extemporané selon la demande." },
+      { "t": "Curage ganglionnaire médiastinal", "i": "instruments robotiques de dissection, clips", "v": "Un pot par site ganglionnaire. Les petits tampons introduits dans le thorax sont comptés un à un." },
+      { "t": "Désarrimage du robot, test d'aérostase et drainage", "i": "sérum tiède, drain thoracique, système de recueil", "v": "Retirer les instruments sous contrôle de la vue avant d'éloigner le chariot." },
+      { "t": "Fermeture des orifices", "i": "fils résorbables, fil cutané ou colle", "v": "Comptage des compresses, tampons et aiguilles avant la fermeture." }
+    ]
+  },
+  {
+    "id": "pneumonectomie",
+    "titre": "Pneumonectomie",
+    "spe": "Cou et thorax",
+    "mots": "poumon cancer pneumonectomie thoracotomie exérèse totale poumon moignon bronchique",
+    "indication": "Cancer bronchopulmonaire proximal ne pouvant pas être retiré par une lobectomie, plus rarement poumon détruit.",
+    "principe": "Ablation de tout un poumon après section de l'artère pulmonaire, des deux veines pulmonaires et de la bronche souche du côté opéré.",
+    "installation": [
+      "Décubitus latéral sur le côté sain, table cassée ou billot sous le thorax ; intubation sélective.",
+      "Bras supérieur sur un appui-bras, coussin sous l'aisselle déclive, coussin entre les genoux, protection du nerf fibulaire et des malléoles.",
+      "Maintien par appuis pubien et sacré ou matelas à dépression.",
+      "Boîte de thoracotomie, clamps vasculaires, agrafeuses avec recharges vasculaires et bronchiques ; produits sanguins disponibles selon le protocole."
+    ],
+    "temps": [
+      { "t": "Thoracotomie et mise en place de l'écarteur intercostal", "i": "bistouri lame froide, bistouri électrique, rugine, écarteur intercostal, champs de bordure", "v": "Vérification du côté à la check-list : l'erreur de côté serait ici irréversible." },
+      { "t": "Exploration et confirmation de la nécessité de la pneumonectomie", "i": "pinces à préhension pulmonaire, ciseaux longs, tampons montés", "v": "Des prélèvements pour examen extemporané peuvent être demandés avant la décision." },
+      { "t": "Dissection et section des veines pulmonaires", "i": "dissecteur long, lacs, agrafeuse avec recharges vasculaires ou clamps et fils vasculaires", "v": "L'ouverture du péricarde est possible selon l'extension : prévoir fils et instruments fins." },
+      { "t": "Dissection et section de l'artère pulmonaire", "i": "dissecteur, lacs, clamp vasculaire, agrafeuse avec recharge vasculaire ou fils vasculaires", "v": "Temps hémorragique majeur : clamps et fils vasculaires montés, aspiration vérifiée. Un clampage d'épreuve peut être réalisé avec l'anesthésiste." },
+      { "t": "Section de la bronche souche et exérèse du poumon", "i": "agrafeuse avec recharge bronchique ou clamp bronchique et fils de suture, bistouri", "v": "L'anesthésiste retire toute sonde ou tout bloqueur situé dans la bronche avant l'agrafage. Pièce identifiée avec le côté." },
+      { "t": "Test d'étanchéité du moignon bronchique et couverture éventuelle par un lambeau", "i": "sérum tiède, fils fins, ciseaux, pinces à disséquer longues", "v": "" },
+      { "t": "Curage ganglionnaire médiastinal", "i": "ciseaux longs, clips, pince bipolaire", "v": "Un pot par site ganglionnaire." },
+      { "t": "Drainage de la cavité selon le protocole et fermeture de la thoracotomie", "i": "drain thoracique, système de recueil, rapprocheur de côtes, fils péricostaux, fils résorbables", "v": "Comptages avant le retrait de l'écarteur et avant la fermeture. Le drain de pneumonectomie n'est jamais mis en aspiration (risque de bascule du médiastin) : il est géré selon le protocole et signalé clairement lors des transmissions." }
+    ]
+  },
+  {
+    "id": "segmentectomie-pulmonaire-vats",
+    "titre": "Segmentectomie pulmonaire par vidéothoracoscopie",
+    "spe": "Cou et thorax",
+    "mots": "poumon segmentectomie résection infralobaire anatomique VATS thoracoscopie petit nodule épargne parenchymateuse",
+    "indication": "Petit cancer périphérique, nodule suspect ou patient dont la fonction respiratoire ne permet pas une lobectomie.",
+    "principe": "Ablation anatomique d'un ou plusieurs segments d'un lobe, après section de la bronche, de l'artère et de la veine propres à ces segments.",
+    "installation": [
+      "Décubitus latéral sur le côté sain, table cassée ou billot sous le thorax ; intubation sélective.",
+      "Bras supérieur sur un appui-bras, coussin sous l'aisselle déclive, coussin entre les genoux, protection du nerf fibulaire et des malléoles.",
+      "Colonne vidéo, optique à vision oblique, agrafeuses endoscopiques avec recharges vasculaires et parenchymateuses ; imagerie par fluorescence selon l'équipe.",
+      "Boîte de thoracotomie disponible pour une conversion."
+    ],
+    "temps": [
+      { "t": "Incisions : orifice d'optique et mini-thoracotomie d'utilité", "i": "bistouri lame froide, bistouri électrique, trocart, protecteur de paroi, optique", "v": "Vérifier le côté et le segment prévu à la check-list ; imagerie affichée en salle." },
+      { "t": "Exploration et repérage de la lésion", "i": "pince à préhension pulmonaire, tampon monté, palpateur", "v": "" },
+      { "t": "Dissection et section de la veine et des artères segmentaires", "i": "dissecteur fin long, lacs, clips, ligatures, agrafeuse avec recharge vasculaire fine", "v": "Vaisseaux de petit calibre : clips et recharges de la bonne taille préparés à l'avance." },
+      { "t": "Section de la bronche segmentaire", "i": "agrafeuse avec recharge adaptée ou ligature", "v": "Un test de réventilation peut être demandé à l'anesthésiste avant la section." },
+      { "t": "Repérage du plan entre les segments", "i": "optique avec mode fluorescence et colorant injecté par l'anesthésiste selon l'équipe, bistouri électrique pour le marquage", "v": "Selon la méthode, coordination avec l'anesthésiste (réventilation ou injection) : anticiper la demande." },
+      { "t": "Section du parenchyme le long du plan intersegmentaire et extraction", "i": "agrafeuse avec plusieurs recharges parenchymateuses, sac d'extraction", "v": "Pièce orientée selon la demande ; examen extemporané fréquent (nature de la lésion, marge), qui peut conduire à compléter par une lobectomie." },
+      { "t": "Curage ou échantillonnage ganglionnaire", "i": "pince à préhension, dissecteur, clips, thermofusion", "v": "Un pot par site ganglionnaire." },
+      { "t": "Test d'aérostase, drainage et fermeture", "i": "sérum tiède, drain thoracique, système de recueil, fils résorbables", "v": "Comptage des compresses, tampons montés et aiguilles avant la fermeture." }
+    ]
+  },
+  {
+    "id": "resection-pulmonaire-atypique-vats",
+    "titre": "Résection pulmonaire atypique par vidéothoracoscopie",
+    "spe": "Cou et thorax",
+    "mots": "wedge résection cunéiforme nodule pulmonaire biopsie pulmonaire métastase pneumopathie interstitielle VATS thoracoscopie",
+    "indication": "Nodule pulmonaire périphérique à analyser ou à retirer, métastase pulmonaire, ou biopsie pulmonaire pour une maladie diffuse du poumon.",
+    "principe": "Exérèse d'un coin de poumon contenant la lésion, par agrafage du parenchyme sans dissection des vaisseaux ni des bronches.",
+    "installation": [
+      "Décubitus latéral sur le côté sain, table cassée ou billot sous le thorax ; intubation sélective.",
+      "Bras supérieur sur un appui-bras, coussin sous l'aisselle déclive, coussin entre les genoux, protection du nerf fibulaire et des malléoles.",
+      "Colonne vidéo, optique à vision oblique, agrafeuse endoscopique avec recharges parenchymateuses.",
+      "Circuit des prélèvements anticipé : extemporané, pièce fraîche, bactériologie selon l'indication."
+    ],
+    "temps": [
+      { "t": "Mise en place des trocarts", "i": "bistouri lame froide, trocarts, optique", "v": "Vérifier le côté à la check-list et l'exclusion pulmonaire avant le premier trocart." },
+      { "t": "Exploration et repérage de la lésion", "i": "pince à préhension pulmonaire, tampon monté, palpation au doigt par un orifice", "v": "Un repérage préopératoire du nodule (harpon, colorant) a pu être posé : le signaler et le manipuler avec précaution." },
+      { "t": "Présentation du parenchyme et agrafage à distance de la lésion", "i": "pince à préhension pulmonaire, agrafeuse endoscopique avec plusieurs recharges parenchymateuses", "v": "Compter les recharges utilisées et les tracer." },
+      { "t": "Extraction de la pièce dans un sac", "i": "sac d'extraction", "v": "Extraction protégée systématique. Envoi selon la demande : extemporané, frais, ou fragments séparés pour bactériologie." },
+      { "t": "Attente du résultat extemporané et geste complémentaire éventuel", "i": "matériel de lobectomie disponible si un geste complémentaire est prévu", "v": "Transmettre le résultat au chirurgien sans délai et le tracer." },
+      { "t": "Contrôle de l'aérostase et de l'hémostase sur la ligne d'agrafes", "i": "sérum tiède, aspiration-irrigation", "v": "" },
+      { "t": "Drainage thoracique et fermeture des orifices", "i": "drain thoracique, système de recueil, fils de fixation, fils résorbables", "v": "Comptage avant la fermeture. Réexpansion du poumon sous contrôle de la vue avant le retrait de l'optique." }
+    ]
+  },
+  {
+    "id": "pneumothorax-bullectomie-symphyse-vats",
+    "titre": "Cure de pneumothorax par vidéothoracoscopie (bullectomie et symphyse pleurale)",
+    "spe": "Cou et thorax",
+    "mots": "pneumothorax récidivant bulles blebs bullectomie pleurodèse abrasion pleurale pleurectomie talcage symphyse VATS",
+    "indication": "Pneumothorax spontané récidivant, persistant malgré le drainage, ou premier épisode dans certaines situations à risque.",
+    "principe": "Résection des bulles du sommet du poumon par agrafage, puis création d'une adhérence entre le poumon et la paroi (abrasion, pleurectomie ou talcage selon l'équipe) pour éviter la récidive.",
+    "installation": [
+      "Décubitus latéral sur le côté sain, table cassée ou billot sous le thorax ; intubation sélective.",
+      "Bras supérieur sur un appui-bras, coussin sous l'aisselle déclive, coussin entre les genoux, protection du nerf fibulaire et des malléoles.",
+      "Si un drain thoracique est déjà en place, il reste raccordé et non clampé pendant le transfert et l'installation, selon la consigne médicale.",
+      "Colonne vidéo, optique à vision oblique, agrafeuse endoscopique, matériel d'abrasion ou talc stérile selon l'équipe."
+    ],
+    "temps": [
+      { "t": "Mise en place des trocarts", "i": "bistouri lame froide, trocarts, optique", "v": "Vérifier le côté à la check-list. Le drain déjà en place est retiré ou son orifice réutilisé selon le chirurgien." },
+      { "t": "Exploration et recherche des bulles et d'une fuite", "i": "pince à préhension pulmonaire, tampon monté, sérum tiède", "v": "Une épreuve sous eau avec réventilation douce peut être demandée à l'anesthésiste." },
+      { "t": "Résection du sommet pulmonaire porteur des bulles", "i": "pince à préhension pulmonaire, agrafeuse endoscopique avec recharges parenchymateuses", "v": "Pièce adressée en anatomopathologie, extraite dans un sac ou par un trocart." },
+      { "t": "Symphyse pleurale : abrasion ou pleurectomie pariétale", "i": "tampon abrasif monté sur une pince longue, dissecteur, pince à préhension", "v": "Les tampons abrasifs sont comptés ; geste qui fait saigner en nappe, aspiration prête." },
+      { "t": "Talcage éventuel selon l'équipe", "i": "talc stérile, dispositif de pulvérisation", "v": "Tracer le produit utilisé (lot, quantité)." },
+      { "t": "Contrôle de l'hémostase et de l'aérostase", "i": "sérum tiède, aspiration-irrigation, pince bipolaire ou crochet coagulateur", "v": "" },
+      { "t": "Drainage thoracique et fermeture", "i": "drain thoracique, système de recueil, fils de fixation, fils résorbables", "v": "Comptage avant la fermeture. Le drain est mis en aspiration selon la prescription : la préciser lors des transmissions." }
+    ]
+  },
+  {
+    "id": "thoracoscopie-biopsies-pleurales-talcage",
+    "titre": "Thoracoscopie pour biopsies pleurales et talcage",
+    "spe": "Cou et thorax",
+    "mots": "pleurésie épanchement pleural pleuroscopie biopsie plèvre talcage pleurodèse mésothéliome pleurésie néoplasique",
+    "indication": "Épanchement pleural récidivant ou sans diagnostic, en particulier quand une origine cancéreuse est suspectée.",
+    "principe": "Évacuation du liquide pleural, biopsies de la plèvre sous contrôle de la vue, puis pulvérisation de talc pour accoler le poumon à la paroi et empêcher la récidive de l'épanchement.",
+    "installation": [
+      "Décubitus latéral sur le côté sain, billot sous le thorax ; anesthésie générale avec intubation sélective ou sédation selon l'équipe.",
+      "Bras supérieur sur un appui-bras, coussin sous l'aisselle déclive, coussin entre les genoux, protection du nerf fibulaire et des malléoles.",
+      "Patient souvent dyspnéique : limiter le temps passé à plat et installer en coordination avec l'anesthésiste.",
+      "Colonne vidéo, bocaux d'aspiration de grande capacité, flacons pour cytologie, biochimie et bactériologie du liquide."
+    ],
+    "temps": [
+      { "t": "Incision et introduction du premier trocart", "i": "bistouri lame froide, pince à disséquer, trocart mousse, optique", "v": "Vérifier le côté à la check-list." },
+      { "t": "Évacuation progressive de l'épanchement", "i": "aspiration, flacons de prélèvement", "v": "Mesurer et noter le volume aspiré ; prélever le liquide avant toute irrigation." },
+      { "t": "Exploration de la cavité et libération des cloisons", "i": "second trocart, pince à préhension, tampon monté, aspiration longue", "v": "" },
+      { "t": "Biopsies de la plèvre pariétale", "i": "pince à biopsie, pince à préhension, coagulation", "v": "Biopsies multiples : pots séparés selon les sites annoncés ; fixateur ou envoi à l'état frais selon la demande." },
+      { "t": "Talcage si le poumon peut se réexpandre", "i": "talc stérile, dispositif de pulvérisation", "v": "Le talcage se décide en fin d'exploration : ne préparer le produit qu'à la demande. Tracer le lot." },
+      { "t": "Mise en place du drain thoracique sous contrôle de la vue", "i": "drain thoracique, système de recueil, fil de fixation", "v": "" },
+      { "t": "Fermeture des orifices", "i": "fils résorbables, fil cutané", "v": "Comptage avant la fermeture. Sur les terrains à risque d'ensemencement tumoral, le chirurgien peut demander de repérer les orifices dans le dossier." }
+    ]
+  },
+  {
+    "id": "decortication-pleuropulmonaire",
+    "titre": "Décortication pleuropulmonaire",
+    "spe": "Cou et thorax",
+    "mots": "empyème pleurésie purulente pyothorax hémothorax cailloté poche pleurale décortication pleurectomie thoracotomie thoracoscopie débridement",
+    "indication": "Pleurésie purulente cloisonnée ou enkystée, hémothorax cailloté, ou poumon emprisonné par une coque fibreuse qui l'empêche de se regonfler.",
+    "principe": "Évacuation de la collection et ablation de la coque fibreuse qui engaine le poumon et tapisse la paroi, pour permettre au poumon de se réexpandre. L'abord se fait par vidéothoracoscopie aux stades précoces, par thoracotomie quand la coque est épaisse.",
+    "installation": [
+      "Décubitus latéral sur le côté sain, table cassée ou billot sous le thorax ; intubation sélective.",
+      "Bras supérieur sur un appui-bras, coussin sous l'aisselle déclive, coussin entre les genoux, protection du nerf fibulaire et des malléoles.",
+      "Intervention septique et hémorragique : grands volumes de sérum tiède, aspiration de grande capacité, produits sanguins disponibles selon le protocole.",
+      "Colonne vidéo et boîte de thoracotomie toutes deux prêtes ; flacons de bactériologie."
+    ],
+    "temps": [
+      { "t": "Abord : trocarts de thoracoscopie ou thoracotomie", "i": "bistouri lame froide, bistouri électrique, trocarts et optique, ou rugine et écarteur intercostal", "v": "Vérifier le côté à la check-list. Paroi souvent épaissie et espaces intercostaux serrés." },
+      { "t": "Évacuation de la collection et prélèvements", "i": "aspiration de gros calibre, curettes, pinces à faux anneaux, flacons de bactériologie", "v": "Prélèvements bactériologiques (liquide, fausses membranes) dès l'ouverture, acheminés sans délai ; mycobactéries selon la demande." },
+      { "t": "Effondrement des cloisons et débridement", "i": "pinces à faux anneaux, tampons montés, aspiration, lavage au sérum tiède", "v": "" },
+      { "t": "Décortication du poumon : clivage de la coque viscérale", "i": "bistouri lame froide, ciseaux, tampons montés, pinces à disséquer longues, dissecteur mousse", "v": "L'anesthésiste peut réventiler doucement le poumon pour aider à trouver le plan. Fuites aériennes et saignement en nappe fréquents." },
+      { "t": "Ablation de la coque pariétale si nécessaire", "i": "rugine, dissecteur mousse, bistouri électrique", "v": "Surveiller les pertes sanguines : annoncer le volume aspiré et le nombre de compresses imbibées." },
+      { "t": "Lavage abondant, contrôle de l'hémostase et de la réexpansion", "i": "sérum tiède en grande quantité, pince bipolaire, hémostatiques locaux selon l'équipe", "v": "Noter les volumes de lavage pour ne pas fausser le bilan des pertes." },
+      { "t": "Mise en place de drains thoraciques de gros calibre", "i": "drains thoraciques, systèmes de recueil, fils de fixation", "v": "Souvent deux drains : les repérer (antérieur, postérieur)." },
+      { "t": "Fermeture", "i": "rapprocheur de côtes et fils péricostaux si thoracotomie, fils résorbables, fil cutané", "v": "Comptage rigoureux des compresses et tampons avant la fermeture : la cavité est vaste et anfractueuse." }
+    ]
+  },
+  {
+    "id": "drainage-thoracique",
+    "titre": "Drainage thoracique chirurgical",
+    "spe": "Cou et thorax",
+    "mots": "drain thoracique drain pleural pneumothorax hémothorax épanchement pleural exsufflation pleurotomie",
+    "indication": "Pneumothorax, hémothorax ou épanchement pleural abondant ou mal toléré nécessitant une évacuation continue.",
+    "principe": "Introduction d'un drain dans la cavité pleurale à travers un espace intercostal, raccordé à un système de recueil à valve antiretour, pour évacuer l'air ou le liquide et permettre au poumon de se regonfler.",
+    "installation": [
+      "Décubitus dorsal ou demi-assis, bras du côté à drainer relevé au-dessus de la tête, ou décubitus latéral selon le chirurgien.",
+      "Patient souvent éveillé et dyspnéique : le rassurer, oxygène et surveillance en place, anesthésie locale ou sédation selon le cas.",
+      "Système de recueil préparé et vérifié avant l'incision (niveaux d'eau si le système en comporte, source d'aspiration disponible).",
+      "Drains de plusieurs calibres en salle, le choix dépendant de ce qu'il faut évacuer (air, liquide, sang)."
+    ],
+    "temps": [
+      { "t": "Repérage du point d'entrée et anesthésie locale plan par plan", "i": "seringue, aiguilles, anesthésique local prescrit, antiseptique, champs", "v": "Vérifier le côté avec l'imagerie et, si possible, avec le patient. Tracer l'anesthésique local utilisé." },
+      { "t": "Incision cutanée", "i": "bistouri lame froide", "v": "" },
+      { "t": "Dissection mousse jusqu'à la plèvre, au ras du bord supérieur de la côte inférieure", "i": "pince hémostatique longue ou ciseaux mousses", "v": "Le pédicule intercostal chemine sous la côte supérieure : c'est la raison du trajet au bord supérieur de la côte." },
+      { "t": "Ouverture de la plèvre et exploration au doigt", "i": "pince hémostatique, doigt ganté", "v": "Issue d'air ou de liquide : prévoir aspiration et prélèvements (bactériologie, cytologie, biochimie) si demandés." },
+      { "t": "Introduction et orientation du drain", "i": "drain thoracique, pince longue pour le guider, clamp", "v": "Introduction sans mandrin pointu en force. Vérifier que tous les orifices latéraux du drain sont dans le thorax." },
+      { "t": "Raccordement au système de recueil", "i": "système de recueil, raccord, tubulure d'aspiration", "v": "Raccord fermement emboîté et sécurisé ; vérifier le bullage ou l'oscillation. Système toujours maintenu plus bas que le thorax." },
+      { "t": "Fixation du drain et pansement", "i": "fil non résorbable de fixation, fil d'attente selon l'équipe, pansement", "v": "Noter le calibre, le repère à la peau, l'heure de pose et le volume évacué. Ne pas clamper pendant le transport, sauf consigne médicale." }
+    ]
+  },
+  {
+    "id": "mediastinoscopie",
+    "titre": "Médiastinoscopie cervicale",
+    "spe": "Cou et thorax",
+    "mots": "médiastin ganglions adénopathies biopsie stadification cancer poumon sarcoïdose lymphome médiastinoscope",
+    "indication": "Adénopathies médiastinales à biopsier, pour le bilan d'extension d'un cancer du poumon ou le diagnostic d'une maladie ganglionnaire (lymphome, sarcoïdose, tuberculose).",
+    "principe": "Par une courte incision au-dessus du sternum, un tube optique est glissé le long de la trachée pour voir et biopsier les ganglions du médiastin.",
+    "installation": [
+      "Décubitus dorsal, billot sous les épaules, tête en extension dans une têtière.",
+      "Bras le long du corps, protection des points d'appui et des yeux.",
+      "Champage large incluant le cou et tout le thorax, pour permettre une sternotomie en urgence.",
+      "Médiastinoscope avec source de lumière ou colonne vidéo ; boîte de sternotomie et scie sternale disponibles en salle."
+    ],
+    "temps": [
+      { "t": "Incision horizontale au-dessus de la fourchette sternale", "i": "bistouri lame froide, bistouri électrique, écarteurs de Farabeuf", "v": "" },
+      { "t": "Ouverture de la ligne médiane jusqu'à la face antérieure de la trachée", "i": "ciseaux de dissection, pinces à disséquer, écarteurs de Farabeuf", "v": "" },
+      { "t": "Création du tunnel prétrachéal au doigt", "i": "doigt ganté, tampon monté", "v": "" },
+      { "t": "Introduction du médiastinoscope et dissection des ganglions", "i": "médiastinoscope, aspiration-coagulation longue, dissecteur long", "v": "Champ opératoire étroit entouré de gros vaisseaux : aspiration fonctionnelle et mèches longues prêtes." },
+      { "t": "Biopsies ganglionnaires", "i": "pince à biopsie longue, aiguille de ponction longue selon l'équipe", "v": "Un pot par site ganglionnaire, étiqueté selon l'annonce du chirurgien. Extemporané, pièce fraîche pour lymphome ou bactériologie selon la demande : poser la question avant de fixer." },
+      { "t": "Contrôle de l'hémostase", "i": "aspiration-coagulation, mèche ou compresse longue, hémostatique local selon l'équipe", "v": "En cas d'hémorragie : tamponnement par mèche à travers le médiastinoscope et préparation immédiate de la sternotomie. Toute mèche laissée en place est annoncée et tracée." },
+      { "t": "Fermeture plan par plan", "i": "fils résorbables, surjet intradermique", "v": "Comptage des compresses, mèches et aiguilles avant la fermeture. Drain rarement nécessaire." }
+    ]
+  },
+  {
+    "id": "thymectomie-sternotomie",
+    "titre": "Thymectomie par sternotomie",
+    "spe": "Cou et thorax",
+    "mots": "thymus thymome myasthénie tumeur médiastin antérieur sternotomie médiastin",
+    "indication": "Thymome ou autre tumeur du médiastin antérieur, surtout si elle est volumineuse ou envahissante ; myasthénie selon l'indication retenue par l'équipe.",
+    "principe": "Ouverture verticale du sternum puis ablation en bloc du thymus et de la graisse qui l'entoure, entre les deux nerfs phréniques.",
+    "installation": [
+      "Décubitus dorsal, billot longitudinal ou transversal sous les épaules selon l'équipe, tête calée.",
+      "Bras le long du corps ou en abduction modérée, protection des coudes, des talons et de l'occiput.",
+      "Champage du menton à l'ombilic, élargi aux deux côtés du thorax.",
+      "Scie sternale vérifiée avant l'incision, écarteur sternal, clamps vasculaires, fils d'acier ; chez le patient myasthénique, précautions anesthésiques spécifiques."
+    ],
+    "temps": [
+      { "t": "Incision médiane et préparation du sternum", "i": "bistouri lame froide, bistouri électrique, écarteurs de Farabeuf", "v": "" },
+      { "t": "Sternotomie à la scie", "i": "scie sternale, cire à os ou hémostatique selon l'équipe, compresses", "v": "L'anesthésiste interrompt brièvement la ventilation pendant le passage de la scie. Scie testée avant l'incision." },
+      { "t": "Mise en place de l'écarteur sternal et hémostase des berges", "i": "écarteur sternal, bistouri électrique, champs de bordure", "v": "Ouverture progressive de l'écarteur." },
+      { "t": "Dissection des cornes inférieures du thymus au contact du péricarde", "i": "ciseaux de dissection, pinces à disséquer longues, pince bipolaire, tampons montés", "v": "Si une plèvre est ouverte, le noter : un drain pleural sera nécessaire de ce côté." },
+      { "t": "Dissection latérale le long des nerfs phréniques", "i": "ciseaux fins, pince bipolaire fine, lacs", "v": "Pas de coagulation monopolaire au contact des nerfs phréniques." },
+      { "t": "Ligature des veines thymiques sur le tronc veineux innominé et libération des cornes supérieures", "i": "dissecteur, clips, ligatures fines, fils vasculaires fins en réserve, clamp vasculaire", "v": "Risque de plaie veineuse : fil vasculaire monté et clamp à portée de main." },
+      { "t": "Exérèse de la pièce", "i": "plateau pour la pièce, fils de repérage", "v": "Pièce orientée par des fils repères selon la demande, sans l'ouvrir ; marges et zones d'adhérence signalées sur le bon." },
+      { "t": "Drainage et fermeture du sternum", "i": "drains médiastinal et pleural si besoin, fils d'acier, porte-aiguille à fil d'acier, pince coupante, fils résorbables, fil cutané", "v": "Comptages avant la fermeture du sternum et avant la peau. Les extrémités des fils d'acier coupés sont comptées et éliminées en sécurité." }
+    ]
+  },
+  {
+    "id": "exerese-tumeur-mediastin-vats",
+    "titre": "Thymectomie ou exérèse de tumeur du médiastin par vidéothoracoscopie",
+    "spe": "Cou et thorax",
+    "mots": "thymus thymome kyste médiastin kyste bronchogénique pleuropéricardique tumeur neurogène myasthénie VATS thoracoscopie robot",
+    "indication": "Tumeur ou kyste du médiastin de petite taille et bien limité, thymectomie pour myasthénie ou petit thymome non envahissant.",
+    "principe": "Ablation de la lésion médiastinale par quelques trocarts introduits dans la cavité pleurale, sous contrôle vidéo, sans ouvrir le sternum. Le geste peut être robot-assisté selon le centre.",
+    "installation": [
+      "Pour le médiastin antérieur : décubitus dorsal avec le côté abordé surélevé par un billot, bras de ce côté dégagé ; pour le médiastin postérieur : décubitus latéral. Intubation sélective.",
+      "Protection des points d'appui et vérification de l'absence d'étirement de l'épaule du côté abordé.",
+      "Champage large permettant une conversion en sternotomie ou en thoracotomie.",
+      "Colonne vidéo, optique à vision oblique, insufflation de dioxyde de carbone selon l'équipe ; boîte de sternotomie ou de thoracotomie disponible."
+    ],
+    "temps": [
+      { "t": "Mise en place des trocarts", "i": "bistouri lame froide, trocarts, optique, tubulure d'insufflation si utilisée", "v": "Vérifier le côté d'abord à la check-list : il dépend du siège de la lésion et du choix du chirurgien." },
+      { "t": "Exploration et repérage de la lésion et du nerf phrénique", "i": "pince à préhension atraumatique, tampon monté, aspiration longue", "v": "" },
+      { "t": "Ouverture de la plèvre médiastinale et dissection de la lésion", "i": "crochet ou ciseaux coagulateurs, dissecteur long, pince bipolaire ou thermofusion", "v": "Préserver le nerf phrénique : pas d'énergie à son contact." },
+      { "t": "Contrôle des pédicules vasculaires", "i": "clips, thermofusion, ligatures", "v": "Pour le thymus, les veines se drainent dans le tronc veineux innominé : tampon monté prêt, matériel de conversion disponible." },
+      { "t": "Extraction de la pièce dans un sac", "i": "sac d'extraction, agrandissement d'un orifice", "v": "Ne pas rompre la capsule d'une tumeur : sac de taille suffisante. Pièce orientée selon la demande." },
+      { "t": "Contrôle de l'hémostase et exsufflation", "i": "aspiration-irrigation, sérum tiède", "v": "" },
+      { "t": "Drainage thoracique et fermeture", "i": "drain thoracique, système de recueil, fils résorbables, fil cutané", "v": "Comptage des compresses, tampons montés et aiguilles avant la fermeture." }
+    ]
+  },
+  {
+    "id": "resection-paroi-thoracique",
+    "titre": "Résection de paroi thoracique avec reconstruction",
+    "spe": "Cou et thorax",
+    "mots": "pariétectomie paroi thoracique côtes tumeur costale sarcome chondrosarcome envahissement pariétal plaque treillis prothèse lambeau",
+    "indication": "Tumeur primitive de la paroi thoracique, ou cancer du poumon envahissant les côtes (le geste est alors associé à l'exérèse pulmonaire).",
+    "principe": "Ablation en bloc de la zone de paroi atteinte (côtes, muscles intercostaux, parfois peau) avec des marges saines, puis reconstruction par un matériau prothétique et, si besoin, un lambeau musculaire.",
+    "installation": [
+      "Position selon le siège de la tumeur : décubitus latéral le plus souvent, décubitus dorsal pour une lésion antérieure ; intubation sélective.",
+      "Protection des points d'appui adaptée à la position ; bras du côté opéré soutenu sans étirement.",
+      "Champage très large, incluant les zones de prélèvement d'un éventuel lambeau.",
+      "Boîte de thoracotomie, costotome, rugines, matériel de reconstruction (treillis ou plaque prothétique, matériel d'ostéosynthèse) selon ce qui a été prévu."
+    ],
+    "temps": [
+      { "t": "Incision centrée sur la tumeur, emportant une éventuelle cicatrice de biopsie", "i": "bistouri lame froide, bistouri électrique, écarteurs de Farabeuf", "v": "Vérifier le côté et le niveau à la check-list ; imagerie affichée." },
+      { "t": "Dissection des plans musculaires à distance de la tumeur", "i": "bistouri électrique, écarteurs, compresses abdominales", "v": "" },
+      { "t": "Entrée dans le thorax à distance et exploration au doigt ou à l'optique", "i": "rugine, optique de thoracoscopie selon l'équipe", "v": "Demander l'exclusion pulmonaire avant l'ouverture de la plèvre." },
+      { "t": "Section des côtes en avant et en arrière de la lésion, ligature des pédicules intercostaux", "i": "rugines, costotome, ligatures, clips, cire à os selon l'équipe", "v": "Les tranches de section costale sont tranchantes : attention aux gants et aux mains." },
+      { "t": "Exérèse en bloc de la pièce, avec résection pulmonaire associée si nécessaire", "i": "agrafeuse avec recharges parenchymateuses, ciseaux, plateau pour la pièce", "v": "Pièce orientée par des fils repères et un schéma ; examen extemporané des marges selon la demande. Ne pas fragmenter la pièce." },
+      { "t": "Reconstruction de la paroi", "i": "treillis ou plaque prothétique, fils non résorbables, matériel d'ostéosynthèse selon le cas", "v": "Changement de gants et manipulation minimale de l'implant ; traçabilité de tout le matériel implanté." },
+      { "t": "Couverture par les muscles ou par un lambeau, drainage", "i": "drain thoracique, drains aspiratifs sous-cutanés, système de recueil", "v": "Repérer et étiqueter chaque drain : thoracique ou sous-cutané." },
+      { "t": "Fermeture cutanée", "i": "fils résorbables, fil ou agrafes cutanées, pansement", "v": "Comptage avant la mise en place de la prothèse puis avant la fermeture." }
+    ]
+  },
+  {
+    "id": "pectus-excavatum-nuss",
+    "titre": "Correction de pectus excavatum par barre rétrosternale (technique de Nuss)",
+    "spe": "Cou et thorax",
+    "mots": "pectus excavatum thorax en entonnoir Nuss barre sternum déformation paroi thoracique adolescent",
+    "indication": "Thorax en entonnoir marqué, avec retentissement fonctionnel ou psychologique, chez l'adolescent ou l'adulte jeune.",
+    "principe": "Une barre métallique cintrée à la forme voulue est glissée derrière le sternum sous contrôle thoracoscopique, puis retournée pour le soulever. Elle est laissée en place plusieurs années puis retirée.",
+    "installation": [
+      "Décubitus dorsal, les deux bras en abduction sur des appui-bras sans dépasser l'angle droit, pour dégager les faces latérales du thorax.",
+      "Protection des coudes, des talons et de l'occiput ; vérifier l'absence d'étirement des plexus brachiaux.",
+      "Champage large des deux côtés du thorax, d'une ligne axillaire à l'autre.",
+      "Colonne vidéo et optique, ancillaire spécifique (gabarit, cintreuse, introducteur, instrument de retournement), barres et stabilisateurs de plusieurs tailles ; boîte de sternotomie disponible selon le protocole."
+    ],
+    "temps": [
+      { "t": "Repérages cutanés et choix de la longueur de barre sur gabarit", "i": "crayon dermographique, gabarit malléable, règle", "v": "" },
+      { "t": "Cintrage de la barre", "i": "barre, cintreuse", "v": "Vérifier la référence et la taille de la barre avant d'ouvrir l'emballage ; manipuler l'implant le moins possible." },
+      { "t": "Incisions latérales et création des loges sous-cutanées", "i": "bistouri lame froide, bistouri électrique, écarteurs de Farabeuf", "v": "" },
+      { "t": "Introduction de l'optique dans le thorax", "i": "trocart, optique, tubulure d'insufflation selon l'équipe", "v": "" },
+      { "t": "Passage de l'introducteur derrière le sternum, d'un côté à l'autre", "i": "introducteur, lacs ou ruban de traction", "v": "Temps le plus dangereux : passage entre le sternum et le cœur sous contrôle de la vue. Matériel d'ouverture thoracique en urgence disponible." },
+      { "t": "Mise en place de la barre, concavité vers l'avant, puis retournement", "i": "barre cintrée, ruban de traction, instrument de retournement", "v": "" },
+      { "t": "Fixation de la barre", "i": "stabilisateurs, fils non résorbables ou fils d'acier selon l'équipe", "v": "Traçabilité de tous les implants (barre, stabilisateurs)." },
+      { "t": "Évacuation de l'air pleural et fermeture", "i": "drain thoracique ou exsufflation sous eau selon l'équipe, fils résorbables, surjet intradermique", "v": "Comptage avant la fermeture. Manœuvre d'insufflation pulmonaire coordonnée avec l'anesthésiste pour chasser l'air." }
+    ]
+  },
+  {
+    "id": "osteosynthese-costale",
+    "titre": "Ostéosynthèse costale",
+    "spe": "Cou et thorax",
+    "mots": "fractures de côtes volet costal volet thoracique traumatisme thoracique plaques costales fixation de côtes",
+    "indication": "Volet costal ou fractures de côtes multiples et déplacées, responsables d'une instabilité de la paroi, de douleurs non contrôlées ou d'un échec de sevrage de la ventilation.",
+    "principe": "Réduction des foyers de fracture puis fixation des côtes par des plaques vissées ou un autre implant dédié, pour restaurer la rigidité de la paroi thoracique.",
+    "installation": [
+      "Position selon le siège des fractures : décubitus latéral le plus souvent, parfois dorsal ou ventral ; mobilisation en bloc et prudente d'un patient polytraumatisé.",
+      "Vérifier les autres lésions (rachis, bassin, membres) avant de choisir les appuis ; protection des points d'appui adaptée.",
+      "Drain thoracique souvent déjà en place : le garder raccordé et déclive pendant l'installation.",
+      "Ancillaire d'ostéosynthèse costale complet (plaques, vis, moteur, gabarits), boîte de thoracotomie, colonne vidéo selon l'équipe."
+    ],
+    "temps": [
+      { "t": "Incision en regard des fractures repérées sur l'imagerie", "i": "bistouri lame froide, bistouri électrique, écarteurs de Farabeuf, écarteur autostatique", "v": "Vérifier le côté et les côtes à fixer sur l'imagerie affichée." },
+      { "t": "Abord des côtes en épargnant les muscles", "i": "écarteurs, rugine, bistouri électrique", "v": "" },
+      { "t": "Exploration de la cavité pleurale si nécessaire : évacuation d'un hémothorax", "i": "optique de thoracoscopie selon l'équipe, aspiration, sérum tiède", "v": "Noter le volume de sang évacué." },
+      { "t": "Réduction des foyers de fracture", "i": "daviers à côtes, crochet, rugine", "v": "" },
+      { "t": "Mise en forme et pose des plaques", "i": "gabarit, plaques, fers à cintrer, daviers de maintien", "v": "Ne pas ouvrir un implant avant la confirmation de la taille par le chirurgien." },
+      { "t": "Forage et vissage", "i": "moteur, mèche avec guide et butée, mesureur de profondeur, vis, tournevis", "v": "Tenir le compte des plaques et des vis posées, côte par côte, pour la traçabilité." },
+      { "t": "Lavage, vérification ou mise en place du drain thoracique", "i": "sérum tiède, drain thoracique, système de recueil", "v": "" },
+      { "t": "Fermeture plan par plan", "i": "drain aspiratif sous-musculaire selon l'équipe, fils résorbables, fil ou agrafes cutanées", "v": "Comptage avant la fermeture, mèches et petites pièces de l'ancillaire comprises." }
+    ]
+  },
+  {
+    "id": "sympathectomie-thoracique-thoracoscopie",
+    "titre": "Sympathectomie thoracique par thoracoscopie",
+    "spe": "Cou et thorax",
+    "mots": "hyperhidrose palmaire axillaire transpiration sympathicotomie chaîne sympathique sympatholyse thoracoscopie",
+    "indication": "Hyperhidrose palmaire ou axillaire sévère résistant aux traitements médicaux ; plus rarement certaines affections vasculaires ou douloureuses du membre supérieur.",
+    "principe": "Interruption de la chaîne sympathique thoracique, par section, coagulation ou clip, à un niveau choisi selon le territoire à traiter. Le geste est le plus souvent fait des deux côtés dans le même temps.",
+    "installation": [
+      "Décubitus dorsal en position demi-assise, les deux bras en abduction sur des appui-bras, ce qui permet de traiter les deux côtés sans réinstaller ; ou décubitus latéral avec retournement, selon l'équipe.",
+      "Protection des coudes et des talons ; bras en abduction sans dépasser l'angle droit pour ne pas étirer les plexus brachiaux ; patient sanglé car la table est inclinée.",
+      "Exclusion pulmonaire ou insufflation de dioxyde de carbone à basse pression selon l'équipe.",
+      "Colonne vidéo, optique de petit diamètre, instruments de thoracoscopie fins."
+    ],
+    "temps": [
+      { "t": "Mise en place des trocarts du premier côté", "i": "bistouri lame froide, trocarts fins, optique, tubulure d'insufflation si utilisée", "v": "Annoncer le côté en cours à chaque étape ; intervention bilatérale." },
+      { "t": "Affaissement du poumon et repérage de la chaîne sympathique sur les têtes de côtes", "i": "tampon monté, pince à préhension fine", "v": "" },
+      { "t": "Ouverture de la plèvre et interruption de la chaîne au niveau choisi", "i": "crochet coagulateur ou ciseaux, clips selon l'équipe", "v": "Le niveau est décidé par le chirurgien ; s'il est tracé, le noter par côté. Énergie utilisée brièvement, loin du sommet du thorax." },
+      { "t": "Contrôle de l'hémostase", "i": "aspiration, tampon monté", "v": "" },
+      { "t": "Réexpansion du poumon sous contrôle de la vue et évacuation de l'air", "i": "petit drain ou sonde plongée sous eau selon l'équipe", "v": "Coordination avec l'anesthésiste pour l'insufflation. Souvent pas de drain laissé en place : le préciser aux transmissions." },
+      { "t": "Fermeture des orifices du premier côté", "i": "fils résorbables, colle ou bandelettes adhésives", "v": "Comptage avant de passer à l'autre côté." },
+      { "t": "Même geste du côté opposé", "i": "mêmes instruments", "v": "Le premier poumon doit être bien réventilé avant d'affaisser le second." },
+      { "t": "Fermeture et pansements", "i": "fils résorbables, pansements", "v": "Comptage final. Une radiographie de contrôle est habituellement prescrite pour vérifier l'absence de pneumothorax." }
+    ]
+  },
+  {
+    "id": "thoracotomie-hemostase-urgence",
+    "titre": "Thoracotomie d'hémostase en urgence",
+    "spe": "Cou et thorax",
+    "mots": "traumatisme thoracique plaie thoracique hémothorax massif plaie du cœur plaie pulmonaire urgence vitale thoracotomie antérolatérale damage control",
+    "indication": "Hémothorax massif ou persistant après un traumatisme ou une plaie du thorax, saignement postopératoire, ou instabilité hémodynamique d'origine thoracique.",
+    "principe": "Ouverture rapide du thorax pour trouver l'origine du saignement et l'arrêter : suture ou agrafage d'une plaie pulmonaire, ligature d'un vaisseau de la paroi, contrôle d'une plaie du cœur ou d'un gros vaisseau.",
+    "installation": [
+      "Décubitus dorsal, bras en abduction, avec un billot sous l'hémithorax concerné si le temps le permet : cette position autorise l'extension de l'incision vers le sternum, l'autre côté ou l'abdomen.",
+      "Installation réduite au minimum compatible avec la sécurité ; champage très large, du cou au pubis.",
+      "Deux aspirations, récupération du sang épanché selon le protocole, produits sanguins et réchauffement du patient organisés avec l'anesthésie.",
+      "Boîte de thoracotomie, scie sternale, clamps vasculaires, agrafeuses, fils vasculaires montés, grandes compresses en quantité."
+    ],
+    "temps": [
+      { "t": "Thoracotomie antérolatérale rapide", "i": "bistouri lame froide, ciseaux forts, bistouri électrique", "v": "Check-list adaptée à l'urgence : identité et côté au minimum. Compter les compresses dès que possible et noter les paquets ouverts." },
+      { "t": "Mise en place de l'écarteur et évacuation du sang et des caillots", "i": "écarteur intercostal, deux aspirations, grandes compresses, dispositif de récupération du sang selon le protocole", "v": "Annoncer régulièrement les volumes aspirés à l'anesthésiste." },
+      { "t": "Recherche de l'origine du saignement", "i": "pinces à préhension pulmonaire, valves, tampons montés, éclairage frontal", "v": "" },
+      { "t": "Contrôle temporaire : compression, clampage", "i": "clamps vasculaires, clamp de hile pulmonaire, grandes compresses", "v": "Annoncer l'heure de tout clampage." },
+      { "t": "Hémostase définitive : suture, ligature ou agrafage", "i": "fils vasculaires, fils sertis, agrafeuse avec recharges parenchymateuses et vasculaires, clips, pastilles de renfort selon l'équipe", "v": "Avoir plusieurs fils montés d'avance sur porte-aiguilles longs." },
+      { "t": "Agrandissement de la voie d'abord si nécessaire", "i": "scie sternale ou cisaille à sternum, écarteur sternal", "v": "Anticiper : scie branchée et testée dès l'installation." },
+      { "t": "Lavage au sérum tiède et vérification de l'hémostase", "i": "sérum tiède, hémostatiques locaux selon l'équipe", "v": "Le sérum chaud participe à la lutte contre l'hypothermie." },
+      { "t": "Drainage et fermeture, ou tamponnement et fermeture provisoire", "i": "drains thoraciques de gros calibre, systèmes de recueil, fils péricostaux, fils résorbables, agrafes cutanées", "v": "Si des compresses sont laissées en tamponnement, leur nombre est annoncé, écrit dans le dossier et transmis. Un comptage impossible ou incertain est signalé au chirurgien et tracé." }
+    ]
+  }
+]

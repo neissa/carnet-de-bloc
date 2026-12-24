@@ -1,0 +1,635 @@
+[
+  {
+    "id": "anevrisme-aorte-abdominale-chirurgie-ouverte",
+    "titre": "Cure d'anévrisme de l'aorte abdominale par chirurgie ouverte (mise à plat-greffe)",
+    "spe": "Chirurgie vasculaire",
+    "mots": "AAA anévrisme aorte abdominale sous-rénale mise à plat greffe prothèse tube aorto-aortique laparotomie clampage aortique",
+    "indication": "Anévrisme de l'aorte abdominale sous-rénale volumineux, évolutif, symptomatique ou rompu, lorsque la chirurgie ouverte est retenue plutôt qu'une endoprothèse.",
+    "principe": "On clampe l'aorte de part et d'autre de l'anévrisme, on ouvre la poche et on la remplace par une prothèse vasculaire en tube ou bifurquée, cousue à l'intérieur du sac. La coque de l'anévrisme est refermée sur la prothèse.",
+    "installation": [
+      "Décubitus dorsal, bras en croix sur appuis-bras, billot ou cassure de table sous les lombes selon l'équipe.",
+      "Protection des points d'appui : occiput, coudes (nerf ulnaire), sacrum, talons. Réchauffement actif du patient.",
+      "Champ large, du thorax aux genoux, pour garder l'accès aux deux plis de l'aine.",
+      "Récupérateur de sang, deux aspirations, écarteur autostatique fixé à la table, boîte vasculaire et boîte de laparotomie.",
+      "Prothèses vasculaires de plusieurs diamètres disponibles en salle, non ouvertes avant la demande du chirurgien."
+    ],
+    "temps": [
+      { "t": "Laparotomie médiane ou abord rétropéritonéal", "i": "bistouri froid, bistouri électrique, pinces à disséquer, écarteurs de Farabeuf, champs de bordure", "v": "Vérifier la disponibilité des culots sanguins et le fonctionnement du récupérateur de sang avant l'incision." },
+      { "t": "Exposition de l'aorte et refoulement des anses digestives", "i": "écarteur autostatique à valves, champs abdominaux humides, valves malléables, ciseaux de Metzenbaum, dissecteur", "v": "Compter les champs abdominaux et les compresses dès leur mise en place dans le ventre." },
+      { "t": "Contrôle du collet aortique et des artères iliaques", "i": "dissecteur long, lacs vasculaires, clamps aortiques, clamps iliaques, ciseaux longs", "v": "Présenter plusieurs formes de clamps. Noter chaque lacs posé." },
+      { "t": "Héparinisation puis clampage", "i": "clamp aortique, clamps iliaques, sérum hépariné en cupule identifiée, seringue et canule d'irrigation", "v": "Héparine injectée par l'anesthésiste à la demande du chirurgien. Annoncer et noter l'heure de clampage." },
+      { "t": "Ouverture du sac, évacuation du thrombus et hémostase des artères lombaires", "i": "bistouri lame 11, ciseaux forts, curette ou cuillère, cupule pour le thrombus, fils sertis pour points en X, aspiration du récupérateur", "v": "Saignement en retour attendu : aspiration efficace et fils prêts. Prélèvement bactériologique du thrombus selon le protocole." },
+      { "t": "Anastomose proximale puis distale de la prothèse", "i": "prothèse vasculaire du calibre demandé, monofil non résorbable serti double aiguille, porte-aiguilles vasculaires, pinces de De Bakey, crochet à fil, clamp protégé pour la prothèse", "v": "Faire confirmer à voix haute le type et le diamètre avant d'ouvrir la prothèse. Conserver les étiquettes de traçabilité." },
+      { "t": "Purge et déclampage progressif", "i": "sérum hépariné, seringue, fils d'hémostase complémentaires, compresses, agent hémostatique local selon l'équipe", "v": "Prévenir l'anesthésiste avant le déclampage. Noter l'heure et la durée totale de clampage, côté par côté." },
+      { "t": "Fermeture du sac sur la prothèse et du péritoine postérieur", "i": "fil résorbable serti, porte-aiguille long, pinces à disséquer longues", "v": "Contrôle de la coloration du côlon et des pouls distaux par le chirurgien avant de fermer." },
+      { "t": "Fermeture pariétale", "i": "fil de paroi, agrafeuse cutanée ou fil cutané, pansement", "v": "Compte final des compresses, champs, aiguilles, lacs et clamps avant la fermeture du péritoine." }
+    ]
+  },
+  {
+    "id": "endoprothese-aortique-abdominale",
+    "titre": "Endoprothèse aortique abdominale (EVAR)",
+    "spe": "Chirurgie vasculaire",
+    "mots": "EVAR endoprothèse aorte abdominale anévrisme AAA endovasculaire stent-graft bifurquée jambage salle hybride",
+    "indication": "Anévrisme de l'aorte abdominale sous-rénale dont l'anatomie (collet, axes iliaques) permet un traitement endovasculaire.",
+    "principe": "Une prothèse couverte montée sur un porte-stent est introduite par les artères fémorales et déployée dans l'aorte sous contrôle radiologique. Elle exclut l'anévrisme de la circulation sans ouvrir l'abdomen.",
+    "installation": [
+      "Décubitus dorsal sur table radiotransparente, en salle hybride ou avec amplificateur de brillance, bras selon l'équipe.",
+      "Protection des points d'appui et vérification que rien de radio-opaque ne gêne le champ de l'abdomen aux cuisses.",
+      "Champ préparé comme pour une conversion en chirurgie ouverte : abdomen et deux plis de l'aine, boîte vasculaire disponible en salle.",
+      "Radioprotection de toute l'équipe : tabliers, protège-thyroïde, dosimètres, paravents plombés. Injecteur de produit de contraste purgé.",
+      "Longue table d'instrumentation pour les guides et cathéters, cuvette de sérum hépariné."
+    ],
+    "temps": [
+      { "t": "Abord des deux artères fémorales (percutané échoguidé ou chirurgical)", "i": "aiguille de ponction, guide court, introducteurs à valve, échographe avec housse stérile, ou bistouri, écarteur autostatique, lacs, systèmes de fermeture percutanée selon l'équipe", "v": "Vérifier l'absence d'allergie au produit de contraste et la fonction rénale notées au dossier." },
+      { "t": "Héparinisation et montée des guides", "i": "guide hydrophile, guide rigide long, sonde d'échange, sonde graduée à queue de cochon, sérum hépariné, compresses humides", "v": "Rincer chaque cathéter et essuyer chaque guide au sérum hépariné. Noter l'heure de l'héparine." },
+      { "t": "Aortographie de repérage des artères rénales et des bifurcations iliaques", "i": "injecteur, tubulure haute pression, produit de contraste, sonde à queue de cochon", "v": "Purger sans bulle. Tracer le volume de contraste. Faire sortir ou protéger le personnel pendant les séries." },
+      { "t": "Montée et déploiement du corps principal sous les artères rénales", "i": "corps principal de l'endoprothèse, guide rigide, compresses humides", "v": "Lire à voix haute référence, diamètres, longueur et date de péremption avant ouverture. Aucun mouvement de table pendant le largage." },
+      { "t": "Cathétérisme du moignon controlatéral et déploiement du jambage", "i": "sonde de cathétérisme préformée, guide hydrophile, guide rigide, jambage iliaque, extensions éventuelles", "v": "Garder les extensions disponibles en salle. Coller chaque étiquette sur la feuille de traçabilité." },
+      { "t": "Modelage au ballon des zones d'étanchéité et de recouvrement", "i": "ballon de modelage compliant, seringue, mélange sérum et produit de contraste", "v": "" },
+      { "t": "Angiographie de contrôle", "i": "sonde à queue de cochon, injecteur, produit de contraste", "v": "Recherche d'une endofuite et perméabilité des artères rénales et iliaques : garder ballons et extensions prêts." },
+      { "t": "Retrait des introducteurs et fermeture des abords", "i": "systèmes de fermeture percutanée ou monofil vasculaire fin, clamps, fil résorbable, fil cutané, pansement compressif", "v": "Compte des guides, cathéters et aiguilles. Contrôle des pouls distaux. Relever la dose de rayons délivrée et le volume de contraste." }
+    ]
+  },
+  {
+    "id": "endoprothese-aortique-thoracique",
+    "titre": "Endoprothèse de l'aorte thoracique (TEVAR)",
+    "spe": "Chirurgie vasculaire",
+    "mots": "TEVAR endoprothèse aorte thoracique descendante anévrisme dissection type B rupture isthme traumatique endovasculaire",
+    "indication": "Anévrisme de l'aorte thoracique descendante, dissection aortique de type B compliquée ou rupture traumatique de l'isthme aortique.",
+    "principe": "Une endoprothèse couverte tubulaire est montée par voie fémorale et déployée dans l'aorte thoracique descendante sous contrôle radiologique, pour couvrir la lésion.",
+    "installation": [
+      "Décubitus dorsal sur table radiotransparente, bras gauche placé selon l'équipe pour dégager l'incidence oblique de la crosse.",
+      "Protection des points d'appui. Champ incluant thorax, abdomen et deux plis de l'aine, avec possibilité de conversion.",
+      "Radioprotection complète de l'équipe, injecteur purgé, boîte vasculaire disponible.",
+      "Abord artériel radial ou huméral accessoire préparé selon l'équipe."
+    ],
+    "temps": [
+      { "t": "Abord fémoral percutané ou chirurgical", "i": "aiguille de ponction, guide court, introducteur à valve, échographe avec housse stérile, ou instruments d'abord du triangle fémoral et lacs", "v": "Vérifier allergie au produit de contraste et fonction rénale au dossier." },
+      { "t": "Héparinisation, montée du guide jusque dans l'aorte ascendante", "i": "guide hydrophile, sonde de cathétérisme, guide rigide long, sonde graduée à queue de cochon, sérum hépariné", "v": "Noter l'heure de l'héparine. Guides longs : éviter toute faute d'asepsie au bout de la table." },
+      { "t": "Aortographie de la crosse et repérage des troncs supra-aortiques", "i": "injecteur, produit de contraste, sonde à queue de cochon", "v": "Tracer le volume de contraste. Rappeler le port des protections avant chaque série." },
+      { "t": "Montée et déploiement de l'endoprothèse", "i": "endoprothèse thoracique du diamètre et de la longueur demandés, compresses humides", "v": "Contrôle croisé de la référence avant ouverture. L'anesthésiste abaisse la pression artérielle pendant le largage, selon le protocole : annoncer clairement le moment." },
+      { "t": "Modelage au ballon si nécessaire", "i": "ballon de modelage compliant, seringue, sérum et produit de contraste", "v": "Geste non systématique, évité dans les dissections selon l'équipe." },
+      { "t": "Angiographie de contrôle", "i": "sonde à queue de cochon, injecteur", "v": "Recherche d'endofuite et perméabilité des troncs supra-aortiques." },
+      { "t": "Retrait du matériel et fermeture de l'abord", "i": "système de fermeture percutanée ou monofil vasculaire, fil résorbable, fil cutané, pansement", "v": "Traçabilité de l'endoprothèse. Relever dose de rayons et volume de contraste. Surveillance de la motricité des membres inférieurs transmise à la salle de réveil." }
+    ]
+  },
+  {
+    "id": "pontage-aorto-bifemoral",
+    "titre": "Pontage aorto-bifémoral",
+    "spe": "Chirurgie vasculaire",
+    "mots": "pontage aorto-bifémoral PABF culotte aortique prothèse bifurquée Leriche lésions aorto-iliaques AOMI",
+    "indication": "Lésions occlusives étendues de l'aorte terminale et des artères iliaques (syndrome de Leriche), non accessibles ou en échec de traitement endovasculaire.",
+    "principe": "Une prothèse bifurquée est anastomosée sur l'aorte sous-rénale, puis chaque jambage est tunnellisé en arrière du péritoine jusqu'au pli de l'aine et anastomosé sur l'artère fémorale.",
+    "installation": [
+      "Décubitus dorsal, bras en croix, billot sous les lombes selon l'équipe.",
+      "Protection des points d'appui, talons en décharge, réchauffement actif.",
+      "Champ du thorax aux genoux, les deux plis de l'aine accessibles. Les pieds peuvent être placés sous sac transparent stérile selon l'équipe.",
+      "Récupérateur de sang, écarteur autostatique de table, boîte vasculaire et boîte de laparotomie, tunnelisateur."
+    ],
+    "temps": [
+      { "t": "Abord des deux triangles fémoraux", "i": "bistouri, bistouri électrique, écarteurs autostatiques, dissecteur, lacs vasculaires, ciseaux de Metzenbaum, ligatures", "v": "Lacs sur la fémorale commune, la superficielle et la profonde de chaque côté : les compter. Ligature soigneuse des lymphatiques." },
+      { "t": "Laparotomie et exposition de l'aorte sous-rénale", "i": "écarteur autostatique à valves, champs abdominaux humides, dissecteur long, lacs", "v": "Compter les champs abdominaux introduits." },
+      { "t": "Tunnellisation rétropéritonéale vers les deux aines", "i": "tunnelisateur ou long clamp, lacs repères", "v": "" },
+      { "t": "Héparinisation, clampage aortique et anastomose proximale", "i": "clamps aortiques, bistouri lame 11, ciseaux de Potts, prothèse bifurquée, monofil non résorbable double aiguille, pinces de De Bakey", "v": "Noter l'heure de clampage. Faire confirmer le calibre de la prothèse avant ouverture et garder les étiquettes." },
+      { "t": "Passage des jambages et anastomoses fémorales", "i": "clamps vasculaires et bulldogs, ciseaux de Potts, spatule à endartériectomie si besoin, monofil fin double aiguille, sérum hépariné avec canule", "v": "Vérifier que les jambages ne sont pas vrillés. Noter l'heure de déclampage de chaque côté. Compter les bulldogs." },
+      { "t": "Déclampage, contrôle des pouls et de l'hémostase", "i": "fils d'hémostase, compresses, agent hémostatique local selon l'équipe", "v": "Prévenir l'anesthésiste avant chaque déclampage." },
+      { "t": "Fermeture du rétropéritoine et de la paroi abdominale", "i": "fil résorbable, fil de paroi, agrafes ou fil cutané", "v": "Compte final complet avant la fermeture du péritoine." },
+      { "t": "Fermeture des abords fémoraux", "i": "drains aspiratifs selon l'équipe, fil résorbable, fil cutané, pansements", "v": "Fermeture en plusieurs plans pour isoler la prothèse. Asepsie stricte autour du matériel prothétique." }
+    ]
+  },
+  {
+    "id": "pontage-femoro-poplite",
+    "titre": "Pontage fémoro-poplité",
+    "spe": "Chirurgie vasculaire",
+    "mots": "pontage fémoro-poplité PFP AOMI artériopathie greffon saphène veine prothèse sus-articulaire sous-articulaire",
+    "indication": "Occlusion longue de l'artère fémorale superficielle responsable d'une claudication invalidante ou d'une ischémie critique, non accessible au traitement endovasculaire.",
+    "principe": "On court-circuite l'artère occluse par un greffon, veine saphène du patient ou prothèse, branché sur l'artère fémorale commune en haut et sur l'artère poplitée en bas, au-dessus ou au-dessous du genou.",
+    "installation": [
+      "Décubitus dorsal, membre opéré en légère rotation externe, genou fléchi sur un billot.",
+      "Protection du talon et du nerf fibulaire commun au col de la fibula des deux côtés.",
+      "Champ circulaire de tout le membre, pied sous sac transparent stérile, pli de l'aine inclus. Membre controlatéral préparé si un prélèvement veineux y est prévu.",
+      "Boîte vasculaire, tunnelisateur, amplificateur de brillance disponible pour l'artériographie de contrôle."
+    ],
+    "temps": [
+      { "t": "Abord du triangle fémoral et contrôle des artères", "i": "bistouri, bistouri électrique, écarteur autostatique, dissecteur, lacs vasculaires, ciseaux de Metzenbaum", "v": "Vérifier le côté à opérer à la check-list. Compter les lacs." },
+      { "t": "Abord de l'artère poplitée", "i": "écarteurs autostatiques profonds, écarteurs de Farabeuf, dissecteur, lacs fins", "v": "Champ profond : éclairage adapté, lampe frontale selon l'équipe." },
+      { "t": "Prélèvement et préparation de la veine saphène, ou choix de la prothèse", "i": "ciseaux fins, clips ou ligatures fines, canule olivaire, seringue, sérum hépariné, cupule dédiée, monofil très fin pour les fuites", "v": "Veine conservée dans le sérum hépariné, manipulée sans traction, sens repéré. Prothèse : confirmer le diamètre avant ouverture et tracer." },
+      { "t": "Tunnellisation du greffon", "i": "tunnelisateur, lacs", "v": "Vérifier avec le chirurgien l'absence de torsion du greffon." },
+      { "t": "Héparinisation, clampage et anastomose proximale", "i": "clamps vasculaires, bulldogs, bistouri lame 11, ciseaux de Potts, monofil fin non résorbable double aiguille, micro porte-aiguille, pinces de De Bakey fines", "v": "Noter l'heure de l'héparine et du clampage. Compter les bulldogs." },
+      { "t": "Anastomose distale sur l'artère poplitée", "i": "bulldogs ou lacs en double tour, ciseaux de Potts, monofil très fin double aiguille, sérum hépariné avec canule", "v": "Aiguilles très fines : les récupérer une à une sur le compteur d'aiguilles." },
+      { "t": "Déclampage et contrôle (pouls, Doppler ou artériographie)", "i": "sonde Doppler stérile ou cathéter et produit de contraste, amplificateur de brillance sous housse", "v": "Noter l'heure de déclampage. Radioprotection si artériographie." },
+      { "t": "Hémostase, drainage et fermeture", "i": "drains aspiratifs selon l'équipe, fil résorbable, fil cutané ou agrafes, pansements", "v": "Compte final : compresses, aiguilles, lacs, bulldogs. Pas de pansement circulaire serré." }
+    ]
+  },
+  {
+    "id": "pontage-femoro-jambier",
+    "titre": "Pontage fémoro-jambier (pontage distal en veine saphène)",
+    "spe": "Chirurgie vasculaire",
+    "mots": "pontage distal fémoro-tibial fémoro-péronier pédieux jambier saphène in situ inversée ischémie critique sauvetage de membre valvulotome",
+    "indication": "Ischémie critique du membre inférieur avec lésions étendues, quand une artère de jambe ou du pied reste perméable pour recevoir le pontage.",
+    "principe": "La veine grande saphène, laissée en place après destruction de ses valvules ou prélevée et inversée, relie l'artère fémorale à une artère de jambe (tibiale antérieure, tibiale postérieure, fibulaire) ou du pied.",
+    "installation": [
+      "Décubitus dorsal, membre en rotation externe, genou fléchi sur billot, membre entièrement mobilisable.",
+      "Protection du talon controlatéral, du sacrum et des nerfs fibulaires. Intervention longue : réchauffement et contrôle régulier des appuis.",
+      "Champ circulaire de tout le membre, pied dans un sac transparent stérile. Autre membre ou membres supérieurs préparés si une veine de remplacement peut être nécessaire.",
+      "Boîte vasculaire fine, loupes ou lampe frontale selon l'équipe, amplificateur de brillance, Doppler stérile."
+    ],
+    "temps": [
+      { "t": "Abord de l'artère receveuse distale et vérification de sa qualité", "i": "bistouri, écarteurs autostatiques fins, dissecteur fin, lacs fins en silicone", "v": "Côté vérifié. Manipulation très douce de l'artère : instruments fins uniquement." },
+      { "t": "Abord du triangle fémoral et de la crosse de la saphène", "i": "écarteur autostatique, dissecteur, lacs, ligatures, clips", "v": "" },
+      { "t": "Préparation de la veine : dissection, ligature des collatérales", "i": "ciseaux fins, clips, ligatures fines, canule olivaire, sérum hépariné, monofil très fin", "v": "Veine toujours humidifiée au sérum hépariné, jamais pincée à pleine pince." },
+      { "t": "Destruction des valvules (technique in situ) ou inversion du greffon", "i": "valvulotome, sérum hépariné", "v": "Valvulotome : dispositif à tracer. Vérifier son intégrité à l'ouverture et au retrait." },
+      { "t": "Héparinisation, clampage et anastomose proximale fémorale", "i": "clamps vasculaires, bulldogs, lame 11, ciseaux de Potts, monofil fin double aiguille", "v": "Noter heure d'héparine et de clampage." },
+      { "t": "Anastomose distale sur l'artère de jambe", "i": "micro-bulldogs ou lacs en silicone, ciseaux de Potts fins, monofil très fin double aiguille, micro porte-aiguille, canule d'irrigation", "v": "Garrot pneumatique stérile utilisé à la place des clamps par certaines équipes : noter alors l'heure de gonflage. Comptage strict des aiguilles très fines." },
+      { "t": "Déclampage et contrôle du pontage", "i": "sonde Doppler stérile, cathéter fin, produit de contraste, amplificateur de brillance", "v": "Noter l'heure de déclampage. Radioprotection pendant l'artériographie." },
+      { "t": "Fermeture des incisions", "i": "drains selon l'équipe, fil résorbable, fil cutané, pansements non compressifs", "v": "Compte final. Le pontage est superficiel : aucun bandage serré, transmission écrite pour la salle de réveil." }
+    ]
+  },
+  {
+    "id": "pontage-croise-femoro-femoral",
+    "titre": "Pontage croisé fémoro-fémoral",
+    "spe": "Chirurgie vasculaire",
+    "mots": "pontage croisé fémoro-fémoral cross-over extra-anatomique occlusion iliaque unilatérale prothèse sus-pubienne",
+    "indication": "Occlusion d'un axe iliaque avec axe controlatéral sain, chez un patient pour qui un geste direct ou endovasculaire n'est pas possible ou trop risqué.",
+    "principe": "Une prothèse passée sous la peau, au-dessus du pubis, amène le sang de l'artère fémorale du côté sain vers l'artère fémorale du côté malade.",
+    "installation": [
+      "Décubitus dorsal, bras en croix ou le long du corps selon l'équipe.",
+      "Protection des points d'appui, talons en décharge.",
+      "Champ incluant le bas de l'abdomen et les deux plis de l'aine. Sondage vésical selon l'équipe, pour vider la vessie avant la tunnellisation.",
+      "Boîte vasculaire, tunnelisateur, prothèses de plusieurs diamètres disponibles."
+    ],
+    "temps": [
+      { "t": "Abord du triangle fémoral donneur", "i": "bistouri, bistouri électrique, écarteur autostatique, dissecteur, lacs vasculaires", "v": "Faire préciser côté donneur et côté receveur au moment de la check-list." },
+      { "t": "Abord du triangle fémoral receveur", "i": "mêmes instruments, lacs sur fémorale commune, superficielle et profonde", "v": "Compter les lacs des deux côtés." },
+      { "t": "Tunnellisation sous-cutanée sus-pubienne", "i": "tunnelisateur ou long clamp, prothèse vasculaire", "v": "Confirmer diamètre et type de prothèse avant ouverture. Éviter tout contact de la prothèse avec la peau." },
+      { "t": "Héparinisation, clampage et anastomose côté donneur", "i": "clamps vasculaires, bulldogs, lame 11, ciseaux de Potts, monofil fin non résorbable double aiguille, sérum hépariné", "v": "Noter l'heure de clampage du côté donneur." },
+      { "t": "Anastomose côté receveur", "i": "clamps, bulldogs, ciseaux de Potts, spatule à endartériectomie si besoin, monofil fin double aiguille", "v": "Noter les heures de clampage et de déclampage côté par côté." },
+      { "t": "Déclampage et contrôle des pouls", "i": "sonde Doppler stérile selon l'équipe, fils d'hémostase", "v": "Compter les bulldogs." },
+      { "t": "Fermeture des deux abords", "i": "drains selon l'équipe, fil résorbable, fil cutané, pansements", "v": "Compte final. Traçabilité de la prothèse." }
+    ]
+  },
+  {
+    "id": "pontage-axillo-femoral",
+    "titre": "Pontage axillo-fémoral",
+    "spe": "Chirurgie vasculaire",
+    "mots": "pontage axillo-fémoral axillo-bifémoral extra-anatomique prothèse armée infection de prothèse aortique patient fragile",
+    "indication": "Revascularisation des membres inférieurs quand l'abord de l'aorte est contre-indiqué (patient très fragile, abdomen hostile) ou après ablation d'une prothèse aortique infectée.",
+    "principe": "Une longue prothèse, souvent armée d'anneaux, est tunnellisée sous la peau du flanc entre l'artère axillaire et l'artère fémorale. Un pontage croisé peut être ajouté pour irriguer l'autre membre.",
+    "installation": [
+      "Décubitus dorsal, bras du côté donneur en abduction sur appui-bras, sans dépasser l'angle droit, petit billot sous l'épaule ou le flanc selon l'équipe.",
+      "Protection du plexus brachial, du coude et des talons.",
+      "Champ continu de la clavicule au pli de l'aine du même côté, flanc compris, et pli de l'aine opposé si pontage bifémoral.",
+      "Tunnelisateur long, prothèse longue armée, boîte vasculaire."
+    ],
+    "temps": [
+      { "t": "Abord sous-claviculaire de l'artère axillaire", "i": "bistouri, bistouri électrique, écarteur autostatique, dissecteur, lacs, ciseaux de Metzenbaum", "v": "Vérifier le côté donneur. La pression artérielle se prend sur l'autre bras." },
+      { "t": "Abord du ou des triangles fémoraux", "i": "écarteur autostatique, dissecteur, lacs vasculaires", "v": "Compter les lacs." },
+      { "t": "Tunnellisation sous-cutanée le long du flanc", "i": "tunnelisateur long, contre-incision intermédiaire selon l'équipe, prothèse armée", "v": "Confirmer la référence de la prothèse avant ouverture. Veiller à l'absence de torsion et de plicature." },
+      { "t": "Héparinisation, clampage et anastomose axillaire", "i": "clamps vasculaires, bulldogs, lame 11, ciseaux de Potts, monofil fin double aiguille, sérum hépariné", "v": "Noter l'heure de clampage axillaire." },
+      { "t": "Anastomose fémorale, et pontage croisé si prévu", "i": "clamps, bulldogs, ciseaux de Potts, monofil fin double aiguille", "v": "Noter les heures par site. Laisser un peu de longueur à la prothèse : vérification bras en abduction avec le chirurgien." },
+      { "t": "Déclampage et contrôle", "i": "sonde Doppler stérile selon l'équipe, fils d'hémostase", "v": "Compter les bulldogs." },
+      { "t": "Fermeture des abords", "i": "drains selon l'équipe, fil résorbable, fil cutané, pansements", "v": "Compte final et traçabilité. Transmettre : pas d'appui ni de compression sur le trajet de la prothèse." }
+    ]
+  },
+  {
+    "id": "endarteriectomie-trepied-femoral",
+    "titre": "Endartériectomie du trépied fémoral",
+    "spe": "Chirurgie vasculaire",
+    "mots": "endartériectomie fémorale TEA trépied fémoral fémorale commune profondoplastie patch d'élargissement AOMI",
+    "indication": "Sténose serrée ou occlusion calcifiée de l'artère fémorale commune et de l'origine de ses branches, responsable d'une claudication ou d'une ischémie critique.",
+    "principe": "L'artère est ouverte, la plaque d'athérome est décollée et retirée, puis l'artère est refermée, le plus souvent avec un patch d'élargissement. Le geste peut être associé à une angioplastie iliaque ou fémorale dans le même temps (geste hybride).",
+    "installation": [
+      "Décubitus dorsal, membre en légère rotation externe.",
+      "Protection des points d'appui, talons en décharge. Table radiotransparente si un geste endovasculaire est associé.",
+      "Champ incluant le pli de l'aine, le bas de l'abdomen et la cuisse.",
+      "Boîte vasculaire, spatules à endartériectomie, patchs disponibles. Radioprotection si geste hybride."
+    ],
+    "temps": [
+      { "t": "Abord du triangle fémoral", "i": "bistouri, bistouri électrique, écarteur autostatique, écarteurs de Farabeuf, ligatures, clips", "v": "Vérifier le côté à opérer. Ligature des lymphatiques pour limiter la lymphorrhée." },
+      { "t": "Dissection et mise sur lacs des trois artères et des collatérales", "i": "dissecteur, ciseaux de Metzenbaum, lacs vasculaires de plusieurs tailles", "v": "Nombreux lacs : en tenir le compte au fur et à mesure." },
+      { "t": "Héparinisation et clampage", "i": "clamps vasculaires, bulldogs, sérum hépariné", "v": "Noter l'heure de l'héparine et du clampage. Compter les bulldogs." },
+      { "t": "Artériotomie longitudinale et endartériectomie", "i": "bistouri lame 11, ciseaux de Potts, spatule à endartériectomie, pinces fines, canule d'irrigation au sérum hépariné, cupule pour la plaque", "v": "Irrigation fréquente pour repérer les débris. Plaque envoyée en anatomopathologie selon le protocole." },
+      { "t": "Fixation de l'intima distale si nécessaire", "i": "monofil très fin double aiguille, micro porte-aiguille", "v": "" },
+      { "t": "Fermeture de l'artère avec patch d'élargissement", "i": "patch prothétique, biologique ou veineux, monofil fin non résorbable double aiguille, pinces de De Bakey", "v": "Tracer le patch (référence, lot). Purge avant de serrer le dernier point." },
+      { "t": "Déclampage dans l'ordre demandé et contrôle", "i": "fils d'hémostase, compresses, sonde Doppler stérile selon l'équipe", "v": "Noter l'heure de déclampage." },
+      { "t": "Fermeture en plusieurs plans", "i": "drain aspiratif selon l'équipe, fil résorbable, fil cutané ou agrafes, pansement", "v": "Compte final : compresses, aiguilles, lacs, bulldogs." }
+    ]
+  },
+  {
+    "id": "angioplastie-stent-iliaque",
+    "titre": "Angioplastie et stent de l'artère iliaque",
+    "spe": "Chirurgie vasculaire",
+    "mots": "angioplastie iliaque ATL stent iliaque endovasculaire ballon sténose occlusion AOMI claudication stent couvert",
+    "indication": "Sténose ou occlusion d'une artère iliaque responsable d'une claudication ou d'une ischémie du membre inférieur.",
+    "principe": "Par ponction de l'artère fémorale, la lésion est franchie avec un guide, dilatée par un ballon et le plus souvent maintenue ouverte par un stent.",
+    "installation": [
+      "Décubitus dorsal sur table radiotransparente, bras le long du corps ou sur appui-bras hors du champ des rayons.",
+      "Protection des points d'appui, patient souvent éveillé : confort, couverture chauffante, information à chaque étape.",
+      "Champ des deux plis de l'aine. Abord huméral ou radial préparé selon l'équipe.",
+      "Radioprotection de l'équipe, injecteur ou seringues de contraste, table longue pour le matériel endovasculaire, sérum hépariné."
+    ],
+    "temps": [
+      { "t": "Ponction fémorale échoguidée et mise en place de l'introducteur", "i": "anesthésie locale, aiguille de ponction, guide court, introducteur à valve, échographe avec housse stérile", "v": "Vérifier côté, allergie au produit de contraste et fonction rénale. Rincer l'introducteur au sérum hépariné." },
+      { "t": "Artériographie de repérage", "i": "sonde diagnostique, produit de contraste, seringue ou injecteur", "v": "Tracer le volume de contraste. Port des protections plombées par tous." },
+      { "t": "Héparinisation et franchissement de la lésion", "i": "guide hydrophile, sonde de support, torqueur, sérum hépariné", "v": "Noter l'heure de l'héparine. Essuyer les guides avec une compresse humide." },
+      { "t": "Prédilatation au ballon selon l'équipe", "i": "ballon d'angioplastie, seringue de gonflage avec manomètre, mélange sérum et contraste", "v": "Purger le ballon sans air. Annoncer la pression et la durée de gonflage si le chirurgien le demande." },
+      { "t": "Mise en place du stent", "i": "stent sur ballon ou auto-expansible, stent couvert disponible", "v": "Lire à voix haute diamètre, longueur et péremption avant ouverture. Stent couvert disponible en salle en cas de rupture artérielle." },
+      { "t": "Contrôle angiographique final", "i": "sonde diagnostique, produit de contraste", "v": "" },
+      { "t": "Retrait de l'introducteur et hémostase du point de ponction", "i": "système de fermeture percutanée ou compression manuelle, pansement compressif", "v": "Traçabilité de chaque dispositif implanté. Relever dose de rayons et volume de contraste. Transmettre les consignes de décubitus et de surveillance du point de ponction." }
+    ]
+  },
+  {
+    "id": "angioplastie-femoro-poplitee-jambiere",
+    "titre": "Angioplastie fémoro-poplitée et jambière",
+    "spe": "Chirurgie vasculaire",
+    "mots": "angioplastie fémorale superficielle poplitée jambière sous-gonale ATL ballon actif stent recanalisation ischémie critique endovasculaire",
+    "indication": "Sténose ou occlusion de l'artère fémorale superficielle, de l'artère poplitée ou des artères de jambe, en cas de claudication sévère ou d'ischémie critique.",
+    "principe": "Par ponction fémorale, du même côté ou par l'autre côté en passant la bifurcation aortique, les lésions sont franchies au guide puis dilatées au ballon. Un ballon à élution de médicament ou un stent peut compléter le geste.",
+    "installation": [
+      "Décubitus dorsal sur table radiotransparente, membre à traiter bien à plat, pied maintenu en légère rotation selon l'équipe.",
+      "Protection des talons et des points d'appui. Geste parfois long sous anesthésie locale : confort du patient.",
+      "Champ des deux plis de l'aine, membre accessible jusqu'au pied pour une éventuelle ponction rétrograde distale.",
+      "Radioprotection, table longue, sérum hépariné, matériel de plusieurs longueurs et diamètres rangé à portée."
+    ],
+    "temps": [
+      { "t": "Ponction fémorale échoguidée, antérograde ou controlatérale", "i": "anesthésie locale, aiguille de ponction, guide court, introducteur court ou long, échographe avec housse stérile", "v": "Vérifier côté, allergie et fonction rénale." },
+      { "t": "Artériographie du membre", "i": "sonde diagnostique, produit de contraste", "v": "Tracer le contraste. Radioprotection." },
+      { "t": "Héparinisation et franchissement des lésions", "i": "guides hydrophiles de plusieurs calibres, sonde de support, torqueur, dispositifs de recanalisation selon l'équipe", "v": "Noter l'heure de l'héparine. Guides fins et longs : ne pas les plier, les garder humides et enroulés." },
+      { "t": "Angioplastie au ballon", "i": "ballons de diamètres et longueurs adaptés, seringue de gonflage avec manomètre", "v": "Vérifier que le ballon correspond au calibre du guide en place." },
+      { "t": "Ballon actif ou stent si nécessaire", "i": "ballon à élution de médicament, stent auto-expansible", "v": "Ballon actif : ne pas le mouiller ni le toucher avant l'introduction. Lecture croisée des références et traçabilité." },
+      { "t": "Contrôle angiographique jusqu'au pied", "i": "sonde diagnostique, produit de contraste", "v": "Matériel de thrombo-aspiration disponible selon l'équipe en cas d'embolie distale." },
+      { "t": "Retrait de l'introducteur et hémostase", "i": "système de fermeture percutanée ou compression manuelle, pansement compressif", "v": "Compte des guides et cathéters. Relever dose de rayons et volume de contraste." }
+    ]
+  },
+  {
+    "id": "embolectomie-fogarty",
+    "titre": "Embolectomie artérielle à la sonde de Fogarty",
+    "spe": "Chirurgie vasculaire",
+    "mots": "embolectomie thrombectomie Fogarty ischémie aiguë de membre sonde à ballonnet embolie urgence désobstruction",
+    "indication": "Ischémie aiguë d'un membre par embolie ou thrombose artérielle : urgence chirurgicale.",
+    "principe": "L'artère est ouverte, une sonde à ballonnet est poussée au-delà du caillot, le ballonnet est gonflé puis la sonde est retirée en ramenant le caillot. Le geste se fait vers le haut et vers le bas.",
+    "installation": [
+      "Décubitus dorsal. Pour le membre inférieur : abord fémoral, tout le membre dans le champ avec le pied visible sous sac transparent. Pour le membre supérieur : bras sur table à bras, abord au pli du coude.",
+      "Protection des points d'appui. Le membre ischémique est fragile : pas de compression, pas de réchauffement direct.",
+      "Patient souvent déjà sous héparine et opéré sous anesthésie locale : surveillance et réassurance.",
+      "Boîte vasculaire, sondes à ballonnet de plusieurs calibres, amplificateur de brillance disponible."
+    ],
+    "temps": [
+      { "t": "Abord de l'artère et mise sur lacs", "i": "bistouri, écarteur autostatique, dissecteur, lacs vasculaires, ciseaux de Metzenbaum", "v": "Vérifier le côté. Urgence : installation rapide mais check-list faite." },
+      { "t": "Clampage et artériotomie", "i": "clamps vasculaires, bulldogs, bistouri lame 11, ciseaux de Potts", "v": "Noter l'heure de clampage. Compter les bulldogs." },
+      { "t": "Désobstruction distale", "i": "sondes à ballonnet de calibres décroissants, seringue adaptée, sérum physiologique, cupule pour les caillots", "v": "Tester chaque ballonnet avant usage, avec le volume indiqué sur la sonde, jamais plus. Garder les caillots pour examen selon le protocole." },
+      { "t": "Désobstruction proximale", "i": "sonde à ballonnet de plus gros calibre, clamp prêt", "v": "Flux puissant attendu : aspiration et clamp en main du chirurgien." },
+      { "t": "Rinçage distal et vérification du reflux", "i": "sérum hépariné, canule ou sonde d'irrigation, seringue", "v": "Seringues identifiées : sérum hépariné distinct du sérum physiologique." },
+      { "t": "Fermeture de l'artériotomie", "i": "monofil fin non résorbable double aiguille, patch selon l'équipe, pinces de De Bakey", "v": "Noter l'heure de déclampage." },
+      { "t": "Contrôle : pouls, Doppler ou artériographie", "i": "sonde Doppler stérile, cathéter, produit de contraste, amplificateur de brillance", "v": "Radioprotection si artériographie. Aponévrotomie de jambe possible dans le même temps : instruments disponibles." },
+      { "t": "Fermeture", "i": "drain selon l'équipe, fil résorbable, fil cutané, pansement", "v": "Compte final. Vérifier que toutes les sondes sont complètes au retrait, et les tracer." }
+    ]
+  },
+  {
+    "id": "aponevrotomie-de-jambe",
+    "titre": "Aponévrotomie de jambe (fasciotomie de décharge)",
+    "spe": "Chirurgie vasculaire",
+    "mots": "aponévrotomie fasciotomie syndrome des loges jambe décharge ischémie reperfusion loge antérieure postérieure",
+    "indication": "Syndrome des loges de la jambe, installé ou redouté, notamment après revascularisation d'une ischémie aiguë prolongée.",
+    "principe": "Les aponévroses qui enferment les loges musculaires de la jambe sont ouvertes sur toute leur longueur pour lever la pression et préserver muscles et nerfs. Les incisions sont laissées ouvertes.",
+    "installation": [
+      "Décubitus dorsal, jambe libre et mobilisable, souvent dans le même temps qu'une revascularisation.",
+      "Protection du talon et du nerf fibulaire commun controlatéral.",
+      "Champ circulaire de la jambe, du genou au pied.",
+      "Instrumentation de parties molles, grands pansements absorbants ou système de pansement à pression négative selon l'équipe."
+    ],
+    "temps": [
+      { "t": "Incision cutanée antéro-externe", "i": "bistouri, bistouri électrique, écarteurs de Farabeuf", "v": "Vérifier le côté. Le saignement peut être abondant chez un patient hépariné." },
+      { "t": "Ouverture des loges antérieure et latérale", "i": "ciseaux de Mayo longs ou ciseaux à aponévrose, pinces à disséquer", "v": "Le nerf fibulaire superficiel est à proximité : le chirurgien peut demander un écarteur fin." },
+      { "t": "Incision cutanée interne", "i": "bistouri, écarteurs de Farabeuf", "v": "" },
+      { "t": "Ouverture des loges postérieures superficielle et profonde", "i": "ciseaux longs, écarteurs profonds, dissecteur", "v": "La veine grande saphène et son nerf passent près de l'incision." },
+      { "t": "Contrôle de la vitalité musculaire et hémostase", "i": "bistouri électrique, pinces, sérum tiède, ciseaux pour excision des tissus non viables si besoin", "v": "Prélèvements selon le protocole si excision musculaire." },
+      { "t": "Pansement, incisions laissées ouvertes", "i": "pansement gras et compresses absorbantes, ou pansement à pression négative, lacs élastiques de rapprochement selon l'équipe", "v": "Compter compresses et lacs laissés dans le pansement et l'écrire dans les transmissions. Pansement non serré." }
+    ]
+  },
+  {
+    "id": "cure-anevrisme-poplite",
+    "titre": "Cure d'anévrisme poplité par exclusion-pontage",
+    "spe": "Chirurgie vasculaire",
+    "mots": "anévrisme poplité exclusion pontage veineux saphène voie interne voie postérieure artère poplitée",
+    "indication": "Anévrisme de l'artère poplitée volumineux, contenant du thrombus ou compliqué d'embolies distales ou de thrombose.",
+    "principe": "L'anévrisme est exclu par ligature de l'artère au-dessus et au-dessous, et le flux est rétabli par un pontage court, de préférence en veine saphène. Par voie postérieure, l'anévrisme peut être ouvert et remplacé par un greffon interposé.",
+    "installation": [
+      "Voie interne : décubitus dorsal, membre en rotation externe, genou fléchi sur billot. Voie postérieure : décubitus ventral, selon le choix du chirurgien.",
+      "Protection des points d'appui adaptés à la position (en ventral : visage, thorax, crêtes iliaques, genoux, orteils).",
+      "Champ circulaire du membre, pied sous sac transparent. Site de prélèvement veineux inclus dans le champ.",
+      "Boîte vasculaire, tunnelisateur, amplificateur de brillance disponible."
+    ],
+    "temps": [
+      { "t": "Abord de l'artère poplitée haute et basse", "i": "bistouri, bistouri électrique, écarteurs autostatiques profonds, dissecteur, lacs vasculaires", "v": "Vérifier le côté. Les anévrismes poplités sont souvent bilatéraux : attention à l'erreur de côté." },
+      { "t": "Prélèvement et préparation de la veine saphène", "i": "ciseaux fins, clips, ligatures fines, canule olivaire, sérum hépariné, monofil très fin", "v": "Veine gardée dans le sérum hépariné, sens repéré." },
+      { "t": "Héparinisation et clampage", "i": "clamps vasculaires, bulldogs", "v": "Noter l'heure de l'héparine et du clampage." },
+      { "t": "Ligature de l'artère de part et d'autre de l'anévrisme, ou mise à plat", "i": "ligatures fortes non résorbables, fils sertis, ciseaux, cupule pour le thrombus", "v": "" },
+      { "t": "Anastomoses proximale et distale du greffon", "i": "lame 11, ciseaux de Potts, monofil très fin double aiguille, micro porte-aiguille, pinces de De Bakey fines, canule d'irrigation", "v": "Comptage des aiguilles fines. Si prothèse utilisée : confirmation de la référence et traçabilité." },
+      { "t": "Déclampage et contrôle", "i": "sonde Doppler stérile ou matériel d'artériographie", "v": "Noter l'heure de déclampage. Radioprotection si artériographie." },
+      { "t": "Fermeture", "i": "drain aspiratif selon l'équipe, fil résorbable, fil cutané, pansement", "v": "Compte final : compresses, aiguilles, lacs, bulldogs." }
+    ]
+  },
+  {
+    "id": "stripping-grande-saphene",
+    "titre": "Crossectomie et éveinage de la grande saphène (stripping)",
+    "spe": "Chirurgie vasculaire",
+    "mots": "varices stripping éveinage crossectomie grande saphène saphène interne insuffisance veineuse stripper invagination",
+    "indication": "Varices des membres inférieurs symptomatiques avec reflux de la veine grande saphène.",
+    "principe": "La crosse de la saphène est liée et sectionnée au ras de la veine fémorale, puis le tronc de la veine est retiré à l'aide d'un tire-veine. Des phlébectomies complètent souvent le geste.",
+    "installation": [
+      "Décubitus dorsal, membres inférieurs légèrement écartés, table en léger Trendelenburg pour vider les veines.",
+      "Protection des talons et des nerfs fibulaires. Vérifier que le marquage cutané préopératoire, fait patient debout, est présent et reste visible après la désinfection.",
+      "Champ circulaire du membre, du pli de l'aine au pied.",
+      "Boîte de varices, tire-veine, bandes de compression stériles prêtes pour la fin d'intervention."
+    ],
+    "temps": [
+      { "t": "Incision au pli de l'aine et dissection de la crosse", "i": "bistouri, ciseaux de Metzenbaum, écarteurs de Farabeuf ou autostatique, dissecteur, pinces à disséquer", "v": "Vérifier le côté et la concordance avec le marquage." },
+      { "t": "Ligature et section des collatérales de la crosse", "i": "ligatures résorbables fines, clips, pinces de Halstead, ciseaux", "v": "" },
+      { "t": "Ligature-section de la saphène au ras de la veine fémorale", "i": "dissecteur, ligature et point appuyé, ciseaux", "v": "Temps délicat près de la veine fémorale : clamp vasculaire et monofil fin disponibles sur la table." },
+      { "t": "Abord distal de la saphène, à la jambe ou à la cheville", "i": "bistouri lame 11 ou 15, pinces fines, ligature", "v": "Le nerf saphène accompagne la veine à la jambe." },
+      { "t": "Cathétérisme de la veine et éveinage", "i": "tire-veine avec ses olives ou fil d'invagination, ligature de fixation, compresses", "v": "Vérifier que le tire-veine est complet à l'ouverture puis après le retrait. Compression manuelle du trajet pendant l'éveinage." },
+      { "t": "Phlébectomies complémentaires", "i": "lame 11, crochets à phlébectomie, pinces de Halstead", "v": "Nombreuses petites compresses : comptage rigoureux." },
+      { "t": "Fermeture", "i": "fil résorbable sous-cutané, surjet intradermique, bandelettes adhésives", "v": "Compte final." },
+      { "t": "Pansement et compression", "i": "compresses, bandes ou bas de compression", "v": "Compression posée du pied vers la racine du membre, sans garrot, selon le protocole." }
+    ]
+  },
+  {
+    "id": "phlebectomies-ambulatoires",
+    "titre": "Phlébectomies ambulatoires",
+    "spe": "Chirurgie vasculaire",
+    "mots": "phlébectomie Muller varices collatérales crochet micro-incisions ambulatoire anesthésie locale tumescence",
+    "indication": "Varices collatérales superficielles symptomatiques ou gênantes, isolées ou en complément d'un traitement du tronc saphène.",
+    "principe": "Les segments de veines variqueuses, repérés au marquage, sont extraits par de très petites incisions à l'aide de crochets.",
+    "installation": [
+      "Décubitus dorsal ou ventral selon le territoire, changement de position possible en cours d'intervention.",
+      "Protection des points d'appui, patient souvent éveillé sous anesthésie locale : confort et information.",
+      "Marquage préopératoire fait debout à vérifier. Champ circulaire du membre.",
+      "Crochets à phlébectomie, anesthésie locale diluée selon le protocole, bandes de compression."
+    ],
+    "temps": [
+      { "t": "Infiltration d'anesthésie locale le long des trajets marqués", "i": "seringues, aiguilles longues ou pompe d'infiltration, solution préparée selon le protocole", "v": "Vérifier le côté. Étiqueter la solution d'anesthésie et noter le volume injecté." },
+      { "t": "Micro-incisions", "i": "bistouri lame 11", "v": "Lames nombreuses à compter." },
+      { "t": "Extraction des veines au crochet", "i": "crochets à phlébectomie, pinces de Halstead fines", "v": "Compression douce des trajets au fur et à mesure pour limiter les hématomes." },
+      { "t": "Ligature des segments plus gros si besoin", "i": "fil résorbable fin, ciseaux", "v": "" },
+      { "t": "Contrôle de l'hémostase", "i": "compresses", "v": "Compte des compresses et des lames." },
+      { "t": "Pansement et compression", "i": "bandelettes adhésives, compresses absorbantes, bandes ou bas de compression", "v": "Les micro-incisions ne sont en général pas suturées. Compression selon le protocole." }
+    ]
+  },
+  {
+    "id": "ablation-thermique-endoveineuse",
+    "titre": "Ablation thermique endoveineuse de la saphène (laser ou radiofréquence)",
+    "spe": "Chirurgie vasculaire",
+    "mots": "laser endoveineux radiofréquence ablation thermique varices saphène tumescence échoguidage ambulatoire occlusion",
+    "indication": "Varices avec reflux d'un tronc saphène, grande ou petite saphène, quand la veine est accessible à un cathétérisme.",
+    "principe": "Une fibre laser ou un cathéter de radiofréquence est introduit dans la veine sous échographie. La chaleur délivrée pendant le retrait obstrue la veine, qui reste en place.",
+    "installation": [
+      "Décubitus dorsal pour la grande saphène, ventral pour la petite saphène. Table inclinée tête haute pour la ponction puis tête basse pour le traitement, selon l'équipe.",
+      "Protection des points d'appui, patient le plus souvent éveillé.",
+      "Échographe avec housse et gel stériles, générateur vérifié et testé avant l'entrée du patient.",
+      "Laser : signalisation à la porte de la salle et lunettes de protection adaptées pour le patient et toute l'équipe."
+    ],
+    "temps": [
+      { "t": "Ponction échoguidée de la veine", "i": "sonde d'échographie sous housse stérile, aiguille de ponction, guide, anesthésie locale", "v": "Vérifier le côté et la veine à traiter." },
+      { "t": "Mise en place de l'introducteur puis de la fibre ou du cathéter", "i": "introducteur, fibre laser ou cathéter de radiofréquence, sérum pour le rinçage", "v": "Vérifier l'intégrité de la fibre ou du cathéter et la connexion au générateur." },
+      { "t": "Positionnement de l'extrémité à distance de la jonction avec la veine profonde", "i": "échographe", "v": "Position contrôlée à l'échographie par l'opérateur avant tout tir : ne rien mobiliser ensuite." },
+      { "t": "Anesthésie par tumescence autour de la veine", "i": "solution de tumescence préparée selon le protocole, pompe ou seringues, aiguilles longues", "v": "Solution étiquetée, volume noté. Elle protège la peau et les nerfs de la chaleur." },
+      { "t": "Délivrance de l'énergie pendant le retrait", "i": "générateur, pédale", "v": "Lunettes en place avant d'activer le laser. Noter les paramètres affichés en fin de traitement." },
+      { "t": "Contrôle échographique", "i": "échographe", "v": "" },
+      { "t": "Phlébectomies associées éventuelles, pansement et compression", "i": "lame 11, crochets à phlébectomie, bandelettes adhésives, bandes ou bas de compression", "v": "Traçabilité de la fibre ou du cathéter. Vérifier que le dispositif retiré est entier." }
+    ]
+  },
+  {
+    "id": "fistule-arterio-veineuse-radio-cephalique",
+    "titre": "Création d'une fistule artério-veineuse radio-céphalique",
+    "spe": "Chirurgie vasculaire",
+    "mots": "FAV fistule artério-veineuse radio-céphalique Brescia-Cimino abord vasculaire hémodialyse dialyse insuffisance rénale poignet",
+    "indication": "Insuffisance rénale chronique avec hémodialyse en cours ou prévue : création d'un abord vasculaire durable.",
+    "principe": "La veine céphalique est anastomosée sur l'artère radiale au poignet. Le flux artériel dilate progressivement la veine, qui pourra ensuite être ponctionnée pour la dialyse.",
+    "installation": [
+      "Décubitus dorsal, membre supérieur en abduction sur table à bras, paume vers le haut.",
+      "Protection du coude et de l'épaule, abduction sans dépasser l'angle droit.",
+      "Anesthésie locale ou locorégionale le plus souvent. Aucun brassard ni perfusion sur le bras opéré.",
+      "Boîte vasculaire fine, loupes selon l'équipe, sérum hépariné, garrot pneumatique selon l'équipe."
+    ],
+    "temps": [
+      { "t": "Incision au poignet", "i": "bistouri lame 15, écarteur autostatique fin, crochets de Gillies ou petits Farabeuf", "v": "Vérifier le côté. Le capital veineux de l'autre bras est aussi à préserver." },
+      { "t": "Dissection et mobilisation de la veine céphalique", "i": "ciseaux fins, pinces à disséquer fines, lacs fins en silicone, ligatures fines, clips", "v": "Veine manipulée sans pince traumatique." },
+      { "t": "Dissection de l'artère radiale", "i": "dissecteur fin, lacs fins, micro-bulldogs", "v": "Compter lacs et micro-bulldogs." },
+      { "t": "Section de la veine, dilatation et test au sérum hépariné", "i": "ciseaux fins, canule olivaire, dilatateurs vasculaires, seringue de sérum hépariné", "v": "" },
+      { "t": "Clampage, artériotomie et anastomose", "i": "micro-bulldogs, lame 11, ciseaux de Potts fins, monofil très fin double aiguille, micro porte-aiguille, pinces fines", "v": "Noter l'heure de clampage. Aiguilles très fines : contrôle une à une." },
+      { "t": "Déclampage et vérification du frémissement", "i": "compresses, sonde Doppler stérile selon l'équipe", "v": "Le chirurgien recherche le frémissement (thrill) à la palpation : l'inscrire dans les transmissions." },
+      { "t": "Fermeture cutanée et pansement", "i": "fil cutané fin, pansement non compressif", "v": "Compte final. Pansement non circulaire. Consigne transmise : ni prise de tension ni ponction veineuse sur ce bras." }
+    ]
+  },
+  {
+    "id": "fistule-arterio-veineuse-du-coude",
+    "titre": "Fistule artério-veineuse du coude et superficialisation de la veine basilique",
+    "spe": "Chirurgie vasculaire",
+    "mots": "FAV huméro-céphalique huméro-basilique superficialisation transposition basilique fistule du coude hémodialyse abord vasculaire",
+    "indication": "Besoin d'un abord pour hémodialyse quand une fistule au poignet est impossible ou a échoué.",
+    "principe": "Une veine du bras, céphalique ou basilique, est anastomosée sur l'artère humérale au pli du coude. La veine basilique, profonde, doit être ramenée sous la peau pour pouvoir être ponctionnée, dans le même temps ou lors d'une seconde intervention.",
+    "installation": [
+      "Décubitus dorsal, membre supérieur en abduction sur table à bras, bras exposé jusqu'au creux axillaire.",
+      "Protection du coude controlatéral, de l'épaule et du plexus brachial.",
+      "Aucun brassard ni perfusion sur le bras opéré. Champ circulaire du membre supérieur.",
+      "Boîte vasculaire fine, sérum hépariné, tunnelisateur selon la technique."
+    ],
+    "temps": [
+      { "t": "Incision au pli du coude et dissection de la veine", "i": "bistouri, écarteur autostatique fin, ciseaux fins, lacs fins, ligatures fines, clips", "v": "Vérifier le côté." },
+      { "t": "Dissection de l'artère humérale", "i": "dissecteur fin, lacs en silicone, micro-bulldogs", "v": "Le nerf médian longe l'artère : dissection prudente, instruments fins." },
+      { "t": "Libération de la veine basilique sur toute sa longueur au bras (si superficialisation)", "i": "bistouri, écarteurs de Farabeuf, ciseaux de Metzenbaum, ligatures et clips pour les collatérales", "v": "Longue incision : compresses à compter. Les nerfs cutanés du bras croisent la veine." },
+      { "t": "Préparation de la veine et passage en position sous-cutanée", "i": "canule olivaire, sérum hépariné, tunnelisateur ou confection d'un lambeau, marqueur pour repérer l'axe de la veine", "v": "Vérifier avec le chirurgien l'absence de torsion de la veine." },
+      { "t": "Clampage, artériotomie courte et anastomose", "i": "micro-bulldogs, lame 11, ciseaux de Potts fins, monofil très fin double aiguille, micro porte-aiguille", "v": "Noter l'heure de clampage. Comptage des aiguilles fines et des bulldogs." },
+      { "t": "Déclampage, contrôle du frémissement et de la main", "i": "compresses, sonde Doppler stérile selon l'équipe", "v": "La coloration et la chaleur de la main sont à surveiller en salle de réveil : risque d'ischémie de la main." },
+      { "t": "Fermeture", "i": "drain selon l'équipe, fil résorbable, fil cutané, pansement non compressif", "v": "Compte final. Pas de pansement circulaire." }
+    ]
+  },
+  {
+    "id": "pontage-arterio-veineux-prothetique",
+    "titre": "Pontage artério-veineux prothétique pour hémodialyse",
+    "spe": "Chirurgie vasculaire",
+    "mots": "pontage artério-veineux prothétique PAV prothèse PTFE boucle avant-bras abord vasculaire hémodialyse dialyse",
+    "indication": "Besoin d'un abord pour hémodialyse chez un patient dont les veines superficielles ne permettent pas de créer une fistule native.",
+    "principe": "Une prothèse vasculaire est tunnellisée sous la peau, en ligne droite ou en boucle, entre une artère et une veine du membre supérieur. C'est la prothèse qui sera ponctionnée pour la dialyse.",
+    "installation": [
+      "Décubitus dorsal, membre supérieur en abduction sur table à bras.",
+      "Protection du coude, de l'épaule et du plexus brachial. Aucun brassard ni perfusion sur le bras opéré.",
+      "Champ circulaire du membre supérieur jusqu'au creux axillaire. Antibioprophylaxie selon le protocole.",
+      "Boîte vasculaire fine, tunnelisateur, prothèses disponibles, sérum hépariné."
+    ],
+    "temps": [
+      { "t": "Abord de l'artère et de la veine", "i": "bistouri, écarteur autostatique fin, dissecteur fin, lacs en silicone, ligatures fines", "v": "Vérifier le côté." },
+      { "t": "Tunnellisation sous-cutanée de la prothèse", "i": "tunnelisateur, prothèse vasculaire, contre-incision si boucle", "v": "Confirmer référence et diamètre avant ouverture. Éviter le contact de la prothèse avec la peau. Trajet superficiel et sans torsion." },
+      { "t": "Héparinisation selon l'équipe et clampage", "i": "micro-bulldogs ou clamps vasculaires fins, sérum hépariné", "v": "Noter l'heure de clampage." },
+      { "t": "Anastomose veineuse", "i": "lame 11, ciseaux de Potts, monofil fin adapté à la prothèse double aiguille, pinces fines", "v": "" },
+      { "t": "Anastomose artérielle", "i": "lame 11, ciseaux de Potts, monofil fin double aiguille, canule d'irrigation", "v": "Purge de la prothèse avant de serrer le dernier point." },
+      { "t": "Déclampage, contrôle du frémissement et de l'hémostase", "i": "compresses, agent hémostatique local selon l'équipe", "v": "Saignement possible par les trous d'aiguille de la prothèse : compression patiente. Compter les bulldogs." },
+      { "t": "Fermeture", "i": "fil résorbable, fil cutané, pansement non compressif", "v": "Compte final. Traçabilité de la prothèse. Asepsie rigoureuse jusqu'au pansement." }
+    ]
+  },
+  {
+    "id": "angioplastie-fistule-arterio-veineuse",
+    "titre": "Angioplastie d'une fistule artério-veineuse d'hémodialyse",
+    "spe": "Chirurgie vasculaire",
+    "mots": "angioplastie FAV fistulographie sténose fistule dialyse ballon haute pression endovasculaire abord vasculaire",
+    "indication": "Sténose d'une fistule artério-veineuse ou de sa veine de drainage, responsable d'un débit insuffisant ou de difficultés de dialyse.",
+    "principe": "La fistule est ponctionnée directement, la sténose est repérée par une injection de produit de contraste puis dilatée avec un ballon à haute pression.",
+    "installation": [
+      "Décubitus dorsal, bras en abduction sur une table à bras radiotransparente.",
+      "Protection de l'épaule et du coude. Patient éveillé sous anesthésie locale.",
+      "Champ du membre supérieur jusqu'à l'épaule. Aucun brassard sur ce bras.",
+      "Radioprotection de l'équipe, les mains de l'opérateur sont proches du faisceau. Table longue, sérum hépariné."
+    ],
+    "temps": [
+      { "t": "Ponction de la fistule et mise en place de l'introducteur", "i": "anesthésie locale, aiguille de ponction, guide court, introducteur court, échographe avec housse stérile selon l'équipe", "v": "Vérifier côté, allergie au produit de contraste. Le produit de contraste est limité chez le patient qui a encore une fonction rénale résiduelle." },
+      { "t": "Fistulographie", "i": "produit de contraste, seringue, prolongateur", "v": "Tracer le volume de contraste. Radioprotection." },
+      { "t": "Franchissement de la sténose", "i": "guide hydrophile, sonde de support, torqueur", "v": "Héparine selon l'équipe : noter l'heure si elle est faite." },
+      { "t": "Dilatation au ballon haute pression", "i": "ballon haute pression, seringue de gonflage avec manomètre", "v": "Dilatation douloureuse : prévenir le patient et l'équipe d'anesthésie. Respecter la pression maximale inscrite sur l'emballage." },
+      { "t": "Contrôle angiographique", "i": "produit de contraste, seringue", "v": "Ballon pour tamponnement et stent couvert disponibles selon l'équipe en cas de rupture veineuse." },
+      { "t": "Retrait de l'introducteur et hémostase", "i": "point cutané en bourse ou compression manuelle, pansement", "v": "Compression douce, sans interrompre le frémissement. Noter si un fil est à retirer, et quand. Relever la dose de rayons." }
+    ]
+  },
+  {
+    "id": "chambre-implantable",
+    "titre": "Pose d'une chambre à cathéter implantable",
+    "spe": "Chirurgie vasculaire",
+    "mots": "chambre implantable PAC CCI port-à-cath site implantable voie veineuse centrale chimiothérapie jugulaire sous-clavière céphalique",
+    "indication": "Besoin d'un accès veineux central de longue durée, pour une chimiothérapie, une nutrition parentérale ou des perfusions répétées.",
+    "principe": "Un cathéter est placé dans une veine centrale, son extrémité à l'entrée de l'oreillette droite. Il est relié à un petit boîtier glissé sous la peau du thorax, que l'on pique à travers la peau.",
+    "installation": [
+      "Décubitus dorsal, tête légèrement tournée du côté opposé, Trendelenburg modéré pendant la ponction, bras le long du corps.",
+      "Protection des points d'appui. Patient souvent éveillé : champ dégagé du visage, parole rassurante.",
+      "Table radiotransparente, amplificateur de brillance sous housse, échographe avec housse stérile.",
+      "Radioprotection de l'équipe. Le côté de pose tient compte de la pathologie : sein opéré, radiothérapie, côté dominant."
+    ],
+    "temps": [
+      { "t": "Anesthésie locale et abord veineux : ponction échoguidée ou dénudation de la veine céphalique", "i": "anesthésie locale, aiguille de ponction, seringue, guide métallique, ou bistouri, écarteur autostatique fin, dissecteur, ligatures", "v": "Vérifier le côté prévu. Asepsie de niveau chirurgical." },
+      { "t": "Contrôle du guide en scopie", "i": "amplificateur de brillance", "v": "Port des protections plombées. Surveiller le scope : troubles du rythme possibles au passage du guide." },
+      { "t": "Création de la loge sous-cutanée du boîtier", "i": "bistouri, ciseaux de Metzenbaum, écarteurs de Farabeuf, bistouri électrique", "v": "" },
+      { "t": "Tunnellisation et montée du cathéter", "i": "tunnelisateur, dilatateur et introducteur pelable, cathéter, sérum physiologique", "v": "Purger le cathéter. Risque d'embolie gazeuse à l'ouverture de l'introducteur : geste coordonné avec le chirurgien." },
+      { "t": "Réglage de la longueur et connexion du cathéter au boîtier", "i": "ciseaux droits, boîtier, bague de verrouillage", "v": "Position de l'extrémité vérifiée en scopie. La bague doit être complètement engagée : risque de déconnexion." },
+      { "t": "Test du système", "i": "aiguille à biseau spécial pour chambre implantable, seringue de sérum physiologique", "v": "Vérifier le reflux sanguin et l'injection sans résistance. Rinçage et verrou selon le protocole." },
+      { "t": "Fixation du boîtier et fermeture", "i": "fil non résorbable pour la fixation selon l'équipe, fil résorbable, surjet intradermique, pansement", "v": "Traçabilité du dispositif, carnet de suivi remis au patient. Radiographie thoracique de contrôle selon le protocole." }
+    ]
+  },
+  {
+    "id": "catheter-tunnellise-hemodialyse",
+    "titre": "Pose d'un cathéter veineux central tunnellisé d'hémodialyse",
+    "spe": "Chirurgie vasculaire",
+    "mots": "cathéter tunnellisé hémodialyse dialyse cathéter à manchon double lumière jugulaire interne KT longue durée",
+    "indication": "Hémodialyse à débuter ou à poursuivre sans fistule utilisable, en attente de sa maturation ou quand aucun autre abord n'est possible.",
+    "principe": "Un cathéter à double lumière est introduit dans la veine jugulaire interne, son extrémité placée à l'entrée de l'oreillette droite. Il chemine sous la peau du thorax, où un manchon le fixe et fait barrière à l'infection.",
+    "installation": [
+      "Décubitus dorsal, tête tournée du côté opposé, Trendelenburg modéré pendant la ponction.",
+      "Protection des points d'appui, patient souvent éveillé.",
+      "Table radiotransparente, amplificateur de brillance sous housse, échographe avec housse stérile.",
+      "Radioprotection de l'équipe. Côté droit préféré quand il est possible, selon l'équipe."
+    ],
+    "temps": [
+      { "t": "Ponction échoguidée de la veine jugulaire interne", "i": "anesthésie locale, aiguille de ponction, seringue, guide métallique, échographe", "v": "Vérifier le côté. Asepsie de niveau chirurgical." },
+      { "t": "Contrôle du guide en scopie", "i": "amplificateur de brillance", "v": "Port des protections. Surveiller le scope au passage du guide." },
+      { "t": "Incision de sortie et tunnellisation sous-cutanée", "i": "bistouri lame 11, tunnelisateur, cathéter à manchon", "v": "Confirmer la longueur du cathéter demandée avant ouverture. Le manchon doit se trouver dans le tunnel, à distance de l'orifice de sortie." },
+      { "t": "Dilatations et mise en place de l'introducteur pelable", "i": "dilatateurs de calibre croissant, introducteur pelable", "v": "Dilatateurs rigides : progression contrôlée en scopie par l'opérateur." },
+      { "t": "Montée du cathéter et retrait de l'introducteur", "i": "cathéter purgé au sérum, clamps du cathéter fermés", "v": "Risque d'embolie gazeuse : lumières clampées et geste coordonné." },
+      { "t": "Contrôle de la position et test des deux lumières", "i": "amplificateur de brillance, seringues de sérum physiologique", "v": "Aspiration et injection faciles sur chaque voie. Verrou des lumières selon le protocole du service de dialyse, volume inscrit sur chaque branche." },
+      { "t": "Fixation à la peau et pansements", "i": "fil non résorbable, fil cutané pour le point de ponction, bouchons, pansements occlusifs", "v": "Traçabilité du cathéter. Noter le produit et le volume du verrou dans les transmissions." }
+    ]
+  },
+  {
+    "id": "filtre-cave",
+    "titre": "Pose d'un filtre cave",
+    "spe": "Chirurgie vasculaire",
+    "mots": "filtre cave veine cave inférieure embolie pulmonaire thrombose veineuse profonde contre-indication anticoagulants cavographie",
+    "indication": "Thrombose veineuse profonde ou embolie pulmonaire quand le traitement anticoagulant est contre-indiqué ou insuffisant.",
+    "principe": "Un filtre métallique est largué dans la veine cave inférieure, sous les veines rénales, par ponction d'une veine fémorale ou jugulaire. Il retient les caillots venus des membres inférieurs. Certains modèles peuvent être retirés secondairement.",
+    "installation": [
+      "Décubitus dorsal sur table radiotransparente, tête tournée si abord jugulaire.",
+      "Protection des points d'appui, patient éveillé le plus souvent.",
+      "Radioprotection de l'équipe, amplificateur de brillance, échographe avec housse stérile.",
+      "Vérifier que le kit correspond à la voie d'abord choisie : le sens du filtre diffère entre voie fémorale et voie jugulaire."
+    ],
+    "temps": [
+      { "t": "Ponction veineuse échoguidée", "i": "anesthésie locale, aiguille de ponction, guide, introducteur court, échographe", "v": "Vérifier allergie au produit de contraste. Abord du côté sans thrombose si voie fémorale." },
+      { "t": "Cavographie et repérage des veines rénales", "i": "sonde à queue de cochon, produit de contraste, injecteur ou seringue", "v": "Tracer le volume de contraste. Radioprotection." },
+      { "t": "Mise en place de la gaine porteuse", "i": "guide, dilatateur, gaine du kit", "v": "Purger la gaine au sérum." },
+      { "t": "Montée et largage du filtre sous les veines rénales", "i": "filtre cave dans son système de pose", "v": "Lecture croisée de la référence et de la voie d'abord avant ouverture. Aucun mouvement de table pendant le largage." },
+      { "t": "Cavographie de contrôle", "i": "produit de contraste, seringue", "v": "" },
+      { "t": "Retrait de la gaine et compression", "i": "compresses, pansement", "v": "Traçabilité du filtre et carte d'implant. Noter si le filtre est prévu temporaire, avec la date de retrait envisagée." }
+    ]
+  },
+  {
+    "id": "amputation-transtibiale",
+    "titre": "Amputation transtibiale (amputation de jambe)",
+    "spe": "Chirurgie vasculaire",
+    "mots": "amputation de jambe transtibiale sous le genou ATT lambeau postérieur ischémie critique gangrène pied diabétique moignon",
+    "indication": "Ischémie dépassée, gangrène ou infection grave du pied sans possibilité de revascularisation ni de geste plus limité.",
+    "principe": "La jambe est sectionnée sous le genou. Le tibia est recouvert par un lambeau musculo-cutané, classiquement postérieur, pour obtenir un moignon appareillable.",
+    "installation": [
+      "Décubitus dorsal, membre libre et mobilisable, appui sous la cuisse ou la jambe selon l'équipe.",
+      "Protection du talon et des appuis du membre restant, souvent lui aussi artéritique.",
+      "Champ circulaire jusqu'à la racine de la cuisse, pied et zone infectée isolés dans un sac étanche.",
+      "Garrot pneumatique posé selon l'équipe, souvent évité chez le patient artéritique. Scie oscillante ou scie de Gigli, sac à pièce d'amputation.",
+      "Dimension humaine : vérifier le consentement, le marquage et l'information du patient avant l'endormissement."
+    ],
+    "temps": [
+      { "t": "Tracé des lambeaux et incision", "i": "marqueur stérile, règle, bistouri, bistouri électrique", "v": "Vérification du côté à voix haute, avec le dossier et le marquage : erreur irréversible." },
+      { "t": "Section des muscles de la loge antérieure et hémostase du pédicule tibial antérieur", "i": "pinces de Kocher, ligatures, fils sertis, ciseaux forts", "v": "" },
+      { "t": "Section du tibia, bord antérieur biseauté", "i": "rugine, écarteurs contre-coudés, scie oscillante ou scie de Gigli, râpe, sérum pour irrigation", "v": "Vérifier la scie et sa lame avant l'incision. Irriguer pendant la coupe." },
+      { "t": "Section de la fibula, plus haut que le tibia", "i": "rugine, scie ou pince coupante, râpe", "v": "" },
+      { "t": "Ligature des pédicules postérieurs, recoupe des nerfs et confection du lambeau postérieur", "i": "couteau à amputation ou bistouri à grande lame, ligatures appuyées, pinces de Kocher, lame neuve pour les nerfs", "v": "Les nerfs sont tirés doucement puis recoupés haut : présenter une lame neuve." },
+      { "t": "Ablation de la pièce", "i": "sac ou conteneur à pièce anatomique", "v": "Pièce anatomique identifiée et orientée dans la filière prévue par l'établissement. Changement de gants et d'instruments souillés selon le protocole." },
+      { "t": "Lavage, hémostase et drainage", "i": "sérum physiologique, bistouri électrique, drain aspiratif selon l'équipe", "v": "Si garrot : heure de lâcher notée, hémostase vérifiée après le dégonflage." },
+      { "t": "Fermeture du moignon sans tension", "i": "fil résorbable pour le plan musculo-aponévrotique, points cutanés séparés ou agrafes", "v": "Compte final. Peau fragile : pas de pince à griffes sur les berges." },
+      { "t": "Pansement du moignon", "i": "pansement gras, compresses, coton, bande non serrée, attelle selon l'équipe", "v": "Genou maintenu en extension, sans coussin sous le genou, pour prévenir le flessum." }
+    ]
+  },
+  {
+    "id": "amputation-transfemorale",
+    "titre": "Amputation transfémorale (amputation de cuisse)",
+    "spe": "Chirurgie vasculaire",
+    "mots": "amputation de cuisse transfémorale au-dessus du genou ATF ischémie dépassée gangrène moignon myoplastie",
+    "indication": "Ischémie ou gangrène étendue de la jambe, ou échec d'une amputation plus basse, sans possibilité de conserver le genou.",
+    "principe": "La cuisse est sectionnée au-dessus du genou. Le fémur est recouvert par les muscles suturés entre eux puis par deux lambeaux cutanés.",
+    "installation": [
+      "Décubitus dorsal, coussin sous la fesse du côté opéré selon l'équipe, membre libre.",
+      "Protection des appuis du membre restant et du sacrum, patient souvent très fragile.",
+      "Champ circulaire jusqu'au pli de l'aine, jambe et pied isolés dans un sac étanche.",
+      "Scie oscillante ou scie de Gigli, sac à pièce d'amputation, culots sanguins disponibles selon le protocole."
+    ],
+    "temps": [
+      { "t": "Tracé des lambeaux antérieur et postérieur, incision", "i": "marqueur stérile, bistouri, bistouri électrique", "v": "Vérification du côté à voix haute, avec le dossier et le marquage." },
+      { "t": "Section des muscles antérieurs et abord du pédicule fémoral", "i": "pinces de Kocher, dissecteur, écarteurs de Farabeuf", "v": "" },
+      { "t": "Ligature séparée de l'artère et de la veine fémorales", "i": "clamps ou pinces fortes, ligatures non résorbables doublées, fil serti pour point appuyé", "v": "Gros vaisseaux : ligatures prêtes d'avance, en double." },
+      { "t": "Ligature et recoupe haute du nerf sciatique", "i": "ligature, lame neuve", "v": "Le nerf est accompagné d'une artère : il est lié avant d'être coupé." },
+      { "t": "Section des muscles postérieurs et section du fémur", "i": "couteau à amputation, rugine, écarteurs contre-coudés, scie, râpe, sérum pour irrigation", "v": "Irrigation pendant la coupe. Les bords osseux sont émoussés." },
+      { "t": "Ablation de la pièce, lavage et hémostase", "i": "sac à pièce anatomique, sérum physiologique, bistouri électrique", "v": "Pièce anatomique identifiée et dirigée dans la filière de l'établissement." },
+      { "t": "Suture des muscles sur le fémur, drainage", "i": "fil résorbable fort, drain aspiratif selon l'équipe", "v": "" },
+      { "t": "Fermeture cutanée et pansement", "i": "points séparés ou agrafes, pansement gras, compresses, bande non serrée", "v": "Compte final. Hanche laissée en extension : pas de coussin sous le moignon." }
+    ]
+  },
+  {
+    "id": "amputation-orteil-transmetatarsienne",
+    "titre": "Amputation d'orteil et amputation transmétatarsienne",
+    "spe": "Chirurgie vasculaire",
+    "mots": "amputation orteil rayon transmétatarsienne avant-pied pied diabétique gangrène ostéite amputation mineure",
+    "indication": "Gangrène ou infection ostéo-articulaire limitée à un ou plusieurs orteils ou à l'avant-pied, sur un pied suffisamment vascularisé ou revascularisé.",
+    "principe": "On retire l'orteil seul, l'orteil avec la tête de son métatarsien, ou tout l'avant-pied à travers les métatarsiens en le recouvrant par un lambeau plantaire. La plaie est fermée ou laissée ouverte selon l'infection.",
+    "installation": [
+      "Décubitus dorsal, pied en bout de table ou sur un appui, talon dégagé.",
+      "Protection du talon et des appuis du membre opposé.",
+      "Champ circulaire du pied et de la jambe. Pas de garrot le plus souvent chez le patient artéritique, selon l'équipe.",
+      "Petite instrumentation osseuse : pince gouge, pince de Liston, scie oscillante à petite lame, flacons de prélèvements bactériologiques."
+    ],
+    "temps": [
+      { "t": "Incision en raquette ou tracé du lambeau plantaire", "i": "marqueur stérile, bistouri lame 15 ou 23", "v": "Vérifier le côté et l'orteil concerné : le faire nommer et compter avec le chirurgien." },
+      { "t": "Section des tendons et des parties molles", "i": "ciseaux forts, pinces de Kocher, crochets ou petits écarteurs", "v": "" },
+      { "t": "Désarticulation ou section osseuse", "i": "rugine fine, pince de Liston, scie oscillante à petite lame, pince gouge, râpe fine", "v": "Irriguer pendant la coupe à la scie." },
+      { "t": "Prélèvements osseux et bactériologiques", "i": "pince gouge propre, flacons stériles identifiés", "v": "Prélèvements faits avec un instrument non contaminé, étiquetés avec le site précis. Pièce envoyée selon le protocole." },
+      { "t": "Excision des tissus dévitalisés et lavage", "i": "ciseaux, curette, sérum physiologique", "v": "Changement de gants et d'instruments après le temps septique selon le protocole." },
+      { "t": "Hémostase", "i": "bistouri électrique, ligatures fines", "v": "Coagulation économe sur des tissus mal vascularisés." },
+      { "t": "Fermeture lâche ou plaie laissée ouverte", "i": "fil non résorbable cutané en points espacés, lame ou mèche de drainage selon l'équipe", "v": "Compter compresses et mèches laissées dans la plaie et l'écrire dans les transmissions." },
+      { "t": "Pansement", "i": "pansement gras, compresses, bande non compressive", "v": "Pansement non serré. Consigne de décharge de l'avant-pied transmise." }
+    ]
+  }
+]

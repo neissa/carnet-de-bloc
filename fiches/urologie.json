@@ -1,0 +1,661 @@
+[
+  {
+    "id": "cystoscopie",
+    "titre": "Urétrocystoscopie diagnostique",
+    "spe": "Urologie",
+    "mots": "cystoscopie fibroscopie vésicale endoscopie vessie hématurie surveillance biopsie",
+    "indication": "Exploration d'une hématurie, de troubles urinaires ou surveillance d'une tumeur de vessie.",
+    "principe": "Examen visuel de l'urètre et de la vessie par les voies naturelles, avec biopsies si une lésion est vue.",
+    "installation": [
+      "Position gynécologique (taille), jambes sur jambières, fesses au bord de la table.",
+      "Protéger le nerf fibulaire commun au col de la fibula, éviter l'hyperflexion et l'abduction forcée des hanches.",
+      "Colonne vidéo face à l'opérateur, poche d'irrigation en hauteur, recueil des liquides sous le siège."
+    ],
+    "temps": [
+      { "t": "Préparation et champage", "i": "antiseptique, champ d'endoscopie avec poche de recueil, gel lubrifiant", "v": "Vérifier le résultat de l'ECBU avant le geste, selon le protocole." },
+      { "t": "Montage du cystoscope", "i": "cystoscope rigide ou souple, optique, câble de lumière, caméra, tubulure d'irrigation", "v": "Purger la tubulure, faire la balance des blancs, vérifier l'intégrité de l'optique." },
+      { "t": "Introduction et exploration de l'urètre", "i": "gel lubrifiant, liquide d'irrigation stérile", "v": "" },
+      { "t": "Exploration de la vessie et des méats urétéraux", "i": "optiques d'angles différents si cystoscope rigide", "v": "" },
+      { "t": "Biopsies éventuelles", "i": "pince à biopsie, pots étiquetés, électrode de coagulation", "v": "Un pot par site, étiquetage précis de la localisation." },
+      { "t": "Vidange vésicale et retrait", "i": "sonde vésicale si prescrite", "v": "Tracer le matériel réutilisable et son circuit de désinfection ou de stérilisation." }
+    ]
+  },
+  {
+    "id": "rtuv",
+    "titre": "Résection transurétrale de vessie (RTUV)",
+    "spe": "Urologie",
+    "mots": "RTUV tumeur vessie polype résection endoscopique copeaux carcinome urothélial",
+    "indication": "Tumeur de vessie à retirer et à analyser, découverte à l'imagerie ou à la cystoscopie.",
+    "principe": "Résection de la tumeur à l'anse électrique par les voies naturelles, en emportant du muscle vésical pour préciser le stade.",
+    "installation": [
+      "Position gynécologique, jambes sur jambières, fesses au bord de la table.",
+      "Protéger le nerf fibulaire commun et les points d'appui sacrés, pas d'hyperflexion des hanches.",
+      "Plaque de bistouri électrique si courant monopolaire, colonne vidéo face à l'opérateur.",
+      "Poches d'irrigation en hauteur, recueil des liquides et tamis pour les copeaux."
+    ],
+    "temps": [
+      { "t": "Préparation et champage", "i": "champ d'endoscopie, gel lubrifiant, tubulures", "v": "Vérifier l'ECBU. Liquide d'irrigation adapté au courant : glycocolle en monopolaire, sérum physiologique en bipolaire." },
+      { "t": "Cystoscopie première et cartographie des lésions", "i": "cystoscope, optique, caméra", "v": "Lumière de fluorescence selon l'équipe : prévoir la source adaptée." },
+      { "t": "Mise en place du résecteur", "i": "résecteur, gaine, anse de résection, câble du générateur, bougies ou béniqués si urètre étroit", "v": "Vérifier le réglage du générateur et le branchement de la pédale." },
+      { "t": "Résection de la tumeur et de sa base", "i": "anses de résection de rechange", "v": "Risque de contraction brutale de la cuisse par stimulation du nerf obturateur lors d'une résection latérale : risque de perforation." },
+      { "t": "Récupération des copeaux", "i": "seringue ou poire d'évacuation, tamis, pots", "v": "Séparer les prélèvements selon la demande du chirurgien (tumeur, base, biopsies), étiquetage précis." },
+      { "t": "Hémostase", "i": "anse ou boule de coagulation", "v": "Surveiller la couleur du liquide de retour et le bilan entrées-sorties d'irrigation." },
+      { "t": "Sondage vésical", "i": "sonde vésicale, souvent à double courant, eau stérile pour le ballonnet, poche de lavage", "v": "Instillation vésicale postopératoire possible sur prescription : respecter le circuit des cytotoxiques." }
+    ]
+  },
+  {
+    "id": "ureteroscopie-laser",
+    "titre": "Urétéroscopie rigide ou souple avec lithotritie laser",
+    "spe": "Urologie",
+    "mots": "URS URSS urétéroscopie souple rigide calcul lithiase laser panier uretère rein colique néphrétique",
+    "indication": "Calcul de l'uretère ou du rein à fragmenter ou à extraire, ou exploration d'une lésion de la voie excrétrice supérieure.",
+    "principe": "Un endoscope fin est monté par les voies naturelles jusqu'au calcul, qui est fragmenté au laser puis retiré ou laissé en poussière.",
+    "installation": [
+      "Position gynécologique, parfois jambe du côté opposé plus fléchie selon l'équipe.",
+      "Protéger le nerf fibulaire commun et le sacrum.",
+      "Amplificateur de brillance en place, tabliers et protège-thyroïde pour toute l'équipe, dosimètres.",
+      "Générateur laser vérifié, lunettes de protection adaptées, signalisation laser sur les portes.",
+      "Colonne vidéo et écran de scopie face à l'opérateur."
+    ],
+    "temps": [
+      { "t": "Cystoscopie et repérage du méat", "i": "cystoscope, sérum physiologique d'irrigation, produit de contraste", "v": "Vérifier le côté à opérer et l'ECBU stérile avant le geste." },
+      { "t": "Mise en place du fil guide de sécurité", "i": "fil guide hydrophile, sonde urétérale, seringue de contraste", "v": "Le fil de sécurité reste en place jusqu'à la fin : le fixer au champ." },
+      { "t": "Montée de l'urétéroscope", "i": "urétéroscope rigide ou souple, gaine d'accès urétéral, second fil guide", "v": "Matériel fragile : manipuler l'urétéroscope souple sans le couder, tester la déflexion avant usage." },
+      { "t": "Lithotritie laser", "i": "fibre laser, pédale, lunettes de protection", "v": "Annoncer la mise en service du laser, vérifier le port des lunettes. Irrigation sous pression contrôlée." },
+      { "t": "Extraction des fragments", "i": "panier d'extraction en nitinol, pince, pot pour calcul", "v": "Envoyer les fragments pour analyse du calcul, pot sec étiqueté avec le côté." },
+      { "t": "Contrôle et drainage", "i": "sonde double J ou sonde urétérale, pousse-sonde, produit de contraste", "v": "Tracer la sonde double J et noter si elle est munie d'un fil de retrait." },
+      { "t": "Sondage vésical éventuel et fin", "i": "sonde vésicale", "v": "Noter le temps de scopie et la dose délivrée. Tracer l'urétéroscope." }
+    ]
+  },
+  {
+    "id": "sonde-double-j",
+    "titre": "Montée de sonde double J",
+    "spe": "Urologie",
+    "mots": "JJ sonde double J endoprothèse urétérale drainage pyélonéphrite obstructive colique néphrétique dérivation changement",
+    "indication": "Drainage d'un rein obstrué, en urgence (obstacle infecté, douleur rebelle, insuffisance rénale) ou de façon programmée.",
+    "principe": "Une sonde souple à deux boucles est placée par cystoscopie entre le rein et la vessie pour laisser passer l'urine malgré l'obstacle.",
+    "installation": [
+      "Position gynécologique, jambes sur jambières.",
+      "Protéger le nerf fibulaire commun et les points d'appui.",
+      "Amplificateur de brillance, tabliers plombés pour l'équipe, colonne vidéo."
+    ],
+    "temps": [
+      { "t": "Cystoscopie et repérage du méat urétéral", "i": "cystoscope, optique, irrigation", "v": "Vérifier le côté à drainer avec le dossier et l'imagerie." },
+      { "t": "Cathétérisme du méat et montée du fil guide", "i": "fil guide hydrophile, sonde urétérale", "v": "" },
+      { "t": "Prélèvement d'urines pyéliques et opacification", "i": "seringue, pot stérile, produit de contraste", "v": "Urines du rein envoyées en bactériologie en cas d'obstacle infecté, étiquetées avec le côté. Vérifier l'absence d'allergie au produit de contraste." },
+      { "t": "Montée de la sonde double J sur le fil", "i": "sonde double J de longueur et calibre demandés, pousse-sonde", "v": "Vérifier longueur, calibre et date de péremption avant ouverture." },
+      { "t": "Contrôle des deux boucles", "i": "amplificateur de brillance, cystoscope", "v": "Boucle haute dans le rein vue en scopie, boucle basse dans la vessie vue en cystoscopie." },
+      { "t": "Sondage vésical éventuel et traçabilité", "i": "sonde vésicale", "v": "Tracer l'implant et noter la date prévue de retrait ou de changement, selon le protocole." }
+    ]
+  },
+  {
+    "id": "nlpc",
+    "titre": "Néphrolithotomie percutanée (NLPC)",
+    "spe": "Urologie",
+    "mots": "NLPC calcul coralliforme rein percutané néphroscope lithiase néphrostomie",
+    "indication": "Calcul du rein volumineux ou complexe, mal accessible à l'urétéroscopie.",
+    "principe": "Un tunnel est créé à travers la peau du flanc jusqu'aux cavités du rein pour fragmenter et extraire le calcul avec un néphroscope.",
+    "installation": [
+      "Premier temps en position gynécologique pour monter une sonde urétérale, puis décubitus ventral ; ou décubitus dorsal modifié d'emblée selon l'équipe.",
+      "En décubitus ventral : billots thoraciques et pelviens, protection du visage, des yeux, des seins ou organes génitaux, des genoux et des pieds.",
+      "Retournement à plusieurs avec l'équipe d'anesthésie, vérification de la sonde d'intubation et des voies veineuses.",
+      "Amplificateur de brillance et échographe, tabliers plombés, colonne vidéo, lithotriteur vérifié.",
+      "Champ avec poche de recueil : grands volumes d'irrigation."
+    ],
+    "temps": [
+      { "t": "Cystoscopie et montée d'une sonde urétérale", "i": "cystoscope, fil guide, sonde urétérale, sonde vésicale, produit de contraste", "v": "Vérifier le côté. Fixer solidement la sonde urétérale à la sonde vésicale avant le changement de position." },
+      { "t": "Changement de position et nouveau champage", "i": "billots, protections, champ percutané avec poche", "v": "Contrôler tous les points d'appui après retournement." },
+      { "t": "Ponction du calice", "i": "aiguille de ponction, échographe avec housse stérile, produit de contraste, fil guide rigide", "v": "" },
+      { "t": "Dilatation du trajet et pose de la gaine", "i": "dilatateurs ou ballon de dilatation, gaine d'accès, bistouri", "v": "Ne pas perdre le fil guide : le tenir pendant les échanges." },
+      { "t": "Néphroscopie et fragmentation", "i": "néphroscope, lithotriteur ultrasonique, balistique ou laser, sérum physiologique", "v": "Sérum physiologique tiédi selon le protocole : risque d'hypothermie. Surveiller entrées et sorties d'irrigation." },
+      { "t": "Extraction des fragments", "i": "pinces à calcul, panier, pot", "v": "Fragments pour analyse du calcul, étiquetés avec le côté." },
+      { "t": "Drainage", "i": "sonde de néphrostomie ou sonde double J selon l'équipe, fil de fixation cutanée", "v": "Tracer les dispositifs laissés en place." },
+      { "t": "Pansement et remise sur le dos", "i": "pansement absorbant, poche de recueil", "v": "Noter le temps de scopie. Vérifier l'état cutané des points d'appui." }
+    ]
+  },
+  {
+    "id": "enucleation-prostate-laser",
+    "titre": "Énucléation endoscopique de la prostate au laser",
+    "spe": "Urologie",
+    "mots": "HoLEP ThuLEP énucléation adénome prostate HBP hypertrophie bénigne laser holmium morcellation",
+    "indication": "Hypertrophie bénigne de la prostate gênante, notamment de gros volume, après échec du traitement médical ou complication.",
+    "principe": "L'adénome est décollé de la coque prostatique au laser par les voies naturelles, poussé dans la vessie puis aspiré par un morcellateur.",
+    "installation": [
+      "Position gynécologique, fesses au bord de la table.",
+      "Protéger le nerf fibulaire commun et le sacrum, intervention parfois longue.",
+      "Générateur laser vérifié, lunettes de protection, signalisation laser sur les portes.",
+      "Colonne vidéo, morcellateur avec pédale et aspiration, grands volumes de sérum physiologique."
+    ],
+    "temps": [
+      { "t": "Urétrocystoscopie et repérages", "i": "résecteur laser à double courant, optique, sérum physiologique", "v": "Vérifier l'ECBU. Calibrer l'urètre si besoin avec des bougies." },
+      { "t": "Incisions de repère au col et à l'apex", "i": "fibre laser, pédale", "v": "Annoncer la mise en service du laser, lunettes pour tous." },
+      { "t": "Énucléation des lobes", "i": "fibre laser, fibre de rechange", "v": "Prévoir les poches d'irrigation à l'avance, ne jamais laisser l'irrigation se vider." },
+      { "t": "Hémostase de la loge", "i": "fibre laser ou électrode de coagulation selon l'équipe", "v": "" },
+      { "t": "Morcellation de l'adénome dans la vessie", "i": "néphroscope ou optique dédiée, morcellateur, lames, aspiration, filtre de recueil", "v": "Vessie maintenue bien remplie pendant la morcellation : risque de plaie vésicale. Vérifier le montage des lames." },
+      { "t": "Recueil des fragments", "i": "filtre, pot", "v": "Tous les fragments partent en anatomopathologie, pesée selon le protocole." },
+      { "t": "Sondage vésical", "i": "sonde à double courant, poches de lavage", "v": "Vérifier que le lavage revient clair et sans caillot avant le départ." }
+    ]
+  },
+  {
+    "id": "photovaporisation-prostate",
+    "titre": "Photovaporisation laser de la prostate",
+    "spe": "Urologie",
+    "mots": "PVP laser vert vaporisation adénome prostate HBP hypertrophie bénigne anticoagulants",
+    "indication": "Hypertrophie bénigne de la prostate symptomatique, souvent chez un patient à risque de saignement.",
+    "principe": "Le tissu prostatique qui obstrue l'urètre est détruit par vaporisation laser, par les voies naturelles, sans recueil de copeaux.",
+    "installation": [
+      "Position gynécologique, jambes sur jambières.",
+      "Protéger le nerf fibulaire commun et le sacrum.",
+      "Générateur laser vérifié, lunettes adaptées à la longueur d'onde, filtre de caméra si nécessaire, signalisation sur les portes.",
+      "Colonne vidéo, sérum physiologique d'irrigation."
+    ],
+    "temps": [
+      { "t": "Urétrocystoscopie", "i": "cystoscope laser à double courant, optique, sérum physiologique", "v": "Vérifier l'ECBU." },
+      { "t": "Préparation de la fibre", "i": "fibre laser à tir latéral, pédale", "v": "Vérifier le faisceau de visée. Lunettes pour toute la salle, patient compris selon le protocole." },
+      { "t": "Vaporisation des lobes latéraux et du lobe médian", "i": "fibre laser", "v": "Maintenir une irrigation continue : elle refroidit la fibre et l'optique." },
+      { "t": "Contrôle de la loge et de l'hémostase", "i": "", "v": "Pas de pièce opératoire : le noter, pour éviter toute recherche de prélèvement." },
+      { "t": "Sondage vésical", "i": "sonde vésicale, lavage selon l'équipe", "v": "Relever l'énergie délivrée affichée par le générateur, selon le protocole." }
+    ]
+  },
+  {
+    "id": "adenomectomie-voie-haute",
+    "titre": "Adénomectomie prostatique par voie haute",
+    "spe": "Urologie",
+    "mots": "adénomectomie transvésicale Millin Hryntschak adénome prostate HBP chirurgie ouverte taille vésicale",
+    "indication": "Hypertrophie bénigne de la prostate de très gros volume, parfois associée à des calculs ou à un diverticule de vessie.",
+    "principe": "L'adénome est énucléé au doigt par une incision sus-pubienne, en passant à travers la vessie ou la capsule prostatique.",
+    "installation": [
+      "Décubitus dorsal, table légèrement cassée ou billot sous le bassin selon l'équipe, léger Trendelenburg.",
+      "Bras en croix sans dépasser l'angle droit, protection des coudes et des talons.",
+      "Sondage vésical sur table, vessie remplie selon la demande du chirurgien.",
+      "Bistouri électrique, aspiration, éclairage dirigé vers le pelvis."
+    ],
+    "temps": [
+      { "t": "Incision sus-pubienne et abord de l'espace prévésical", "i": "bistouri, bistouri électrique, écarteurs de Farabeuf, écarteur autostatique", "v": "Comptage initial des compresses, champs et aiguilles." },
+      { "t": "Ouverture de la vessie ou de la capsule", "i": "fils tracteurs, bistouri, aspiration, valves", "v": "Prévoir l'aspiration au moment de l'ouverture." },
+      { "t": "Énucléation de l'adénome", "i": "ciseaux, doigt de l'opérateur, pince à préhension", "v": "Temps hémorragique : compresses comptées, aspiration efficace. Pièce pour anatomopathologie." },
+      { "t": "Hémostase de la loge", "i": "fils résorbables sertis, porte-aiguille long, valves", "v": "Aucune compresse laissée dans la loge sans l'annoncer et la noter." },
+      { "t": "Mise en place de la sonde à double courant", "i": "sonde vésicale à double courant, eau stérile, poches de lavage", "v": "Lavage continu lancé et surveillé dès la pose." },
+      { "t": "Fermeture de la vessie ou de la capsule", "i": "fils résorbables", "v": "Test d'étanchéité par remplissage selon l'équipe." },
+      { "t": "Drainage et fermeture pariétale", "i": "drain, fils de paroi, agrafes ou fil cutané", "v": "Comptage final avant fermeture, étiquetage de la pièce." }
+    ]
+  },
+  {
+    "id": "prostatectomie-totale-robot",
+    "titre": "Prostatectomie totale cœlioscopique robot-assistée",
+    "spe": "Urologie",
+    "mots": "prostatectomie radicale robot cœlioscopie laparoscopie cancer prostate curage anastomose vésico-urétrale",
+    "indication": "Cancer de la prostate localisé relevant d'un traitement chirurgical.",
+    "principe": "Ablation de toute la prostate et des vésicules séminales, puis suture de la vessie à l'urètre, avec curage ganglionnaire selon l'indication.",
+    "installation": [
+      "Décubitus dorsal, jambes écartées ou sur jambières basses, Trendelenburg prononcé.",
+      "Patient calé contre le glissement (matelas antidérapant ou épaulières selon l'équipe), bras le long du corps protégés.",
+      "Protection des yeux et du visage vis-à-vis des bras du robot, vérification des points d'appui avant l'arrimage.",
+      "Chariot patient du robot arrimé une fois la table en position définitive : ne plus mobiliser la table ensuite.",
+      "Boîte de conversion en laparotomie disponible en salle."
+    ],
+    "temps": [
+      { "t": "Sondage vésical, pneumopéritoine et trocarts", "i": "sonde vésicale stérile, aiguille d'insufflation ou open cœlioscopie, trocarts du robot et trocarts de l'aide, insufflateur", "v": "Comptage initial. Sonde vésicale posée stérilement, accessible à l'aide pendant l'intervention." },
+      { "t": "Arrimage du robot et mise en place des instruments", "i": "optique, ciseaux monopolaires, pince bipolaire, pince de préhension, porte-aiguilles", "v": "Housser les bras stérilement. Relever le nombre d'utilisations restantes des instruments." },
+      { "t": "Curage ganglionnaire selon l'indication", "i": "clips, sacs d'extraction, pots", "v": "Pots distincts droit et gauche, étiquetés." },
+      { "t": "Ouverture de l'espace prévésical et dissection du col vésical", "i": "ciseaux, bipolaire, aspiration-lavage", "v": "Mobiliser la sonde vésicale à la demande du chirurgien." },
+      { "t": "Dissection des vésicules séminales et des pédicules prostatiques", "i": "clips verrouillables, ciseaux froids", "v": "Compter les clips donnés. Préservation des bandelettes nerveuses selon l'indication." },
+      { "t": "Contrôle du plexus veineux et section de l'urètre à l'apex", "i": "fil serti, ciseaux", "v": "Pièce placée en sac dès qu'elle est libérée." },
+      { "t": "Anastomose vésico-urétrale", "i": "fils résorbables sertis, souvent crantés, nouvelle sonde vésicale", "v": "Compter les aiguilles entrées et sorties par les trocarts. Test d'étanchéité par remplissage vésical." },
+      { "t": "Extraction de la pièce et fermeture", "i": "sac d'extraction, drain selon l'équipe, fils de paroi", "v": "Désarrimer le robot avant toute mobilisation. Comptage final, pièce en anatomopathologie." }
+    ]
+  },
+  {
+    "id": "nephrectomie-coelio",
+    "titre": "Néphrectomie totale cœlioscopique",
+    "spe": "Urologie",
+    "mots": "néphrectomie élargie rein tumeur cancer laparoscopie cœlioscopie robot rein détruit",
+    "indication": "Tumeur du rein non accessible à une chirurgie partielle, ou rein détruit et symptomatique.",
+    "principe": "Ablation du rein entier après contrôle de son artère et de sa veine, par cœlioscopie, avec extraction de la pièce dans un sac.",
+    "installation": [
+      "Décubitus latéral du côté opposé au rein opéré, table cassée ou billot au niveau de la pointe des côtes selon l'équipe.",
+      "Appuis pubien et sacré ou matelas à dépression, coussin entre les jambes, jambe du dessous fléchie.",
+      "Protéger le creux axillaire, le bras supérieur sur un appui, la tête dans l'axe, les saillies osseuses du côté déclive.",
+      "Colonne vidéo dans le dos du patient, boîte de laparotomie disponible en salle."
+    ],
+    "temps": [
+      { "t": "Création du pneumopéritoine et mise en place des trocarts", "i": "bistouri, trocarts, insufflateur, optique, câble de lumière", "v": "Vérifier le côté à la check-list et avant l'incision. Comptage initial." },
+      { "t": "Décollement colique", "i": "ciseaux, pince bipolaire ou dispositif de thermofusion, pinces fenêtrées, aspiration-lavage", "v": "" },
+      { "t": "Repérage de l'uretère et dissection du pédicule rénal", "i": "dissecteur, pince à angle droit, lacs", "v": "Matériel de clampage et de conversion prêt à être donné." },
+      { "t": "Ligature et section de l'artère puis de la veine", "i": "clips verrouillables, pince à clips, agrafeuse vasculaire avec recharge adaptée", "v": "Vérifier la recharge avant de la donner. Compter les clips. Temps à risque hémorragique : silence et anticipation." },
+      { "t": "Section de l'uretère et libération du rein", "i": "clips, dispositif de thermofusion", "v": "Surrénale emportée ou conservée selon l'indication." },
+      { "t": "Extraction de la pièce", "i": "sac d'extraction, bistouri, écarteurs", "v": "Pièce en anatomopathologie avec le côté noté, non ouverte sauf demande." },
+      { "t": "Contrôle de l'hémostase et fermeture", "i": "drain selon l'équipe, fils d'aponévrose et de peau", "v": "Comptage final avant fermeture de l'incision d'extraction." }
+    ]
+  },
+  {
+    "id": "nephrectomie-ouverte",
+    "titre": "Néphrectomie élargie par voie ouverte",
+    "spe": "Urologie",
+    "mots": "néphrectomie lombotomie sous-costale laparotomie rein tumeur cancer volumineuse thrombus",
+    "indication": "Tumeur du rein volumineuse ou localement avancée, ou contre-indication à la cœlioscopie.",
+    "principe": "Ablation du rein avec sa graisse par une incision du flanc ou de l'abdomen, après ligature première du pédicule.",
+    "installation": [
+      "Lombotomie : décubitus latéral, table cassée ou billot. Voie antérieure : décubitus dorsal avec billot sous la base du thorax selon l'équipe.",
+      "Protéger le creux axillaire, le bras supérieur, les genoux et les malléoles en décubitus latéral.",
+      "Plaque de bistouri, aspiration double disponible, écarteur autostatique à valves.",
+      "Matériel vasculaire en salle."
+    ],
+    "temps": [
+      { "t": "Incision et exposition", "i": "bistouri, bistouri électrique, écarteur autostatique, champs de bordure", "v": "Côté vérifié avant l'incision. Comptage initial." },
+      { "t": "Décollement colique et abord du pédicule", "i": "ciseaux longs, pinces à disséquer longues, dissecteur, lacs", "v": "" },
+      { "t": "Ligature de l'artère puis de la veine rénale", "i": "dissecteur, fils de ligature, fils vasculaires sertis, clamps vasculaires", "v": "Clamps vasculaires et fils prêts sur la table avant la dissection du pédicule." },
+      { "t": "Section de l'uretère", "i": "pinces, fils de ligature, ciseaux", "v": "" },
+      { "t": "Libération du rein avec sa graisse", "i": "ciseaux, dispositif de thermofusion ou ligatures, compresses abdominales", "v": "Compter les compresses abdominales placées en profondeur." },
+      { "t": "Hémostase et drainage", "i": "sérum tiède, drain", "v": "Ouverture de la plèvre possible en lombotomie : la signaler et prévoir le matériel de drainage." },
+      { "t": "Fermeture plan par plan", "i": "fils de paroi, agrafes ou fil cutané", "v": "Comptage final avant fermeture. Pièce en anatomopathologie avec le côté." }
+    ]
+  },
+  {
+    "id": "nephrectomie-partielle",
+    "titre": "Néphrectomie partielle cœlioscopique ou robot-assistée",
+    "spe": "Urologie",
+    "mots": "néphrectomie partielle tumorectomie rénale rein robot cœlioscopie clampage ischémie",
+    "indication": "Tumeur du rein de petite taille ou située de façon à permettre de conserver le rein.",
+    "principe": "Ablation de la tumeur avec une marge de tissu sain, puis suture du rein, le plus souvent sous clampage temporaire de l'artère rénale.",
+    "installation": [
+      "Décubitus latéral du côté opposé, table cassée ou billot selon l'équipe.",
+      "Protéger le creux axillaire, le bras supérieur, les saillies osseuses déclives, tête dans l'axe.",
+      "Robot arrimé après mise en position définitive de la table, si chirurgie robot-assistée.",
+      "Échographe peropératoire avec sonde adaptée selon l'équipe, boîte de conversion en salle."
+    ],
+    "temps": [
+      { "t": "Pneumopéritoine, trocarts et arrimage éventuel du robot", "i": "trocarts, optique, insufflateur, instruments robotiques ou cœlioscopiques", "v": "Vérifier le côté. Comptage initial." },
+      { "t": "Décollement colique et dissection du pédicule", "i": "ciseaux, bipolaire, lacs vasculaires", "v": "" },
+      { "t": "Repérage de la tumeur", "i": "sonde d'échographie peropératoire, housse stérile", "v": "" },
+      { "t": "Préparation des sutures puis clampage de l'artère", "i": "fils sertis préparés avec clips de blocage, clamps bulldog et leur applicateur", "v": "Tout le matériel de suture est prêt avant le clampage. Noter l'heure de clampage et l'annoncer à voix haute. Compter les clamps." },
+      { "t": "Exérèse de la tumeur", "i": "ciseaux froids, aspiration", "v": "Annoncer régulièrement la durée d'ischémie. Pièce mise en sac." },
+      { "t": "Suture du lit de résection et rénorraphie", "i": "fils résorbables sertis, clips verrouillables, agent hémostatique selon l'équipe", "v": "Compter aiguilles et clips entrés et sortis." },
+      { "t": "Déclampage et contrôle de l'hémostase", "i": "applicateur de clamps", "v": "Noter l'heure de déclampage et la durée totale d'ischémie. Vérifier que tous les clamps sont ressortis." },
+      { "t": "Extraction et fermeture", "i": "sac d'extraction, drain selon l'équipe, fils de paroi", "v": "Pièce en anatomopathologie avec le côté, orientation ou examen extemporané selon la demande. Comptage final." }
+    ]
+  },
+  {
+    "id": "nephro-ureterectomie",
+    "titre": "Néphro-urétérectomie totale",
+    "spe": "Urologie",
+    "mots": "NUT néphro-urétérectomie tumeur voie excrétrice supérieure TVES uretère bassinet collerette vésicale",
+    "indication": "Tumeur urothéliale du bassinet ou de l'uretère.",
+    "principe": "Ablation en un seul bloc du rein, de tout l'uretère et d'une collerette de vessie autour du méat urétéral.",
+    "installation": [
+      "Décubitus latéral pour le temps rénal, puis décubitus dorsal pour le temps pelvien selon la technique ; une seule position est possible selon l'équipe.",
+      "Protéger le creux axillaire, le bras supérieur, les saillies osseuses déclives.",
+      "Sonde vésicale posée stérilement.",
+      "Prévoir un second champage et une seconde table si changement de position."
+    ],
+    "temps": [
+      { "t": "Abord cœlioscopique ou ouvert du rein", "i": "trocarts, optique, ou instruments de lombotomie", "v": "Vérifier le côté. Comptage initial." },
+      { "t": "Clippage précoce de l'uretère", "i": "clips", "v": "L'uretère n'est jamais ouvert : risque de dissémination tumorale." },
+      { "t": "Ligature et section du pédicule rénal", "i": "clips verrouillables, agrafeuse vasculaire", "v": "Vérifier la recharge. Compter les clips." },
+      { "t": "Libération du rein et dissection de l'uretère vers le bas", "i": "dispositif de thermofusion, ciseaux", "v": "" },
+      { "t": "Changement de position éventuel et abord pelvien", "i": "nouveau champage, écarteur autostatique, valves", "v": "Comptage intermédiaire avant le changement de position. Revérifier les points d'appui." },
+      { "t": "Exérèse de l'uretère terminal avec collerette vésicale", "i": "fils tracteurs, bistouri, ciseaux", "v": "Pièce retirée en monobloc, sans effraction." },
+      { "t": "Fermeture de la vessie", "i": "fils résorbables", "v": "Test d'étanchéité par remplissage de la sonde vésicale selon l'équipe." },
+      { "t": "Drainage et fermeture", "i": "drain, fils de paroi et de peau", "v": "Comptage final. Pièce en anatomopathologie avec le côté." }
+    ]
+  },
+  {
+    "id": "cystectomie-bricker",
+    "titre": "Cystectomie totale avec dérivation urinaire de type Bricker",
+    "spe": "Urologie",
+    "mots": "cystectomie cystoprostatectomie pelvectomie antérieure Bricker urétérostomie cutanée transiléale stomie néovessie entérocystoplastie cancer vessie",
+    "indication": "Tumeur de vessie infiltrant le muscle, ou tumeur à haut risque résistante aux traitements endovésicaux.",
+    "principe": "Ablation de la vessie et des organes voisins (prostate chez l'homme, souvent utérus chez la femme), puis dérivation des urines par un segment d'intestin grêle abouché à la peau.",
+    "installation": [
+      "Décubitus dorsal, jambes légèrement écartées ou sur jambières basses, Trendelenburg modéré ; installation adaptée si voie robot-assistée.",
+      "Bras protégés, intervention longue : matelas de prévention, réchauffement, protection des talons.",
+      "Repère de la stomie tracé avant l'intervention : le préserver lors de la préparation cutanée.",
+      "Sonde vésicale posée stérilement, deux aspirations, écarteur autostatique."
+    ],
+    "temps": [
+      { "t": "Incision médiane ou abord mini-invasif et exploration", "i": "bistouri, bistouri électrique, écarteur autostatique, champs de bordure", "v": "Comptage initial rigoureux : intervention longue avec de nombreuses compresses abdominales." },
+      { "t": "Curage ganglionnaire pelvien", "i": "dissecteur, clips, ligatures, pots", "v": "Un pot par territoire et par côté, étiquetage au fur et à mesure." },
+      { "t": "Dissection et section des uretères", "i": "lacs, clips ou ligatures, ciseaux", "v": "Recoupes urétérales en examen extemporané selon l'équipe : repérer droit et gauche." },
+      { "t": "Cystectomie", "i": "dispositif de thermofusion, ligatures, clips, agrafeuse selon l'équipe, fils sertis", "v": "Temps hémorragique. Pièce en anatomopathologie, recoupe urétrale selon la demande." },
+      { "t": "Prélèvement de l'anse iléale et rétablissement de la continuité digestive", "i": "agrafeuses linéaires et recharges, ou clamps digestifs et fils, champs de protection", "v": "Temps septique : instruments du temps digestif isolés, changement de gants selon le protocole." },
+      { "t": "Anastomoses urétéro-iléales", "i": "fils résorbables fins, sondes urétérales", "v": "Repérer les sondes droite et gauche de façon distincte. Tracer les dispositifs." },
+      { "t": "Confection de la stomie", "i": "bistouri, fils résorbables, poche de stomie", "v": "Stomie sur le repère préopératoire. Appareillage posé en salle." },
+      { "t": "Drainage et fermeture", "i": "drains, fils de paroi, agrafes", "v": "Comptage final complet avant fermeture du péritoine ou de l'aponévrose." }
+    ]
+  },
+  {
+    "id": "pyeloplastie-coelio",
+    "titre": "Pyéloplastie cœlioscopique ou robot-assistée",
+    "spe": "Urologie",
+    "mots": "pyéloplastie syndrome jonction pyélo-urétérale JPU Anderson-Hynes hydronéphrose vaisseau polaire",
+    "indication": "Syndrome de la jonction pyélo-urétérale symptomatique ou retentissant sur le rein.",
+    "principe": "La zone rétrécie entre le bassinet et l'uretère est retirée, puis le bassinet est recousu à l'uretère sur une sonde double J.",
+    "installation": [
+      "Décubitus latéral du côté opposé, table cassée ou billot selon l'équipe.",
+      "Protéger le creux axillaire, le bras supérieur, les saillies osseuses déclives.",
+      "Colonne vidéo ou robot du côté du dos du patient, amplificateur de brillance si contrôle prévu."
+    ],
+    "temps": [
+      { "t": "Pneumopéritoine et trocarts", "i": "trocarts, optique, insufflateur", "v": "Vérifier le côté. Comptage initial." },
+      { "t": "Décollement colique et exposition du bassinet et de l'uretère", "i": "ciseaux, bipolaire, pinces fenêtrées", "v": "" },
+      { "t": "Dissection de la jonction et d'un éventuel vaisseau polaire", "i": "dissecteur, lacs", "v": "" },
+      { "t": "Section et résection de la jonction", "i": "ciseaux froids, pot", "v": "Jonction réséquée envoyée en anatomopathologie." },
+      { "t": "Spatulation de l'uretère et début de l'anastomose", "i": "fils résorbables fins sertis, porte-aiguilles", "v": "Compter les aiguilles fines entrées et sorties." },
+      { "t": "Mise en place de la sonde double J", "i": "fil guide, sonde double J, pousse-sonde", "v": "Vérifier longueur et calibre. Tracer l'implant et le côté." },
+      { "t": "Fin de l'anastomose, drainage et fermeture", "i": "drain selon l'équipe, fils de paroi", "v": "Comptage final." }
+    ]
+  },
+  {
+    "id": "uretrotomie-interne",
+    "titre": "Urétrotomie interne endoscopique",
+    "spe": "Urologie",
+    "mots": "urétrotomie UIE sténose urètre rétrécissement dysurie lame froide",
+    "indication": "Sténose courte de l'urètre responsable d'une gêne à la miction.",
+    "principe": "Le rétrécissement est incisé de l'intérieur, sous contrôle de la vue, avec une lame froide montée sur un endoscope.",
+    "installation": [
+      "Position gynécologique, jambes sur jambières.",
+      "Protéger le nerf fibulaire commun et le sacrum.",
+      "Colonne vidéo face à l'opérateur, irrigation en hauteur."
+    ],
+    "temps": [
+      { "t": "Urétroscopie et repérage de la sténose", "i": "urétrotome, optique, irrigation, gel lubrifiant", "v": "Vérifier l'ECBU." },
+      { "t": "Passage d'un fil guide à travers la sténose", "i": "fil guide hydrophile ou sonde urétérale fine", "v": "Le fil guide sert de repère : le maintenir en place pendant l'incision." },
+      { "t": "Incision de la sténose", "i": "lame froide, lame de rechange", "v": "Vérifier le bon montage et le coulissement de la lame avant de donner l'instrument." },
+      { "t": "Contrôle de l'urètre et cystoscopie", "i": "cystoscope", "v": "" },
+      { "t": "Sondage vésical", "i": "sonde vésicale du calibre demandé, montée sur le fil guide si besoin", "v": "Noter le calibre de la sonde et la durée de sondage prescrite." }
+    ]
+  },
+  {
+    "id": "bandelette-sous-uretrale",
+    "titre": "Bandelette sous-urétrale",
+    "spe": "Urologie",
+    "mots": "BSU TVT TOT bandelette incontinence urinaire effort femme rétropubienne transobturatrice",
+    "indication": "Incontinence urinaire d'effort de la femme après échec de la rééducation.",
+    "principe": "Une bandelette synthétique est placée sans tension sous l'urètre, par une courte incision vaginale, pour le soutenir à l'effort.",
+    "installation": [
+      "Position gynécologique, fesses au bord de la table, cuisses fléchies sans excès.",
+      "Protéger le nerf fibulaire commun et le sacrum.",
+      "Colonne de cystoscopie disponible en salle.",
+      "Vérifier dans le dossier l'information et le consentement spécifiques à cet implant, selon la réglementation en vigueur."
+    ],
+    "temps": [
+      { "t": "Sondage vésical et exposition", "i": "sonde vésicale, valve vaginale ou spéculum, pinces", "v": "Vessie vidée avant le passage des alênes." },
+      { "t": "Infiltration et incision vaginale sous-urétrale", "i": "seringue, aiguille, solution d'infiltration selon l'équipe, bistouri", "v": "Étiqueter toute seringue présente sur la table." },
+      { "t": "Dissection para-urétrale", "i": "ciseaux fins, pince à disséquer", "v": "" },
+      { "t": "Passage des alênes et de la bandelette", "i": "bandelette avec ses ancillaires, bistouri pour les contre-incisions", "v": "Vérifier la référence et la péremption avant ouverture. Voie rétropubienne ou transobturatrice selon l'indication." },
+      { "t": "Cystoscopie de contrôle", "i": "cystoscope, optique, irrigation", "v": "Systématique par voie rétropubienne, selon l'équipe par voie transobturatrice." },
+      { "t": "Réglage de la bandelette sans tension", "i": "ciseaux ou pince glissés entre bandelette et urètre, ciseaux pour recouper", "v": "" },
+      { "t": "Fermeture vaginale et cutanée", "i": "fil résorbable, mèche vaginale selon l'équipe", "v": "Comptage final. Tracer l'implant. Noter la présence d'une mèche vaginale." }
+    ]
+  },
+  {
+    "id": "promontofixation-coelio",
+    "titre": "Promontofixation cœlioscopique",
+    "spe": "Urologie",
+    "mots": "promontofixation prolapsus cystocèle hystérocèle rectocèle sacrocolpopexie prothèse cœlioscopie robot",
+    "indication": "Prolapsus génito-urinaire gênant de la femme.",
+    "principe": "Le vagin et les organes descendus sont suspendus au promontoire sacré par une ou deux prothèses synthétiques, par cœlioscopie.",
+    "installation": [
+      "Décubitus dorsal, jambes écartées sur jambières basses, Trendelenburg prononcé.",
+      "Patiente calée contre le glissement, bras le long du corps protégés.",
+      "Accès vaginal conservé dans le champ : valve ou manipulateur.",
+      "Sonde vésicale posée stérilement, colonne vidéo entre les jambes ou robot selon l'équipe."
+    ],
+    "temps": [
+      { "t": "Pneumopéritoine, trocarts et exposition du pelvis", "i": "trocarts, optique, insufflateur, pinces fenêtrées, fil de suspension du sigmoïde selon l'équipe", "v": "Comptage initial. Vérifier la tolérance du Trendelenburg avec l'anesthésie." },
+      { "t": "Abord du promontoire", "i": "ciseaux, bipolaire, aspiration", "v": "Zone proche de gros vaisseaux : matériel d'hémostase et de conversion prêt." },
+      { "t": "Incision du péritoine jusqu'au cul-de-sac", "i": "ciseaux, bipolaire", "v": "" },
+      { "t": "Dissection vésico-vaginale, et recto-vaginale si prothèse postérieure", "i": "valve vaginale ou manipulateur, ciseaux", "v": "Signaler toute plaie de vessie, du vagin ou du rectum : elle peut faire renoncer à la prothèse." },
+      { "t": "Fixation de la prothèse sur le vagin", "i": "prothèse synthétique, fils sertis, porte-aiguilles", "v": "Prothèse manipulée le moins possible, ouverte au dernier moment. Compter les aiguilles." },
+      { "t": "Fixation au promontoire", "i": "fil non résorbable serti", "v": "" },
+      { "t": "Péritonisation", "i": "fil résorbable serti", "v": "La prothèse doit être entièrement recouverte." },
+      { "t": "Exsufflation et fermeture", "i": "fils d'aponévrose et de peau", "v": "Comptage final. Tracer la ou les prothèses." }
+    ]
+  },
+  {
+    "id": "sphincter-urinaire-artificiel",
+    "titre": "Implantation d'un sphincter urinaire artificiel",
+    "spe": "Urologie",
+    "mots": "SUA sphincter artificiel incontinence urinaire homme après prostatectomie manchette pompe ballon",
+    "indication": "Incontinence urinaire sévère par insuffisance du sphincter, le plus souvent chez l'homme après chirurgie de la prostate.",
+    "principe": "Une manchette gonflable est placée autour de l'urètre et reliée à un ballon et à une pompe que le patient actionne pour uriner.",
+    "installation": [
+      "Chez l'homme : position gynécologique pour l'abord périnéal, avec accès à la région inguinale.",
+      "Protéger le nerf fibulaire commun et le sacrum.",
+      "Préparation cutanée prolongée selon le protocole, antibioprophylaxie vérifiée avant l'incision.",
+      "Limiter les ouvertures de porte et le nombre de personnes en salle."
+    ],
+    "temps": [
+      { "t": "Sondage vésical et incision périnéale", "i": "sonde vésicale, bistouri, écarteur autostatique, bistouri électrique", "v": "Asepsie stricte : chirurgie d'implant. Comptage initial." },
+      { "t": "Dissection circonférentielle de l'urètre bulbaire", "i": "ciseaux fins, dissecteur, lacs", "v": "Signaler toute plaie de l'urètre." },
+      { "t": "Mesure de l'urètre et choix de la manchette", "i": "mesureur fourni avec l'implant", "v": "N'ouvrir la manchette qu'une fois la taille confirmée à voix haute." },
+      { "t": "Préparation des composants", "i": "cupules, liquide de remplissage selon les consignes du fabricant, seringues, aiguilles mousses, pinces protégées", "v": "Purger sans bulle d'air. Ne clamper les tubulures qu'avec des pinces protégées. Éviter tout contact des composants avec les compresses et le sang." },
+      { "t": "Pose de la manchette", "i": "manchette, pince à angle droit", "v": "" },
+      { "t": "Incision inguinale, pose du ballon et de la pompe", "i": "ballon régulateur de pression, pompe, passe-tubulure", "v": "Pompe placée dans le scrotum, du côté choisi avec le patient." },
+      { "t": "Connexions des tubulures et test", "i": "connecteurs, pince de sertissage", "v": "" },
+      { "t": "Désactivation et fermeture", "i": "fils résorbables, pansement", "v": "Le sphincter est laissé désactivé : le noter. Tracer chaque composant. Comptage final." }
+    ]
+  },
+  {
+    "id": "orchidectomie-inguinale",
+    "titre": "Orchidectomie par voie inguinale",
+    "spe": "Urologie",
+    "mots": "orchidectomie élargie testicule cancer tumeur voie inguinale cordon prothèse testiculaire",
+    "indication": "Suspicion de tumeur du testicule.",
+    "principe": "Le testicule est retiré avec son cordon par une incision de l'aine, après clampage premier du cordon, sans ouvrir le scrotum.",
+    "installation": [
+      "Décubitus dorsal, bras en croix.",
+      "Protection des coudes et des talons.",
+      "Champage incluant la région inguinale et le scrotum.",
+      "Vérifier dans le dossier la conservation de sperme proposée avant l'intervention, selon le protocole."
+    ],
+    "temps": [
+      { "t": "Incision inguinale et ouverture de l'aponévrose", "i": "bistouri, écarteurs de Farabeuf, ciseaux", "v": "Vérifier le côté avec le patient, le dossier et le marquage. Comptage initial." },
+      { "t": "Dissection et clampage premier du cordon", "i": "lacs, clamp souple ou lacs serré", "v": "Le cordon est clampé avant toute manipulation du testicule." },
+      { "t": "Extériorisation du testicule par l'incision", "i": "pince, bistouri électrique, compresses", "v": "" },
+      { "t": "Ligature haute et section du cordon", "i": "pinces, fils de ligature non résorbables ou résorbables selon l'équipe, ciseaux", "v": "Pièce en anatomopathologie avec le côté, sans l'ouvrir." },
+      { "t": "Mise en place éventuelle d'une prothèse testiculaire", "i": "prothèse de la taille choisie, fil de fixation", "v": "Uniquement si le patient l'a demandé. Vérifier taille et péremption, tracer l'implant." },
+      { "t": "Hémostase et fermeture", "i": "fils résorbables, fil cutané", "v": "Comptage final." }
+    ]
+  },
+  {
+    "id": "cure-hydrocele",
+    "titre": "Cure d'hydrocèle",
+    "spe": "Urologie",
+    "mots": "hydrocèle vaginale bourse scrotum résection plicature Lord kyste épididyme cordon",
+    "indication": "Hydrocèle volumineuse ou gênante de l'adulte.",
+    "principe": "La poche de liquide qui entoure le testicule est vidée, puis la vaginale est réséquée ou plicaturée pour éviter la récidive.",
+    "installation": [
+      "Décubitus dorsal, jambes légèrement écartées.",
+      "Protection des coudes et des talons.",
+      "Bistouri électrique, aspiration."
+    ],
+    "temps": [
+      { "t": "Incision scrotale", "i": "bistouri, bistouri électrique, pinces à disséquer", "v": "Vérifier le côté. Comptage initial." },
+      { "t": "Dissection et extériorisation de la poche", "i": "ciseaux, compresses, pinces d'Allis", "v": "" },
+      { "t": "Ouverture de la vaginale et évacuation du liquide", "i": "bistouri, aspiration", "v": "Prévoir l'aspiration : volume parfois important." },
+      { "t": "Examen du testicule et de l'épididyme", "i": "", "v": "" },
+      { "t": "Résection ou plicature de la vaginale", "i": "ciseaux, fil résorbable serti", "v": "Vaginale réséquée envoyée en anatomopathologie selon l'équipe." },
+      { "t": "Hémostase soigneuse et drainage éventuel", "i": "bistouri électrique, lame ou drain selon l'équipe", "v": "Hémostase attentive : risque d'hématome de bourse." },
+      { "t": "Fermeture en deux plans et pansement", "i": "fils résorbables, pansement compressif, suspensoir", "v": "Comptage final." }
+    ]
+  },
+  {
+    "id": "torsion-cordon-spermatique",
+    "titre": "Exploration scrotale pour torsion du cordon spermatique",
+    "spe": "Urologie",
+    "mots": "torsion testicule cordon spermatique urgence bourse aiguë scrototomie orchidopexie détorsion",
+    "indication": "Suspicion de torsion du testicule : urgence chirurgicale, chaque heure compte.",
+    "principe": "Le testicule est exposé, détordu, évalué puis fixé s'il est viable, ou retiré s'il est nécrosé.",
+    "installation": [
+      "Décubitus dorsal, jambes légèrement écartées.",
+      "Installation rapide : ne pas retarder l'incision.",
+      "Bistouri électrique, sérum chaud disponible."
+    ],
+    "temps": [
+      { "t": "Incision scrotale", "i": "bistouri, bistouri électrique, pinces à disséquer", "v": "Noter l'heure d'arrivée en salle et l'heure d'incision. Vérifier le côté. Comptage initial." },
+      { "t": "Ouverture de la vaginale et extériorisation du testicule", "i": "ciseaux, pinces", "v": "" },
+      { "t": "Détorsion du cordon", "i": "", "v": "Noter l'heure de détorsion." },
+      { "t": "Évaluation de la vitalité", "i": "compresses imbibées de sérum chaud", "v": "Temps d'attente volontaire : garder le sérum chaud à disposition." },
+      { "t": "Orchidopexie si le testicule est viable, orchidectomie s'il est nécrosé", "i": "fil serti pour la fixation, pinces et ligatures pour l'orchidectomie", "v": "En cas d'orchidectomie, pièce en anatomopathologie avec le côté. L'information du patient ou des parents doit figurer au dossier." },
+      { "t": "Fixation du testicule opposé", "i": "second jeu de fils", "v": "Dans le même temps ou plus tard selon l'équipe." },
+      { "t": "Fermeture et pansement", "i": "fils résorbables, pansement", "v": "Comptage final." }
+    ]
+  },
+  {
+    "id": "orchidopexie-cryptorchidie",
+    "titre": "Abaissement testiculaire pour cryptorchidie",
+    "spe": "Urologie",
+    "mots": "orchidopexie cryptorchidie ectopie testiculaire testicule non descendu enfant pédiatrie canal péritonéo-vaginal",
+    "indication": "Testicule non descendu dans la bourse, le plus souvent chez l'enfant.",
+    "principe": "Le testicule est libéré par une incision de l'aine, son cordon est allongé par dissection, puis il est fixé dans la bourse.",
+    "installation": [
+      "Décubitus dorsal, jambes légèrement écartées.",
+      "Chez l'enfant : matériel adapté à la taille, prévention de l'hypothermie, plaque de bistouri de taille pédiatrique.",
+      "Champage incluant l'aine et le scrotum."
+    ],
+    "temps": [
+      { "t": "Incision inguinale et ouverture de l'aponévrose", "i": "bistouri, écarteurs fins, ciseaux fins", "v": "Vérifier le côté, avec les parents pour un enfant. Comptage initial." },
+      { "t": "Repérage et libération du testicule", "i": "pinces fines, bistouri électrique à faible puissance ou bipolaire", "v": "" },
+      { "t": "Dissection du cordon et ligature du canal péritonéo-vaginal", "i": "pinces fines, fil résorbable fin", "v": "Structures fragiles : instruments fins, pas de traction sur le cordon." },
+      { "t": "Création d'une logette scrotale", "i": "bistouri, ciseaux, pince pour le passage du testicule", "v": "" },
+      { "t": "Abaissement et fixation du testicule", "i": "fil fin de fixation selon l'équipe", "v": "Veiller à l'absence de torsion du cordon pendant l'abaissement." },
+      { "t": "Fermeture des deux incisions", "i": "fils résorbables fins, colle ou pansement", "v": "Comptage final." }
+    ]
+  },
+  {
+    "id": "posthectomie",
+    "titre": "Posthectomie (circoncision)",
+    "spe": "Urologie",
+    "mots": "posthectomie circoncision phimosis paraphimosis prépuce plastie frein lichen",
+    "indication": "Phimosis gênant ou compliqué, de l'enfant ou de l'adulte.",
+    "principe": "Ablation du prépuce, puis suture de la peau à la muqueuse en arrière du gland.",
+    "installation": [
+      "Décubitus dorsal.",
+      "Protection des coudes et des talons.",
+      "Pince bipolaire de préférence pour l'hémostase."
+    ],
+    "temps": [
+      { "t": "Libération des adhérences et nettoyage du sillon", "i": "stylet ou pince fine, compresses, antiseptique", "v": "Comptage initial." },
+      { "t": "Repérage de la ligne d'incision", "i": "feutre dermographique, pinces de traction", "v": "" },
+      { "t": "Incision cutanée puis muqueuse", "i": "bistouri, ciseaux fins", "v": "" },
+      { "t": "Exérèse du prépuce", "i": "ciseaux, pince à disséquer", "v": "Prépuce en anatomopathologie chez l'adulte ou si lésion suspecte, selon l'équipe." },
+      { "t": "Hémostase, en particulier de l'artère du frein", "i": "pince bipolaire, fil résorbable fin", "v": "Privilégier la coagulation bipolaire sur la verge." },
+      { "t": "Suture cutanéo-muqueuse", "i": "fil résorbable fin serti", "v": "" },
+      { "t": "Pansement", "i": "pansement gras, compresses", "v": "Pansement non circulaire serré. Comptage final." }
+    ]
+  },
+  {
+    "id": "vasectomie",
+    "titre": "Vasectomie",
+    "spe": "Urologie",
+    "mots": "vasectomie stérilisation masculine contraception définitive canal déférent ligature",
+    "indication": "Demande de contraception masculine définitive.",
+    "principe": "Les deux canaux déférents sont sectionnés et obturés par une courte incision du scrotum, souvent sous anesthésie locale.",
+    "installation": [
+      "Décubitus dorsal, verge relevée et fixée vers l'abdomen.",
+      "Salle à température confortable, patient souvent éveillé : installation et paroles adaptées.",
+      "Vérifier au dossier le consentement écrit et le respect du délai légal de réflexion."
+    ],
+    "temps": [
+      { "t": "Repérage du déférent et anesthésie locale", "i": "seringue, aiguille fine, anesthésique local prescrit", "v": "Étiqueter la seringue. Surveiller le patient pendant l'injection." },
+      { "t": "Incision ou ponction scrotale", "i": "bistouri ou pince pointue dédiée", "v": "Comptage initial." },
+      { "t": "Extériorisation et dissection du déférent", "i": "pince à anneau, pince fine, ciseaux fins", "v": "" },
+      { "t": "Section et résection d'un segment", "i": "ciseaux, pots", "v": "Segments envoyés en anatomopathologie selon l'équipe, pots distincts droit et gauche." },
+      { "t": "Obturation des deux extrémités", "i": "fil de ligature ou clips, pince bipolaire", "v": "" },
+      { "t": "Même geste du côté opposé", "i": "mêmes instruments", "v": "Vérifier que les deux côtés ont bien été traités." },
+      { "t": "Fermeture et pansement", "i": "fil résorbable fin ou simple pansement, suspensoir", "v": "Comptage final." }
+    ]
+  },
+  {
+    "id": "cure-varicocele",
+    "titre": "Cure de varicocèle par voie inguinale ou sous-inguinale",
+    "spe": "Urologie",
+    "mots": "varicocèle veine spermatique ligature microchirurgie infertilité douleur scrotale",
+    "indication": "Varicocèle douloureuse, ou associée à une infertilité ou à un retentissement sur le testicule.",
+    "principe": "Les veines dilatées du cordon spermatique sont liées par une courte incision de l'aine, en respectant l'artère, les lymphatiques et le déférent.",
+    "installation": [
+      "Décubitus dorsal.",
+      "Protection des coudes et des talons.",
+      "Loupes ou microscope opératoire avec housse stérile selon l'équipe, doppler peropératoire éventuel.",
+      "Siège de l'opérateur et réglage de la hauteur de table si microscope."
+    ],
+    "temps": [
+      { "t": "Incision inguinale ou sous-inguinale", "i": "bistouri, écarteurs fins, bistouri électrique", "v": "Vérifier le côté, le plus souvent gauche. Comptage initial." },
+      { "t": "Extériorisation du cordon sur un lacs", "i": "lacs ou drain souple, pince à angle droit", "v": "" },
+      { "t": "Ouverture des enveloppes du cordon", "i": "ciseaux fins, pinces fines, microscope ou loupes", "v": "Installer le microscope housse en place sans faute d'asepsie." },
+      { "t": "Repérage de l'artère, des lymphatiques et du déférent", "i": "micro-instruments, sonde doppler stérile selon l'équipe", "v": "" },
+      { "t": "Ligature et section des veines", "i": "fils fins de ligature ou clips fins, micro-ciseaux", "v": "Nombreuses ligatures fines : les préparer à l'avance." },
+      { "t": "Réintégration du cordon et fermeture", "i": "fils résorbables", "v": "Comptage final, y compris des petites aiguilles." }
+    ]
+  },
+  {
+    "id": "implant-penien",
+    "titre": "Implant pénien gonflable",
+    "spe": "Urologie",
+    "mots": "prothèse pénienne implant pénien dysfonction érectile corps caverneux cylindres pompe réservoir",
+    "indication": "Dysfonction érectile sévère après échec des autres traitements.",
+    "principe": "Deux cylindres gonflables sont placés dans les corps caverneux et reliés à une pompe scrotale et à un réservoir de liquide.",
+    "installation": [
+      "Décubitus dorsal, jambes légèrement écartées.",
+      "Protection des coudes et des talons.",
+      "Préparation cutanée prolongée selon le protocole, antibioprophylaxie vérifiée avant l'incision.",
+      "Limiter les allées et venues : chirurgie d'implant à haut risque infectieux."
+    ],
+    "temps": [
+      { "t": "Sondage vésical et incision", "i": "sonde vésicale, bistouri, écarteur autostatique à crochets", "v": "Asepsie stricte. Comptage initial. Voie péno-scrotale ou sous-pubienne selon l'équipe." },
+      { "t": "Exposition et ouverture des corps caverneux", "i": "fils tracteurs, bistouri, ciseaux", "v": "" },
+      { "t": "Dilatation des corps caverneux", "i": "dilatateurs de calibre croissant", "v": "Présenter les dilatateurs dans l'ordre. Signaler toute suspicion de perforation." },
+      { "t": "Mesure et choix des cylindres", "i": "mesureur, extensions éventuelles", "v": "N'ouvrir l'implant qu'après annonce des tailles à voix haute." },
+      { "t": "Préparation de l'implant", "i": "cupules, sérum physiologique stérile, seringues, pinces protégées", "v": "Purger sans air. Pas de contact avec les compresses ni les gants poudrés ; pinces protégées uniquement sur les tubulures." },
+      { "t": "Mise en place des cylindres et fermeture des corps caverneux", "i": "passe-fil dédié avec son aiguille, fils tracteurs noués", "v": "Aiguille du passe-fil à compter." },
+      { "t": "Pose du réservoir et de la pompe, connexions", "i": "réservoir, pompe, connecteurs, pince de sertissage", "v": "Vessie vide pour la pose du réservoir. Test de gonflage et dégonflage." },
+      { "t": "Fermeture et pansement", "i": "fils résorbables, drain selon l'équipe, pansement compressif", "v": "Noter l'état de gonflage laissé. Tracer chaque composant. Comptage final." }
+    ]
+  },
+  {
+    "id": "transplantation-renale",
+    "titre": "Transplantation rénale",
+    "spe": "Urologie",
+    "mots": "greffe rein transplantation greffon fosse iliaque insuffisance rénale terminale donneur anastomose",
+    "indication": "Insuffisance rénale chronique terminale.",
+    "principe": "Un rein de donneur est implanté dans la fosse iliaque, ses vaisseaux sont cousus aux vaisseaux iliaques et son uretère à la vessie.",
+    "installation": [
+      "Décubitus dorsal, bras en croix, léger billot sous la fesse du côté greffé selon l'équipe.",
+      "Protéger le bras porteur de la fistule artério-veineuse : ni brassard, ni perfusion, ni compression.",
+      "Sonde vésicale posée stérilement avec un système permettant de remplir la vessie.",
+      "Table annexe stérile pour la préparation du greffon, avec glace stérile.",
+      "Écarteur autostatique, instruments vasculaires, réchauffement du patient."
+    ],
+    "temps": [
+      { "t": "Préparation du greffon sur table annexe", "i": "cuvette, glace stérile, liquide de conservation froid, instruments vasculaires fins, fils vasculaires, ligatures fines", "v": "Vérifier l'identité du receveur, le côté du greffon et les documents qui l'accompagnent. Le greffon reste au froid en permanence." },
+      { "t": "Incision iliaque et abord rétropéritonéal", "i": "bistouri, bistouri électrique, écarteur autostatique", "v": "Comptage initial." },
+      { "t": "Dissection des vaisseaux iliaques", "i": "dissecteur, lacs vasculaires, ligatures ou clips pour les lymphatiques", "v": "" },
+      { "t": "Anastomose veineuse", "i": "clamps vasculaires, bistouri fin, ciseaux vasculaires, fil vasculaire non résorbable, sérum hépariné selon le protocole", "v": "Noter l'heure de sortie du greffon de la glace." },
+      { "t": "Anastomose artérielle", "i": "clamps vasculaires, fil vasculaire fin, emporte-pièce aortique selon l'équipe", "v": "Compter les clamps et les aiguilles vasculaires." },
+      { "t": "Déclampage", "i": "sérum chaud, compresses, fils vasculaires de complément", "v": "Noter l'heure de déclampage : elle permet de calculer les durées d'ischémie. Observer et signaler la recoloration du greffon et l'apparition d'urine." },
+      { "t": "Anastomose urétéro-vésicale", "i": "sérum pour remplir la vessie, fils résorbables fins, sonde double J", "v": "Remplir la vessie par la sonde à la demande. Tracer la sonde double J." },
+      { "t": "Drainage et fermeture", "i": "drain aspiratif, fils de paroi, agrafes", "v": "Comptage final. Traçabilité complète du greffon et des liquides de conservation selon le protocole." }
+    ]
+  },
+  {
+    "id": "toxine-botulique-vessie",
+    "titre": "Injections de toxine botulique dans la vessie",
+    "spe": "Urologie",
+    "mots": "toxine botulique injection intradétrusorienne vessie neurologique hyperactivité vésicale détrusor",
+    "indication": "Hyperactivité de la vessie, neurologique ou non, résistante aux traitements médicamenteux.",
+    "principe": "La toxine est injectée en plusieurs points dans le muscle de la vessie, sous contrôle de la vue par cystoscopie.",
+    "installation": [
+      "Position gynécologique.",
+      "Patient neurologique : mobilisation prudente, protection renforcée des points d'appui, attention à la spasticité et à l'état cutané.",
+      "Geste réalisable sous anesthésie locale, avec ou sans sédation : colonne vidéo face à l'opérateur."
+    ],
+    "temps": [
+      { "t": "Reconstitution du produit", "i": "flacon de toxine, sérum physiologique, seringues, aiguilles", "v": "Dose et dilution strictement selon la prescription. Seringues étiquetées. Vérifier l'ECBU." },
+      { "t": "Anesthésie locale de la vessie éventuelle", "i": "sonde, anesthésique local prescrit", "v": "Respecter le temps de contact demandé." },
+      { "t": "Cystoscopie", "i": "cystoscope rigide ou souple, optique, irrigation", "v": "" },
+      { "t": "Injections réparties dans la paroi vésicale", "i": "aiguille d'injection endoscopique", "v": "Purger l'aiguille avec le produit. Compter les points d'injection avec l'opérateur. Chez le blessé médullaire haut, risque d'hyperréflexie autonome : prévenir l'anesthésie de toute poussée tensionnelle." },
+      { "t": "Vidange vésicale et retrait", "i": "sonde si besoin", "v": "Tracer le produit et son numéro de lot. Éliminer flacon et matériel souillé selon le protocole de l'établissement." }
+    ]
+  }
+]
