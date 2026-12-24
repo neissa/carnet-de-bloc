@@ -75,6 +75,13 @@ pre{white-space:pre-wrap;font:inherit;margin:0}
 .list,.card{background:var(--bg-cell);border-radius:22px}
 .list{list-style:none;margin:0;padding:0;overflow:hidden}
 .list>*+*{border-top:.5px solid var(--separator)}
+/* Glisser une ligne du guide : la ligne se décale et laisse voir l'étoile sur fond jaune. */
+#liste li{position:relative}
+#liste li.glisse{background:#ffcc00}
+#liste li.glisse::before,#liste li.glisse::after{content:'★';position:absolute;top:50%;transform:translateY(-50%);color:#000;font-size:1.25rem}
+#liste li.glisse::before{left:20px}#liste li.glisse::after{right:20px}
+#liste button[data-a=guide]{touch-action:pan-y}
+#liste li.glisse button{background:var(--bg-cell)}
 .list-row{display:flex;align-items:center;gap:12px;min-height:44px;padding:11px 16px;width:100%;color:var(--label);background:none;border:0;font:inherit;text-align:left}
 button.list-row{cursor:pointer;justify-content:space-between}
 .chevron{color:var(--label-3)}
@@ -300,6 +307,37 @@ $('#vue').addEventListener('submit', e => {
   vue.edit = vue.editG = null;
   sauver(); render();
 });
+
+// Glisser une ligne du guide vers la gauche ou la droite : ajoute ou retire le favori (le bouton de la fiche fait la même chose).
+let glisse = null;
+$('#vue').addEventListener('pointerdown', e => {
+  const b = e.target.closest('#liste button[data-a=guide]');
+  if (b) glisse = { b, x: e.clientX, dx: 0 };
+});
+$('#vue').addEventListener('pointermove', e => {
+  if (!glisse) return;
+  glisse.dx = e.clientX - glisse.x;
+  if (Math.abs(glisse.dx) < 10) return; // en dessous, c'est un simple appui
+  glisse.b.setPointerCapture(e.pointerId);
+  glisse.b.parentNode.classList.add('glisse');
+  glisse.b.style.transform = `translateX(${glisse.dx}px)`;
+});
+const finGlisse = e => {
+  if (!glisse) return;
+  const { b, dx } = glisse, id = b.dataset.id;
+  glisse = null;
+  b.style.transform = ''; b.parentNode.classList.remove('glisse');
+  if (e.type !== 'pointerup' || Math.abs(dx) < 10) return;
+  const stop = c => c.stopPropagation(); // le relâcher ne doit pas ouvrir la fiche
+  addEventListener('click', stop, true);
+  setTimeout(() => removeEventListener('click', stop, true), 50);
+  if (Math.abs(dx) < 70) return; // geste trop court : annulé
+  d.favoris = d.favoris.includes(id) ? d.favoris.filter(x => x !== id) : [...d.favoris, id];
+  sauver();
+  $('#liste').innerHTML = listes.guide($('[data-q]').value);
+};
+$('#vue').addEventListener('pointerup', finGlisse);
+$('#vue').addEventListener('pointercancel', finGlisse);
 
 // Recherche : on ne redessine que la liste, pour garder le curseur dans le champ.
 $('#vue').addEventListener('input', e => { if ('q' in e.target.dataset) $('#liste').innerHTML = listes[vue.onglet](e.target.value); });
