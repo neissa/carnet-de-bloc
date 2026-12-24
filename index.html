@@ -8,6 +8,7 @@
 <title>Carnet de bloc</title>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon.svg">
+<link rel="apple-touch-icon" href="icon-192.png">
 <style>
 /* Jetons de style inspirés des couleurs et tailles système d'iOS, en clair et en sombre. */
 :root{
@@ -69,6 +70,9 @@ pre{white-space:pre-wrap;font:inherit;margin:0}
 .btn--sm{padding:0 12px;font-size:.9375rem}
 .danger{color:var(--red-text)}
 .retour{margin-left:-8px}
+.actions{display:flex;flex-wrap:wrap;gap:8px}
+.puces{display:flex;flex-wrap:wrap;gap:6px}
+.puce{min-height:32px;padding:0 12px;font-size:.8125rem;border-radius:16px}
 
 /* Listes groupées et cartes */
 .list-section-header{margin:24px 0 0;padding:8px 16px;font-size:.8125rem;font-weight:400;color:var(--label-2);text-transform:uppercase}
@@ -113,12 +117,23 @@ td select.field{min-width:8em}
 dialog{border:0;border-radius:22px;padding:16px;background:var(--bg-cell);color:var(--label);width:min(92vw,520px)}
 dialog::backdrop{background:rgba(0,0,0,.4)}
 dialog img{width:100%;border-radius:14px;background:#fff}
+
+/* Impression (ou « Enregistrer en PDF ») : la fiche seule, sans navigation ni boutons. */
+@media print{
+  #nav,.btn,form,.puces,#maj,[data-q]{display:none!important}
+  .app{display:block;padding:0}
+  body{background:#fff;color:#000}
+  .list,.card{border:.5px solid #999}
+  .list-row{break-inside:avoid}
+}
 </style>
 </head>
 <body>
 <div class="app">
   <nav id="nav" aria-label="Sections"></nav>
   <main class="screen">
+    <div id="maj" class="card" role="status" hidden><p><strong>Une nouvelle version est disponible</strong> <span id="maj-v"></span></p>
+      <p><button class="btn btn--prominent btn--sm" data-a="maj">Mettre à jour</button></p></div>
     <div id="vue"></div>
     <p class="t-footnote t-secondary" style="margin-top:32px">Outil d'apprentissage. Le guide est un contenu général rédigé par une IA et non validé : les protocoles de l'établissement et les consignes du chirurgien priment. Données fictives uniquement, aucun vrai patient.</p>
   </main>
@@ -126,7 +141,8 @@ dialog img{width:100%;border-radius:14px;background:#fff}
 <dialog id="zoom" aria-labelledby="zoom-nom">
   <img alt="">
   <h3 id="zoom-nom"></h3>
-  <p class="t-footnote t-secondary">Illustration générée par IA (Gemini) : forme indicative, à ne pas prendre pour référence.</p>
+  <p id="zoom-usage"></p>
+  <p id="zoom-note" class="t-footnote t-secondary">Illustration générée par IA (Gemini) : forme indicative, à ne pas prendre pour référence.</p>
   <form method="dialog"><button class="btn btn--tinted" style="width:100%">Fermer</button></form>
 </dialog>
 
@@ -134,11 +150,33 @@ dialog img{width:100%;border-radius:14px;background:#fff}
 <script src="fiches.js"></script>
 <script>
 // ---------- Données : un seul objet, enregistré dans le navigateur (localStorage) ----------
+// Numéro de version : à changer à chaque publication. La page compare ce numéro à celui du site pour proposer la mise à jour.
+const VERSION = '1.5.0', VERSION_DATE = '2026-12-24';
 const CLE = 'bloc-v1';
-let d = JSON.parse(localStorage.getItem(CLE)) || { fiches: [], guides: [] };
-d.guides ??= []; // absent des sauvegardes d'avant l'éditeur de guide
-d.favoris ??= []; // ids des interventions mises en favoris
-d.coches ??= {}; // cases cochées des listes de préparation : { id de la fiche: ['p0', 'm3', …] }
+const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 8);
+// Remet une fiche du guide dans la forme attendue ; sert pour tout ce qui vient d'un fichier importé, dont on ne sait rien.
+const normFiche = f => ({
+  id: String(f?.id || uid()), titre: String(f?.titre ?? ''), spe: String(f?.spe || 'Autres'), mots: String(f?.mots ?? ''),
+  indication: String(f?.indication ?? ''), principe: String(f?.principe ?? ''),
+  installation: [].concat(f?.installation ?? []).map(String),
+  temps: [].concat(f?.temps ?? []).map(t => ({ t: String(t?.t ?? ''), i: String(t?.i ?? ''), v: String(t?.v ?? '') })),
+  // sans liste « À préparer » propre, la fiche garde celle de l'original
+  todo: f?.todo ? { prep: [].concat(f.todo.prep ?? []).map(String), mat: [].concat(f.todo.mat ?? []).map(m => [String(m?.[0] ?? ''), String(m?.[1] ?? '')]) } : undefined,
+});
+const objet = x => x && typeof x === 'object' && !Array.isArray(x) ? x : {};
+let d = objet(JSON.parse(localStorage.getItem(CLE)));
+// Complète les données enregistrées par une version plus ancienne, ou importées.
+function migrer() {
+  d.fiches = [].concat(d.fiches ?? []).filter(f => f && typeof f === 'object');
+  d.guides = [].concat(d.guides ?? []).map(normFiche);
+  d.favoris = [].concat(d.favoris ?? []).map(String); // ids des interventions mises en favoris
+  d.recents = [].concat(d.recents ?? []).map(String); // ids des dernières fiches ouvertes, la plus récente d'abord
+  d.relues = objet(d.relues); // { id de la fiche: date de relecture }
+  // cases cochées des listes de préparation : { id de la fiche: ['p0', 'm3', …] }
+  d.coches = Object.fromEntries(Object.entries(objet(d.coches)).map(([k, v]) => [k, [].concat(v).map(String)]));
+}
+migrer();
+console.assert(normFiche({ titre: 1, temps: 'x', todo: { mat: [['a']] } }).todo.mat[0][1] === '' && normFiche(null).installation.length === 0, 'normFiche');
 const sauver = () => localStorage.setItem(CLE, JSON.stringify(d));
 // Guide affiché = contenu fourni (guide.js) + interventions ajoutées ou modifiées sur cet appareil (même id = remplacement).
 function guideTous() {
@@ -146,6 +184,8 @@ function guideTous() {
   const ordre = [...new Set(l.map(g => g.spe))];
   return l.sort((a, b) => ordre.indexOf(a.spe) - ordre.indexOf(b.spe));
 }
+// Liste « À préparer » : celle de la fiche modifiée si elle en a une, sinon celle de la fiche fournie.
+const todoDe = g => g.todo ?? GUIDE.find(x => x.id === g.id)?.todo;
 const lignes = s => s.split('\n').map(x => x.trim()).filter(Boolean);
 // Une ligne « temps | instruments | vigilance » devient un temps opératoire.
 const lireTemps = s => lignes(s).map(l => { const [t, i = '', v = ''] = l.split('|').map(x => x.trim()); return { t, i, v }; });
@@ -163,7 +203,6 @@ const RUBRIQUES = [['installation', 'Installation du patient'], ['boites', "Boî
 const $ = s => document.querySelector(s);
 // Tout texte saisi passe par esc() avant d'être affiché, pour qu'il ne puisse pas être lu comme du HTML.
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
-const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 8);
 // 'sv' (suédois) donne la date locale au format AAAA-MM-JJ, celui des champs <input type="date">.
 const aujourdhui = () => new Date().toLocaleDateString('sv');
 const champ = (nom, lib, attr = '', val = '') => `<label class="champ">${lib}<input class="field" name="${nom}" value="${esc(val)}" ${attr}></label>`;
@@ -172,6 +211,7 @@ const section = (titre, corps) => `<h2 class="list-section-header">${titre}</h2>
 
 // Recherche sans accents : NFD sépare la lettre de son accent, puis on retire les accents. « œ » ne se décompose pas, d'où le cas à part.
 const sans = s => String(s).toLowerCase().replace(/œ/g, 'oe').normalize('NFD').replace(/\p{M}/gu, '');
+const dateFr = s => new Date(s).toLocaleDateString('fr', { dateStyle: 'long' });
 const trouve = (texte, q) => sans(q).split(/\s+/).every(mot => sans(texte).includes(mot));
 console.assert(sans('Cholécystectomie Cœlio') === 'cholecystectomie coelio' && trouve('Césarienne obstétrique', 'cesar obst') && !trouve('Césarienne', 'hanche'), 'recherche');
 
@@ -185,12 +225,28 @@ function groupes(liste, cle, ligne) {
   }
   return h ? h + '</ul>' : '<p class="t-secondary">Aucun résultat.</p>';
 }
+// Reconnaître les instruments du lexique dans le texte d'un temps opératoire.
+// Mot-clé = le nom propre s'il n'appartient qu'à un instrument (« Kocher »), sinon le nom entier (« curette de Volkmann »).
+const propre = n => n.match(/ d(?:e |')(\p{Lu}[\p{L}-]+)/u)?.[1];
+const CLES = INSTRUMENTS.map((i, _, tous) => {
+  const p = propre(i.nom), cle = p && tous.filter(x => propre(x.nom) === p).length === 1 ? p : i.nom.replace(/ \(.*| \d+°.*/, '');
+  // les tirets comptent comme des lettres, pour que « Mayo » ne soit pas reconnu dans « Mayo-Hegar » ; pluriels acceptés
+  return new RegExp('(?<![\\p{L}-])' + sans(cle).replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/ /g, 's? ') + '[sx]?(?![\\p{L}\\d-])', 'u');
+});
+const instrumentsDans = texte => {
+  const t = sans(texte), l = CLES.flatMap((re, n) => re.test(t) ? [n] : []), nom = n => sans(INSTRUMENTS[n].nom);
+  return l.filter(n => !l.some(m => m !== n && nom(m).includes(nom(n)))); // « pince gouge » ne doit pas proposer aussi « gouge »
+};
+console.assert(instrumentsDans('Écarteurs de Farabeuf, porte-aiguille de Mayo-Hegar, trocarts').map(n => INSTRUMENTS[n].nom).join() === 'Écarteurs de Farabeuf,Porte-aiguille de Mayo-Hegar,Trocart', 'instrumentsDans');
 const FAMILLES = [...new Set(INSTRUMENTS.map(i => i.fam))]; // ordre d'apparition dans guide.js
 const listes = {
-  // Les favoris sont répétés en tête de liste, dans un groupe à part.
-  guide: q => { const l = guideTous().filter(g => trouve(`${g.titre} ${g.spe} ${g.mots}`, q)); return groupes(
-    [...l.filter(g => d.favoris.includes(g.id)).map(g => ({ ...g, spe: 'Favoris' })), ...l], 'spe', g =>
-    `<li><button class="list-row" data-a="guide" data-id="${g.id}">${esc(g.titre)}<span class="chevron" aria-hidden="true">${d.favoris.includes(g.id) ? '★ ' : ''}›</span></button></li>`); },
+  // Les favoris et les dernières fiches ouvertes sont répétés en tête de liste, dans des groupes à part.
+  guide: q => {
+    const l = guideTous().filter(g => (!vue.relues || d.relues[g.id]) && trouve(`${g.titre} ${g.spe} ${g.mots}`, q));
+    const enTete = (ids, nom) => ids.flatMap(id => { const g = l.find(x => x.id === id); return g ? [{ ...g, spe: nom }] : []; });
+    return groupes([...enTete(d.favoris, 'Favoris'), ...enTete(d.recents, 'Récemment consultées'), ...l], 'spe', g =>
+      `<li><button class="list-row" data-a="guide" data-id="${esc(g.id)}"><span>${esc(g.titre)}${d.relues[g.id] ? ' <span class="t-footnote ok">relue</span>' : ''}</span><span class="chevron" aria-hidden="true">${d.favoris.includes(g.id) ? '★ ' : ''}›</span></button></li>`);
+  },
   // n = position de l'instrument dans guide.js ; son illustration, si elle existe, est img/n.jpg.
   lexique: q => groupes(INSTRUMENTS.map((i, n) => ({ ...i, n })).sort((a, b) => FAMILLES.indexOf(a.fam) - FAMILLES.indexOf(b.fam)).filter(i => trouve(`${i.nom} ${i.fam} ${i.usage}`, q)), 'fam', i =>
     `<li class="list-row instr">${IMAGES.includes(i.n) ? `<button class="vignette" data-a="zoom" data-id="${i.n}" aria-label="Agrandir l'illustration : ${esc(i.nom)}"><img src="img/${i.n}.jpg" alt="" loading="lazy" width="72" height="72"></button>` : ''}
@@ -198,26 +254,28 @@ const listes = {
 };
 const vueListe = lib => `<input type="search" class="field" data-q placeholder="${lib}" aria-label="${lib}"><div id="liste" aria-live="polite">${listes[vue.onglet]('')}</div>`;
 
-const ficheHtml = f => `<details class="card"><summary>${esc(f.titre)}${f.chirurgien ? ` — ${esc(f.chirurgien)}` : ''}</summary>${RUBRIQUES.map(([k, lib]) => f[k] ? `<h4>${lib}</h4><pre>${esc(f[k])}</pre>` : '').join('')}
+const ficheHtml = (f, ouvert) => `<details class="card"${ouvert ? ' open' : ''}><summary>${esc(f.titre)}${f.chirurgien ? ` — ${esc(f.chirurgien)}` : ''}</summary>${RUBRIQUES.map(([k, lib]) => f[k] ? `<h4>${lib}</h4><pre>${esc(f[k])}</pre>` : '').join('')}
   <p><button class="btn btn--tinted btn--sm" data-a="editer" data-id="${esc(f.id)}">Modifier</button> <button class="btn btn--plain btn--sm danger" data-a="suppr" data-t="fiches" data-id="${esc(f.id)}">Supprimer</button></p></details>`;
 const coche = (fiche, k, html) => `<label class="list-row"><input type="checkbox" data-coche="${k}" data-fiche="${esc(fiche)}"${d.coches[fiche]?.includes(k) ? ' checked' : ''}>${html}</label>`;
 // e = la fiche en cours de modification, ou les valeurs de départ d'une nouvelle fiche.
 const formFiche = e => `<form class="card form" data-type="fiches"><h2>${e.id ? 'Modifier la fiche' : 'Nouvelle fiche personnelle'}</h2><input type="hidden" name="id" value="${esc(e.id)}">
   ${champ('titre', 'Nom de la fiche', 'required', e.titre)}${champ('chirurgien', 'Chirurgien', '', e.chirurgien)}
-  <label class="champ">Intervention du guide<select class="field" name="guide"><option value="">Aucune</option>${guideTous().map(g => `<option value="${g.id}"${g.id === e.guide ? ' selected' : ''}>${esc(g.titre)}</option>`).join('')}</select></label>
+  <label class="champ">Intervention du guide<select class="field" name="guide"><option value="">Aucune</option>${guideTous().map(g => `<option value="${esc(g.id)}"${g.id === e.guide ? ' selected' : ''}>${esc(g.titre)}</option>`).join('')}</select></label>
   ${RUBRIQUES.map(([k, lib]) => `<label class="champ">${lib}<textarea class="field" name="${k}" rows="3">${esc(e[k])}</textarea></label>`).join('')}
   <button class="btn btn--prominent">Enregistrer</button></form>`;
 
 // ---------- Vues : chaque fonction renvoie le HTML d'un écran ----------
-const vue = { onglet: 'guide', guide: null, edit: null, editG: null };
+const vue = { onglet: 'guide', guide: null, edit: null, editG: null, relues: false };
+let invite = null; // Android : l'événement qui permet d'ouvrir la fenêtre d'installation
 
 const vues = {
-  guide: () => tete('Guide') + vueListe('Rechercher une intervention') + '<p style="margin-top:24px"><button class="btn btn--tinted" data-a="edit-guide" data-id="nouveau">Nouvelle intervention</button></p>',
+  guide: () => tete('Guide') + `<p><button class="btn btn--tinted btn--sm" data-a="filtre-relues" aria-pressed="${vue.relues}">${vue.relues ? '✓ ' : ''}Fiches relues uniquement</button></p>` + vueListe('Rechercher une intervention') + '<p style="margin-top:24px"><button class="btn btn--tinted" data-a="edit-guide" data-id="nouveau">Nouvelle intervention</button></p>',
   lexique: () => tete('Lexique') + vueListe('Rechercher un instrument'),
 
   // Formulaire d'ajout ou de modification d'une intervention du guide (vue.editG = son id, ou « nouveau »).
   guideForm() {
     const g = guideTous().find(x => x.id === vue.editG) || { installation: [], temps: [] };
+    const todo = todoDe(g) || { prep: [], mat: [] };
     const zone = (nom, lib, val, n = 3) => `<label class="champ">${lib}<textarea class="field" name="${nom}" rows="${n}">${esc(val)}</textarea></label>`;
     return `${tete(g.id ? 'Modifier la fiche' : 'Nouvelle intervention', 'Annuler')}
     <form class="card form" data-type="guides" style="grid-template-columns:1fr"><input type="hidden" name="id" value="${esc(g.id)}">
@@ -227,24 +285,31 @@ const vues = {
       ${zone('indication', 'Indication', g.indication, 2)}${zone('principe', 'Principe', g.principe)}
       ${zone('installation', 'Installation (une ligne par point)', g.installation.join('\n'), 5)}
       ${zone('temps', 'Temps opératoires (une ligne par temps : temps | instruments | vigilance)', g.temps.map(t => [t.t, t.i, t.v].join(' | ').replace(/[ |]+$/, '')).join('\n'), 9)}
+      ${zone('prep', 'À préparer : préparatifs (une ligne par point)', todo.prep.join('\n'), 6)}
+      ${zone('mat', 'À préparer : matériel (une ligne : matériel | quantité)', todo.mat.map(m => m.join(' | ').replace(/[ |]+$/, '')).join('\n'), 9)}
       <button class="btn btn--prominent">Enregistrer</button></form>`;
   },
 
   guideFiche() {
     const g = guideTous().find(x => x.id === vue.guide), mes = d.fiches.filter(f => f.guide === g.id);
     const perso = d.guides.includes(g), fourni = GUIDE.some(x => x.id === g.id);
-    const todo = GUIDE.find(x => x.id === g.id)?.todo; // la liste de préparation reste celle de la fiche fournie, même modifiée
-    return `${tete(g.titre, 'Guide')}<p class="t-secondary">${esc(g.spe)}${perso ? ' · fiche modifiée sur cet appareil' : ''}</p>
-    <p><button class="btn btn--tinted btn--sm" data-a="favori" data-id="${esc(g.id)}" aria-pressed="${d.favoris.includes(g.id)}">${d.favoris.includes(g.id) ? '★ Retirer des favoris' : '☆ Ajouter aux favoris'}</button>
-      <button class="btn btn--tinted btn--sm" data-a="edit-guide" data-id="${esc(g.id)}">Modifier cette fiche</button>
+    const todo = todoDe(g), fav = d.favoris.includes(g.id), relue = d.relues[g.id];
+    return `${tete(g.titre, 'Guide')}<p class="t-secondary">${esc(g.spe)}${perso ? ' · fiche modifiée sur cet appareil' : ''}${relue ? ` · <span class="ok">relue le ${dateFr(relue)}</span>` : ' · non relue'}</p>
+    <p class="actions"><button class="btn btn--tinted btn--sm" data-a="favori" data-id="${esc(g.id)}" aria-pressed="${fav}">${fav ? '★ Retirer des favoris' : '☆ Ajouter aux favoris'}</button>
+      <button class="btn btn--tinted btn--sm" data-a="relue" data-id="${esc(g.id)}" aria-pressed="${!!relue}">${relue ? '✓ Relue (annuler)' : "J'ai relu cette fiche"}</button>
+      <button class="btn btn--tinted btn--sm" data-a="edit-guide" data-id="${esc(g.id)}">Modifier</button>
+      <button class="btn btn--tinted btn--sm" data-a="imprimer">Imprimer ou PDF</button>
+      <button class="btn btn--tinted btn--sm" data-a="partager" data-id="${esc(g.id)}">Partager</button>
       ${perso ? `<button class="btn btn--plain btn--sm danger" data-a="suppr" data-t="guides" data-id="${esc(g.id)}">${fourni ? "Rétablir l'original" : 'Supprimer'}</button>` : ''}</p>
-    ${todo ? `<h2 class="list-section-header">À préparer : préparatifs</h2><div class="list" role="group" aria-label="Préparatifs">${todo.prep.map((x, n) => coche(g.id, 'p' + n, esc(x))).join('')}</div>
-      <h2 class="list-section-header">À préparer : matériel (quantités indicatives)</h2><div class="list" role="group" aria-label="Matériel">${todo.mat.map(([m, q], n) => coche(g.id, 'm' + n, `<span style="flex:1">${esc(m)}</span><span class="t-secondary">${esc(q)}</span>`)).join('')}</div>
-      <p><button class="btn btn--plain btn--sm" data-a="decocher" data-id="${esc(g.id)}">Tout décocher</button></p>` : ''}
+    ${mes.length ? section('Variantes par chirurgien', mes.map(f => ficheHtml(f, mes.length === 1)).join('')) : ''}
+    ${todo?.prep.length ? `<h2 class="list-section-header">À préparer : préparatifs</h2><div class="list" role="group" aria-label="Préparatifs">${todo.prep.map((x, n) => coche(g.id, 'p' + n, esc(x))).join('')}</div>` : ''}
+    ${todo?.mat.length ? `<h2 class="list-section-header">À préparer : matériel (quantités indicatives)</h2><div class="list" role="group" aria-label="Matériel">${todo.mat.map(([m, q], n) => coche(g.id, 'm' + n, `<span style="flex:1">${esc(m)}</span><span class="t-secondary">${esc(q)}</span>`)).join('')}</div>` : ''}
+    ${todo?.prep.length || todo?.mat.length ? `<p><button class="btn btn--plain btn--sm" data-a="decocher" data-id="${esc(g.id)}">Tout décocher</button></p>` : ''}
     ${section('Présentation', `<div class="card"><p><strong>Indication.</strong> ${esc(g.indication)}</p><p><strong>Principe.</strong> ${esc(g.principe)}</p></div>`)}
     ${section('Installation', `<ul class="list">${g.installation.map(x => `<li class="list-row">${esc(x)}</li>`).join('')}</ul>`)}
-    ${section('Temps opératoires', `<ol class="list">${g.temps.map((t, n) => `<li class="list-row etape"><span aria-hidden="true">${n + 1}</span><div><strong>${esc(t.t)}</strong>${t.i ? `<span class="t-secondary">Instruments : ${esc(t.i)}</span>` : ''}${t.v ? `<span>Vigilance : ${esc(t.v)}</span>` : ''}</div></li>`).join('')}</ol>`)}
-    ${section('Mon bloc', mes.map(ficheHtml).join('') || '<p class="t-secondary" style="padding:0 16px">Aucune fiche personnelle pour cette intervention.</p>')}
+    ${section('Temps opératoires', `<ol class="list">${g.temps.map((t, n) => `<li class="list-row etape"><span aria-hidden="true">${n + 1}</span><div><strong>${esc(t.t)}</strong>${t.i ? `<span class="t-secondary">Instruments : ${esc(t.i)}</span>` : ''}${t.v ? `<span>Vigilance : ${esc(t.v)}</span>` : ''}
+      <span class="puces">${instrumentsDans(t.i).map(n => `<button class="btn btn--tinted puce" data-a="zoom" data-id="${n}">${esc(INSTRUMENTS[n].nom)}</button>`).join('')}</span></div></li>`).join('')}</ol>`)}
+    ${section('Mon bloc', `<p class="t-secondary" style="padding:0 16px">Ajoutez ici la variante d'un chirurgien ou de votre établissement : elle s'affichera en haut de cette fiche.</p>`)}
     ${formFiche(d.fiches.find(f => f.id === vue.edit) || { guide: g.id, titre: g.titre })}`;
   },
 
@@ -253,7 +318,14 @@ const vues = {
     ${d.fiches.map(ficheHtml).join('') || '<p class="t-secondary">Aucune fiche.</p>'}${formFiche(d.fiches.find(f => f.id === vue.edit) || {})}
     ${section('Sauvegarde', `<div class="card"><p>Vos fiches et vos saisies sont enregistrées dans ce navigateur. Vider les données du navigateur les efface : exportez régulièrement une sauvegarde. Un collègue peut importer votre fichier.</p>
       <p><button class="btn btn--tinted" data-a="export">Exporter une sauvegarde</button></p>
-      <label class="champ">Importer une sauvegarde (remplace tout)<input class="field" type="file" accept=".json,application/json"></label></div>`)}`;
+      <label class="champ">Importer une sauvegarde (remplace tout) ou une fiche partagée par un collègue (s'ajoute au guide)<input class="field" type="file" accept=".json,application/json"></label></div>`)}
+    ${section('Application', `<div class="card"><p>Version ${VERSION} du ${dateFr(VERSION_DATE)}.</p>
+      <p><button class="btn btn--tinted" data-a="verifier">Rechercher une mise à jour</button> <span id="maj-etat" class="t-secondary" aria-live="polite"></span></p>
+      ${matchMedia('(display-mode: standalone)').matches || navigator.standalone ? "<p>L'application est installée sur cet appareil.</p>" : `<h4>Installer l'application</h4>
+      <p><button class="btn btn--prominent" id="installer" data-a="installer"${invite ? '' : ' hidden'}>Installer l'application</button></p>
+      <p><strong>Sur Android (Chrome).</strong> Touchez le bouton « Installer l'application » ci-dessus. S'il n'apparaît pas : menu ⋮ de Chrome, puis « Ajouter à l'écran d'accueil ».</p>
+      <p><strong>Sur iPhone ou iPad.</strong></p><ol><li>Ouvrez cette page dans Safari.</li><li>Touchez le bouton Partager (un carré avec une flèche vers le haut).</li><li>Choisissez « Sur l'écran d'accueil ».</li><li>Touchez « Ajouter ».</li></ol>
+      <p class="t-secondary">Une fois installée, l'application s'ouvre comme les autres et fonctionne sans réseau.</p>`}</div>`)}`;
   },
 
 };
@@ -264,17 +336,39 @@ function render() {
 }
 
 // ---------- Actions : un seul écouteur par type d'événement, pour toute la page ----------
+function telecharger(blob, nom) {
+  const lien = document.createElement('a');
+  lien.href = URL.createObjectURL(blob);
+  lien.download = nom;
+  lien.click();
+}
 document.addEventListener('click', e => {
   const b = e.target.closest('[data-a]');
   if (!b) return;
   const { a, id, t } = b.dataset;
   if (a === 'zoom') {
-    $('#zoom img').src = `img/${id}.jpg`;
+    // sert aussi depuis une fiche, pour un instrument qui n'a pas encore d'illustration
+    if (!($('#zoom img').hidden = $('#zoom-note').hidden = !IMAGES.includes(+id))) $('#zoom img').src = `img/${id}.jpg`;
     $('#zoom img').alt = $('#zoom-nom').textContent = INSTRUMENTS[id].nom;
+    $('#zoom-usage').textContent = INSTRUMENTS[id].usage;
     return $('#zoom').showModal();
   }
   if (a === 'onglet') { vue.onglet = id; vue.guide = vue.edit = vue.editG = null; }
-  else if (a === 'guide') { vue.onglet = 'guide'; vue.guide = id; vue.edit = null; }
+  else if (a === 'guide') { vue.onglet = 'guide'; vue.guide = id; vue.edit = null; d.recents = [id, ...d.recents.filter(x => x !== id)].slice(0, 5); }
+  else if (a === 'filtre-relues') vue.relues = !vue.relues;
+  else if (a === 'relue') { if (d.relues[id]) delete d.relues[id]; else d.relues[id] = aujourdhui(); }
+  else if (a === 'imprimer') return print();
+  else if (a === 'maj') return location.reload(); // le service worker va chercher la nouvelle version sur le réseau
+  else if (a === 'verifier') return verifierMaj(true);
+  else if (a === 'installer') return invite?.prompt();
+  else if (a === 'partager') {
+    const g = guideTous().find(x => x.id === id);
+    const f = new File([JSON.stringify({ carnetFiche: { ...g, todo: todoDe(g) } }, null, 1)], `fiche-${g.id}.json`, { type: 'application/json' });
+    // feuille de partage du téléphone si elle accepte ce fichier, sinon simple téléchargement
+    if (navigator.canShare?.({ files: [f] })) navigator.share({ files: [f], title: g.titre }).catch(() => {}); // partage annulé : rien à faire
+    else telecharger(f, f.name);
+    return;
+  }
   else if (a === 'retour') { if (vue.editG) vue.editG = null; else vue.guide = vue.edit = null; } // « Annuler » ramène à la fiche
   else if (a === 'editer') vue.edit = id;
   else if (a === 'edit-guide') vue.editG = id;
@@ -285,22 +379,23 @@ document.addEventListener('click', e => {
     d[t] = d[t].filter(x => x.id !== id);
     if (t === 'guides' && !GUIDE.some(g => g.id === id)) vue.guide = null; // fiche ajoutée ici : elle n'existe plus
   } else if (a === 'export') {
-    const lien = document.createElement('a');
-    lien.href = URL.createObjectURL(new Blob([JSON.stringify(d, null, 1)], { type: 'application/json' }));
-    lien.download = `bloc-${aujourdhui()}.json`;
-    lien.click();
-    return;
+    return telecharger(new Blob([JSON.stringify(d, null, 1)], { type: 'application/json' }), `bloc-${aujourdhui()}.json`);
   }
   sauver(); render();
   if (a === 'editer') $('form[data-type="fiches"]').scrollIntoView();
-  else if (!['suppr', 'decocher', 'favori'].includes(a)) scrollTo(0, 0);
+  else if (!['suppr', 'decocher', 'favori', 'relue', 'filtre-relues'].includes(a)) scrollTo(0, 0);
 });
 
 $('#vue').addEventListener('submit', e => {
   e.preventDefault();
   const t = e.target.dataset.type, v = Object.fromEntries(new FormData(e.target));
-  if (t === 'guides') { v.installation = lignes(v.installation); v.temps = lireTemps(v.temps); }
+  if (t === 'guides') {
+    v.installation = lignes(v.installation); v.temps = lireTemps(v.temps);
+    v.todo = { prep: lignes(v.prep), mat: lireTemps(v.mat).map(m => [m.t, m.i]) }; // « matériel | quantité » se lit comme un temps
+    delete v.prep; delete v.mat;
+  }
   v.id ||= uid(); // une fiche du guide modifiée garde son id : elle remplace l'originale
+  if (t === 'guides') delete d.coches[v.id]; // les coches suivent le rang des lignes : après modification elles ne voudraient plus rien dire
   const existant = d[t].find(x => x.id === v.id);
   if (existant) Object.assign(existant, v); else d[t].push(v);
   if (t === 'guides') vue.guide = v.id;
@@ -354,13 +449,40 @@ $('#vue').addEventListener('change', async e => {
   if (e.target.type !== 'file') return;
   try {
     const n = JSON.parse(await e.target.files[0].text());
-    if (!Array.isArray(n.fiches)) throw 0;
-    if (!confirm('Remplacer toutes les données actuelles ?')) return;
-    d = n; d.guides ??= []; d.coches ??= {}; d.favoris ??= []; sauver(); render();
+    if (n.carnetFiche) { // une seule fiche, partagée par un collègue
+      const f = normFiche(n.carnetFiche);
+      if (!f.titre) throw 0;
+      if (!confirm(`Ajouter la fiche « ${f.titre} » au guide ?${guideTous().some(g => g.id === f.id) ? ' Elle remplace la fiche actuelle de cette intervention.' : ''}`)) return;
+      d.guides = [...d.guides.filter(g => g.id !== f.id), f];
+      delete d.coches[f.id];
+      vue.onglet = 'guide'; vue.guide = f.id;
+    } else {
+      if (!Array.isArray(n.fiches)) throw 0;
+      if (!confirm('Remplacer toutes les données actuelles ?')) return;
+      d = n; migrer();
+    }
+    sauver(); render();
   } catch { alert('Fichier invalide.'); }
 });
 
 render();
+
+// Mise à jour : on relit la page du site sans passer par le cache et on compare son numéro de version au nôtre.
+async function verifierMaj(manuel) {
+  const etat = t => { if (manuel && $('#maj-etat')) $('#maj-etat').textContent = t; };
+  etat('Recherche…');
+  try {
+    if (!navigator.onLine) throw 0; // hors ligne, le service worker rendrait la page en cache : la comparaison ne voudrait rien dire
+    const v = (await (await fetch('./', { cache: 'no-store' })).text()).match(/VERSION = '([^']+)'/)?.[1];
+    if (v && v !== VERSION) { $('#maj-v').textContent = `(${v}).`; $('#maj').hidden = false; etat(`Version ${v} disponible.`); }
+    else etat('Vous avez la dernière version.');
+  } catch { etat('Impossible de vérifier : pas de réseau.'); }
+}
+document.addEventListener('visibilitychange', () => { if (!document.hidden) verifierMaj(); }); // au retour dans l'application
+// Android (Chrome) prévient quand l'application peut être installée ; on garde l'événement pour le bouton « Installer ».
+addEventListener('beforeinstallprompt', e => { e.preventDefault(); invite = e; if ($('#installer')) $('#installer').hidden = false; });
+addEventListener('appinstalled', () => { invite = null; if ($('#installer')) $('#installer').hidden = true; });
+
 // Le service worker met la page en cache pour le hors-ligne ; il n'existe que si la page est servie en http(s).
 if ('serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register('sw.js');
 </script>
