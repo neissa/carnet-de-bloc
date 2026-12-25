@@ -160,7 +160,7 @@ dialog img{width:100%;border-radius:14px;background:#fff}
 <script>
 // ---------- Données : un seul objet, enregistré dans le navigateur (localStorage) ----------
 // Numéro de version : à changer à chaque publication. La page compare ce numéro à celui du site pour proposer la mise à jour.
-const VERSION = '1.10.0', VERSION_DATE = '2026-12-24';
+const VERSION = '1.11.0', VERSION_DATE = '2026-12-25';
 const CLE = 'bloc-v1';
 const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 8);
 // Remet une fiche du guide dans la forme attendue ; sert pour tout ce qui vient d'un fichier importé, dont on ne sait rien.
@@ -262,7 +262,7 @@ function groupes(liste, cle, ligne) {
 // Mot-clé = le nom propre s'il n'appartient qu'à un instrument (« Kocher »), sinon le nom entier (« curette de Volkmann »).
 const propre = n => n.match(/ d(?:e |')(\p{Lu}[\p{L}-]+)/u)?.[1];
 const CLES = INSTRUMENTS.map((i, _, tous) => {
-  const p = propre(i.nom), cle = p && tous.filter(x => propre(x.nom) === p).length === 1 ? p : i.nom.replace(/ \(.*| \d+°.*/, '');
+  const p = propre(i.nom), cle = i.cle ?? (p && tous.filter(x => propre(x.nom) === p).length === 1 ? p : i.nom.replace(/ \(.*| \d+°.*/, ''));
   // les tirets comptent comme des lettres, pour que « Mayo » ne soit pas reconnu dans « Mayo-Hegar » ; pluriels acceptés
   return new RegExp('(?<![\\p{L}-])' + sans(cle).replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/ /g, 's? ') + '[sx]?(?![\\p{L}\\d-])', 'u');
 });
